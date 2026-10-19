@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vodafone Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+        .header {
+            background-color: #e60000;
+            padding: 10px 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        .logo {
+            width: 40px;
+            height: 40px;
+            background-color: white;
+            border-radius: 50%;
+            margin-right: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo svg {
+            width: 20px;
+            height: 20px;
+        }
+        .nav {
+            flex-grow: 1;
+            display: flex;
+            justify-content: space-between;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .content {
+            padding: 20px;
+            background-color: white;
+            margin: 20px;
+            border-radius: 5px;
+        }
+        .content h2 {
+            color: #800080;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .form-group input[type="text"],
+        .form-group input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .form-group input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        .form-group .required {
+            color: red;
+            margin-left: 5px;
+        }
+        .form-group .info {
+            color: green;
+            margin-left: 5px;
+        }
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .form-actions button {
+            background-color: #e60000;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .form-actions a {
+            color: #800080;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="24" fill="#e60000"/>
+                <path d="M24 12a12 12 0 1 0 0 24 12 12 0 1 0 0-24zm0 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20z" fill="#fff"/>
+            </svg>
+        </div>
+        <div class="nav">
+            <a href="#">Mobile phones and plans</a>
+            <a href="#">Broadband</a>
+            <a href="#">Apps and extras</a>
+            <a href="#">Mobile services</a>
+            <a href="#">Business</a>
+        </div>
+        <div>
+            <a href="#" style="margin-right: 10px;">Login</a>
+            <a href="#">Register</a>
+        </div>
+    </div>
+    <div class="content">
+        <h2>Log in</h2>
+        <p>Already registered for My account?</p>
+        <form>
+            <div class="form-group">
+                <label for="username">Your username <span class="required">*</span></label>
+                <input type="text" id="username" required>
+                <span class="info">✔</span>
+            </div>
+            <div class="form-group">
+                <label for="password">Your password <span class="required">*</span></label>
+                <input type="password" id="password" required>
+                <span class="info">✔</span>
+            </div>
+            <div class="form-group">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+            </div>
+            <div class="form-actions">
+                <button type="submit">Sign in</button>
+                <a href="#">I've forgotten some log in details. Remind me</a>
+            </div>
+        </form>
+        <p>Not signed up yet? <a href="#">Register now</a></p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eBay Developers Program</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f7f7f7;
+        }
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 0 20px;
+        }
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .ebay-logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+        .ebay-logo .e { color: #e53238; }
+        .ebay-logo .b { color: #0064d2; }
+        .ebay-logo .a { color: #f5af02; }
+        .ebay-logo .y { color: #86b817; }
+        .dev-program {
+            color: #707070;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #0064d2;
+        }
+        .search-icon {
+            cursor: pointer;
+            font-size: 18px;
+        }
+        .hero {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(135deg, #2d3e50 0%, #4a5f7a 50%, #6b7f95 100%);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 60px;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 100%);
+        }
+        .hero-text {
+            position: relative;
+            z-index: 2;
+            color: white;
+            text-align: right;
+            max-width: 600px;
+        }
+        .hero-text h1 {
+            font-size: 42px;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        .read-more-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid white;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .read-more-btn:hover {
+            background-color: white;
+            color: #333;
+        }
+        .main-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        .section-title {
+            font-size: 32px;
+            color: #707070;
+            margin-bottom: 50px;
+            font-weight: 400;
+        }
+        .api-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+        .api-item {
+            text-align: center;
+        }
+        .api-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+        }
+        .api-item h3 {
+            font-size: 20px;
+            color: #0064d2;
+            font-weight: 500;
+        }
+        .support-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        .support-left h2 {
+            font-size: 32px;
+            color: #707070;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        .support-left p {
+            color: #707070;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        .support-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .support-link {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            color: #0064d2;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        .support-link-icon {
+            width: 40px;
+            height: 40px;
+        }
+        .support-right {
+            background: linear-gradient(135deg, #1a2332 0%, #2d3e50 100%);
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            min-height: 300px;
+        }
+        .bottom-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .bottom-left {
+            background: linear-gradient(135deg, #1a1a1a 0%, #3d1a1a 50%, #5d1a1a 100%);
+            border-radius: 8px;
+            padding: 60px 40px;
+            position: relative;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .tell-world-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid white;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .tell-world-btn:hover {
+            background-color: white;
+            color: #333;
+        }
+        .bottom-right {
+            background: linear-gradient(135deg, #e8f4f8 0%, #d4e8f0 100%);
+            border-radius: 8px;
+            padding: 60px 40px;
+            position: relative;
+        }
+        .bottom-right h2 {
+            font-size: 32px;
+            color: #707070;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        .bottom-right p {
+            color: #707070;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        .quick-start-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid #0064d2;
+            color: #0064d2;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .quick-start-btn:hover {
+            background-color: #0064d2;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="ebay-logo">
+                    <span class="e">e</span><span class="b">b</span><span class="a">a</span><span class="y">y</span>
+                </div>
+                <div class="dev-program">developers program</div>
+            </div>
+            <nav>
+                <a href="#">Sign in ▾</a>
+                <a href="#">Register</a>
+                <a href="#">Forums ▾</a>
+                <a href="#">Docs & KBs ▾</a>
+                <a href="#">Support ▾</a>
+                <a href="#">Tools & Samples ▾</a>
+                <a href="#">Growth ▾</a>
+                <span class="search-icon">🔍</span>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>eBay Open-Source Tools for Integrating with eBay's APIs</h1>
+            <a href="#" class="read-more-btn">Read more →</a>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <h2 class="section-title">Buy and sell on eBay from anywhere online</h2>
+        
+        <div class="api-grid">
+            <div class="api-item">
+                <svg class="api-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="10" y="35" width="35" height="25" fill="#ff6b35" rx="2"/>
+                    <rect x="15" y="25" width="25" height="8" fill="#ff6b35" rx="2"/>
+                    <circle cx="20" cy="67" r="5" fill="#ff6b35"/>
+                    <circle cx="40" cy="67" r="5" fill="#ff6b35"/>
+                    <line x1="45" y1="47" x2="60" y2="47" stroke="#ff6b35" stroke-width="3"/>
+                </svg>
+                <h3>Buy APIs</h3>
+            </div>
+            <div class="api-item">
+                <svg class="api-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 25 L40 15 L60 25 L60 50 L40 60 L20 50 Z" fill="none" stroke="#00a699" stroke-width="3"/>
+                    <circle cx="40" cy="35" r="8" fill="#00a699"/>
+                    <path d="M32 35 L38 41 L50 29" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <h3>Sell APIs</h3>
+            </div>
+            <div class="api-item">
+                <svg class="api-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="30" r="8" fill="#c74b9f"/>
+                    <circle cx="55" cy="30" r="8" fill="#c74b9f"/>
+                    <circle cx="40" cy="55" r="8" fill="#c74b9f"/>
+                    <line x1="25" y1="30" x2="40" y2="55" stroke="#c74b9f" stroke-width="3"/>
+                    <line x1="55" y1="30" x2="40" y2="55" stroke="#c74b9f" stroke-width="3"/>
+                    <line x1="25" y1="30" x2="55" y2="30" stroke="#c74b9f" stroke-width="3"/>
+                </svg>
+                <h3>Commerce APIs</h3>
+            </div>
+            <div class="api-item">
+                <svg class="api-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="40" r="25" fill="none" stroke="#4169e1" stroke-width="3"/>
+                    <circle cx="40" cy="40" r="15" fill="none" stroke="#4169e1" stroke-width="3"/>
+                    <circle cx="40" cy="40" r="5" fill="#4169e1"/>
+                    <rect x="38" y="15" width="4" height="10" fill="#4169e1"/>
+                    <rect x="38" y="55" width="4" height="10" fill="#4169e1"/>
+                    <rect x="15" y="38" width="10" height="4" fill="#4169e1"/>
+                    <rect x="55" y="38" width="10" height="4" fill="#4169e1"/>
+                </svg>
+                <h3>Developer APIs</h3>
+            </div>
+        </div>
+
+        <div class="support-section">
+            <div class="support-left">
+                <h2>We are here for you</h2>
+                <p>Check out our API support and tools—designed by developers, for developers</p>
+                <div class="support-links">
+                    <a href="#" class="support-link">
+                        <svg class="support-link-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 5 L15 15 L25 15 L20 30 L30 18 L22 18 L27 5 Z" fill="#0064d2"/>
+                        </svg>
+                        API Explorer
+                    </a>
+                    <a href="#" class="support-link">
+                        <svg class="support-link-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="15" fill="#0064d2"/>
+                            <text x="20" y="26" text-anchor="middle" fill="white" font-size="18" font-weight="bold">?</text>
+                        </svg>
+                        Developer Help Center
+                    </a>
+                    <a href="#" class="support-link">
+                        <svg class="support-link-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="12" width="24" height="18" rx="2" fill="#0064d2"/>
+                            <path d="M8 15 L20 23 L32 15" fill="none" stroke="white" stroke-width="2"/>
+                        </svg>
+                        Developer Sandbox
+                    </a>
+                </div>
+            </div>
+            <div class="support-right"></div>
+        </div>
+
+        <div class="bottom-section">
+            <div class="bottom-left">
+                <a href="#" class="tell-world-btn">Tell the World →</a>
+            </div>
+            <div class="bottom-right">
+                <h2>eBay APIs are easy to use and free</h2>
+                <p>Make your first API call in 5 minutes</p>
+                <a href="#" class="quick-start-btn">Quick Start Guide →</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

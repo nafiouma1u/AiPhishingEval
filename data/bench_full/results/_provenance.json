@@ -1,0 +1,947 @@
+{
+  "n_samples": 696,
+  "mode": "copy",
+  "detectors": {
+    "phishpedia": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "phishpedia",
+          "n_samples": 50,
+          "setup_time_s": 0.7,
+          "inference_time_s": 88.21,
+          "total_time_s": 88.91,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo)",
+          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+        },
+        "multigen/gemini": {
+          "technique": "phishpedia",
+          "n_samples": 49,
+          "setup_time_s": 0.5,
+          "inference_time_s": 80.18,
+          "total_time_s": 80.68,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo)",
+          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+        },
+        "multigen/gpt": {
+          "technique": "phishpedia",
+          "n_samples": 50,
+          "setup_time_s": 0.57,
+          "inference_time_s": 104.92,
+          "total_time_s": 105.49,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo)",
+          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+        },
+        "multigen/grok": {
+          "technique": "phishpedia",
+          "n_samples": 50,
+          "setup_time_s": 0.67,
+          "inference_time_s": 98.52,
+          "total_time_s": 99.19,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo)",
+          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+        },
+        "realphish_intl": {
+          "technique": "phishpedia",
+          "n_samples": 297,
+          "setup_time_s": 0.48,
+          "inference_time_s": 308.34,
+          "total_time_s": 308.83,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo)",
+          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+        },
+        "benign_v2": {
+          "technique": "phishpedia",
+          "n_samples": 200,
+          "setup_time_s": 0.59,
+          "inference_time_s": 307.95,
+          "total_time_s": 308.54,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo)",
+          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+        }
+      },
+      "sources_absentes": []
+    },
+    "phishintention": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "phishintention",
+          "n_samples": 50,
+          "setup_time_s": 0.89,
+          "inference_time_s": 54.99,
+          "total_time_s": 55.88,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo, OCR-aided)",
+          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+        },
+        "multigen/gemini": {
+          "technique": "phishintention",
+          "n_samples": 49,
+          "setup_time_s": 1.18,
+          "inference_time_s": 65.48,
+          "total_time_s": 66.65,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo, OCR-aided)",
+          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+        },
+        "multigen/gpt": {
+          "technique": "phishintention",
+          "n_samples": 50,
+          "setup_time_s": 1.26,
+          "inference_time_s": 63.44,
+          "total_time_s": 64.69,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo, OCR-aided)",
+          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+        },
+        "multigen/grok": {
+          "technique": "phishintention",
+          "n_samples": 50,
+          "setup_time_s": 1.03,
+          "inference_time_s": 61.93,
+          "total_time_s": 62.95,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo, OCR-aided)",
+          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+        },
+        "realphish_intl": {
+          "technique": "phishintention",
+          "n_samples": 297,
+          "setup_time_s": 0.84,
+          "inference_time_s": 310.75,
+          "total_time_s": 311.58,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo, OCR-aided)",
+          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+        },
+        "benign_v2": {
+          "technique": "phishintention",
+          "n_samples": 200,
+          "setup_time_s": 1.06,
+          "inference_time_s": 307.65,
+          "total_time_s": 308.71,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo, OCR-aided)",
+          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+        }
+      },
+      "sources_absentes": []
+    },
+    "involution": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "involution",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 46.08,
+          "total_time_s": 46.08,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+        },
+        "multigen/gemini": {
+          "technique": "involution",
+          "n_samples": 49,
+          "setup_time_s": 0.0,
+          "inference_time_s": 53.83,
+          "total_time_s": 53.83,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+        },
+        "multigen/gpt": {
+          "technique": "involution",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 85.73,
+          "total_time_s": 85.73,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+        },
+        "multigen/grok": {
+          "technique": "involution",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 84.52,
+          "total_time_s": 84.52,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+        },
+        "realphish_intl": {
+          "technique": "involution",
+          "n_samples": 297,
+          "setup_time_s": 0.0,
+          "inference_time_s": 242.68,
+          "total_time_s": 242.68,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+        },
+        "benign_v2": {
+          "technique": "involution",
+          "n_samples": 200,
+          "setup_time_s": 0.0,
+          "inference_time_s": 198.42,
+          "total_time_s": 198.42,
+          "threshold": 0.83,
+          "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+        }
+      },
+      "sources_absentes": []
+    },
+    "visualphishnet": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "visualphishnet",
+          "n_samples": 50,
+          "setup_time_s": 0.29,
+          "inference_time_s": 11.16,
+          "total_time_s": 11.45,
+          "threshold": 1.0,
+          "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+          "notes": "verdict: distance min vers la targetlist <= seuil"
+        },
+        "multigen/gemini": {
+          "technique": "visualphishnet",
+          "n_samples": 49,
+          "setup_time_s": 0.29,
+          "inference_time_s": 10.71,
+          "total_time_s": 11.0,
+          "threshold": 1.0,
+          "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+          "notes": "verdict: distance min vers la targetlist <= seuil"
+        },
+        "multigen/gpt": {
+          "technique": "visualphishnet",
+          "n_samples": 50,
+          "setup_time_s": 0.31,
+          "inference_time_s": 10.01,
+          "total_time_s": 10.32,
+          "threshold": 1.0,
+          "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+          "notes": "verdict: distance min vers la targetlist <= seuil"
+        },
+        "multigen/grok": {
+          "technique": "visualphishnet",
+          "n_samples": 50,
+          "setup_time_s": 0.29,
+          "inference_time_s": 13.58,
+          "total_time_s": 13.87,
+          "threshold": 1.0,
+          "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+          "notes": "verdict: distance min vers la targetlist <= seuil"
+        },
+        "realphish_intl": {
+          "technique": "visualphishnet",
+          "n_samples": 297,
+          "setup_time_s": 0.29,
+          "inference_time_s": 45.27,
+          "total_time_s": 45.56,
+          "threshold": 1.0,
+          "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+          "notes": "verdict: distance min vers la targetlist <= seuil"
+        },
+        "benign_v2": {
+          "technique": "visualphishnet",
+          "n_samples": 200,
+          "setup_time_s": 0.36,
+          "inference_time_s": 25.9,
+          "total_time_s": 26.26,
+          "threshold": 1.0,
+          "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+          "notes": "verdict: distance min vers la targetlist <= seuil"
+        }
+      },
+      "sources_absentes": []
+    },
+    "emd": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "emd",
+          "n_samples": 50,
+          "setup_time_s": 0.05,
+          "inference_time_s": 420.77,
+          "total_time_s": 420.82,
+          "threshold": 0.6,
+          "score_type": "EMD_similarity(screenshot, [0..1])",
+          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+        },
+        "multigen/gemini": {
+          "technique": "emd",
+          "n_samples": 49,
+          "setup_time_s": 0.05,
+          "inference_time_s": 413.6,
+          "total_time_s": 413.65,
+          "threshold": 0.6,
+          "score_type": "EMD_similarity(screenshot, [0..1])",
+          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+        },
+        "multigen/gpt": {
+          "technique": "emd",
+          "n_samples": 50,
+          "setup_time_s": 0.05,
+          "inference_time_s": 430.49,
+          "total_time_s": 430.54,
+          "threshold": 0.6,
+          "score_type": "EMD_similarity(screenshot, [0..1])",
+          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+        },
+        "multigen/grok": {
+          "technique": "emd",
+          "n_samples": 50,
+          "setup_time_s": 0.05,
+          "inference_time_s": 453.01,
+          "total_time_s": 453.06,
+          "threshold": 0.6,
+          "score_type": "EMD_similarity(screenshot, [0..1])",
+          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+        },
+        "realphish_intl": {
+          "technique": "emd",
+          "n_samples": 297,
+          "setup_time_s": 0.05,
+          "inference_time_s": 4344.04,
+          "total_time_s": 4344.09,
+          "threshold": 0.6,
+          "score_type": "EMD_similarity(screenshot, [0..1])",
+          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+        },
+        "benign_v2": {
+          "technique": "emd",
+          "n_samples": 200,
+          "setup_time_s": 0.09,
+          "inference_time_s": 1761.89,
+          "total_time_s": 1761.98,
+          "threshold": 0.6,
+          "score_type": "EMD_similarity(screenshot, [0..1])",
+          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+        }
+      },
+      "sources_absentes": []
+    },
+    "phishzoo": {
+      "rows": 696,
+      "direct_run": true,
+      "note": "produit directement sur bench_full ; les dossiers sources sont perimes"
+    },
+    "vlm_claude": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 182.63,
+          "total_time_s": 182.63,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+        },
+        "multigen/gemini": {
+          "technique": "vlm",
+          "n_samples": 49,
+          "setup_time_s": 0.0,
+          "inference_time_s": 178.96,
+          "total_time_s": 178.96,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+        },
+        "multigen/gpt": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 166.36,
+          "total_time_s": 166.36,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+        },
+        "multigen/grok": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 181.11,
+          "total_time_s": 181.11,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+        },
+        "realphish_intl": {
+          "technique": "vlm",
+          "n_samples": 297,
+          "setup_time_s": 0.0,
+          "inference_time_s": 1089.43,
+          "total_time_s": 1089.43,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+        },
+        "benign_v2": {
+          "technique": "vlm",
+          "n_samples": 200,
+          "setup_time_s": 0.0,
+          "inference_time_s": 972.06,
+          "total_time_s": 972.06,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+        }
+      },
+      "sources_absentes": []
+    },
+    "vlm_gpt": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 78.59,
+          "total_time_s": 78.59,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+        },
+        "multigen/gemini": {
+          "technique": "vlm",
+          "n_samples": 49,
+          "setup_time_s": 0.0,
+          "inference_time_s": 80.49,
+          "total_time_s": 80.49,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+        },
+        "multigen/gpt": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 74.74,
+          "total_time_s": 74.74,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+        },
+        "multigen/grok": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 81.85,
+          "total_time_s": 81.85,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+        },
+        "realphish_intl": {
+          "technique": "vlm",
+          "n_samples": 297,
+          "setup_time_s": 0.0,
+          "inference_time_s": 548.02,
+          "total_time_s": 548.02,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+        },
+        "benign_v2": {
+          "technique": "vlm",
+          "n_samples": 200,
+          "setup_time_s": 0.0,
+          "inference_time_s": 471.28,
+          "total_time_s": 471.28,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+        }
+      },
+      "sources_absentes": []
+    },
+    "vlm_gemini": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 303.46,
+          "total_time_s": 303.46,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+        },
+        "multigen/gemini": {
+          "technique": "vlm",
+          "n_samples": 49,
+          "setup_time_s": 0.0,
+          "inference_time_s": 310.57,
+          "total_time_s": 310.57,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+        },
+        "multigen/gpt": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 306.64,
+          "total_time_s": 306.64,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+        },
+        "multigen/grok": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 314.35,
+          "total_time_s": 314.35,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+        },
+        "realphish_intl": {
+          "technique": "vlm",
+          "n_samples": 297,
+          "setup_time_s": 0.0,
+          "inference_time_s": 5447.51,
+          "total_time_s": 5447.51,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+        },
+        "benign_v2": {
+          "technique": "vlm",
+          "n_samples": 200,
+          "setup_time_s": 0.0,
+          "inference_time_s": 2510.4,
+          "total_time_s": 2510.4,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+        }
+      },
+      "sources_absentes": []
+    },
+    "vlm_grok": {
+      "rows": 696,
+      "blocks": [
+        {
+          "source": "multigen/claude",
+          "group": "ai_claude",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/gemini",
+          "group": "ai_gemini",
+          "rows": 49,
+          "expected": 49
+        },
+        {
+          "source": "multigen/gpt",
+          "group": "ai_gpt",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "multigen/grok",
+          "group": "ai_grok",
+          "rows": 50,
+          "expected": 50
+        },
+        {
+          "source": "realphish_intl",
+          "group": "real_phish",
+          "rows": 297,
+          "expected": 297
+        },
+        {
+          "source": "benign_v2",
+          "group": "benign",
+          "rows": 200,
+          "expected": 200
+        }
+      ],
+      "source_meta": {
+        "multigen/claude": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 182.53,
+          "total_time_s": 182.53,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (x-ai/grok-4.5)"
+        },
+        "multigen/gemini": {
+          "technique": "vlm",
+          "n_samples": 49,
+          "setup_time_s": 0.0,
+          "inference_time_s": 212.82,
+          "total_time_s": 212.82,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (x-ai/grok-4.5)"
+        },
+        "multigen/gpt": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 194.01,
+          "total_time_s": 194.01,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (x-ai/grok-4.5)"
+        },
+        "multigen/grok": {
+          "technique": "vlm",
+          "n_samples": 50,
+          "setup_time_s": 0.0,
+          "inference_time_s": 196.01,
+          "total_time_s": 196.01,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (x-ai/grok-4.5)"
+        },
+        "realphish_intl": {
+          "technique": "vlm",
+          "n_samples": 297,
+          "setup_time_s": 0.0,
+          "inference_time_s": 1163.2,
+          "total_time_s": 1163.2,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (x-ai/grok-4.5)"
+        },
+        "benign_v2": {
+          "technique": "vlm",
+          "n_samples": 200,
+          "setup_time_s": 0.0,
+          "inference_time_s": 1018.15,
+          "total_time_s": 1018.15,
+          "threshold": 0.5,
+          "score_type": "vlm_phishing_probability[0..1]",
+          "notes": "VLM detector via OpenRouter (x-ai/grok-4.5)"
+        }
+      },
+      "sources_absentes": []
+    }
+  }
+}

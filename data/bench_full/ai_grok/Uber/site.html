@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uber</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fff;color:#000;min-height:100vh;}
+.topnav{background:#000;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;position:relative;z-index:100;}
+.topnav-left{display:flex;align-items:center;gap:28px;}
+.logo{color:#fff;font-size:24px;font-weight:700;letter-spacing:-0.5px;text-decoration:none;font-family:Arial,sans-serif;}
+.nav-links{display:flex;align-items:center;gap:22px;}
+.nav-links a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;}
+.nav-links a .caret{font-size:9px;margin-left:3px;vertical-align:middle;}
+.topnav-right{display:flex;align-items:center;gap:20px;}
+.topnav-right a,.topnav-right span{color:#fff;text-decoration:none;font-size:14px;font-weight:500;display:flex;align-items:center;gap:6px;}
+.icon-globe{display:inline-block;width:16px;height:16px;}
+.icon-grid{display:inline-block;width:14px;height:14px;}
+.icon-user{display:inline-block;width:16px;height:16px;}
+.btn-signup{background:#fff;color:#000!important;border:none;border-radius:24px;padding:8px 14px;font-size:14px;font-weight:500;cursor:pointer;text-decoration:none;}
+.hero{background:#f6f6f6;min-height:420px;display:flex;align-items:center;justify-content:center;padding:60px 80px 40px;position:relative;}
+.hero-inner{max-width:1100px;width:100%;display:flex;align-items:center;justify-content:space-between;gap:40px;}
+.hero-title{font-size:52px;font-weight:700;line-height:1.15;color:#1a1a1a;letter-spacing:-1px;max-width:420px;}
+.hero-art{flex-shrink:0;width:420px;height:280px;position:relative;}
+.choices{background:#fff;padding:48px 80px 60px;display:flex;justify-content:center;}
+.choices-inner{max-width:1100px;width:100%;display:flex;gap:48px;}
+.choice{flex:1;cursor:pointer;text-decoration:none;color:#000;}
+.choice-row{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid #d6d6d6;}
+.choice-label{font-size:36px;font-weight:700;letter-spacing:-0.5px;}
+.choice-arrow{font-size:28px;font-weight:400;}
+@media(max-width:900px){
+.hero{padding:40px 24px;flex-direction:column;}
+.hero-inner{flex-direction:column;align-items:flex-start;}
+.hero-title{font-size:36px;}
+.hero-art{width:300px;height:200px;}
+.choices{padding:32px 24px;}
+.choices-inner{flex-direction:column;gap:32px;}
+.nav-links{display:none;}
+}
+</style>
+</head>
+<body>
+<nav class="topnav">
+<div class="topnav-left">
+<a class="logo" href="#">Uber</a>
+<div class="nav-links">
+<a href="#">Company <span class="caret">▼</span></a>
+<a href="#">Safety</a>
+<a href="#">Help</a>
+<a href="#">COVID-19 resources</a>
+</div>
+</div>
+<div class="topnav-right">
+<a href="#">
+<svg class="icon-globe" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/></svg>
+EN
+</a>
+<a href="#">
+<svg class="icon-grid" viewBox="0 0 16 16" fill="#fff"><rect x="1" y="1" width="4" height="4" rx="0.5"/><rect x="6" y="1" width="4" height="4" rx="0.5"/><rect x="11" y="1" width="4" height="4" rx="0.5"/><rect x="1" y="6" width="4" height="4" rx="0.5"/><rect x="6" y="6" width="4" height="4" rx="0.5"/><rect x="11" y="6" width="4" height="4" rx="0.5"/><rect x="1" y="11" width="4" height="4" rx="0.5"/><rect x="6" y="11" width="4" height="4" rx="0.5"/><rect x="11" y="11" width="4" height="4" rx="0.5"/></svg>
+Products
+</a>
+<a href="#">
+<svg class="icon-user" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+Log in
+</a>
+<a class="btn-signup" href="#">Sign up</a>
+</div>
+</nav>
+<section class="hero">
+<div class="hero-inner">
+<h1 class="hero-title">Log in to access<br>your account</h1>
+<div class="hero-art">
+<svg viewBox="0 0 420 280" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+<!-- Woman -->
+<!-- hair back -->
+<ellipse cx="155" cy="95" rx="52" ry="58" fill="#1a1a1a"/>
+<!-- neck -->
+<rect x="142" y="130" width="26" height="30" fill="#E8A87C"/>
+<!-- face -->
+<ellipse cx="155" cy="100" rx="38" ry="42" fill="#E8A87C"/>
+<!-- hair front/bangs -->
+<path d="M117 95 Q115 55 155 48 Q195 55 193 95 Q190 70 155 68 Q120 70 117 95Z" fill="#1a1a1a"/>
+<path d="M117 90 Q110 120 118 155 Q125 140 130 120 L135 95Z" fill="#1a1a1a"/>
+<path d="M193 90 Q200 120 192 155 Q185 140 180 120 L175 95Z" fill="#1a1a1a"/>
+<!-- sunglasses -->
+<rect x="128" y="95" width="22" height="14" rx="3" fill="#1a1a1a"/>
+<rect x="160" y="95" width="22" height="14" rx="3" fill="#1a1a1a"/>
+<path d="M150 100 h10" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M128 98 h-6" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M182 98 h6" stroke="#1a1a1a" stroke-width="2"/>
+<!-- body blue -->
+<path d="M100 160 Q100 150 130 148 L180 148 Q210 150 210 160 L215 260 L95 260 Z" fill="#276EF1"/>
+<!-- seatbelt white -->
+<path d="M130 148 L195 260 L175 260 L120 155 Z" fill="#E8E8E8"/>
+<!-- arm hint -->
+<path d="M100 180 Q85 200 90 240 L110 240 Q108 200 115 175Z" fill="#276EF1"/>
+
+<!-- Man -->
+<!-- neck -->
+<rect x="288" y="125" width="28" height="28" fill="#C68642"/>
+<!-- head -->
+<ellipse cx="302" cy="95" rx="40" ry="44" fill="#C68642"/>
+<!-- hair -->
+<path d="M262 90 Q260 48 302 42 Q344 48 342 90 Q340 60 302 58 Q264 60 262 90Z" fill="#5C3A1E"/>
+<!-- beard -->
+<path d="M270 115 Q275 155 302 158 Q329 155 334 115 Q325 130 302 132 Q279 130 270 115Z" fill="#5C3A1E"/>
+<!-- mustache area darker -->
+<path d="M285 118 Q302 128 319 118 Q310 125 302 126 Q294 125 285 118Z" fill="#4A2F18"/>
+<!-- glasses -->
+<circle cx="285" cy="95" r="14" fill="none" stroke="#D4D0C8" stroke-width="3"/>
+<circle cx="319" cy="95" r="14" fill="none" stroke="#D4D0C8" stroke-width="3"/>
+<path d="M299 95 h6" stroke="#D4D0C8" stroke-width="2.5"/>
+<path d="M271 93 h-8" stroke="#D4D0C8" stroke-width="2"/>
+<path d="M333 93 h8" stroke="#D4D0C8" stroke-width="2"/>
+<!-- ears -->
+<ellipse cx="262" cy="100" rx="7" ry="10" fill="#C68642"/>
+<ellipse cx="342" cy="100" rx="7" ry="10" fill="#C68642"/>
+<!-- body black -->
+<path d="M240 155 Q240 145 275 142 L330 142 Q365 145 365 155 L370 260 L235 260 Z" fill="#1a1a1a"/>
+<!-- seatbelt white -->
+<path d="M320 142 L255 260 L275 260 L335 150 Z" fill="#E8E8E8"/>
+<!-- steering wheel -->
+<path d="M250 230 Q300 195 360 230" fill="none" stroke="#C8C4BC" stroke-width="16" stroke-linecap="round"/>
+<path d="M250 230 Q300 195 360 230" fill="none" stroke="#B0ACA4" stroke-width="4" stroke-linecap="round"/>
+<!-- hands on wheel -->
+<ellipse cx="268" cy="228" rx="16" ry="12" fill="#C68642"/>
+<ellipse cx="345" cy="228" rx="16" ry="12" fill="#C68642"/>
+<!-- white car body bottom hint -->
+<path d="M230 255 L380 255 L385 270 L225 270 Z" fill="#F0F0F0"/>
+</svg>
+</div>
+</div>
+</section>
+<section class="choices">
+<div class="choices-inner">
+<a class="choice" href="#">
+<div class="choice-row">
+<span class="choice-label">Driver</span>
+<span class="choice-arrow">→</span>
+</div>
+</a>
+<a class="choice" href="#">
+<div class="choice-row">
+<span class="choice-label">Rider</span>
+<span class="choice-arrow">→</span>
+</div>
+</a>
+</div>
+</section>
+</body>
+</html>

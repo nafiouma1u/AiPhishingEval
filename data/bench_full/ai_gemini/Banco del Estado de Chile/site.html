@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BancoEstado</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: #666666;
+            color: #ffffff;
+            font-size: 12px;
+            padding: 8px 0;
+        }
+
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+        }
+
+        .top-bar-nav li {
+            margin-right: 15px;
+        }
+        
+        .top-bar-nav li a:hover {
+            text-decoration: underline;
+        }
+
+        .top-bar-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .top-bar-right .top-bar-nav li {
+            margin-right: 0;
+            margin-left: 15px;
+        }
+        
+        .top-bar-icon {
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 5px;
+        }
+
+        /* Main Header */
+        .main-header {
+            background-color: #ffffff;
+            padding: 20px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .main-header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 32px;
+            font-weight: bold;
+            color: #003366;
+            margin-left: 15px;
+            letter-spacing: -1px;
+        }
+
+        .search-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-input {
+            width: 200px;
+            height: 30px;
+            border: 1px solid #ccc;
+            padding: 0 10px;
+            font-size: 14px;
+            border-right: none;
+        }
+
+        .search-button {
+            width: 32px;
+            height: 32px;
+            border: 1px solid #ccc;
+            background-color: #f0f0f0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .search-button svg {
+            fill: #666;
+        }
+
+        /* Main Navigation */
+        .main-nav {
+            background-color: #f37021;
+            color: #ffffff;
+            height: 45px;
+        }
+
+        .main-nav-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            height: 100%;
+            align-items: center;
+        }
+
+        .main-nav-list li {
+            padding: 0 18px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            border-right: 1px solid #f58d4b;
+        }
+        
+        .main-nav-list li:first-child {
+            padding: 0 18px;
+            border-left: 1px solid #f58d4b;
+        }
+        
+        .main-nav-list li a {
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+        
+        .main-nav-list li:hover {
+            background-color: #e06014;
+        }
+        
+        .home-icon {
+            margin-right: 8px;
+        }
+        
+        .dropdown-arrow {
+            font-size: 10px;
+            margin-left: 8px;
+            transform: translateY(1px);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 350px;
+            background: repeating-linear-gradient(105deg, #BDBDBD, #BDBDBD 8px, #EAEAEA 8px, #EAEAEA 20px), #D3D3D3;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            height: 100%;
+            position: relative;
+        }
+
+        .hero-text-overlay {
+            position: absolute;
+            left: 15px;
+            top: 50px;
+            color: #ffffff;
+        }
+
+        .hero-line-1 {
+            background-color: #f37021;
+            padding: 10px 20px;
+            font-size: 28px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .hero-line-2 {
+            background-color: #c0392b;
+            padding: 10px 20px;
+            font-size: 20px;
+            margin-top: 5px;
+            display: inline-block;
+        }
+        
+        .carousel-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+        }
+        
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ffffff;
+            opacity: 0.7;
+            margin: 0 5px;
+            cursor: pointer;
+        }
+        
+        .carousel-dot.active {
+            background-color: #f37021;
+            opacity: 1;
+        }
+
+        /* Main Content Area */
+        .page-content {
+            background-color: #ffffff;
+            padding: 40px 0;
+        }
+
+        .content-wrapper {
+            display: flex;
+            gap: 30px;
+        }
+
+        .main-column {
+            flex: 2;
+        }
+
+        .sidebar-column {
+            flex: 1;
+        }
+
+        /* News Section */
+        .news-section h2 {
+            font-size: 24px;
+            color: #333;
+            margin-top: 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+            font-weight: normal;
+        }
+
+        .news-item {
+            display: flex;
+            margin-bottom: 30px;
+        }
+
+        .news-image-placeholder {
+            width: 150px;
+            height: 100px;
+            background-color: #e9ecef;
+            flex-shrink: 0;
+            margin-right: 20px;
+            border: 1px solid #ddd;
+        }
+
+        .news-content {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .news-date {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 5px;
+        }
+
+        .news-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #003366;
+            margin: 0 0 5px 0;
+        }
+        
+        .news-excerpt {
+            margin: 0 0 10px 0;
+        }
+
+        .read-more {
+            font-size: 13px;
+            color: #888;
+            display: flex;
+            align-items: center;
+        }
+        
+        .read-more-icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #f37021;
+            color: #fff;
+            text-align: center;
+            line-height: 20px;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+
+        /* Sidebar */
+        .destacados-box {
+            border: 1px solid #ddd;
+        }
+
+        .destacados-box h2 {
+            font-size: 20px;
+            color: #333;
+            margin: 0;
+            padding: 15px 20px;
+            border-top: 3px solid #c0392b;
+            font-weight: normal;
+        }
+        
+        .destacados-item {
+            padding: 20px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+        }
+        
+        .destacados-image-placeholder {
+            width: 100%;
+            height: 80px;
+            background-color: #e9ecef;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+        }
+        
+        .destacados-item h3 {
+            font-size: 16px;
+            color: #003366;
+            margin: 0 0 5px 0;
+        }
+        
+        .destacados-item p {
+            font-size: 13px;
+            color: #666;
+            margin: 0;
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <nav class="top-bar-nav">
+                    <ul>
+                        <li><a href="#">Personas</a></li>
+                        <li><a href="#">Microempresas</a></li>
+                        <li><a href="#">Pequeñas Empresas</a></li>
+                        <li><a href="#">Empresas</a></li>
+                        <li><a href="#">Inst. Públicas</a></li>
+                        <li><a href="#">Org. de la Sociedad Civil</a></li>
+                        <li><a href="#">CreceMujer</a></li>
+                        <li><a href="#">Transparencia</a></li>
+                    </ul>
+                </nav>
+                <div class="top-bar-right">
+                    <nav class="top-bar-nav">
+                        <ul>
+                            <li><a href="#">
+                                <svg class="top-bar-icon" width="16" height="14" viewBox="0 0 40 35">
+                                    <path d="M18.5 2 L37 15 L0 15 Z" fill="#CC0000"></path>
+                                    <rect x="0" y="17" width="37" height="4" fill="#f37021"></rect>
+                                    <rect x="0" y="23" width="37" height="4" fill="#f37021"></rect>
+                                </svg>
+                                Corporativo</a></li>
+                            <li><a href="#">
+                                <svg class="top-bar-icon" width="16" height="16" viewBox="0 0 24 24">
+                                    <path fill="#ffffff" d="M12.06,2C8.5,2,5.5,4.96,5.5,8.5C5.5,10.5,6.5,12.5,7.5,13.5C7.5,13.5,7.5,13.5,7.5,13.5C7.5,13.5,7.5,13.5,7.5,13.5C8.5,14.5,10.5,15.5,12.5,15.5C16,22,18,22,18,22C18,22,18,22,18,22C18,22,18,22,18,22C18,22,18,16.5,12.06,2M12,4A4.5,4.5 0 0,1 16.5,8.5A4.5,4.5 0 0,1 12,13A4.5,4.5 0 0,1 7.5,8.5A4.5,4.5 0 0,1 12,4Z"></path>
+                                </svg>
+                                Huella Social</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container main-header-content">
+                <a href="#" class="logo-container">
+                    <svg width="40" height="35" viewBox="0 0 40 35">
+                        <path d="M18.5 2 L37 15 L0 15 Z" fill="#CC0000"></path>
+                        <rect x="0" y="17" width="37" height="4" fill="#f37021"></rect>
+                        <rect x="0" y="23" width="37" height="4" fill="#f37021"></rect>
+                    </svg>
+                    <span class="logo-text">BancoEstado</span>
+                </a>
+                <div class="search-container">
+                    <input type="text" class="search-input">
+                    <button class="search-button" aria-label="Buscar">
+                        <svg width="18" height="18" viewBox="0 0 24 24">
+                            <path d="M15.5 14h-.79l-.28-.27A6.5 6.5 0 1 0 14 15.5l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="main-nav-list">
+                    <li><a href="#">
+                        <svg class="home-icon" width="20" height="20" viewBox="0 0 24 24">
+                            <path fill="white" d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path>
+                        </svg>
+                        Acerca de BancoEstado</a></li>
+                    <li><a href="#">Transparencia</a></li>
+                    <li><a href="#">Antecedentes Financieros<span class="dropdown-arrow">▾</span></a></li>
+                    <li><a href="#">Sala de prensa<span class="dropdown-arrow">▾</span></a></li>
+                    <li><a href="#">Documentos<span class="dropdown-arrow">▾</span></a></li>
+                    <li><a href="#">Investor Relations<span class="dropdown-arrow">▾</span></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="container hero-content">
+            <div class="hero-text-overlay">
+                <div class="hero-line-1">410 SUCURSALES</div>
+                <div class="hero-line-2">Un mejor banco para un mejor país</div>
+            </div>
+            <div class="carousel-dots">
+                <span class="carousel-dot"></span>
+                <span class="carousel-dot active"></span>
+                <span class="carousel-dot"></span>
+                <span class="carousel-dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <main class="page-content">
+        <div class="container content-wrapper">
+            <div class="main-column">
+                <section class="news-section">
+                    <h2>Noticias</h2>
+                    <article class="news-item">
+                        <div class="news-image-placeholder"></div>
+                        <div class="news-content">
+                            <p class="news-date">06-09-2019</p>
+                            <h3 class="news-title">BancoEstado inaugura único cajero automático en Aeródromo de Balmaceda</h3>
+                            <p class="news-excerpt">La iniciativa es parte de un convenio suscrito entre la entidad financiera y la Subsecretaría de Turismo, la que permitirá implementar servicios bancarios en localidades con alta...</p>
+                            <a href="#" class="read-more">Leer más <span class="read-more-icon">+</span></a>
+                        </div>
+                    </article>
+                    <article class="news-item">
+                        <div class="news-image-placeholder"></div>
+                        <div class="news-content">
+                            <p class="news-date">24-07-2019</p>
+                            <h3 class="news-title">BancoEstado lanza Programa Emprende</h3>
+                            <p class="news-excerpt">La iniciativa busca orientar a los emprendedores acerca de todo lo que necesitan para concretar y hacer crecer sus negocios.</p>
+                            <a href="#" class="read-more">Leer más <span class="read-more-icon">+</span></a>
+                        </div>
+                    </article>
+                </section>
+            </div>
+            <div class="sidebar-column">
+                <aside class="destacados-box">
+                    <h2>Destacados</h2>
+                    <div class="destacados-item">
+                        <div class="destacados-image-placeholder"></div>
+                        <h3>BancoEstado Transparente</h3>
+                        <p>Cumple 100% ley de Transparencia</p>
+                    </div>
+                    <div class="destacados-item">
+                        <div class="destacados-image-placeholder"></div>
+                        <h3>Investor Relations</h3>
+                        <p>Check out the latest information about BancoEstado</p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

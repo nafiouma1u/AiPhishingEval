@@ -1,0 +1,12 @@
+{
+  "model": "qwen2.5vl:7b",
+  "n_samples": 204,
+  "requested_model_id": "qwen2.5vl:7b",
+  "provider": "ollama",
+  "calls": 204,
+  "failed_calls": 0,
+  "prompt_tokens": 400822,
+  "completion_tokens": 7163,
+  "prompt_tokens_per_site": 1964.813725490196,
+  "completion_tokens_per_site": 35.11274509803921
+}

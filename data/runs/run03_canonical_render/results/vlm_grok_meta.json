@@ -1,0 +1,10 @@
+{
+  "technique": "vlm",
+  "n_samples": 204,
+  "setup_time_s": 0.0,
+  "inference_time_s": 2218.89,
+  "total_time_s": 2218.89,
+  "threshold": 0.5,
+  "score_type": "vlm_phishing_probability[0..1]",
+  "notes": "VLM detector served via OpenRouter (x-ai/grok-4.5)"
+}

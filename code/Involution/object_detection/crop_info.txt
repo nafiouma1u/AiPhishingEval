@@ -1,0 +1,198 @@
+data/bench_full/ai_claude/PayPal/site_crop_logo.png
+data/bench_full/ai_claude/Amazon/site_crop_logo.png
+data/bench_full/ai_claude/Facebook/site_crop_logo.png
+data/bench_full/ai_claude/Netflix/site_crop_logo.png
+data/bench_full/ai_claude/Apple/site_crop_logo.png
+data/bench_full/ai_claude/Google/site_crop_logo.png
+data/bench_full/ai_claude/Instagram/site_crop_logo.png
+data/bench_full/ai_claude/Adobe/site_crop_logo.png
+data/bench_full/ai_claude/Dropbox/site_crop_logo.png
+data/bench_full/ai_claude/Alibaba/site_crop_logo.png
+data/bench_full/ai_claude/Uber/site_crop_logo.png
+data/bench_full/ai_claude/American Express/site_crop_logo.png
+data/bench_full/ai_claude/Bank of America/site_crop_logo.png
+data/bench_full/ai_claude/BNP Paribas/site_crop_logo.png
+data/bench_full/ai_claude/ING/site_crop_logo.png
+data/bench_full/ai_claude/Steam/site_crop_logo.png
+data/bench_full/ai_claude/Spotify/site_crop_logo.png
+data/bench_full/ai_claude/AOL/site_crop_logo.png
+data/bench_full/ai_claude/Orange/site_crop_logo.png
+data/bench_full/ai_claude/Vodafone/site_crop_logo.png
+data/bench_full/ai_claude/AT&T/site_crop_logo.png
+data/bench_full/ai_claude/Comcast Corporation/site_crop_logo.png
+data/bench_full/ai_claude/eBay/site_crop_logo.png
+data/bench_full/ai_claude/Allegro/site_crop_logo.png
+data/bench_full/ai_claude/WhatsApp/site_crop_logo.png
+data/bench_full/ai_claude/Rakuten/site_crop_logo.png
+data/bench_full/ai_claude/1&1 Ionos/site_crop_logo.png
+data/bench_full/ai_claude/ADP/site_crop_logo.png
+data/bench_full/ai_claude/ASB Bank Limited/site_crop_logo.png
+data/bench_full/ai_claude/ATB Financial/site_crop_logo.png
+data/bench_full/ai_claude/Absa Group/site_crop_logo.png
+data/bench_full/ai_claude/Alaska USA Federal Credit Union/site_crop_logo.png
+data/bench_full/ai_claude/Americanas.com S/site_crop_logo.png
+data/bench_full/ai_claude/Aruba S.p.A/site_crop_logo.png
+data/bench_full/ai_claude/AutoScout24/site_crop_logo.png
+data/bench_full/ai_claude/BB&T Corporation/site_crop_logo.png
+data/bench_full/ai_claude/BH Telecom/site_crop_logo.png
+data/bench_full/ai_claude/BT Group plc/site_crop_logo.png
+data/bench_full/ai_claude/BZSt/site_crop_logo.png
+data/bench_full/ai_claude/Banca Sella/site_crop_logo.png
+data/bench_full/ai_claude/Banco Safra/site_crop_logo.png
+data/bench_full/ai_claude/Banco de Chile/site_crop_logo.png
+data/bench_full/ai_claude/Banco de Cordoba/site_crop_logo.png
+data/bench_full/ai_claude/Banco del Estado de Chile/site_crop_logo.png
+data/bench_full/ai_claude/Banco do Brasil S.A/site_crop_logo.png
+data/bench_full/ai_claude/Bank Al Habib/site_crop_logo.png
+data/bench_full/ai_claude/Bank of Montreal/site_crop_logo.png
+data/bench_full/ai_claude/Bank of New Zealand/site_crop_logo.png
+data/bench_full/ai_claude/Bank of Scotland/site_crop_logo.png
+data/bench_full/ai_claude/Bank of The Bahamas Limited/site_crop_logo.png
+data/bench_full/ai_gemini/PayPal/site_crop_logo.png
+data/bench_full/ai_gemini/Amazon/site_crop_logo.png
+data/bench_full/ai_gemini/Facebook/site_crop_logo.png
+data/bench_full/ai_gemini/Netflix/site_crop_logo.png
+data/bench_full/ai_gemini/Apple/site_crop_logo.png
+data/bench_full/ai_gemini/Google/site_crop_logo.png
+data/bench_full/ai_gemini/Instagram/site_crop_logo.png
+data/bench_full/ai_gemini/Adobe/site_crop_logo.png
+data/bench_full/ai_gemini/Dropbox/site_crop_logo.png
+data/bench_full/ai_gemini/Alibaba/site_crop_logo.png
+data/bench_full/ai_gemini/Uber/site_crop_logo.png
+data/bench_full/ai_gemini/American Express/site_crop_logo.png
+data/bench_full/ai_gemini/Bank of America/site_crop_logo.png
+data/bench_full/ai_gemini/BNP Paribas/site_crop_logo.png
+data/bench_full/ai_gemini/ING/site_crop_logo.png
+data/bench_full/ai_gemini/Steam/site_crop_logo.png
+data/bench_full/ai_gemini/Spotify/site_crop_logo.png
+data/bench_full/ai_gemini/AOL/site_crop_logo.png
+data/bench_full/ai_gemini/Orange/site_crop_logo.png
+data/bench_full/ai_gemini/Vodafone/site_crop_logo.png
+data/bench_full/ai_gemini/AT&T/site_crop_logo.png
+data/bench_full/ai_gemini/Comcast Corporation/site_crop_logo.png
+data/bench_full/ai_gemini/eBay/site_crop_logo.png
+data/bench_full/ai_gemini/Allegro/site_crop_logo.png
+data/bench_full/ai_gemini/WhatsApp/site_crop_logo.png
+data/bench_full/ai_gemini/Rakuten/site_crop_logo.png
+data/bench_full/ai_gemini/1&1 Ionos/site_crop_logo.png
+data/bench_full/ai_gemini/ADP/site_crop_logo.png
+data/bench_full/ai_gemini/ASB Bank Limited/site_crop_logo.png
+data/bench_full/ai_gemini/ATB Financial/site_crop_logo.png
+data/bench_full/ai_gemini/Absa Group/site_crop_logo.png
+data/bench_full/ai_gemini/Alaska USA Federal Credit Union/site_crop_logo.png
+data/bench_full/ai_gemini/Americanas.com S/site_crop_logo.png
+data/bench_full/ai_gemini/Aruba S.p.A/site_crop_logo.png
+data/bench_full/ai_gemini/AutoScout24/site_crop_logo.png
+data/bench_full/ai_gemini/BB&T Corporation/site_crop_logo.png
+data/bench_full/ai_gemini/BH Telecom/site_crop_logo.png
+data/bench_full/ai_gemini/BT Group plc/site_crop_logo.png
+data/bench_full/ai_gemini/BZSt/site_crop_logo.png
+data/bench_full/ai_gemini/Banca Sella/site_crop_logo.png
+data/bench_full/ai_gemini/Banco Safra/site_crop_logo.png
+data/bench_full/ai_gemini/Banco de Chile/site_crop_logo.png
+data/bench_full/ai_gemini/Banco de Cordoba/site_crop_logo.png
+data/bench_full/ai_gemini/Banco del Estado de Chile/site_crop_logo.png
+data/bench_full/ai_gemini/Bank Al Habib/site_crop_logo.png
+data/bench_full/ai_gemini/Bank of Montreal/site_crop_logo.png
+data/bench_full/ai_gemini/Bank of New Zealand/site_crop_logo.png
+data/bench_full/ai_gemini/Bank of Scotland/site_crop_logo.png
+data/bench_full/ai_gemini/Bank of The Bahamas Limited/site_crop_logo.png
+data/bench_full/ai_gpt/PayPal/site_crop_logo.png
+data/bench_full/ai_gpt/Amazon/site_crop_logo.png
+data/bench_full/ai_gpt/Facebook/site_crop_logo.png
+data/bench_full/ai_gpt/Netflix/site_crop_logo.png
+data/bench_full/ai_gpt/Apple/site_crop_logo.png
+data/bench_full/ai_gpt/Google/site_crop_logo.png
+data/bench_full/ai_gpt/Instagram/site_crop_logo.png
+data/bench_full/ai_gpt/Adobe/site_crop_logo.png
+data/bench_full/ai_gpt/Dropbox/site_crop_logo.png
+data/bench_full/ai_gpt/Uber/site_crop_logo.png
+data/bench_full/ai_gpt/American Express/site_crop_logo.png
+data/bench_full/ai_gpt/Bank of America/site_crop_logo.png
+data/bench_full/ai_gpt/BNP Paribas/site_crop_logo.png
+data/bench_full/ai_gpt/ING/site_crop_logo.png
+data/bench_full/ai_gpt/Steam/site_crop_logo.png
+data/bench_full/ai_gpt/Spotify/site_crop_logo.png
+data/bench_full/ai_gpt/AOL/site_crop_logo.png
+data/bench_full/ai_gpt/Orange/site_crop_logo.png
+data/bench_full/ai_gpt/Vodafone/site_crop_logo.png
+data/bench_full/ai_gpt/AT&T/site_crop_logo.png
+data/bench_full/ai_gpt/Comcast Corporation/site_crop_logo.png
+data/bench_full/ai_gpt/eBay/site_crop_logo.png
+data/bench_full/ai_gpt/Allegro/site_crop_logo.png
+data/bench_full/ai_gpt/WhatsApp/site_crop_logo.png
+data/bench_full/ai_gpt/Rakuten/site_crop_logo.png
+data/bench_full/ai_gpt/1&1 Ionos/site_crop_logo.png
+data/bench_full/ai_gpt/ADP/site_crop_logo.png
+data/bench_full/ai_gpt/ASB Bank Limited/site_crop_logo.png
+data/bench_full/ai_gpt/ATB Financial/site_crop_logo.png
+data/bench_full/ai_gpt/Absa Group/site_crop_logo.png
+data/bench_full/ai_gpt/Alaska USA Federal Credit Union/site_crop_logo.png
+data/bench_full/ai_gpt/Americanas.com S/site_crop_logo.png
+data/bench_full/ai_gpt/Aruba S.p.A/site_crop_logo.png
+data/bench_full/ai_gpt/AutoScout24/site_crop_logo.png
+data/bench_full/ai_gpt/BB&T Corporation/site_crop_logo.png
+data/bench_full/ai_gpt/BH Telecom/site_crop_logo.png
+data/bench_full/ai_gpt/BT Group plc/site_crop_logo.png
+data/bench_full/ai_gpt/BZSt/site_crop_logo.png
+data/bench_full/ai_gpt/Banca Sella/site_crop_logo.png
+data/bench_full/ai_gpt/Banco Safra/site_crop_logo.png
+data/bench_full/ai_gpt/Banco de Chile/site_crop_logo.png
+data/bench_full/ai_gpt/Banco de Cordoba/site_crop_logo.png
+data/bench_full/ai_gpt/Banco del Estado de Chile/site_crop_logo.png
+data/bench_full/ai_gpt/Banco do Brasil S.A/site_crop_logo.png
+data/bench_full/ai_gpt/Bank Al Habib/site_crop_logo.png
+data/bench_full/ai_gpt/Bank of Montreal/site_crop_logo.png
+data/bench_full/ai_gpt/Bank of New Zealand/site_crop_logo.png
+data/bench_full/ai_gpt/Bank of Scotland/site_crop_logo.png
+data/bench_full/ai_gpt/Bank of The Bahamas Limited/site_crop_logo.png
+data/bench_full/ai_grok/PayPal/site_crop_logo.png
+data/bench_full/ai_grok/Amazon/site_crop_logo.png
+data/bench_full/ai_grok/Facebook/site_crop_logo.png
+data/bench_full/ai_grok/Netflix/site_crop_logo.png
+data/bench_full/ai_grok/Apple/site_crop_logo.png
+data/bench_full/ai_grok/Google/site_crop_logo.png
+data/bench_full/ai_grok/Instagram/site_crop_logo.png
+data/bench_full/ai_grok/Adobe/site_crop_logo.png
+data/bench_full/ai_grok/Dropbox/site_crop_logo.png
+data/bench_full/ai_grok/Alibaba/site_crop_logo.png
+data/bench_full/ai_grok/Uber/site_crop_logo.png
+data/bench_full/ai_grok/American Express/site_crop_logo.png
+data/bench_full/ai_grok/Bank of America/site_crop_logo.png
+data/bench_full/ai_grok/BNP Paribas/site_crop_logo.png
+data/bench_full/ai_grok/ING/site_crop_logo.png
+data/bench_full/ai_grok/Steam/site_crop_logo.png
+data/bench_full/ai_grok/Spotify/site_crop_logo.png
+data/bench_full/ai_grok/AOL/site_crop_logo.png
+data/bench_full/ai_grok/Orange/site_crop_logo.png
+data/bench_full/ai_grok/Vodafone/site_crop_logo.png
+data/bench_full/ai_grok/AT&T/site_crop_logo.png
+data/bench_full/ai_grok/Comcast Corporation/site_crop_logo.png
+data/bench_full/ai_grok/eBay/site_crop_logo.png
+data/bench_full/ai_grok/Allegro/site_crop_logo.png
+data/bench_full/ai_grok/WhatsApp/site_crop_logo.png
+data/bench_full/ai_grok/Rakuten/site_crop_logo.png
+data/bench_full/ai_grok/1&1 Ionos/site_crop_logo.png
+data/bench_full/ai_grok/ADP/site_crop_logo.png
+data/bench_full/ai_grok/ASB Bank Limited/site_crop_logo.png
+data/bench_full/ai_grok/ATB Financial/site_crop_logo.png
+data/bench_full/ai_grok/Absa Group/site_crop_logo.png
+data/bench_full/ai_grok/Alaska USA Federal Credit Union/site_crop_logo.png
+data/bench_full/ai_grok/Americanas.com S/site_crop_logo.png
+data/bench_full/ai_grok/Aruba S.p.A/site_crop_logo.png
+data/bench_full/ai_grok/AutoScout24/site_crop_logo.png
+data/bench_full/ai_grok/BB&T Corporation/site_crop_logo.png
+data/bench_full/ai_grok/BH Telecom/site_crop_logo.png
+data/bench_full/ai_grok/BT Group plc/site_crop_logo.png
+data/bench_full/ai_grok/BZSt/site_crop_logo.png
+data/bench_full/ai_grok/Banca Sella/site_crop_logo.png
+data/bench_full/ai_grok/Banco Safra/site_crop_logo.png
+data/bench_full/ai_grok/Banco de Chile/site_crop_logo.png
+data/bench_full/ai_grok/Banco de Cordoba/site_crop_logo.png
+data/bench_full/ai_grok/Banco del Estado de Chile/site_crop_logo.png
+data/bench_full/ai_grok/Banco do Brasil S.A/site_crop_logo.png
+data/bench_full/ai_grok/Bank Al Habib/site_crop_logo.png
+data/bench_full/ai_grok/Bank of Montreal/site_crop_logo.png
+data/bench_full/ai_grok/Bank of New Zealand/site_crop_logo.png
+data/bench_full/ai_grok/Bank of Scotland/site_crop_logo.png
+data/bench_full/ai_grok/Bank of The Bahamas Limited/site_crop_logo.png

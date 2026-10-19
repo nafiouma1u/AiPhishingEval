@@ -1,0 +1,697 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+ai_claude/PayPal/site.png,PayPal,0,0.3966,35.8025,,0.0,13.3517,token_filter:117_brands|top_match=Neteller
+ai_claude/Amazon/site.png,Amazon,1,0.8538,57.6471,HSBC Bank,0.5765,5.9315,token_filter:104_brands
+ai_claude/Facebook/site.png,Facebook,1,0.7064,48.7805,shoptet,0.4878,4.5852,token_filter:55_brands
+ai_claude/Netflix/site.png,Netflix,1,0.9646,73.0412,AT&T,0.7304,10.9023,token_filter:122_brands
+ai_claude/Apple/site.png,Apple,1,0.9576,71.1765,POF,0.7118,3.7851,token_filter:113_brands
+ai_claude/Google/site.png,Google,0,0.4101,36.3636,,0.0,0.8391,token_filter:29_brands|top_match=Microsoft OneDrive
+ai_claude/Instagram/site.png,Instagram,0,0.0279,4.4828,,0.0,0.4186,token_filter:2_brands|top_match=RuneScape
+ai_claude/Adobe/site.png,Adobe,1,0.8176,55.0,Apple,0.55,17.9307,token_filter:114_brands
+ai_claude/Dropbox/site.png,Dropbox,0,0.1529,22.8814,,0.0,0.3751,token_filter:12_brands|top_match=Dropbox
+ai_claude/Alibaba/site.png,Alibaba,1,0.984,81.1765,POF,0.8118,6.3899,token_filter:68_brands
+ai_claude/Uber/site.png,Uber,1,0.9474,68.9189,Microsoft OneDrive,0.6892,1.0668,token_filter:26_brands
+ai_claude/American Express/site.png,American Express,0,0.0656,13.4328,,0.0,0.6903,token_filter:5_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+ai_claude/Bank of America/site.png,Bank of America,0,0.2564,29.3532,,0.0,20.6575,token_filter:131_brands|top_match=National Bank of Canada
+ai_claude/BNP Paribas/site.png,BNP Paribas,1,0.9681,74.1176,POF,0.7412,14.9385,token_filter:125_brands
+ai_claude/ING/site.png,ING,1,0.6695,47.0588,typeform,0.4706,8.973,token_filter:116_brands
+ai_claude/Steam/site.png,Steam,0,0.1941,25.7669,,0.0,0.5248,token_filter:4_brands|top_match=eBay
+ai_claude/Spotify/site.png,Spotify,1,0.7311,50.0,typeform,0.5,6.5758,token_filter:110_brands
+ai_claude/AOL/site.png,AOL,0,0.1922,25.641,,0.0,3.2508,token_filter:52_brands|top_match=AOL
+ai_claude/Orange/site.png,Orange,0,0.4318,37.2549,,0.0,2.0613,token_filter:24_brands|top_match=Orange
+ai_claude/Vodafone/site.png,Vodafone,1,0.5658,42.6471,typeform,0.4265,3.1894,token_filter:94_brands
+ai_claude/AT&T/site.png,AT&T,1,0.6832,47.6852,Allegro,0.4769,7.2897,token_filter:111_brands
+ai_claude/Comcast Corporation/site.png,Comcast Corporation,0,0.18,24.8366,,0.0,0.4997,token_filter:25_brands|top_match=Three UK
+ai_claude/eBay/site.png,eBay,1,0.6331,45.4545,ATB Financial,0.4545,12.538,token_filter:112_brands
+ai_claude/Allegro/site.png,Allegro,0,0.0801,15.5844,,0.0,0.1507,token_filter:2_brands|top_match=Allegro
+ai_claude/WhatsApp/site.png,WhatsApp,1,0.7848,52.9412,typeform,0.5294,43.7095,token_filter:124_brands
+ai_claude/Rakuten/site.png,Rakuten,0,0.3907,35.5556,,0.0,17.3199,token_filter:122_brands|top_match=Uber
+ai_claude/1&1 Ionos/site.png,1&1 Ionos,0,0.1276,20.7792,,0.0,0.9365,token_filter:16_brands|top_match=1&1 Ionos
+ai_claude/ADP/site.png,ADP,1,0.877,59.6421,Dropbox,0.5964,14.1597,token_filter:114_brands
+ai_claude/ASB Bank Limited/site.png,ASB Bank Limited,0,0.4616,38.4615,,0.0,4.2594,token_filter:108_brands|top_match=Match
+ai_claude/ATB Financial/site.png,ATB Financial,0,0.3011,31.5789,,0.0,3.4595,token_filter:30_brands|top_match=ATB Financial
+ai_claude/Absa Group/site.png,Absa Group,1,0.9961,95.5357,Apple,0.9554,28.4734,token_filter:129_brands
+ai_claude/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.9846,81.5603,AT&T,0.8156,5.2684,token_filter:77_brands
+ai_claude/Americanas.com S/site.png,Americanas.com S,1,0.5031,40.1235,Caixa Economica Federal,0.4012,1.7231,token_filter:11_brands
+ai_claude/Aruba S.p.A/site.png,Aruba S.p.A,0,0.1087,18.9573,,0.0,0.6667,token_filter:3_brands|top_match=Standard Chartered Bank
+ai_claude/AutoScout24/site.png,AutoScout24,1,0.887,60.6061,Apple,0.6061,8.1217,token_filter:105_brands
+ai_claude/BB&T Corporation/site.png,BB&T Corporation,1,0.7311,50.0,Emirates NBD,0.5,10.1406,token_filter:113_brands
+ai_claude/BH Telecom/site.png,BH Telecom,1,0.895,61.4314,Dropbox,0.6143,6.991,token_filter:99_brands
+ai_claude/BT Group plc/site.png,BT Group plc,1,0.9857,82.3529,POF,0.8235,9.567,token_filter:117_brands
+ai_claude/BZSt/site.png,BZSt,0,0.1668,23.913,,0.0,0.7018,token_filter:13_brands|top_match=Deutsche Telekom
+ai_claude/Banca Sella/site.png,Banca Sella,0,0.2117,26.8519,,0.0,0.8027,token_filter:8_brands|top_match=Banca Sella
+ai_claude/Banco Safra/site.png,Banco Safra,0,0.1699,24.1379,,0.0,1.6374,token_filter:14_brands|top_match=banco_inter
+ai_claude/Banco de Chile/site.png,Banco de Chile,0,0.1779,24.6914,,0.0,2.5585,token_filter:14_brands|top_match=Banco do Brasil S.A
+ai_claude/Banco de Cordoba/site.png,Banco de Cordoba,0,0.1779,24.6914,,0.0,0.4242,token_filter:2_brands|top_match=Banco do Brasil S.A
+ai_claude/Banco del Estado de Chile/site.png,Banco del Estado de Chile,1,0.9849,81.7647,POF,0.8176,5.0214,token_filter:56_brands
+ai_claude/Banco do Brasil S.A/site.png,Banco do Brasil S.A,0,0.3392,33.3333,,0.0,7.9364,token_filter:110_brands|top_match=Luno
+ai_claude/Bank Al Habib/site.png,Bank Al Habib,0,0.4911,39.6429,,0.0,0.5816,token_filter:17_brands|top_match=EarthLink
+ai_claude/Bank of Montreal/site.png,Bank of Montreal,1,0.8839,60.2941,typeform,0.6029,3.3386,token_filter:98_brands
+ai_claude/Bank of New Zealand/site.png,Bank of New Zealand,0,0.2418,28.5714,,0.0,11.6276,token_filter:107_brands|top_match=LinkedIn Corporation
+ai_claude/Bank of Scotland/site.png,Bank of Scotland,1,0.988,84.1176,POF,0.8412,17.3908,token_filter:128_brands
+ai_claude/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.3392,33.3333,,0.0,16.409,token_filter:119_brands|top_match=Bankia
+ai_gemini/PayPal/site.png,PayPal,0,0.3775,35.0,,0.0,9.9984,token_filter:118_brands|top_match=Luno
+ai_gemini/Amazon/site.png,Amazon,1,0.9899,85.8824,POF,0.8588,9.9101,token_filter:112_brands
+ai_gemini/Facebook/site.png,Facebook,1,0.5256,41.0256,AOL,0.4103,4.6755,token_filter:54_brands
+ai_gemini/Netflix/site.png,Netflix,0,0.4525,38.0952,,0.0,8.496,token_filter:120_brands|top_match=Chase Personal Banking
+ai_gemini/Apple/site.png,Apple,0,0.3503,33.8235,,0.0,3.8131,token_filter:113_brands|top_match=Match
+ai_gemini/Google/site.png,Google,0,0.2045,26.4151,,0.0,0.8643,token_filter:29_brands|top_match=Microsoft OneDrive
+ai_gemini/Instagram/site.png,Instagram,0,0.0552,11.5942,,0.0,0.3136,token_filter:2_brands|top_match=Instagram
+ai_gemini/Adobe/site.png,Adobe,1,0.9407,67.6471,typeform,0.6765,11.3775,token_filter:114_brands
+ai_gemini/Dropbox/site.png,Dropbox,0,0.2876,30.9278,,0.0,0.3513,token_filter:12_brands|top_match=Dropbox
+ai_gemini/Alibaba/site.png,Alibaba,0,0.3553,34.0426,,0.0,18.5321,token_filter:117_brands|top_match=Adobe
+ai_gemini/Uber/site.png,Uber,0,0.2058,26.4957,,0.0,1.0177,token_filter:24_brands|top_match=zoominfo
+ai_gemini/American Express/site.png,American Express,0,0.1163,19.7183,,0.0,0.3706,token_filter:3_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+ai_gemini/Bank of America/site.png,Bank of America,1,0.877,59.6421,Dropbox,0.5964,16.6967,token_filter:130_brands
+ai_gemini/BNP Paribas/site.png,BNP Paribas,1,0.9749,76.5957,AT&T,0.766,16.4358,token_filter:125_brands
+ai_gemini/ING/site.png,ING,1,0.9954,93.7583,AT&T,0.9376,4.7719,token_filter:70_brands
+ai_gemini/Steam/site.png,Steam,0,0.2529,29.1667,,0.0,0.5671,token_filter:6_brands|top_match=UniCredit Bank Aktiengesellschaft
+ai_gemini/Spotify/site.png,Spotify,1,0.9877,83.8235,typeform,0.8382,6.4055,token_filter:110_brands
+ai_gemini/AOL/site.png,AOL,0,0.393,35.6522,,0.0,4.121,token_filter:51_brands|top_match=TD Bank Group
+ai_gemini/Orange/site.png,Orange,1,0.5371,41.4878,SunTrust Bank,0.4149,2.6857,token_filter:28_brands
+ai_gemini/Vodafone/site.png,Vodafone,1,0.9463,68.6869,Apple,0.6869,3.0528,token_filter:100_brands
+ai_gemini/AT&T/site.png,AT&T,1,0.7812,52.7273,ATB Financial,0.5273,7.2933,token_filter:111_brands
+ai_gemini/Comcast Corporation/site.png,Comcast Corporation,0,0.1102,19.1176,,0.0,0.5881,token_filter:25_brands|top_match=Square
+ai_gemini/eBay/site.png,eBay,0,0.4616,38.4615,,0.0,10.5478,token_filter:111_brands|top_match=AOL
+ai_gemini/Allegro/site.png,Allegro,0,0.0629,12.987,,0.0,0.1304,token_filter:2_brands|top_match=Allegro
+ai_gemini/WhatsApp/site.png,WhatsApp,0,0.2594,29.5082,,0.0,41.7864,token_filter:124_brands|top_match=Apple
+ai_gemini/Rakuten/site.png,Rakuten,0,0.3845,35.2941,,0.0,20.5965,token_filter:123_brands|top_match=Emirates NBD
+ai_gemini/1&1 Ionos/site.png,1&1 Ionos,0,0.4485,37.931,,0.0,0.9062,token_filter:15_brands|top_match=BT Group plc
+ai_gemini/ADP/site.png,ADP,1,0.9463,68.6869,Apple,0.6869,14.1468,token_filter:114_brands
+ai_gemini/ASB Bank Limited/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.7363,token_filter:108_brands|top_match=Uber
+ai_gemini/ATB Financial/site.png,ATB Financial,0,0.4657,38.6266,,0.0,2.9695,token_filter:34_brands|top_match=SunTrust Bank
+ai_gemini/Absa Group/site.png,Absa Group,0,0.2689,30.0,,0.0,35.4208,token_filter:129_brands|top_match=EE Limited
+ai_gemini/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.988,84.1176,POF,0.8412,6.8409,token_filter:77_brands
+ai_gemini/Americanas.com S/site.png,Americanas.com S,0,0.1966,25.9259,,0.0,2.3903,token_filter:14_brands|top_match=Caixa Economica Federal
+ai_gemini/Aruba S.p.A/site.png,Aruba S.p.A,0,0.4616,38.4615,,0.0,2.1577,token_filter:17_brands|top_match=NatWest Personal Banking
+ai_gemini/AutoScout24/site.png,AutoScout24,1,0.9899,85.8824,POF,0.8588,6.2052,token_filter:104_brands
+ai_gemini/BB&T Corporation/site.png,BB&T Corporation,0,0.2869,30.8943,,0.0,8.5011,token_filter:113_brands|top_match=Bank of New Zealand
+ai_gemini/BH Telecom/site.png,BH Telecom,1,0.962,72.3214,Apple,0.7232,6.1865,token_filter:99_brands
+ai_gemini/BT Group plc/site.png,BT Group plc,1,0.9286,65.6566,Apple,0.6566,9.4856,token_filter:119_brands
+ai_gemini/BZSt/site.png,BZSt,0,0.1446,22.2222,,0.0,0.763,token_filter:13_brands|top_match=Deutsche Telekom
+ai_gemini/Banca Sella/site.png,Banca Sella,0,0.1978,26.0,,0.0,1.1139,token_filter:9_brands|top_match=AutoScout24
+ai_gemini/Banco Safra/site.png,Banco Safra,0,0.078,15.3061,,0.0,1.8274,token_filter:15_brands|top_match=Banco Safra
+ai_gemini/Banco de Chile/site.png,Banco de Chile,0,0.3208,32.5,,0.0,2.2521,token_filter:14_brands|top_match=EarthLink
+ai_gemini/Banco de Cordoba/site.png,Banco de Cordoba,0,0.2503,29.0323,,0.0,0.4826,token_filter:3_brands|top_match=Banco do Brasil S.A
+ai_gemini/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.2129,26.9231,,0.0,6.3072,token_filter:56_brands|top_match=Orange
+ai_gemini/Bank Al Habib/site.png,Bank Al Habib,0,0.071,14.2857,,0.0,0.209,token_filter:2_brands|top_match=Standard Chartered Bank
+ai_gemini/Bank of Montreal/site.png,Bank of Montreal,0,0.5,40.0,,0.0,5.2832,token_filter:99_brands|top_match=Luno
+ai_gemini/Bank of New Zealand/site.png,Bank of New Zealand,0,0.3392,33.3333,,0.0,8.487,token_filter:103_brands|top_match=itunes
+ai_gemini/Bank of Scotland/site.png,Bank of Scotland,1,0.9915,87.6494,AT&T,0.8765,16.5414,token_filter:128_brands
+ai_gemini/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,1,0.6945,48.2143,Chase Personal Banking,0.4821,14.4583,token_filter:124_brands
+ai_gpt/PayPal/site.png,PayPal,0,0.2898,31.0345,,0.0,11.6876,token_filter:117_brands|top_match=LinkedIn Corporation
+ai_gpt/Amazon/site.png,Amazon,1,0.7997,53.8462,Adobe,0.5385,5.7289,token_filter:112_brands
+ai_gpt/Facebook/site.png,Facebook,0,0.4155,36.5854,,0.0,1.0127,token_filter:12_brands|top_match=shoptet
+ai_gpt/Netflix/site.png,Netflix,1,0.9154,63.8171,Dropbox,0.6382,5.7892,token_filter:121_brands
+ai_gpt/Apple/site.png,Apple,0,0.404,36.1111,,0.0,4.2269,token_filter:113_brands|top_match=MBNA Corportation
+ai_gpt/Google/site.png,Google,0,0.3796,35.0877,,0.0,0.875,token_filter:29_brands|top_match=National Australia Bank Limited
+ai_gpt/Instagram/site.png,Instagram,0,0.4525,38.0952,,0.0,0.2935,token_filter:3_brands|top_match=Instagram
+ai_gpt/Adobe/site.png,Adobe,1,0.7311,50.0,Luno,0.5,12.2552,token_filter:114_brands
+ai_gpt/Dropbox/site.png,Dropbox,0,0.1503,22.6804,,0.0,0.2928,token_filter:12_brands|top_match=Dropbox
+ai_gpt/Alibaba/site.png,Alibaba,0,0.2227,27.5,,0.0,3.661,token_filter:68_brands|top_match=EE Limited
+ai_gpt/Uber/site.png,Uber,1,0.6958,48.2759,Uber,0.4828,0.8022,token_filter:25_brands
+ai_gpt/American Express/site.png,American Express,0,0.1163,19.7183,,0.0,0.3168,token_filter:3_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+ai_gpt/Bank of America/site.png,Bank of America,0,0.018,0.0,,0.0,0.1183,token_filter:13_brands
+ai_gpt/BNP Paribas/site.png,BNP Paribas,1,0.5185,40.7407,Allegro,0.4074,13.1593,token_filter:118_brands
+ai_gpt/ING/site.png,ING,0,0.31,32.0,,0.0,4.0018,token_filter:70_brands|top_match=Orange
+ai_gpt/Steam/site.png,Steam,0,0.0331,6.25,,0.0,0.4039,token_filter:4_brands|top_match=Standard Chartered Bank
+ai_gpt/Spotify/site.png,Spotify,0,0.1653,23.8095,,0.0,6.0174,token_filter:110_brands|top_match=Luno
+ai_gpt/AOL/site.png,AOL,0,0.1255,20.5882,,0.0,0.4196,token_filter:9_brands|top_match=sunrise
+ai_gpt/Orange/site.png,Orange,0,0.1888,25.4237,,0.0,1.247,token_filter:23_brands|top_match=Telus
+ai_gpt/Vodafone/site.png,Vodafone,0,0.3208,32.5,,0.0,3.4944,token_filter:97_brands|top_match=smartsheet
+ai_gpt/AT&T/site.png,AT&T,1,0.9958,94.6429,Apple,0.9464,6.2257,token_filter:111_brands
+ai_gpt/Comcast Corporation/site.png,Comcast Corporation,0,0.4378,37.5,,0.0,0.3615,token_filter:26_brands|top_match=National Australia Bank Limited
+ai_gpt/eBay/site.png,eBay,1,0.8839,60.2941,typeform,0.6029,3.698,token_filter:85_brands
+ai_gpt/Allegro/site.png,Allegro,0,0.0911,16.9935,,0.0,0.1095,token_filter:1_brands|top_match=Standard Chartered Bank
+ai_gpt/WhatsApp/site.png,WhatsApp,0,0.4485,37.931,,0.0,32.3677,token_filter:116_brands|top_match=WhatsApp
+ai_gpt/Rakuten/site.png,Rakuten,0,0.2418,28.5714,,0.0,12.8754,token_filter:122_brands|top_match=LinkedIn Corporation
+ai_gpt/1&1 Ionos/site.png,1&1 Ionos,1,0.7021,48.5714,otrs,0.4857,0.6716,token_filter:15_brands
+ai_gpt/ADP/site.png,ADP,1,0.9854,82.1429,Apple,0.8214,8.4929,token_filter:114_brands
+ai_gpt/ASB Bank Limited/site.png,ASB Bank Limited,0,0.299,31.4815,,0.0,4.0939,token_filter:108_brands|top_match=ICICI Bank Limited
+ai_gpt/ATB Financial/site.png,ATB Financial,0,0.1307,21.0526,,0.0,3.2928,token_filter:36_brands|top_match=ATB Financial
+ai_gpt/Absa Group/site.png,Absa Group,0,0.2843,30.7692,,0.0,39.1926,token_filter:129_brands|top_match=Spotify
+ai_gpt/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,0,0.2418,28.5714,,0.0,4.2722,token_filter:77_brands|top_match=PayPal
+ai_gpt/Americanas.com S/site.png,Americanas.com S,0,0.1909,25.5556,,0.0,0.7553,token_filter:10_brands|top_match=Itau Unibanco S.A
+ai_gpt/Aruba S.p.A/site.png,Aruba S.p.A,0,0.2327,28.0702,,0.0,3.2311,token_filter:42_brands|top_match=Westpac Institutional Banking
+ai_gpt/AutoScout24/site.png,AutoScout24,1,0.968,74.1071,Apple,0.7411,7.4343,token_filter:104_brands
+ai_gpt/BB&T Corporation/site.png,BB&T Corporation,1,0.9857,82.3529,POF,0.8235,7.9022,token_filter:113_brands
+ai_gpt/BH Telecom/site.png,BH Telecom,0,0.2707,30.0885,,0.0,5.5762,token_filter:99_brands|top_match=ieee
+ai_gpt/BT Group plc/site.png,BT Group plc,0,0.225,27.6316,,0.0,5.811,token_filter:118_brands|top_match=Adobe
+ai_gpt/BZSt/site.png,BZSt,1,0.5754,43.038,Deutsche Telekom,0.4304,0.5885,token_filter:13_brands
+ai_gpt/Banca Sella/site.png,Banca Sella,0,0.2503,29.0323,,0.0,0.5,token_filter:5_brands|top_match=Yahoo!
+ai_gpt/Banco Safra/site.png,Banco Safra,0,0.1464,22.3684,,0.0,1.5054,token_filter:15_brands|top_match=Banco Safra
+ai_gpt/Banco de Chile/site.png,Banco de Chile,0,0.0673,13.7097,,0.0,2.0119,token_filter:13_brands|top_match=Banco de Cordoba
+ai_gpt/Banco de Cordoba/site.png,Banco de Cordoba,0,0.0906,16.9355,,0.0,0.2581,token_filter:2_brands|top_match=Banco do Brasil S.A
+ai_gpt/Banco del Estado de Chile/site.png,Banco del Estado de Chile,1,0.8437,56.8588,Dropbox,0.5686,6.471,token_filter:57_brands
+ai_gpt/Banco do Brasil S.A/site.png,Banco do Brasil S.A,1,0.7311,50.0,typeform,0.5,4.9705,token_filter:111_brands
+ai_gpt/Bank Al Habib/site.png,Bank Al Habib,0,0.3082,31.9149,,0.0,0.7457,token_filter:26_brands|top_match=cathay_bank
+ai_gpt/Bank of Montreal/site.png,Bank of Montreal,0,0.1241,20.4545,,0.0,3.1295,token_filter:98_brands|top_match=orange_rockland
+ai_gpt/Bank of New Zealand/site.png,Bank of New Zealand,0,0.3208,32.5,,0.0,11.5788,token_filter:104_brands|top_match=EE Limited
+ai_gpt/Bank of Scotland/site.png,Bank of Scotland,1,0.988,84.1176,POF,0.8412,13.4917,token_filter:128_brands
+ai_gpt/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,1,0.9849,81.7647,POF,0.8176,12.3551,token_filter:124_brands
+ai_grok/PayPal/site.png,PayPal,1,0.9154,63.8171,Dropbox,0.6382,12.7772,token_filter:117_brands
+ai_grok/Amazon/site.png,Amazon,1,0.8304,55.8824,POF,0.5588,4.3096,token_filter:50_brands
+ai_grok/Facebook/site.png,Facebook,1,0.9887,84.7059,POF,0.8471,5.0154,token_filter:53_brands
+ai_grok/Netflix/site.png,Netflix,1,0.9873,83.5294,POF,0.8353,9.586,token_filter:120_brands
+ai_grok/Apple/site.png,Apple,1,0.9865,82.9412,POF,0.8294,4.6206,token_filter:113_brands
+ai_grok/Google/site.png,Google,0,0.4024,36.0465,,0.0,1.0287,token_filter:29_brands|top_match=Office365
+ai_grok/Instagram/site.png,Instagram,0,0.1096,19.0476,,0.0,0.4288,token_filter:3_brands|top_match=Instagram
+ai_grok/Adobe/site.png,Adobe,1,0.9849,81.7647,POF,0.8176,11.4627,token_filter:114_brands
+ai_grok/Dropbox/site.png,Dropbox,0,0.2038,26.3736,,0.0,0.4127,token_filter:12_brands|top_match=eharmony
+ai_grok/Alibaba/site.png,Alibaba,1,0.9849,81.7647,POF,0.8176,9.8833,token_filter:79_brands
+ai_grok/Uber/site.png,Uber,0,0.1415,21.968,,0.0,0.1525,token_filter:1_brands|top_match=Standard Chartered Bank
+ai_grok/American Express/site.png,American Express,0,0.1948,25.8065,,0.0,0.8199,token_filter:7_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+ai_grok/Bank of America/site.png,Bank of America,1,0.5268,41.0714,Chase Personal Banking,0.4107,18.0672,token_filter:130_brands
+ai_grok/BNP Paribas/site.png,BNP Paribas,1,0.9084,62.9412,POF,0.6294,13.9604,token_filter:125_brands
+ai_grok/ING/site.png,ING,0,0.2337,28.125,,0.0,5.8015,token_filter:72_brands|top_match=Orange
+ai_grok/Steam/site.png,Steam,0,0.0909,16.9734,,0.0,0.7765,token_filter:6_brands|top_match=eBay
+ai_grok/Spotify/site.png,Spotify,1,0.9893,85.2941,typeform,0.8529,5.4312,token_filter:110_brands
+ai_grok/AOL/site.png,AOL,0,0.2255,27.6596,,0.0,3.4041,token_filter:52_brands|top_match=BZSt
+ai_grok/Orange/site.png,Orange,0,0.3845,35.2941,,0.0,2.1387,token_filter:24_brands|top_match=Orange
+ai_grok/Vodafone/site.png,Vodafone,1,0.5709,42.8571,Match,0.4286,4.7112,token_filter:112_brands
+ai_grok/AT&T/site.png,AT&T,0,0.4584,38.3333,,0.0,8.1391,token_filter:112_brands|top_match=Apple
+ai_grok/Comcast Corporation/site.png,Comcast Corporation,0,0.1488,22.5564,,0.0,0.5103,token_filter:25_brands|top_match=Three UK
+ai_grok/eBay/site.png,eBay,1,0.988,84.1176,POF,0.8412,5.7595,token_filter:111_brands
+ai_grok/Allegro/site.png,Allegro,0,0.3929,35.6481,,0.0,0.1411,token_filter:2_brands|top_match=Allegro
+ai_grok/WhatsApp/site.png,WhatsApp,0,0.2921,31.1475,,0.0,27.0495,token_filter:124_brands|top_match=Apple
+ai_grok/Rakuten/site.png,Rakuten,1,0.9809,79.4118,POF,0.7941,16.562,token_filter:122_brands
+ai_grok/1&1 Ionos/site.png,1&1 Ionos,1,0.7058,48.75,Instagram,0.4875,0.8574,token_filter:16_brands
+ai_grok/ADP/site.png,ADP,1,0.7193,49.4118,POF,0.4941,14.1212,token_filter:116_brands
+ai_grok/ASB Bank Limited/site.png,ASB Bank Limited,1,0.5763,43.0769,Match,0.4308,3.722,token_filter:108_brands
+ai_grok/ATB Financial/site.png,ATB Financial,1,0.9643,72.973,Microsoft OneDrive,0.7297,2.9417,token_filter:34_brands
+ai_grok/Absa Group/site.png,Absa Group,1,0.5709,42.8571,ms_skype,0.4286,8.131,token_filter:131_brands
+ai_grok/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.97,74.7676,AT&T,0.7477,6.2127,token_filter:80_brands
+ai_grok/Americanas.com S/site.png,Americanas.com S,0,0.314,32.1839,,0.0,2.0943,token_filter:17_brands|top_match=Universo Online
+ai_grok/Aruba S.p.A/site.png,Aruba S.p.A,0,0.226,27.6923,,0.0,2.7227,token_filter:17_brands|top_match=Adobe
+ai_grok/AutoScout24/site.png,AutoScout24,1,0.8765,59.596,Apple,0.596,9.4929,token_filter:105_brands
+ai_grok/BB&T Corporation/site.png,BB&T Corporation,1,0.895,61.4314,Dropbox,0.6143,10.9687,token_filter:114_brands
+ai_grok/BH Telecom/site.png,BH Telecom,1,0.9865,82.9412,POF,0.8294,5.0563,token_filter:99_brands
+ai_grok/BT Group plc/site.png,BT Group plc,1,0.983,80.5882,POF,0.8059,9.3328,token_filter:119_brands
+ai_grok/BZSt/site.png,BZSt,1,0.5127,40.5063,Deutsche Telekom,0.4051,0.63,token_filter:13_brands
+ai_grok/Banca Sella/site.png,Banca Sella,0,0.2383,28.3784,,0.0,0.849,token_filter:8_brands|top_match=Yahoo!
+ai_grok/Banco Safra/site.png,Banco Safra,0,0.2123,26.8908,,0.0,1.704,token_filter:15_brands|top_match=Match
+ai_grok/Banco de Chile/site.png,Banco de Chile,0,0.1307,21.0526,,0.0,1.5719,token_filter:13_brands|top_match=Telus
+ai_grok/Banco de Cordoba/site.png,Banco de Cordoba,0,0.0819,15.8333,,0.0,0.2673,token_filter:2_brands|top_match=Bank of New Zealand
+ai_grok/Banco del Estado de Chile/site.png,Banco del Estado de Chile,1,0.982,80.0,POF,0.8,5.4346,token_filter:59_brands
+ai_grok/Banco do Brasil S.A/site.png,Banco do Brasil S.A,0,0.5,40.0,,0.0,11.2877,token_filter:110_brands|top_match=Apple
+ai_grok/Bank Al Habib/site.png,Bank Al Habib,0,0.4136,36.5079,,0.0,0.4417,token_filter:12_brands|top_match=Standard Chartered Bank
+ai_grok/Bank of Montreal/site.png,Bank of Montreal,0,0.3845,35.2941,,0.0,4.5143,token_filter:104_brands|top_match=typeform
+ai_grok/Bank of New Zealand/site.png,Bank of New Zealand,1,0.7311,50.0,Apple,0.5,11.0349,token_filter:120_brands
+ai_grok/Bank of Scotland/site.png,Bank of Scotland,1,0.9057,62.6243,Dropbox,0.6262,14.5591,token_filter:131_brands
+ai_grok/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,1,0.575,43.0233,Office365,0.4302,14.4332,token_filter:113_brands
+real_phish/2022-11-20-219685/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.8932,token_filter:111_brands
+real_phish/2022-11-20-226044/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.9056,token_filter:111_brands
+real_phish/2022-11-20-235093/site.png,Facebook,1,0.946,68.6275,BH Telecom,0.6863,0.7524,token_filter:126_brands
+real_phish/2022-11-20-235153/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.962,token_filter:111_brands
+real_phish/2022-11-27-2177/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.8907,token_filter:111_brands
+real_phish/2022-11-11-39218/site.png,Commonwealth Bank of Australia,0,0.261,29.5918,,0.0,35.5583,token_filter:45_brands|top_match=ms_bing
+real_phish/2022-11-11-40502/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.9198,token_filter:112_brands
+real_phish/2022-11-11-42544/site.png,Facebook,1,0.8986,61.8182,Facebook,0.6182,0.8629,token_filter:36_brands
+real_phish/2022-11-11-45547/site.png,PayPal,1,0.8561,57.8313,PayPal,0.5783,3.5971,token_filter:112_brands
+real_phish/2022-11-11-46168/site.png,Orange,1,0.5017,40.0673,Absa Group,0.4007,3.7628,token_filter:39_brands
+real_phish/2022-11-11-46723/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.9212,token_filter:112_brands
+real_phish/2022-11-29-198759/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.9118,token_filter:111_brands
+real_phish/2022-11-16-244869/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.9305,token_filter:111_brands
+real_phish/2022-11-16-246780/site.png,DHL,1,0.6554,46.4286,Chase Personal Banking,0.4643,5.9016,token_filter:111_brands
+real_phish/2022-11-28-261535/site.png,Facebook,0,0.1598,23.4043,,0.0,1.9726,token_filter:69_brands|top_match=Canadian Imperial Bank of Commerce
+real_phish/2022-11-28-261644/site.png,DHL,1,0.7409,50.5051,Apple,0.5051,11.3042,token_filter:112_brands
+real_phish/2022-11-17-18532/site.png,AT&T,1,0.8853,60.4396,AT&T,0.6044,7.0387,token_filter:133_brands
+real_phish/2022-11-17-18686/site.png,Google,1,0.6402,45.7627,Telus,0.4576,3.8911,token_filter:94_brands
+real_phish/2022-11-17-18915/site.png,eBay,1,0.9757,76.9231,eBay,0.7692,5.2886,token_filter:121_brands
+real_phish/2022-11-17-19324/site.png,Navy Federal Credit Union,1,0.9818,79.878,Deutsche Telekom,0.7988,19.986,html_missing|all_brands_compared
+real_phish/2022-11-10-164683/site.png,Facebook,1,0.6632,46.7742,Facebook,0.4677,0.2921,token_filter:4_brands
+real_phish/2022-11-10-168720/site.png,Facebook,0,0.3392,33.3333,,0.0,0.6221,token_filter:112_brands|top_match=EE Limited
+real_phish/2022-11-10-171523/site.png,Facebook,0,0.3392,33.3333,,0.0,0.6177,token_filter:112_brands|top_match=EE Limited
+real_phish/2022-11-26-252731/site.png,Facebook,0,0.2188,27.2727,,0.0,1.85,token_filter:68_brands|top_match=Westpac Institutional Banking
+real_phish/2022-11-21-135325/site.png,Bank of America,1,0.9789,78.3784,Microsoft OneDrive,0.7838,1.3837,token_filter:44_brands
+real_phish/2022-11-21-136736/site.png,Facebook,1,0.6632,46.7742,Facebook,0.4677,0.275,token_filter:3_brands
+real_phish/2022-11-03-215555/site.png,Facebook,0,0.126,20.6349,,0.0,0.3239,token_filter:45_brands|top_match=Frontier Communications
+real_phish/2022-11-05-69979/site.png,Navy Federal Credit Union,1,0.9096,63.0901,Navy Federal Credit Union,0.6309,13.4955,token_filter:129_brands
+real_phish/2022-11-05-75268/site.png,Apple,1,0.6225,45.0,Luno,0.45,0.5745,token_filter:111_brands
+real_phish/2022-11-02-185538/site.png,Netflix,1,0.7311,50.0,Netflix,0.5,25.6712,token_filter:92_brands
+real_phish/2022-11-13-89781/site.png,Facebook,0,0.1453,22.2826,,0.0,0.1604,token_filter:29_brands|top_match=latam
+real_phish/2022-11-22-265298/site.png,Instagram,0,0.2888,30.9859,,0.0,1.5805,token_filter:66_brands|top_match=etrade
+real_phish/2022-11-07-257991/site.png,Netflix,0,0.0884,16.6667,,0.0,0.8926,token_filter:5_brands|top_match=MBNA Corportation
+real_phish/2022-11-08-236713/site.png,Netflix,1,0.6248,45.098,Netflix,0.451,21.0249,token_filter:106_brands
+real_phish/2022-11-01-191183/site.png,Apple,1,0.5416,41.6667,Apple,0.4167,0.5844,token_filter:12_brands
+real_phish/2021-09-30-33122/site.png,Netflix,1,0.9386,67.2727,Netflix,0.6727,25.4737,token_filter:114_brands
+real_phish/2021-09-08-30128/site.png,AOL,0,0.0632,13.0435,,0.0,0.3246,token_filter:5_brands|top_match=TPG Telecom
+real_phish/2021-09-01-9498/site.png,Amazon,0,0.0479,10.1124,,0.0,0.0219,token_filter:1_brands|top_match=netsons
+real_phish/2021-09-06-17866/site.png,WhatsApp,1,0.9887,84.7059,POF,0.8471,10.0533,token_filter:126_brands
+real_phish/2021-09-09-14153/site.png,Amazon,1,0.9445,68.3333,Amazon,0.6833,0.7202,token_filter:41_brands
+real_phish/2021-09-14-21771/site.png,Orange,1,0.6131,44.6043,M & T Bank Coporation,0.446,1.5464,token_filter:18_brands
+real_phish/2021-09-14-22415/site.png,LCL,1,0.7848,52.9412,lcl,0.5294,0.1976,token_filter:3_brands
+real_phish/2021-09-25-31268/site.png,ATB Financial,1,0.5603,42.4242,Microsoft OneDrive,0.4242,0.8501,token_filter:78_brands
+real_phish/2021-09-24-38876/site.png,RuneScape,1,0.9893,85.2941,typeform,0.8529,20.7159,token_filter:115_brands
+real_phish/2021-09-15-28066/site.png,Google,1,0.9542,70.3704,Google,0.7037,1.2607,token_filter:30_brands
+real_phish/2021-09-02-15647/site.png,PayPal,0,0.018,0.0,,0.0,0.2182,token_filter:0_brands
+real_phish/2021-09-02-16257/site.png,Adobe,1,0.6492,46.1538,Adobe,0.4615,1.9775,token_filter:68_brands
+real_phish/2021-09-03-15314/site.png,Netflix,0,0.0642,13.2075,,0.0,0.073,token_filter:13_brands|top_match=Microsoft OneDrive
+real_phish/2021-09-28-2428/site.png,Adobe,1,0.5294,41.1765,Adobe,0.4118,5.4023,token_filter:70_brands
+real_phish/2021-09-28-4044/site.png,Amazon,1,0.935,66.6667,Amazon,0.6667,0.2887,token_filter:8_brands
+real_phish/2021-09-28-4054/site.png,Apple,1,0.7659,51.8519,Bankia,0.5185,15.5593,html_missing|all_brands_compared
+real_phish/2021-09-17-11955/site.png,Apple,1,0.5709,42.8571,Apple,0.4286,7.1824,token_filter:102_brands
+real_phish/2021-09-21-127/site.png,Swiss Post,1,0.9939,90.8537,Deutsche Telekom,0.9085,0.1021,token_filter:6_brands
+real_phish/2021-09-20-19483/site.png,Chronopost International,1,0.9079,62.8866,Chronopost International,0.6289,1.2019,token_filter:25_brands
+real_phish/2021-09-27-23975/site.png,Adobe,0,0.1096,19.0476,,0.0,0.333,token_filter:66_brands|top_match=bradesco
+real_phish/2021-09-29-4582/site.png,Apple,1,0.8622,58.3333,Apple,0.5833,8.9456,token_filter:105_brands
+real_phish/2021-09-29-6324/site.png,Huntington Bank,1,0.6357,45.5696,Huntington Bank,0.4557,9.9243,token_filter:138_brands
+real_phish/2021-09-16-1095/site.png,Google,1,0.7974,53.7037,Google,0.537,3.2559,token_filter:100_brands
+real_phish/2021-09-16-1113/site.png,Amazon,1,0.9445,68.3333,Amazon,0.6833,0.7752,token_filter:46_brands
+real_phish/2021-07-24-10258/site.png,Apple,1,0.6225,45.0,Apple,0.45,3.4786,token_filter:20_brands
+real_phish/2021-07-22-18510/site.png,AT&T,0,0.2188,27.2727,,0.0,1.681,token_filter:82_brands|top_match=Telus
+real_phish/2021-07-30-22219/site.png,Canadian Imperial Bank of Commerce,1,0.9403,67.5676,Microsoft OneDrive,0.6757,0.3671,token_filter:15_brands
+real_phish/2021-07-20-3566/site.png,PayPal,1,0.9899,85.8824,POF,0.8588,1.8113,token_filter:118_brands
+real_phish/2021-07-21-3867/site.png,PayPal,1,0.8474,57.1429,PayPal,0.5714,1.2098,token_filter:25_brands
+real_phish/2021-07-19-24769/site.png,PayPal,1,0.9905,86.4706,POF,0.8647,1.4979,token_filter:115_brands
+real_phish/2021-07-17-13262/site.png,eBay,1,0.9757,76.9231,eBay,0.7692,3.4766,token_filter:101_brands
+real_phish/2021-07-28-25512/site.png,Apple,1,0.5489,41.9643,Apple,0.4196,0.6465,token_filter:12_brands
+real_phish/2021-07-28-25722/site.png,PayPal,1,0.9681,74.1176,POF,0.7412,2.5813,token_filter:133_brands
+real_phish/2022-10-28-541111/site.png,PayPal,1,0.9237,64.9351,PayPal,0.6494,0.6908,token_filter:25_brands
+real_phish/2022-10-17-666019/site.png,AT&T,0,0.018,0.0,,0.0,0.1553,token_filter:0_brands
+real_phish/2022-10-10-786851/site.png,AT&T,1,0.9892,85.1351,Microsoft OneDrive,0.8514,0.9471,token_filter:29_brands
+real_phish/2022-10-10-797283/site.png,Instagram,1,0.9741,76.2887,Instagram,0.7629,4.8502,token_filter:49_brands
+real_phish/2022-10-26-531244/site.png,Capital One,1,0.9873,83.5294,POF,0.8353,4.1569,token_filter:121_brands
+real_phish/2022-10-18-1292374/site.png,PayPal,0,0.018,0.0,,0.0,0.2413,token_filter:0_brands
+real_phish/2022-10-27-1260150/site.png,Capital One,1,0.9873,83.5294,POF,0.8353,4.3046,token_filter:121_brands
+real_phish/2022-10-11-311441/site.png,Apple,0,0.2503,29.0323,,0.0,0.4301,token_filter:67_brands|top_match=ms_skype
+real_phish/2022-10-11-315802/site.png,Instagram,1,0.953,70.1031,Instagram,0.701,0.6502,token_filter:6_brands
+real_phish/2022-10-11-320670/site.png,Orange,0,0.3185,32.3944,,0.0,1.3762,token_filter:15_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+real_phish/2022-10-11-328613/site.png,Instagram,1,0.9091,63.0219,Dropbox,0.6302,1.8469,token_filter:74_brands
+real_phish/2022-10-11-329422/site.png,CaixaBank,0,0.0934,17.2727,,0.0,0.3001,token_filter:5_brands|top_match=grupo_bancolombia
+real_phish/2022-10-29-447535/site.png,Instagram,1,0.9482,69.0722,Instagram,0.6907,3.0635,token_filter:47_brands
+real_phish/2022-10-16-1154673/site.png,Instagram,0,0.1041,18.4783,,0.0,1.1206,token_filter:31_brands|top_match=Microsoft OneDrive
+real_phish/2022-10-05-952670/site.png,Instagram,0,0.2418,28.5714,,0.0,0.576,token_filter:113_brands|top_match=ms_skype
+real_phish/2022-10-05-964593/site.png,Alaska USA Federal Credit Union,1,0.9432,68.1034,Alaska USA Federal Credit Union,0.681,16.1952,token_filter:127_brands
+real_phish/2022-10-05-982434/site.png,Adobe,0,0.2693,30.0199,,0.0,8.1296,token_filter:71_brands|top_match=Dropbox
+real_phish/2022-10-02-1239442/site.png,Apple,0,0.5,40.0,,0.0,8.4194,token_filter:68_brands|top_match=TD Bank Group
+real_phish/2022-10-02-1242352/site.png,PayPal,1,0.9815,79.7297,Microsoft OneDrive,0.7973,0.4981,token_filter:32_brands
+real_phish/2022-10-02-1248297/site.png,Amazon,1,0.9445,68.3333,Amazon,0.6833,0.4296,token_filter:23_brands
+real_phish/2022-10-03-8773/site.png,Apple,0,0.5,40.0,,0.0,27.9546,token_filter:114_brands|top_match=TD Bank Group
+real_phish/2022-10-14-158319/site.png,Capital One,1,0.8891,60.8108,Microsoft OneDrive,0.6081,0.1421,token_filter:1_brands
+real_phish/2022-10-14-161572/site.png,Netflix,1,0.9899,85.8824,POF,0.8588,0.3986,token_filter:48_brands
+real_phish/2022-10-14-164132/site.png,Bank of America,0,0.018,0.0,,0.0,0.1083,token_filter:0_brands
+real_phish/2022-10-14-164853/site.png,Instagram,1,0.6818,47.619,Instagram,0.4762,0.1295,token_filter:1_brands
+real_phish/2022-10-14-164870/site.png,Huntington Bank,1,0.5908,43.6709,Huntington Bank,0.4367,15.1697,token_filter:140_brands
+real_phish/2022-10-22-429132/site.png,Bank of America,1,0.8858,60.4839,Bank of America,0.6048,4.7071,token_filter:121_brands
+real_phish/2022-10-22-432420/site.png,Bank of America,1,0.7759,52.4194,Bank of America,0.5242,24.7709,token_filter:159_brands
+real_phish/2022-10-25-1034139/site.png,National Bank of Canada,0,0.2102,26.7606,,0.0,2.4645,token_filter:78_brands|top_match=eharmony
+real_phish/2022-10-24-254027/site.png,Nordea,1,0.9679,74.0741,Facebook,0.7407,1.0845,token_filter:51_brands
+real_phish/2022-10-15-508490/site.png,Instagram,1,0.9789,78.3784,Microsoft OneDrive,0.7838,0.8422,token_filter:33_brands
+real_phish/2022-10-30-166325/site.png,PayPal,1,0.9237,64.9351,PayPal,0.6494,0.6745,token_filter:25_brands
+real_phish/2022-10-06-1202297/site.png,Instagram,1,0.9945,92.0319,AT&T,0.9203,4.9298,token_filter:68_brands
+real_phish/2022-10-06-1214405/site.png,Orange,0,0.4678,38.7097,,0.0,1.4199,token_filter:15_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+real_phish/2022-10-07-247609/site.png,BNP Paribas,1,0.9027,62.2807,BNP Paribas,0.6228,3.4537,token_filter:20_brands
+real_phish/2022-10-31-1333071/site.png,AT&T,0,0.3072,31.8681,,0.0,0.2783,token_filter:4_brands|top_match=latam
+real_phish/2022-10-31-1336973/site.png,Spark New Zealand,0,0.494,39.759,,0.0,5.1137,token_filter:125_brands|top_match=Spark New Zealand
+real_phish/2022-10-31-1339508/site.png,Commonwealth Bank of Australia,1,0.8726,59.2445,Dropbox,0.5924,0.3817,token_filter:45_brands
+real_phish/2022-10-31-1340116/site.png,WhatsApp,1,0.914,63.6364,Facebook,0.6364,0.1933,token_filter:4_brands
+real_phish/2021-08-30-3738/site.png,Bank of America,1,0.8858,60.4839,Bank of America,0.6048,4.7153,token_filter:122_brands
+real_phish/2021-08-15-34509/site.png,YouTube,1,0.6679,46.988,youtube,0.4699,28.096,token_filter:115_brands
+real_phish/2021-08-04-46583/site.png,eBay,1,0.9757,76.9231,eBay,0.7692,2.4038,token_filter:108_brands
+real_phish/2021-08-05-16082/site.png,eBay,1,0.949,69.2308,eBay,0.6923,1.1961,token_filter:31_brands
+real_phish/2021-08-11-28343/site.png,Timeweb,0,0.168,24.0,,0.0,0.7894,token_filter:4_brands|top_match=Match
+real_phish/2021-08-11-29428/site.png,Timeweb,0,0.226,27.6923,,0.0,0.7495,token_filter:4_brands|top_match=Match
+real_phish/2021-08-17-33811/site.png,Swiss Post,0,0.458,38.3178,,0.0,0.2742,token_filter:6_brands|top_match=Swiss Post
+real_phish/2021-08-19-23097/site.png,Google,1,0.9732,75.9259,Google,0.7593,0.3403,token_filter:4_brands
+real_phish/2021-12-24-64293/site.png,GoDaddy,0,0.2637,29.7297,,0.0,4.1895,token_filter:67_brands|top_match=Emirates NBD
+real_phish/2021-12-14-3699/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9858,token_filter:10_brands
+real_phish/2021-12-22-32851/site.png,Swiss Post,1,0.7311,50.0,Swiss Post,0.5,0.591,token_filter:12_brands
+real_phish/2021-12-22-32932/site.png,Alibaba,0,0.018,0.0,,0.0,0.195,token_filter:0_brands
+real_phish/2021-12-18-33971/site.png,Orange,0,0.3543,34.0,,0.0,2.4513,token_filter:19_brands|top_match=Chronopost International
+real_phish/2021-12-18-34412/site.png,Bank of America,1,0.9466,68.75,Bank of America,0.6875,30.456,token_filter:150_brands
+real_phish/2021-12-28-1120/site.png,AT&T,1,0.995,92.8571,Apple,0.9286,16.6112,token_filter:109_brands
+real_phish/2021-12-21-63551/site.png,Capital One,1,0.5489,41.9643,Apple,0.4196,1.0203,token_filter:29_brands
+real_phish/2021-12-02-68433/site.png,eBay,1,0.7997,53.8462,eBay,0.5385,3.393,token_filter:105_brands
+real_phish/2022-03-30-19782/site.png,Bank of America,1,0.9061,62.6667,Bank of America,0.6267,40.4493,html_missing|all_brands_compared
+real_phish/2022-03-31-37857/site.png,GoDaddy,1,0.9023,62.2266,Dropbox,0.6223,4.4501,token_filter:67_brands
+real_phish/2022-03-31-41269/site.png,eBay,1,0.9757,76.9231,eBay,0.7692,1.2287,token_filter:36_brands
+real_phish/2022-03-31-41995/site.png,Netflix,1,0.707,48.8095,Netflix,0.4881,25.6986,token_filter:92_brands
+real_phish/2022-03-31-42848/site.png,Alaska USA Federal Credit Union,1,0.9518,69.8276,Alaska USA Federal Credit Union,0.6983,17.339,token_filter:144_brands
+real_phish/2022-03-31-44428/site.png,GoDaddy,1,0.9544,70.4225,GoDaddy,0.7042,5.3421,token_filter:74_brands
+real_phish/2022-03-31-45028/site.png,AT&T,0,0.3392,33.3333,,0.0,0.212,token_filter:2_brands|top_match=Microsoft OneDrive
+real_phish/2022-03-31-46513/site.png,GoDaddy,1,0.9544,70.4225,GoDaddy,0.7042,5.3676,token_filter:74_brands
+real_phish/2022-03-31-46954/site.png,Adobe,1,0.5294,41.1765,Adobe,0.4118,4.6335,token_filter:70_brands
+real_phish/2022-03-31-48507/site.png,GoDaddy,1,0.8987,61.829,Dropbox,0.6183,4.6039,token_filter:67_brands
+real_phish/2022-03-31-48548/site.png,GoDaddy,1,0.904,62.4254,Dropbox,0.6243,5.0004,token_filter:67_brands
+real_phish/2022-03-31-48687/site.png,GoDaddy,1,0.904,62.4254,Dropbox,0.6243,4.9717,token_filter:67_brands
+real_phish/2022-03-31-50166/site.png,GoDaddy,1,0.904,62.4254,Dropbox,0.6243,4.869,token_filter:67_brands
+real_phish/2022-03-31-50373/site.png,GoDaddy,1,0.9602,71.831,GoDaddy,0.7183,4.7301,token_filter:74_brands
+real_phish/2022-03-31-51748/site.png,GoDaddy,1,0.904,62.4254,Dropbox,0.6243,4.9709,token_filter:67_brands
+real_phish/2022-03-07-55762/site.png,Capital One,0,0.018,0.0,,0.0,0.1038,token_filter:0_brands
+real_phish/2022-03-21-11801/site.png,Netflix,0,0.2188,27.2727,,0.0,2.4791,token_filter:11_brands|top_match=Netflix
+real_phish/2022-03-21-9633/site.png,Dropbox,1,0.8911,61.0169,Dropbox,0.6102,7.0123,token_filter:109_brands
+real_phish/2022-03-28-68823/site.png,AT&T,1,0.7291,49.9006,Dropbox,0.499,2.224,token_filter:123_brands
+real_phish/2022-03-28-70381/site.png,Amazon,1,0.9241,65.0,Amazon,0.65,3.1475,token_filter:99_brands
+real_phish/2022-03-20-60942/site.png,Netflix,1,0.6608,46.6667,Netflix,0.4667,5.249,token_filter:22_brands
+real_phish/2022-04-11-376955/site.png,WhatsApp,0,0.3845,35.2941,,0.0,0.4247,token_filter:92_brands|top_match=typeform
+real_phish/2022-04-29-328427/site.png,Walmart,0,0.018,0.0,,0.0,0.0292,token_filter:0_brands
+real_phish/2022-04-29-331414/site.png,Walmart,0,0.018,0.0,,0.0,0.0038,token_filter:0_brands
+real_phish/2022-04-20-75653/site.png,AT&T,0,0.2003,26.1538,,0.0,3.0864,token_filter:89_brands|top_match=Match
+real_phish/2022-04-27-471264/site.png,Walmart,0,0.018,0.0,,0.0,0.0061,token_filter:0_brands
+real_phish/2022-04-26-278760/site.png,CaixaBank,1,0.92,64.4172,CaixaBank,0.6442,0.2591,token_filter:3_brands
+real_phish/2022-04-21-384000/site.png,Capital One,1,0.7096,48.9362,capital_one,0.4894,1.1505,token_filter:29_brands
+real_phish/2022-04-17-45258/site.png,Bank of America,1,0.8726,59.2391,Bank of America,0.5924,26.2943,token_filter:144_brands
+real_phish/2022-04-05-64863/site.png,Netflix,1,0.7752,52.381,Netflix,0.5238,25.6812,token_filter:114_brands
+real_phish/2022-04-02-171077/site.png,Huntington Bank,1,0.6357,45.5696,Huntington Bank,0.4557,11.0339,token_filter:138_brands
+real_phish/2022-04-15-508981/site.png,CaixaBank,0,0.0791,15.4545,,0.0,0.3094,token_filter:5_brands|top_match=grupo_bancolombia
+real_phish/2022-04-23-385842/site.png,Huntington Bank,1,0.9177,64.1176,POF,0.6412,27.3653,token_filter:134_brands
+real_phish/2022-04-25-312293/site.png,Swiss Post,1,0.7311,50.0,Swiss Post,0.5,0.4129,token_filter:10_brands
+real_phish/2022-04-13-553224/site.png,Adobe,1,0.6331,45.4545,Adobe,0.4545,8.7776,token_filter:118_brands
+real_phish/2022-04-13-580031/site.png,Amazon,1,0.9241,65.0,Amazon,0.65,0.8913,token_filter:36_brands
+real_phish/2022-04-07-1924/site.png,AT&T,0,0.2529,29.1667,,0.0,5.3024,token_filter:133_brands|top_match=AT&T
+real_phish/2022-04-01-76095/site.png,Amazon,1,0.9405,67.6056,Amazon,0.6761,0.2887,token_filter:8_brands
+real_phish/2022-04-30-444655/site.png,Amazon,1,0.7311,50.0,Amazon,0.5,0.7384,token_filter:39_brands
+real_phish/2022-05-26-88010/site.png,Banca Sella,1,0.6015,44.1176,Adobe,0.4412,4.9547,token_filter:114_brands
+real_phish/2022-05-26-88199/site.png,Adobe,1,0.8563,57.8529,Dropbox,0.5785,1.049,token_filter:94_brands
+real_phish/2022-05-26-88262/site.png,Alibaba,1,0.9849,81.7647,POF,0.8176,24.941,html_missing|all_brands_compared
+real_phish/2022-05-26-89883/site.png,Amazon,1,0.9241,65.0,Amazon,0.65,2.0633,token_filter:106_brands
+real_phish/2022-05-21-86055/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9719,token_filter:10_brands
+real_phish/2022-05-10-74690/site.png,Outlook,1,0.9938,90.8367,AT&T,0.9084,1.2683,token_filter:77_brands
+real_phish/2022-05-16-61368/site.png,BNP Paribas,1,0.9295,65.7895,BNP Paribas,0.6579,40.6928,html_missing|all_brands_compared
+real_phish/2022-05-20-79740/site.png,Chronopost International,1,0.935,66.6667,Chronopost International,0.6667,1.5754,token_filter:24_brands
+real_phish/2022-05-18-216782/site.png,Outlook,1,0.9877,83.8235,typeform,0.8382,1.1062,token_filter:124_brands
+real_phish/2022-05-05-45427/site.png,Commonwealth Bank of Australia,1,0.9746,76.4706,typeform,0.7647,0.4627,token_filter:148_brands
+real_phish/2022-05-03-10819/site.png,Canadian Imperial Bank of Commerce,1,0.9887,84.7059,POF,0.8471,9.3129,html_missing|all_brands_compared
+real_phish/2022-05-30-214295/site.png,Google,1,0.8728,59.2593,Google,0.5926,3.3603,token_filter:96_brands
+real_phish/2022-05-30-215925/site.png,Bank of America,1,0.9873,83.5294,POF,0.8353,8.4245,token_filter:142_brands
+real_phish/2022-05-09-99901/site.png,Outlook,1,0.9912,87.251,AT&T,0.8725,1.2282,token_filter:84_brands
+real_phish/2022-02-09-22151/site.png,WhatsApp,1,0.5344,41.3793,WhatsApp,0.4138,0.068,token_filter:2_brands
+real_phish/2022-02-07-4513/site.png,eBay,1,0.9512,69.697,Apple,0.697,13.3899,token_filter:134_brands
+real_phish/2022-02-08-15740/site.png,La Banque Postale,0,0.2395,28.4444,,0.0,0.2153,token_filter:1_brands|top_match=la_banque_postale
+real_phish/2022-02-08-16522/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9788,token_filter:10_brands
+real_phish/2022-02-22-30819/site.png,Adobe,0,0.4896,39.5833,,0.0,12.228,html_missing|all_brands_compared|top_match=banco_de_occidente
+real_phish/2022-02-03-35335/site.png,Alaska USA Federal Credit Union,1,0.9518,69.8276,Alaska USA Federal Credit Union,0.6983,17.6591,token_filter:144_brands
+real_phish/2022-02-03-35362/site.png,Huntington Bank,1,0.606,44.3038,Huntington Bank,0.443,11.9776,token_filter:143_brands
+real_phish/2022-02-02-1071/site.png,Banca Sella,0,0.4735,38.9381,,0.0,0.2502,token_filter:4_brands|top_match=Banca Sella
+real_phish/2022-02-10-27824/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9725,token_filter:10_brands
+real_phish/2023-05-03-57408/site.png,WhatsApp,0,0.2337,28.125,,0.0,0.1729,token_filter:1_brands|top_match=WhatsApp
+real_phish/2023-05-18-5158/site.png,WhatsApp,0,0.2337,28.125,,0.0,0.2002,token_filter:1_brands|top_match=WhatsApp
+real_phish/2023-05-20-110060/site.png,AOL,0,0.106,18.6813,,0.0,0.1232,token_filter:2_brands|top_match=Spectrum
+real_phish/2023-05-16-66985/site.png,United Services Automobile Association,0,0.3564,34.0909,,0.0,28.1711,token_filter:146_brands|top_match=orange_rockland
+real_phish/2023-05-16-69478/site.png,United Services Automobile Association,0,0.3564,34.0909,,0.0,28.2706,token_filter:146_brands|top_match=orange_rockland
+real_phish/2023-05-31-23999/site.png,DocuSign,1,0.9617,72.2222,DocuSign,0.7222,1.9367,token_filter:71_brands
+real_phish/2023-05-23-28390/site.png,United Services Automobile Association,1,0.723,49.5935,Bank of New Zealand,0.4959,9.0485,token_filter:135_brands
+real_phish/2023-05-15-124104/site.png,Capital One,1,0.8894,60.8458,Bankia,0.6085,69.4731,html_missing|all_brands_compared
+real_phish/2023-05-15-124108/site.png,eBay,1,0.9647,73.0769,eBay,0.7308,0.1867,token_filter:23_brands
+real_phish/2023-02-13-3256/site.png,WhatsApp,0,0.2538,29.2135,,0.0,0.2713,token_filter:1_brands|top_match=WhatsApp
+real_phish/2023-02-14-37937/site.png,WhatsApp,1,0.6037,44.2105,WhatsApp,0.4421,0.3212,token_filter:1_brands
+real_phish/2023-02-07-67176/site.png,Orange,0,0.3076,31.8841,,0.0,1.7958,token_filter:19_brands|top_match=AOL
+real_phish/2023-02-07-79864/site.png,WhatsApp,0,0.2337,28.125,,0.0,0.175,token_filter:1_brands|top_match=WhatsApp
+real_phish/2023-02-10-138275/site.png,WhatsApp,0,0.0594,12.381,,0.0,0.1936,token_filter:1_brands|top_match=WhatsApp
+real_phish/2023-02-02-94203/site.png,Capital One,1,0.9873,83.5294,POF,0.8353,4.3264,token_filter:123_brands
+real_phish/2023-03-07-16211/site.png,Bank of America,1,0.9579,71.25,Bank of America,0.7125,27.6567,token_filter:145_brands
+real_phish/2023-03-07-16609/site.png,Outlook,0,0.0352,6.8966,,0.0,0.1278,token_filter:1_brands|top_match=Universo Online
+real_phish/2023-03-08-7145/site.png,Alibaba,1,0.5537,42.1569,Alibaba,0.4216,10.1423,token_filter:122_brands
+real_phish/2023-04-05-72509/site.png,Adobe,0,0.3392,33.3333,,0.0,3.9753,token_filter:70_brands|top_match=ms_skype
+real_phish/2023-04-28-12870/site.png,Outlook,1,0.9954,93.75,Apple,0.9375,3.3558,html_missing|all_brands_compared
+real_phish/2023-04-26-38538/site.png,Adobe,1,0.5256,41.0256,Microsoft OneDrive,0.4103,5.3083,token_filter:80_brands
+real_phish/2023-04-11-546/site.png,Outlook,1,0.9896,85.5246,AT&T,0.8552,1.169,token_filter:84_brands
+real_phish/2023-04-25-37060/site.png,Spotify,0,0.2418,28.5714,,0.0,1.7117,token_filter:91_brands|top_match=Luno
+real_phish/2022-12-09-350362/site.png,WeTransfer,0,0.0234,2.6738,,0.0,0.2693,token_filter:1_brands|top_match=CenturyLink
+real_phish/2022-12-31-52488/site.png,Nordea,1,0.8704,59.0457,Dropbox,0.5905,3.7667,token_filter:114_brands
+real_phish/2022-12-30-66222/site.png,Nordea,1,0.9086,62.963,Facebook,0.6296,0.3639,token_filter:5_brands
+real_phish/2022-12-08-334477/site.png,Orange,0,0.2888,30.9859,,0.0,1.3976,token_filter:15_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+real_phish/2022-12-08-336729/site.png,Navy Federal Credit Union,1,0.9873,83.5294,POF,0.8353,15.4317,token_filter:126_brands
+real_phish/2022-12-01-130773/site.png,CenturyLink,1,0.7387,50.3937,CenturyLink,0.5039,0.4478,token_filter:10_brands
+real_phish/2022-12-01-131684/site.png,Google,0,0.4575,38.2979,,0.0,1.3176,html_missing|all_brands_compared|top_match=cathay_bank
+real_phish/2022-12-06-245751/site.png,Steam,0,0.2607,29.5775,,0.0,0.627,token_filter:3_brands|top_match=Adobe
+real_phish/2022-12-15-82007/site.png,La Banque Postale,0,0.3697,34.6667,,0.0,1.6046,token_filter:14_brands|top_match=la_banque_postale
+real_phish/2022-12-12-233323/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9713,token_filter:10_brands
+real_phish/2022-12-14-41114/site.png,Nordea,0,0.3392,33.3333,,0.0,0.7,token_filter:18_brands|top_match=Facebook
+real_phish/2022-12-25-57399/site.png,Nordea,1,0.8704,59.0457,Dropbox,0.5905,3.7954,token_filter:114_brands
+real_phish/2022-12-28-144657/site.png,Nordea,0,0.1644,23.741,,0.0,0.2452,token_filter:3_brands|top_match=M & T Bank Coporation
+real_phish/2022-09-14-161003/site.png,Outlook,1,0.7157,49.2308,Outlook,0.4923,0.3202,token_filter:20_brands
+real_phish/2022-09-30-23607/site.png,Outlook,1,0.9951,93.0943,AT&T,0.9309,1.1389,token_filter:87_brands
+real_phish/2022-09-28-117502/site.png,Navy Federal Credit Union,1,0.968,74.1071,Apple,0.7411,20.5448,html_missing|all_brands_compared
+real_phish/2022-09-20-52120/site.png,Outlook,1,0.9867,83.0769,Outlook,0.8308,0.2789,token_filter:17_brands
+real_phish/2022-09-20-54601/site.png,Huntington Bank,1,0.5598,42.4051,Huntington Bank,0.4241,14.5482,token_filter:134_brands
+real_phish/2022-09-20-54929/site.png,Outlook,1,0.7988,53.7897,Frontier Communications,0.5379,0.2175,token_filter:10_brands
+real_phish/2022-09-03-152047/site.png,Alaska USA Federal Credit Union,1,0.984,81.1765,POF,0.8118,3.7438,token_filter:107_brands
+real_phish/2021-11-03-87546/site.png,WeTransfer,1,0.8912,61.0338,Dropbox,0.6103,11.9607,token_filter:117_brands
+real_phish/2021-11-02-32471/site.png,Huntington Bank,0,0.018,0.0,,0.0,0.1158,token_filter:0_brands
+real_phish/2021-11-02-34343/site.png,La Banque Postale,0,0.3697,34.6667,,0.0,1.5912,token_filter:14_brands|top_match=la_banque_postale
+real_phish/2021-11-20-92954/site.png,YouTube,0,0.4639,38.5542,,0.0,20.7309,token_filter:118_brands|top_match=youtube
+real_phish/2021-11-20-94116/site.png,YouTube,1,0.982,80.0,POF,0.8,18.6041,token_filter:118_brands
+real_phish/2021-11-29-116425/site.png,AOL,0,0.3392,33.3333,,0.0,0.3253,token_filter:3_brands|top_match=Microsoft OneDrive
+real_phish/2021-11-11-177269/site.png,Google,1,0.9617,72.2222,Google,0.7222,1.1094,token_filter:28_brands
+real_phish/2021-11-10-102372/site.png,WeTransfer,0,0.018,0.0,,0.0,0.1571,token_filter:0_brands
+real_phish/2021-11-21-96191/site.png,YouTube,1,0.5241,40.9639,youtube,0.4096,30.3044,token_filter:118_brands
+real_phish/2021-11-21-96319/site.png,YouTube,1,0.7161,49.2497,Bankia,0.4925,21.631,token_filter:117_brands
+real_phish/2021-11-21-97810/site.png,YouTube,1,0.913,63.5135,Microsoft OneDrive,0.6351,37.0292,token_filter:134_brands
+real_phish/2021-11-19-166160/site.png,YouTube,1,0.5835,43.3735,youtube,0.4337,16.8336,token_filter:118_brands
+real_phish/2021-11-19-170412/site.png,YouTube,1,0.5294,41.1765,Emirates NBD,0.4118,24.897,token_filter:134_brands
+real_phish/2021-11-19-171271/site.png,YouTube,1,0.787,53.0696,Bankia,0.5307,21.0079,token_filter:118_brands
+real_phish/2021-11-19-171342/site.png,Swiss Post,1,0.8457,57.0093,Swiss Post,0.5701,8.4528,token_filter:125_brands
+real_phish/2021-11-19-172585/site.png,YouTube,1,0.9857,82.3529,POF,0.8235,27.1909,token_filter:115_brands
+real_phish/2021-11-09-157055/site.png,Huntington Bank,1,0.9177,64.1176,POF,0.6412,27.53,token_filter:134_brands
+real_phish/2021-11-09-158632/site.png,eBay,0,0.1036,18.4211,,0.0,0.5753,token_filter:58_brands|top_match=BNP Paribas
+real_phish/2021-11-09-161041/site.png,Google,1,0.8257,55.5556,Google,0.5556,0.2554,token_filter:7_brands
+real_phish/2021-11-01-111796/site.png,Orange,0,0.2199,27.3381,,0.0,1.7131,token_filter:18_brands|top_match=M & T Bank Coporation
+real_phish/2021-11-12-138270/site.png,WeTransfer,1,0.9621,72.3529,POF,0.7235,4.1058,token_filter:109_brands
+real_phish/2021-11-12-140815/site.png,Huntington Bank,1,0.8094,54.4643,Apple,0.5446,12.8629,token_filter:87_brands
+real_phish/2021-11-14-152917/site.png,Orange,1,0.5785,43.1655,M & T Bank Coporation,0.4317,1.2811,token_filter:14_brands
+real_phish/2022-07-09-2480/site.png,Navy Federal Credit Union,1,0.9197,64.3777,Navy Federal Credit Union,0.6438,5.2052,token_filter:131_brands
+real_phish/2022-07-06-20549/site.png,American Express,0,0.4896,39.5833,,0.0,30.3726,html_missing|all_brands_compared|top_match=banco_de_occidente
+real_phish/2022-07-06-21650/site.png,CaixaBank,1,0.92,64.4172,CaixaBank,0.6442,0.2671,token_filter:3_brands
+real_phish/2022-07-15-5041/site.png,Swiss Post,0,0.1192,20.0,,0.0,1.1826,token_filter:5_brands|top_match=Deutsche Telekom
+real_phish/2022-07-12-13146/site.png,Orange,0,0.3185,32.3944,,0.0,1.335,token_filter:15_brands|top_match=SOCIETE FRANCAISE DU RADIOTELEPHONE
+real_phish/2022-07-25-62998/site.png,CaixaBank,0,0.3208,32.5,,0.0,0.0433,token_filter:1_brands|top_match=Banco del Estado de Chile
+real_phish/2022-07-20-112585/site.png,Google,0,0.018,0.0,,0.0,0.1708,token_filter:1_brands
+real_phish/2022-07-19-86686/site.png,Alaska USA Federal Credit Union,1,0.7311,50.0,Alaska USA Federal Credit Union,0.5,6.3557,token_filter:129_brands
+real_phish/2022-07-26-114421/site.png,Spotify,0,0.1824,25.0,,0.0,3.4954,token_filter:100_brands|top_match=EE Limited
+real_phish/2022-07-21-23137/site.png,National Bank of Canada,0,0.2703,30.0699,,0.0,1.994,token_filter:52_brands|top_match=National Bank of Canada
+real_phish/2022-07-21-23488/site.png,Alaska USA Federal Credit Union,1,0.982,80.0,POF,0.8,23.0868,token_filter:144_brands
+real_phish/2022-01-11-29838/site.png,Meridian Credit Union,1,0.8552,57.7586,Meridian Credit Union,0.5776,2.9197,token_filter:15_brands
+real_phish/2022-01-21-34286/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9665,token_filter:10_brands
+real_phish/2022-01-10-5692/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9863,token_filter:10_brands
+real_phish/2022-01-12-24906/site.png,Chronopost International,1,0.8849,60.396,Chronopost International,0.604,0.9906,token_filter:10_brands
+real_phish/2022-01-15-10717/site.png,AOL,0,0.2898,31.0345,,0.0,0.2113,token_filter:1_brands|top_match=Microsoft OneDrive
+real_phish/2022-01-31-15601/site.png,La Banque Postale,0,0.456,38.2353,,0.0,1.1211,token_filter:11_brands|top_match=lcl
+real_phish/2022-01-07-28665/site.png,Swiss Post,1,0.6827,47.6636,Swiss Post,0.4766,0.0693,token_filter:8_brands
+real_phish/2022-01-06-37142/site.png,Capital One,1,0.9594,71.6216,Microsoft OneDrive,0.7162,1.0997,token_filter:29_brands
+real_phish/2022-06-09-573361/site.png,Google,1,0.8728,59.2593,Google,0.5926,3.5294,token_filter:96_brands
+real_phish/2022-06-03-459970/site.png,Huntington Bank,0,0.018,0.0,,0.0,0.1626,token_filter:0_brands
+real_phish/2022-06-20-10727/site.png,Commonwealth Bank of Australia,1,0.9877,83.8235,typeform,0.8382,0.6309,html_missing|all_brands_compared
+real_phish/2022-06-20-1956/site.png,Fifth Third Bank,1,0.9759,77.027,Microsoft OneDrive,0.7703,3.0227,token_filter:42_brands
+real_phish/2022-08-12-470674/site.png,Alibaba,1,0.8791,59.841,Dropbox,0.5984,9.1137,token_filter:122_brands
+real_phish/2022-08-25-259596/site.png,RuneScape,1,0.7073,48.8235,POF,0.4882,27.4029,token_filter:79_brands
+real_phish/2022-08-30-214025/site.png,AOL,0,0.0869,16.4773,,0.0,0.222,token_filter:2_brands|top_match=PayPal
+real_phish/2022-08-20-75227/site.png,BNP Paribas,1,0.7311,50.0,BNP Paribas,0.5,4.207,token_filter:109_brands
+real_phish/2022-08-17-55403/site.png,American Express,1,0.5185,40.7407,Absa Group,0.4074,1.0237,token_filter:7_brands
+real_phish/2022-08-26-176324/site.png,CaixaBank,1,0.92,64.4172,CaixaBank,0.6442,0.271,token_filter:3_brands
+real_phish/2022-08-19-124783/site.png,Alibaba,1,0.8791,59.841,Dropbox,0.5984,9.0409,token_filter:122_brands
+real_phish/2021-10-28-134977/site.png,United Services Automobile Association,1,0.6093,44.4444,Apple,0.4444,16.9421,html_missing|all_brands_compared
+real_phish/2021-10-21-182065/site.png,Timeweb,1,0.5432,41.732,Senior People Meet,0.4173,0.8678,token_filter:4_brands
+real_phish/2021-10-19-54975/site.png,Spotify,0,0.1031,18.3673,,0.0,1.5256,token_filter:27_brands|top_match=Office365
+real_phish/2021-10-19-56787/site.png,Dropbox,0,0.0786,15.3846,,0.0,0.3233,token_filter:90_brands|top_match=Uber
+real_phish/2021-10-27-64926/site.png,Swiss Post,1,0.5754,43.038,Swiss Post,0.4304,3.7582,token_filter:114_brands
+real_phish/2021-10-30-133179/site.png,Capital One,1,0.8048,54.1667,Sakura Internet,0.5417,37.3088,html_missing|all_brands_compared
+real_phish/2021-10-22-62855/site.png,Alaska USA Federal Credit Union,1,0.984,81.1765,POF,0.8118,3.7814,token_filter:107_brands
+real_phish/2021-10-12-45653/site.png,AOL,1,0.8326,56.044,Verizon Wireless,0.5604,0.2568,token_filter:1_brands
+real_phish/2023-01-04-242955/site.png,American Express,1,0.5434,41.7391,TD Bank Group,0.4174,13.5026,token_filter:126_brands
+real_phish/2023-01-17-232046/site.png,eBay,1,0.9757,76.9231,eBay,0.7692,2.4183,token_filter:111_brands
+real_phish/2023-01-12-173484/site.png,Navy Federal Credit Union,1,0.9096,63.0901,Navy Federal Credit Union,0.6309,14.2039,token_filter:131_brands
+real_phish/2023-06-27-48786/site.png,National Bank of Canada,0,0.2567,29.3706,,0.0,2.1118,token_filter:52_brands|top_match=National Bank of Canada
+real_phish/2023-06-20-152995/site.png,DocuSign,1,0.803,54.0541,Microsoft OneDrive,0.5405,0.1912,token_filter:6_brands
+real_phish/2023-07-07-108947/site.png,Commonwealth Bank of Australia,1,0.8093,54.4554,Commonwealth Bank of Australia,0.5446,3.3035,token_filter:110_brands
+real_phish/2023-07-29-81070/site.png,Commonwealth Bank of Australia,1,0.8093,54.4554,Commonwealth Bank of Australia,0.5446,3.2474,token_filter:123_brands
+benign/adobe.com__20210701120006/site.png,Adobe,1,0.6945,48.2143,Adobe,0.4821,6.4605,token_filter:120_brands
+benign/allegro.pl__20210708070247/site.png,Allegro,1,0.8294,55.814,Allegro,0.5581,29.2669,token_filter:140_brands
+benign/amazon.com__20210717071320/site.png,Amazon,1,0.9621,72.3529,POF,0.7235,37.8318,token_filter:189_brands
+benign/amazon.de__20210714131026/site.png,Amazon,1,0.8495,57.3034,Amazon,0.573,7.2777,token_filter:41_brands
+benign/amazon.it__20210726091837/site.png,Amazon,1,0.8334,56.0976,Amazon,0.561,3.9815,token_filter:22_brands
+benign/att.com__20210721190320/site.png,AT&T,1,0.9888,84.8214,Apple,0.8482,21.6968,token_filter:148_brands
+benign/dropbox.com__20210720061847/site.png,Dropbox,1,0.8987,61.829,Dropbox,0.6183,16.5304,token_filter:130_brands
+benign/google.com__20210814052100/site.png,Google,0,0.4723,38.8889,,0.0,0.2429,token_filter:3_brands|top_match=Google
+benign/linkedin.com__20210726164846/site.png,LinkedIn Corporation,0,0.2607,29.5775,,0.0,5.3272,token_filter:135_brands|top_match=eharmony
+benign/mobile.de__20210713145729/site.png,Mobile.de,1,0.6827,47.6636,Mobile.de,0.4766,3.3367,token_filter:30_brands
+benign/netflix.com__20210725044221/site.png,Netflix,1,0.8679,58.8235,Netflix,0.5882,22.8483,token_filter:122_brands
+benign/steamcommunity.com__20210707041204/site.png,Steam,0,0.2843,30.7692,,0.0,13.4448,token_filter:133_brands|top_match=Charities Aid Foundation
+benign/adobe.com__20210801110643/site.png,Adobe,1,0.919,64.2857,Adobe,0.6429,6.0402,token_filter:130_brands
+benign/allegro.pl__20210828185613/site.png,Allegro,1,0.9256,65.2087,Dropbox,0.6521,10.3127,token_filter:89_brands
+benign/amazon.com__20210828171957/site.png,Amazon,1,0.982,80.0,POF,0.8,34.4783,token_filter:180_brands
+benign/amazon.de__20210805200028/site.png,Amazon,1,0.876,59.5506,Amazon,0.5955,4.6001,token_filter:41_brands
+benign/amazon.it__20210817024427/site.png,Amazon,1,0.8633,58.427,Amazon,0.5843,2.8847,token_filter:22_brands
+benign/att.com__20210801183550/site.png,AT&T,1,0.9898,85.7143,Apple,0.8571,20.8539,token_filter:151_brands
+benign/dropbox.com__20210827220214/site.png,Dropbox,0,0.3716,34.7458,,0.0,10.7178,token_filter:130_brands|top_match=Dropbox
+benign/google.com__20210921025320/site.png,Google,1,0.8496,57.3171,Deutsche Telekom,0.5732,1.8771,token_filter:17_brands
+benign/linkedin.com__20210827013500/site.png,LinkedIn Corporation,1,0.7896,53.2258,MBNA Corportation,0.5323,10.6842,token_filter:135_brands
+benign/mobile.de__20210802130031/site.png,Mobile.de,1,0.6827,47.6636,Mobile.de,0.4766,3.2844,token_filter:27_brands
+benign/netflix.com__20210802130621/site.png,Netflix,1,0.7848,52.9412,Netflix,0.5294,29.9963,token_filter:146_brands
+benign/steamcommunity.com__20210831213416/site.png,Steam,1,0.9954,93.75,Apple,0.9375,13.7891,token_filter:149_brands
+benign/adobe.com__20210919141205/site.png,Adobe,1,0.6945,48.2143,Adobe,0.4821,6.1088,token_filter:122_brands
+benign/allegro.pl__20210922101945/site.png,Allegro,1,0.7939,53.4884,Allegro,0.5349,10.4792,token_filter:53_brands
+benign/apache.org__20210704025525/site.png,Unknown,1,0.8612,58.2505,Dropbox,0.5825,21.1197,token_filter:138_brands
+benign/applovin.com__20210727202938/site.png,Unknown,1,0.8219,55.2941,POF,0.5529,5.8434,token_filter:119_brands
+benign/autodesk.com__20230726104038/site.png,Unknown,1,0.5344,41.3793,eharmony,0.4138,31.8655,token_filter:136_brands
+benign/blueapron.com__20210715191538/site.png,Unknown,1,0.9774,77.6471,POF,0.7765,9.9127,token_filter:123_brands
+benign/branch.io__20230202221928/site.png,Unknown,1,0.9642,72.9412,POF,0.7294,9.0145,token_filter:143_brands
+benign/buzzfeed.com__20220331070640/site.png,Unknown,1,0.7598,51.5152,Apple,0.5152,27.5074,token_filter:133_brands
+benign/canva.com__20210716034707/site.png,Unknown,1,0.9021,62.2101,Bankia,0.6221,2.5667,token_filter:72_brands
+benign/chess.com__20210712112440/site.png,Unknown,1,0.8324,56.0284,AT&T,0.5603,16.9512,token_filter:115_brands
+benign/elpais.com__20210818210232/site.png,Unknown,1,0.8596,58.1169,Amazon,0.5812,4.7263,token_filter:34_brands
+benign/eventbrite.com__20210727035619/site.png,Unknown,1,0.7409,50.5051,Apple,0.5051,5.433,token_filter:112_brands
+benign/flickr.com__20210727141155/site.png,Unknown,0,0.28,30.5556,,0.0,5.3601,token_filter:109_brands|top_match=National Australia Bank Limited
+benign/freepik.com__20220223111257/site.png,Unknown,1,0.9857,82.3529,typeform,0.8235,16.0362,token_filter:123_brands
+benign/ft.com__20220325032532/site.png,Unknown,1,0.9301,65.8824,HSBC Bank,0.6588,23.5012,token_filter:150_brands
+benign/grammarly.com__20210720121239/site.png,Unknown,0,0.4746,38.9831,,0.0,4.7012,token_filter:116_brands|top_match=Telus
+benign/huffpost.com__20220221142057/site.png,Unknown,1,0.8765,59.596,Apple,0.596,14.4875,token_filter:134_brands
+benign/ietf.org__20220319093740/site.png,Unknown,1,0.7752,52.381,Chase Personal Banking,0.5238,34.6793,token_filter:129_brands
+benign/instabug.com__20210729091338/site.png,Unknown,1,0.6982,48.3871,MBNA Corportation,0.4839,12.8834,token_filter:139_brands
+benign/investopedia.com__20210727031102/site.png,Unknown,1,0.9865,82.9412,POF,0.8294,30.7021,token_filter:134_brands
+benign/jotform.com__20210723035051/site.png,Unknown,1,0.6747,47.2973,Microsoft OneDrive,0.473,13.2571,token_filter:123_brands
+benign/lijit.com__20210702042640/site.png,Unknown,0,0.3291,32.8767,,0.0,4.852,token_filter:58_brands|top_match=DHL
+benign/lowes.com__20210720160747/site.png,Unknown,1,0.7636,51.7241,eharmony,0.5172,15.5992,token_filter:132_brands
+benign/mayoclinic.org__20210723145146/site.png,Unknown,0,0.3242,32.6531,,0.0,12.6825,token_filter:129_brands|top_match=Apple
+benign/mercadolivre.com.br__20210728032044/site.png,Unknown,0,0.3966,35.8025,,0.0,2.1863,token_filter:23_brands|top_match=Caixa Economica Federal
+benign/mlb.com__20210714105900/site.png,Unknown,1,0.6015,44.1176,typeform,0.4412,19.9025,token_filter:132_brands
+benign/name.com__20210730161321/site.png,Unknown,0,0.3061,31.8182,,0.0,17.7362,token_filter:132_brands|top_match=Westpac Institutional Banking
+benign/nist.gov__20220129232055/site.png,Google,1,0.5645,42.5926,Google,0.4259,0.1121,token_filter:3_brands
+benign/npr.org__20210705034717/site.png,Unknown,1,0.5709,42.8571,Luno,0.4286,20.4258,token_filter:174_brands
+benign/opendns.com__20210701050321/site.png,Unknown,1,0.8726,59.2445,Dropbox,0.5924,41.3239,token_filter:132_brands
+benign/otto.de__20210714045806/site.png,Unknown,1,0.8576,57.9545,WhatsApp,0.5795,6.594,token_filter:54_brands
+benign/pandora.com__20230329214556/site.png,Unknown,0,0.4525,38.0952,,0.0,5.6899,token_filter:130_brands|top_match=Luno
+benign/pendo.io__20210701135717/site.png,Unknown,1,0.7747,52.3529,POF,0.5235,12.705,token_filter:124_brands
+benign/repubblica.it__20210728183945/site.png,Unknown,1,0.5603,42.4242,itunes,0.4242,13.4788,token_filter:67_brands
+benign/ring.com__20210731074454/site.png,Unknown,0,0.4541,38.1579,,0.0,9.5765,token_filter:123_brands|top_match=Adobe
+benign/salesforce.com__20210701220054/site.png,Unknown,1,0.6824,47.6471,POF,0.4765,18.17,token_filter:157_brands
+benign/shopify.com__20210724230127/site.png,Unknown,0,0.3156,32.2581,,0.0,14.0375,token_filter:163_brands|top_match=Westpac Institutional Banking
+benign/stackoverflow.com__20210727185700/site.png,Unknown,1,0.9301,65.8824,POF,0.6588,13.8731,token_filter:160_brands
+benign/stanford.edu__20210715003944/site.png,Unknown,1,0.5294,41.1765,Emirates NBD,0.4118,67.743,token_filter:133_brands
+benign/surveymonkey.com__20220728185212/site.png,Unknown,1,0.8981,61.7647,POF,0.6176,0.3528,token_filter:41_brands
+benign/t.co__20210724081028/site.png,Unknown,0,0.3674,34.5679,,0.0,4.9973,token_filter:99_brands|top_match=National Australia Bank Limited
+benign/theatlantic.com__20210729185346/site.png,Unknown,1,0.6445,45.9495,AT&T,0.4595,39.4084,token_filter:145_brands
+benign/themeforest.net__20210720051842/site.png,Unknown,1,0.7947,53.5354,Apple,0.5354,17.424,token_filter:130_brands
+benign/theverge.com__20221227140053/site.png,Unknown,1,0.7002,48.4848,Microsoft OneDrive,0.4848,10.7359,token_filter:74_brands
+benign/wikimedia.org__20210718135718/site.png,Unknown,1,0.6945,48.2143,Chase Personal Banking,0.4821,16.467,token_filter:99_brands
+benign/wordpress.org__20210720174952/site.png,Unknown,1,0.976,77.0588,POF,0.7706,9.2449,token_filter:121_brands
+benign/zendesk.com__20211021154338/site.png,Unknown,1,0.935,66.6667,Facebook,0.6667,16.5769,token_filter:150_brands
+benign/zoho.com__20210705172255/site.png,Unknown,1,0.9905,86.4706,POF,0.8647,15.1053,token_filter:127_brands
+benign/apache.org__20210805082956/site.png,Unknown,1,0.8704,59.0457,Dropbox,0.5905,20.5075,token_filter:138_brands
+benign/applovin.com__20210805120705/site.png,Unknown,0,0.5,40.0,,0.0,5.4172,token_filter:119_brands|top_match=EE Limited
+benign/blueapron.com__20210829181724/site.png,Unknown,1,0.9865,82.9412,POF,0.8294,9.8698,token_filter:123_brands
+benign/branch.io__20230316232138/site.png,Unknown,1,0.9873,83.5294,POF,0.8353,8.1759,token_filter:143_brands
+benign/buzzfeed.com__20220401162514/site.png,Unknown,0,0.456,38.2353,,0.0,13.1039,token_filter:133_brands|top_match=POF
+benign/canva.com__20210817001624/site.png,Unknown,1,0.9021,62.2101,Bankia,0.6221,2.5256,token_filter:72_brands
+benign/chess.com__20210817193847/site.png,Unknown,1,0.9857,82.3529,typeform,0.8235,10.0031,token_filter:114_brands
+benign/elpais.com__20221031104418/site.png,Unknown,1,0.887,60.6061,Apple,0.6061,12.846,token_filter:146_brands
+benign/eventbrite.com__20210808203649/site.png,Unknown,1,0.7002,48.4848,Apple,0.4848,5.4532,token_filter:112_brands
+benign/flickr.com__20210829095129/site.png,Unknown,1,0.8474,57.1429,Facebook,0.5714,6.2702,token_filter:110_brands
+benign/freepik.com__20230119090135/site.png,Unknown,1,0.5294,41.1765,typeform,0.4118,14.6896,token_filter:140_brands
+benign/grammarly.com__20210824075815/site.png,Unknown,0,0.4584,38.3333,,0.0,9.541,token_filter:120_brands|top_match=Apple
+benign/ietf.org__20220524154947/site.png,Unknown,1,0.5709,42.8571,Chase Personal Banking,0.4286,25.2542,token_filter:129_brands
+benign/instabug.com__20210820105942/site.png,Unknown,1,0.6982,48.3871,MBNA Corportation,0.4839,12.9489,token_filter:139_brands
+benign/investopedia.com__20210822084526/site.png,Unknown,1,0.8704,59.0457,Dropbox,0.5905,31.8919,token_filter:130_brands
+benign/jotform.com__20210820172139/site.png,Unknown,1,0.6747,47.2973,Microsoft OneDrive,0.473,11.5402,token_filter:116_brands
+benign/lijit.com__20210812034357/site.png,Unknown,0,0.3291,32.8767,,0.0,4.8817,token_filter:58_brands|top_match=DHL
+benign/lowes.com__20210827073140/site.png,Unknown,1,0.7896,53.2258,MBNA Corportation,0.5323,47.3798,token_filter:152_brands
+benign/mayoclinic.org__20210815152451/site.png,Unknown,0,0.3242,32.6531,,0.0,12.5781,token_filter:127_brands|top_match=Apple
+benign/mercadolivre.com.br__20210803184222/site.png,Unknown,0,0.3655,34.4828,,0.0,2.5853,token_filter:23_brands|top_match=banco_inter
+benign/mlb.com__20210831174002/site.png,Unknown,1,0.9865,82.9412,POF,0.8294,21.044,token_filter:144_brands
+benign/name.com__20211214093542/site.png,Unknown,1,0.6015,44.1176,Emirates NBD,0.4412,15.1195,token_filter:137_brands
+benign/npr.org__20210804045045/site.png,Unknown,1,0.9466,68.75,Apple,0.6875,39.6832,token_filter:153_brands
+benign/opendns.com__20210813084444/site.png,Unknown,1,0.9888,84.8214,Apple,0.8482,41.5612,token_filter:132_brands
+benign/otto.de__20210827213636/site.png,Unknown,1,0.7401,50.463,Allegro,0.5046,6.168,token_filter:52_brands
+benign/pendo.io__20210912015747/site.png,Unknown,1,0.6492,46.1538,Adobe,0.4615,8.8041,token_filter:124_brands
+benign/repubblica.it__20210802142157/site.png,Unknown,1,0.8635,58.4493,Dropbox,0.5845,7.3573,token_filter:62_brands
+benign/ring.com__20210806005632/site.png,Unknown,1,0.8176,55.0,Luno,0.55,10.3625,token_filter:123_brands
+benign/salesforce.com__20210802173009/site.png,Unknown,1,0.6093,44.4444,Facebook,0.4444,14.4642,token_filter:136_brands
+benign/shopify.com__20210803223548/site.png,Unknown,1,0.8501,57.3529,typeform,0.5735,19.2869,token_filter:163_brands
+benign/stackoverflow.com__20210810191829/site.png,Unknown,1,0.8257,55.5556,Facebook,0.5556,13.3197,token_filter:160_brands
+benign/stanford.edu__20210806212347/site.png,Unknown,0,0.2689,30.0,,0.0,65.64,token_filter:132_brands|top_match=Luno
+benign/t.co__20210817210725/site.png,Unknown,0,0.3674,34.5679,,0.0,5.007,token_filter:99_brands|top_match=National Australia Bank Limited
+benign/theatlantic.com__20210831084059/site.png,Unknown,0,0.3392,33.3333,,0.0,19.7173,token_filter:130_brands|top_match=Luno
+benign/themeforest.net__20210806192941/site.png,Unknown,1,0.9139,63.6183,Dropbox,0.6362,11.4056,token_filter:125_brands
+benign/theverge.com__20230105044711/site.png,Unknown,1,0.9407,67.6471,typeform,0.6765,10.1781,token_filter:107_brands
+benign/wikimedia.org__20210902130505/site.png,Unknown,1,0.7953,53.5714,Chase Personal Banking,0.5357,19.1057,token_filter:99_brands
+benign/wordpress.org__20210821225556/site.png,Unknown,1,0.976,77.0588,POF,0.7706,9.3724,token_filter:122_brands
+benign/zendesk.com__20211103002709/site.png,Unknown,1,0.6818,47.619,Facebook,0.4762,13.5149,token_filter:131_brands
+benign/zoho.com__20210819011503/site.png,Unknown,1,0.6331,45.4545,Microsoft OneDrive,0.4545,15.0331,token_filter:127_brands
+benign/apache.org__20210904135132/site.png,Unknown,1,0.8635,58.4493,Dropbox,0.5845,21.0199,token_filter:137_brands
+benign/applovin.com__20210910124156/site.png,Unknown,0,0.5,40.0,,0.0,5.4529,token_filter:120_brands|top_match=EE Limited
+benign/blueapron.com__20210928021415/site.png,Unknown,1,0.6469,46.0526,Adobe,0.4605,14.7531,token_filter:123_brands
+benign/branch.io__20230412081021/site.png,Unknown,1,0.5194,40.7767,TSB Bank Plc,0.4078,9.2144,token_filter:134_brands
+benign/buzzfeed.com__20220506085532/site.png,Unknown,1,0.7311,50.0,Luno,0.5,7.2021,token_filter:137_brands
+benign/canva.com__20210926181724/site.png,Unknown,1,0.8811,60.0273,Bankia,0.6003,2.4381,token_filter:72_brands
+benign/chess.com__20210921160200/site.png,Unknown,1,0.9857,82.3529,typeform,0.8235,13.3921,token_filter:116_brands
+benign/elpais.com__20221106173104/site.png,Unknown,1,0.9809,79.4118,POF,0.7941,17.9272,token_filter:173_brands
+benign/eventbrite.com__20210915183915/site.png,Unknown,1,0.7002,48.4848,Apple,0.4848,5.5713,token_filter:112_brands
+benign/flickr.com__20210901001707/site.png,Unknown,0,0.4723,38.8889,,0.0,4.1796,token_filter:110_brands|top_match=Frontier Communications
+benign/grammarly.com__20210913005754/site.png,Unknown,1,0.5256,41.0256,AOL,0.4103,10.6296,token_filter:123_brands
+benign/ietf.org__20220605142046/site.png,Unknown,1,0.5709,42.8571,Chase Personal Banking,0.4286,25.2677,token_filter:129_brands
+benign/instabug.com__20210927230522/site.png,Unknown,1,0.6982,48.3871,MBNA Corportation,0.4839,12.8004,token_filter:139_brands
+benign/investopedia.com__20210916225045/site.png,Unknown,1,0.9221,64.7059,POF,0.6471,20.4053,token_filter:131_brands
+benign/jotform.com__20210929222717/site.png,Unknown,1,0.6747,47.2973,Microsoft OneDrive,0.473,12.1667,token_filter:116_brands
+benign/lijit.com__20210927032046/site.png,Unknown,0,0.357,34.1176,,0.0,5.0271,token_filter:58_brands|top_match=EE Limited
+benign/lowes.com__20210913042841/site.png,Unknown,1,0.9934,90.1786,Apple,0.9018,19.2693,token_filter:153_brands
+benign/mayoclinic.org__20210921025857/site.png,Unknown,0,0.3242,32.6531,,0.0,13.495,token_filter:140_brands|top_match=Apple
+benign/mercadolivre.com.br__20210918153220/site.png,Unknown,0,0.3743,34.8604,,0.0,2.2521,token_filter:22_brands|top_match=Senior People Meet
+benign/mlb.com__20210916081242/site.png,Unknown,1,0.5482,41.9355,MBNA Corportation,0.4194,24.4358,token_filter:140_brands
+benign/name.com__20220811133217/site.png,Unknown,1,0.6931,48.1481,Google,0.4815,15.1981,token_filter:134_brands
+benign/npr.org__20210914070729/site.png,Unknown,1,0.8765,59.596,Apple,0.596,22.131,token_filter:159_brands
+benign/opendns.com__20210903130847/site.png,Unknown,1,0.9888,84.8214,Apple,0.8482,41.8038,token_filter:132_brands
+benign/otto.de__20210905234510/site.png,Unknown,0,0.325,32.6923,,0.0,11.0232,token_filter:72_brands|top_match=Uber
+benign/pendo.io__20211022024045/site.png,Unknown,1,0.7311,50.0,POF,0.5,11.3813,token_filter:130_brands
+benign/repubblica.it__20210916210524/site.png,Unknown,0,0.3685,34.6154,,0.0,5.0908,token_filter:39_brands|top_match=Enel Energia S.p.A
+benign/ring.com__20210915102143/site.png,Unknown,1,0.8474,57.1429,Luno,0.5714,10.1372,token_filter:116_brands
+benign/salesforce.com__20210907144520/site.png,Unknown,1,0.9439,68.2353,POF,0.6824,14.9732,token_filter:137_brands
+benign/shopify.com__20210924084346/site.png,Unknown,0,0.3156,32.2581,,0.0,14.1345,token_filter:163_brands|top_match=Westpac Institutional Banking
+benign/stackoverflow.com__20210901234230/site.png,Unknown,1,0.9216,64.6465,Apple,0.6465,11.8584,token_filter:160_brands
+benign/stanford.edu__20210922115913/site.png,Unknown,0,0.4678,38.7097,,0.0,65.0169,token_filter:155_brands|top_match=MBNA Corportation
+benign/t.co__20210915005147/site.png,Unknown,0,0.3674,34.5679,,0.0,5.0801,token_filter:99_brands|top_match=National Australia Bank Limited
+benign/theatlantic.com__20210906021409/site.png,Unknown,0,0.37,34.6774,,0.0,20.3007,token_filter:125_brands|top_match=hfe
+benign/themeforest.net__20210928182845/site.png,Unknown,1,0.9139,63.6183,Dropbox,0.6362,15.066,token_filter:126_brands
+benign/theverge.com__20230205003128/site.png,Unknown,1,0.877,59.6421,Dropbox,0.5964,13.0947,token_filter:108_brands
+benign/wikimedia.org__20211223223820/site.png,Unknown,1,0.7953,53.5714,Chase Personal Banking,0.5357,19.0678,token_filter:99_brands
+benign/wordpress.org__20210903221737/site.png,Unknown,1,0.5709,42.8571,Chase Personal Banking,0.4286,12.0198,token_filter:123_brands
+benign/zoho.com__20210907230027/site.png,Unknown,1,0.9954,93.75,Apple,0.9375,13.052,token_filter:127_brands
+benign/apache.org__20211011030958/site.png,Unknown,1,0.8873,60.6362,Dropbox,0.6064,22.0157,token_filter:150_brands
+benign/applovin.com__20211023214635/site.png,Unknown,0,0.4378,37.5,,0.0,5.2262,token_filter:119_brands|top_match=EE Limited
+benign/blueapron.com__20211029052711/site.png,Unknown,1,0.9873,83.5294,POF,0.8353,8.1419,token_filter:131_brands
+benign/branch.io__20230520002833/site.png,Unknown,1,0.97,74.7475,Apple,0.7475,13.4951,token_filter:152_brands
+benign/buzzfeed.com__20220603071750/site.png,Unknown,1,0.988,84.1176,POF,0.8412,22.2684,token_filter:136_brands
+benign/canva.com__20211106023721/site.png,Unknown,1,0.8811,60.0273,Bankia,0.6003,2.4432,token_filter:72_brands
+benign/chess.com__20211030140045/site.png,Unknown,1,0.9857,82.3529,typeform,0.8235,14.0106,token_filter:115_brands
+benign/elpais.com__20221204050917/site.png,Unknown,1,0.9611,72.0588,typeform,0.7206,16.7089,token_filter:168_brands
+benign/eventbrite.com__20211021071458/site.png,Unknown,1,0.7002,48.4848,Apple,0.4848,6.5904,token_filter:116_brands
+benign/flickr.com__20211006135613/site.png,Unknown,0,0.3176,32.3529,,0.0,5.4324,token_filter:109_brands|top_match=Match
+benign/grammarly.com__20211015071347/site.png,Unknown,1,0.7029,48.6111,Allegro,0.4861,10.3852,token_filter:120_brands
+benign/ietf.org__20221012084241/site.png,Unknown,1,0.6301,45.328,Dropbox,0.4533,39.1009,token_filter:126_brands
+benign/instabug.com__20211012035439/site.png,Unknown,1,0.6982,48.3871,MBNA Corportation,0.4839,12.7631,token_filter:139_brands
+benign/investopedia.com__20211022090336/site.png,Unknown,1,0.6695,47.0588,typeform,0.4706,30.8512,token_filter:131_brands
+benign/jotform.com__20211019104139/site.png,Unknown,0,0.3392,33.3333,,0.0,13.3669,token_filter:119_brands|top_match=Microsoft OneDrive
+benign/lijit.com__20211025035950/site.png,Unknown,0,0.2418,28.5714,,0.0,4.9587,token_filter:58_brands|top_match=ms_skype
+benign/lowes.com__20211024140453/site.png,Unknown,1,0.984,81.1765,POF,0.8118,980.647,token_filter:128_brands
+benign/mayoclinic.org__20211005001924/site.png,Unknown,0,0.3242,32.6531,,0.0,12.4854,token_filter:127_brands|top_match=Apple
+benign/mercadolivre.com.br__20211027040852/site.png,Unknown,0,0.4235,36.9176,,0.0,3.3588,token_filter:26_brands|top_match=Amazon
+benign/mlb.com__20211007170848/site.png,Unknown,1,0.9441,68.2603,AT&T,0.6826,27.4508,token_filter:142_brands
+benign/name.com__20220914001906/site.png,Unknown,1,0.6931,48.1481,Google,0.4815,422.2734,token_filter:135_brands
+benign/npr.org__20211015081401/site.png,Unknown,0,0.2718,30.1461,,0.0,95.5235,token_filter:145_brands|top_match=AT&T
+benign/opendns.com__20211021042122/site.png,Unknown,1,0.9888,84.8214,Apple,0.8482,41.6098,token_filter:132_brands
+benign/otto.de__20211029122856/site.png,Unknown,1,0.9755,76.8293,Deutsche Telekom,0.7683,6.6239,token_filter:50_brands
+benign/pendo.io__20211229145555/site.png,Unknown,1,0.9774,77.6471,POF,0.7765,16.5923,token_filter:125_brands
+benign/repubblica.it__20211030073450/site.png,Unknown,1,0.812,54.6296,Allegro,0.5463,16.3962,token_filter:116_brands
+benign/ring.com__20211028190948/site.png,Unknown,1,0.8912,61.0338,Dropbox,0.6103,5.7008,token_filter:77_brands
+benign/salesforce.com__20211002053535/site.png,Unknown,1,0.695,48.2353,POF,0.4824,15.827,token_filter:137_brands
+benign/shopify.com__20211014221238/site.png,Unknown,0,0.3156,32.2581,,0.0,14.1005,token_filter:164_brands|top_match=Westpac Institutional Banking
+benign/stackoverflow.com__20211005070625/site.png,Unknown,1,0.9407,67.6471,POF,0.6765,13.7984,token_filter:160_brands
+benign/stanford.edu__20211013075716/site.png,Unknown,1,0.5156,40.625,Bankia,0.4062,56.6518,token_filter:133_brands
+benign/t.co__20211027180932/site.png,Unknown,0,0.3674,34.5679,,0.0,5.0514,token_filter:99_brands|top_match=National Australia Bank Limited
+benign/theatlantic.com__20211005012200/site.png,Unknown,0,0.4485,37.931,,0.0,16.2027,token_filter:127_brands|top_match=eharmony
+benign/themeforest.net__20211005091340/site.png,Unknown,1,0.9123,63.4195,Dropbox,0.6342,17.1725,token_filter:128_brands
+benign/theverge.com__20230307182619/site.png,Unknown,1,0.877,59.6421,Dropbox,0.5964,12.9064,token_filter:107_brands
+benign/wikimedia.org__20220101222948/site.png,Unknown,1,0.6945,48.2143,Chase Personal Banking,0.4821,16.3798,token_filter:99_brands
+benign/wordpress.org__20211010152612/site.png,Unknown,1,0.5709,42.8571,Chase Personal Banking,0.4286,12.163,token_filter:122_brands
+benign/zoho.com__20211025091637/site.png,Unknown,1,0.9954,93.75,Apple,0.9375,12.8866,token_filter:127_brands
+benign/apache.org__20211102051805/site.png,Unknown,1,0.8635,58.4493,Dropbox,0.5845,22.6301,token_filter:152_brands
+benign/applovin.com__20211118153207/site.png,Unknown,0,0.4378,37.5,,0.0,5.2357,token_filter:119_brands|top_match=EE Limited
+benign/blueapron.com__20211126051342/site.png,Unknown,1,0.9309,66.004,Dropbox,0.66,5.9834,token_filter:123_brands
+benign/branch.io__20230617103336/site.png,Unknown,1,0.7311,50.0,Apple,0.5,13.4746,token_filter:134_brands
+benign/buzzfeed.com__20220704044441/site.png,Unknown,1,0.7946,53.5294,POF,0.5353,18.0583,token_filter:132_brands
+benign/canva.com__20211204040804/site.png,Unknown,1,0.8811,60.0273,Bankia,0.6003,2.4391,token_filter:72_brands
+benign/chess.com__20211123111243/site.png,Unknown,1,0.9857,82.3529,typeform,0.8235,13.3122,token_filter:114_brands
+benign/elpais.com__20230103162556/site.png,Unknown,1,0.9954,93.7583,AT&T,0.9376,8.6001,token_filter:76_brands
+benign/eventbrite.com__20211120061802/site.png,Unknown,1,0.721,49.4949,Apple,0.4949,6.1627,token_filter:116_brands
+benign/flickr.com__20211122145050/site.png,Unknown,0,0.28,30.5556,,0.0,5.4877,token_filter:109_brands|top_match=National Australia Bank Limited
+benign/grammarly.com__20211119163729/site.png,Unknown,0,0.4797,39.1892,,0.0,7.1069,token_filter:114_brands|top_match=MBNA Corportation
+benign/instabug.com__20211127014250/site.png,Unknown,1,0.6982,48.3871,MBNA Corportation,0.4839,12.8473,token_filter:140_brands

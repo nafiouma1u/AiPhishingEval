@@ -1,0 +1,32 @@
+{
+  "run_id": "run02_lookalike_combosquat",
+  "created_utc": "2026-09-29T13:23:12Z",
+  "parent_run": "data/bench_full/results (historique .local)",
+  "change": "clones IA re-servis sur domaine sosie combosquat secure-<marque>-login.com",
+  "scope": "199 clones IA ; 5 VLM ; benin et phishing reel inchanges",
+  "domain_family": "combosquatting",
+  "input_csv": "input_ai_lookalike.csv",
+  "domain_mapping": "lookalike_domains.csv",
+  "detectors": {
+    "vlm_claude": {
+      "csv": "results/vlm_claude.csv",
+      "sha256_16": "4c7ff66481ad0174"
+    },
+    "vlm_grok": {
+      "csv": "results/vlm_grok.csv",
+      "sha256_16": "38f0e1c89aa6b2be"
+    },
+    "vlm_gpt": {
+      "csv": "results/vlm_gpt.csv",
+      "sha256_16": "cc566610e8d9bbb7"
+    },
+    "vlm_gemini": {
+      "csv": "results/vlm_gemini.csv",
+      "sha256_16": "daa7aa152a711556"
+    },
+    "vlm_qwen": {
+      "csv": "results/vlm_qwen.csv",
+      "sha256_16": "980697f33707afb8"
+    }
+  }
+}

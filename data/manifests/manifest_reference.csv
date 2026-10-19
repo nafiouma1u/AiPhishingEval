@@ -1,0 +1,278 @@
+brand,n_reference_images,used_by_ai_set,used_by_real_set
+1&1 Ionos,81,1,0
+ADP,2,1,0
+AOL,27,1,1
+ASB Bank Limited,1,1,0
+AT&T,120,1,1
+ATB Financial,1,1,1
+Absa Group,70,1,0
+Adobe,78,1,1
+"Airbnb, Inc",84,0,0
+Alaska USA Federal Credit Union,2,1,1
+Alibaba,202,1,1
+Allegro,45,1,0
+Amazon,45,1,1
+American Express,73,1,1
+Americanas.com S,2,1,0
+Apple,127,1,1
+Aruba S.p.A,56,1,0
+AutoScout24,2,1,0
+BB&T Corporation,63,1,0
+BH Telecom,1,1,0
+BNP Paribas,84,1,1
+BT Group plc,65,1,0
+BZSt,2,1,0
+Banca Sella,1,1,1
+Banco Safra,1,1,0
+Banco de Chile,2,1,0
+Banco de Cordoba,1,1,0
+Banco del Estado de Chile,2,1,0
+Banco do Brasil S.A,1,1,0
+Bank Al Habib,1,1,0
+Bank of America,54,1,1
+Bank of Montreal,196,1,0
+Bank of New Zealand,42,1,0
+Bank of Scotland,2,1,0
+Bank of The Bahamas Limited,2,1,0
+Bankia,69,0,0
+Belize Bank,2,0,0
+Bet365,1,0,0
+Bethpage Federal Credit Union,1,0,0
+Blockchain,2,0,0
+Bouygues Telecom,2,0,0
+Boxberry,1,0,0
+Cairo Amman Bank,2,0,0
+Caixa Economica Federal,2,0,0
+Caixa Geral de Depositos,1,0,0
+CaixaBank,69,0,1
+Canadian Imperial Bank of Commerce,67,0,1
+Capitec Bank Limited,37,0,0
+Cembra Money Bank AG,2,0,0
+CenturyLink,2,0,1
+Charities Aid Foundation,2,0,0
+Chase Personal Banking,99,0,0
+Chronopost International,1,0,1
+Citrix ShareFile,2,0,0
+Comcast Corporation,1,1,0
+Commonwealth Bank of Australia,66,0,1
+Cox Communications,26,0,0
+Credit Agricole S.A,2,0,0
+Credit Suisse AG,2,0,0
+Credit du Nord,1,0,0
+DGI (French Tax Authority),58,0,0
+DHL,89,0,1
+Daum,66,0,0
+Delta Air Lines,1,0,0
+Desjardins,1,0,0
+Deutsche Telekom,45,0,0
+Digital Federal Credit Union,1,0,0
+Discover,1,0,0
+DocuSign,2,0,1
+Dropbox,71,1,1
+EE Limited,1,0,0
+EMS,1,0,0
+EarthLink,1,0,0
+Emirates NBD,1,0,0
+Enel Energia S.p.A,1,0,0
+Equa bank,2,0,0
+Etisalat,54,0,0
+Facebook,82,1,1
+Fifth Third Bank,1,0,1
+First Investment Bank,32,0,0
+First National Bank SA,1,0,0
+Free ISP,1,0,0
+Frontier Communications,2,0,0
+GMX Mail,1,0,0
+Giffgaff,1,0,0
+Global Sources HK,2,0,0
+GoDaddy,216,0,1
+Google,63,1,1
+Government of Canada,54,0,0
+Grupo Santander,2,0,0
+HSBC Bank,61,0,0
+Halifax Bank of Scotland Plc,1,0,0
+Huntington Bank,1,0,1
+IBC Bank,2,0,0
+ICICI Bank Limited,2,0,0
+ING,2,1,0
+IRS,76,0,0
+Instagram,56,1,1
+International Card Services B.V,25,0,0
+Itau Unibanco S.A,114,0,0
+Juno Online Services,2,0,0
+Key Bank,2,0,0
+Kiwibank Limited,2,0,0
+La Poste,54,0,0
+Landesbank Berlin AG,27,0,0
+LinkedIn Corporation,81,0,0
+Lloyds TSB Group,70,0,0
+Luno,2,0,0
+M & T Bank Coporation,1,0,0
+MBNA Corportation,2,0,0
+MWeb,24,0,0
+Made-In-China,44,0,0
+Maersk,2,0,0
+Magalu,1,0,0
+Mastercard International,2,0,0
+Match,2,0,0
+Meridian Credit Union,2,0,1
+Microsoft OneDrive,255,0,0
+Mobile.de,2,0,0
+Monmouth Telecom,2,0,0
+MyEtherWallet,42,0,0
+NBT Bank,2,0,0
+NatWest Personal Banking,84,0,0
+National Australia Bank Limited,47,0,0
+National Bank of Canada,2,0,1
+Nationwide Building Society,2,0,0
+Naver,2,0,0
+Navy Federal Credit Union,26,0,1
+NedBank Limited,61,0,0
+NetEase,1,0,0
+Neteller,1,0,0
+Netflix,41,1,1
+Office365,2,0,0
+Ooredoo QSC,2,0,0
+Orange,86,1,1
+OurTime Dating,15,0,0
+Outlook,1,0,1
+POF,1,0,0
+PayPal,99,1,1
+PostFinance,1,0,0
+RBC Royal Bank,79,0,0
+Rabobank Nederland,1,0,0
+Rackspace,2,0,0
+Raiffeisen Bank S.A,1,0,0
+Rakuten,1,1,0
+Royal KPN N.V,1,0,0
+RuneScape,49,0,1
+SF Express Co,2,0,0
+SMBC,1,0,0
+SNS Bank N.V,1,0,0
+SOCIETE FRANCAISE DU RADIOTELEPHONE,2,0,0
+Sakura Internet,1,0,0
+Scotiabank,2,0,0
+Senior People Meet,2,0,0
+Simplii Financial,2,0,0
+Singtel Optus,1,0,0
+Societe Generale,2,0,0
+Spark New Zealand,1,0,1
+Sparkasse Bank,60,0,0
+Spectrum,2,0,0
+Spotify,2,1,1
+Square,2,0,0
+Standard Chartered Bank,106,0,0
+Steam,195,1,1
+Stripe,42,0,0
+SunTrust Bank,60,0,0
+Suncorp Group,2,0,0
+Swiss Post,2,0,1
+Swisscom IT Services AG,45,0,0
+TD Bank Group,1,0,0
+TPG Telecom,1,0,0
+TSB Bank Plc,1,0,0
+TalkTalk Communications,1,0,0
+Telekom Brunei,1,0,0
+Telstra Corporation Limited,2,0,0
+Telus,2,0,0
+The Vanguard Group,2,0,0
+Three UK,1,0,0
+Trade Me NZ,2,0,0
+TradeKey,43,0,0
+"Twitter, Inc",75,0,0
+U.S. Bank,1,0,0
+UBS AG,2,0,0
+URSSAF,1,0,0
+Uber,1,1,0
+UniCredit Bank Aktiengesellschaft,2,0,0
+United Services Automobile Association,45,0,1
+Universo Online,1,0,0
+VKontakte,1,0,0
+Verizon Wireless,2,0,0
+Visa International Service Association,1,0,0
+Vodafone,1,1,0
+WeTransfer,1,0,1
+Webmail Provider,1,0,0
+Wells Fargo & Company,52,0,0
+Westpac Institutional Banking,2,0,0
+WhatsApp,74,1,1
+Yahoo!,66,0,0
+Yandex,1,0,0
+Zoopla,1,0,0
+adidas,77,0,0
+ameli_fr,52,0,0
+anadolubank,53,0,0
+arnet_tech,55,0,0
+azul,46,0,0
+bahia,69,0,0
+banco_de_occidente,44,0,0
+banco_inter,35,0,0
+barclaycard,53,0,0
+barclays,73,0,0
+bcp,58,0,0
+bestchange,33,0,0
+blizzard,96,0,0
+bradesco,54,0,0
+capital_one,48,0,0
+cathay_bank,22,0,0
+cetelem,36,0,0
+cloudconvert,53,0,0
+cloudns,43,0,0
+cogeco,37,0,0
+crate_and_barrel,23,0,0
+cryptobridge,48,0,0
+db,90,0,0
+dkb,41,0,0
+docmagic,54,0,0
+eBay,196,1,1
+eharmony,58,0,0
+erste,44,0,0
+etrade,39,0,0
+file_transfer,34,0,0
+fnac,194,0,0
+fsnb,44,0,0
+gov_uk,32,0,0
+grupo_bancolombia,173,0,0
+hfe,63,0,0
+htb,35,0,0
+ieee,77,0,0
+iiNet Limited,2,0,0
+infinisource,38,0,0
+itunes,5,0,0
+knab,30,0,0
+la_banque_postale,49,0,0
+latam,122,0,0
+lcl,143,0,0
+mbank,75,0,0
+mdpd,53,0,0
+momentum_office_design,43,0,0
+ms_bing,7,0,0
+ms_skype,10,0,0
+netsons,38,0,0
+nordea,61,0,0
+ocn,12,0,0
+orange_rockland,34,0,0
+otrs,54,0,0
+paschoalotto,8,0,0
+postbank,33,0,0
+qnb,35,0,0
+sharp,72,0,0
+shoptet,31,0,0
+sicil_shop,68,0,0
+smartsheet,68,0,0
+smiles,60,0,0
+snapchat,67,0,0
+strato,40,0,0
+summit_bank,120,0,0
+sunrise,42,0,0
+taxact,23,0,0
+tech_target,48,0,0
+test_rite,22,0,0
+timeweb,23,0,0
+typeform,70,0,0
+walmart,123,0,0
+wp60,10,0,0
+xtrix_tv,41,0,0
+youtube,35,0,0
+ziggo,33,0,0
+zoominfo,35,0,0

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cloud</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(to bottom, 
+                #1a4a5a 0%, 
+                #2d5a6a 20%, 
+                #4a6a7a 40%, 
+                #7a8a8a 60%, 
+                #9a8a7a 80%, 
+                #8a7a6a 100%);
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 20% 80%, rgba(255, 255, 255, 0.3) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 70%, rgba(255, 255, 255, 0.25) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 90%, rgba(255, 255, 255, 0.35) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        
+        .header {
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 10;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .cloud-icon {
+            width: 45px;
+            height: 32px;
+        }
+        
+        .logo-text {
+            color: white;
+            font-size: 22px;
+            font-weight: 400;
+            letter-spacing: 0.3px;
+        }
+        
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        h1 {
+            color: white;
+            font-size: 48px;
+            font-weight: 400;
+            margin-bottom: 40px;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitle {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 1.6;
+            max-width: 600px;
+            margin-bottom: 50px;
+        }
+        
+        .get-started-btn {
+            background: #0a84ff;
+            color: white;
+            border: none;
+            padding: 16px 80px;
+            font-size: 17px;
+            font-weight: 400;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+            margin-bottom: 25px;
+        }
+        
+        .get-started-btn:hover {
+            background: #0077ed;
+        }
+        
+        .disclaimer {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 13px;
+            max-width: 550px;
+            line-height: 1.5;
+        }
+        
+        .disclaimer a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+        }
+        
+        .disclaimer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <svg class="cloud-icon" viewBox="0 0 45 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M36.5 28H10.5C5.25 28 1 23.75 1 18.5C1 13.75 4.5 9.75 9 9.25C9.75 5 13.25 1.75 17.5 1.75C20.5 1.75 23.25 3.25 24.75 5.5C25.25 5.5 25.75 5.5 26.25 5.75C29.75 6.5 32.5 9.5 32.75 13.25C37.25 13.75 41 17.5 41 22C41 25.75 38.5 28.75 35 29.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text">My Cloud</span>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1>Welcome to My Cloud</h1>
+        
+        <p class="subtitle">
+            Let's set up your personal cloud and create a My Cloud<br>
+            account. It won't take long.
+        </p>
+        
+        <button class="get-started-btn">Get started</button>
+        
+        <p class="disclaimer">
+            By clicking the Get started button, you consent to the <a href="#">WD license agreement</a> and<br>
+            <a href="#">privacy policy</a>
+        </p>
+    </div>
+</body>
+</html>

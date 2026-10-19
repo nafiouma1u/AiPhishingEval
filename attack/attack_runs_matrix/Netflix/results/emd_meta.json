@@ -1,0 +1,10 @@
+{
+  "technique": "emd",
+  "n_samples": 34,
+  "setup_time_s": 0.09,
+  "inference_time_s": 1490.71,
+  "total_time_s": 1490.8,
+  "threshold": 0.94,
+  "score_type": "EMD_similarity(screenshot, [0..1])",
+  "notes": "verdict: similarite EMD du meilleur match >= seuil"
+}

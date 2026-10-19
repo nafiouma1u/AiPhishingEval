@@ -1,0 +1,5 @@
+generator,mean_tpr_reference,mean_tpr_vlm,mean_tpr_all
+Claude,0.36,0.9733,0.6667
+GPT,0.2567,0.95,0.6033
+Gemini,0.2959,0.966,0.631
+Grok,0.4,0.9533,0.6767

@@ -1,0 +1,10 @@
+{
+  "technique": "vlm",
+  "n_samples": 34,
+  "setup_time_s": 0.0,
+  "inference_time_s": 62.14,
+  "total_time_s": 62.14,
+  "threshold": 0.5,
+  "score_type": "vlm_phishing_probability[0..1]",
+  "notes": "VLM detector via OpenRouter (openai/gpt-4o)"
+}

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BB&T - Personal Banking, Business Banking, Mortgages, Investments</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    /* Reset and Base Styles */
+    body, html {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #ffffff;
+        color: #333;
+        font-size: 14px;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    a {
+        text-decoration: none;
+        color: #005a9e;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    .container {
+        max-width: 1024px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    /* Header Styles */
+    .header-top {
+        border-bottom: 1px solid #e0e0e0;
+        font-size: 12px;
+    }
+    .header-top .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 35px;
+    }
+    .header-top-nav ul, .header-top-links ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        height: 100%;
+    }
+    .header-top-nav li a {
+        padding: 0 15px;
+        color: #555;
+        display: flex;
+        align-items: center;
+        height: 100%;
+        border-bottom: 3px solid transparent;
+    }
+    .header-top-nav li.active a {
+        border-bottom-color: #8c0032;
+        font-weight: bold;
+        color: #333;
+    }
+    .header-top-links li {
+        margin-left: 20px;
+    }
+    .header-top-links a {
+        color: #555;
+        display: flex;
+        align-items: center;
+    }
+    .header-top-links svg {
+        margin-right: 5px;
+        fill: #555;
+    }
+
+    .header-main {
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .header-main .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 70px;
+    }
+    .logo {
+        display: block;
+    }
+    .main-nav {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+    .main-nav > ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        height: 100%;
+    }
+    .main-nav > ul > li > a {
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        color: #005a9e;
+        font-size: 16px;
+        height: 100%;
+    }
+    .main-nav > ul > li > a:hover {
+        background-color: #f5f5f5;
+        text-decoration: none;
+    }
+    .dropdown-arrow {
+        width: 0;
+        height: 0;
+        border-left: 4px solid transparent;
+        border-right: 4px solid transparent;
+        border-top: 4px solid #005a9e;
+        margin-left: 8px;
+    }
+    .header-right {
+        display: flex;
+        align-items: center;
+    }
+    .search-icon {
+        margin-left: 25px;
+        cursor: pointer;
+    }
+
+    /* Info Banner */
+    .info-banner {
+        background-color: #e8e8e8;
+        padding: 12px 0;
+        border-bottom: 1px solid #d8d8d8;
+    }
+    .info-banner .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .info-banner-content {
+        display: flex;
+        align-items: center;
+        color: #333;
+    }
+    .info-banner-content svg {
+        margin-right: 10px;
+    }
+    .info-banner-content a {
+        font-weight: bold;
+        text-decoration: underline;
+    }
+    .info-banner-close {
+        cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        background: linear-gradient(to bottom, #e5e7e9, #d2d5d8); /* Placeholder for image */
+        padding: 40px 0;
+        min-height: 380px;
+        box-sizing: border-box;
+    }
+    .hero-section .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    .hero-promo {
+        background-color: rgba(255, 255, 255, 0.9);
+        border: 1px solid #ccc;
+        padding: 30px;
+        width: 45%;
+        box-sizing: border-box;
+        margin-top: 20px;
+    }
+    .hero-promo h1 {
+        font-size: 28px;
+        margin: 0 0 15px 0;
+        font-weight: normal;
+        color: #333;
+    }
+    .hero-promo p {
+        font-size: 18px;
+        line-height: 1.5;
+        margin: 0 0 25px 0;
+        color: #555;
+    }
+    .btn {
+        display: inline-block;
+        padding: 12px 25px;
+        border-radius: 4px;
+        font-size: 16px;
+        font-weight: bold;
+        text-align: center;
+        cursor: pointer;
+        border: none;
+    }
+    .btn-blue {
+        background-color: #005a9e;
+        color: #fff;
+    }
+    .btn-blue:hover {
+        background-color: #004b82;
+        text-decoration: none;
+    }
+
+    /* Online Banking Form */
+    .online-banking-form {
+        width: 320px;
+        background-color: #f5f5f5;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .online-banking-form h2 {
+        font-size: 16px;
+        font-weight: bold;
+        padding: 15px 20px;
+        margin: 0;
+        background-color: #fff;
+        border-bottom: 1px solid #ccc;
+        border-radius: 4px 4px 0 0;
+    }
+    .form-content {
+        padding: 20px;
+    }
+    .form-group {
+        margin-bottom: 15px;
+    }
+    .form-group label {
+        display: block;
+        font-size: 12px;
+        margin-bottom: 5px;
+        color: #555;
+    }
+    .form-group input[type="text"], .form-group input[type="password"] {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+    .form-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
+    .form-row .form-group {
+        width: 48%;
+        flex-grow: 1;
+    }
+    .btn-yellow {
+        background-color: #fdb813;
+        color: #333;
+        width: 100%;
+        border: 1px solid #e3a611;
+    }
+    .btn-yellow:hover {
+        background-color: #e3a611;
+        text-decoration: none;
+    }
+    .form-links {
+        padding: 15px 20px;
+        border-top: 1px solid #e0e0e0;
+    }
+    .form-links ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    .form-links li {
+        margin-bottom: 10px;
+    }
+    .form-links a {
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+    }
+    .form-links svg {
+        margin-right: 8px;
+        fill: #005a9e;
+    }
+    .enroll-section {
+        padding: 15px 20px;
+        border-top: 1px solid #e0e0e0;
+        font-size: 14px;
+    }
+    .enroll-section a {
+        font-weight: bold;
+    }
+    .other-login-section {
+        border-top: 1px solid #e0e0e0;
+        padding: 20px;
+    }
+    .other-login-section p {
+        margin: 0 0 10px 0;
+        font-weight: bold;
+        font-size: 14px;
+    }
+    .other-login-form {
+        display: flex;
+    }
+    .other-login-form select {
+        flex-grow: 1;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px 0 0 4px;
+        font-size: 14px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background: #fff url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='5' viewBox='0 0 10 5'%3E%3Cpath d='M0 0l5 5 5-5z' fill='%23333'/%3E%3C/svg%3E") no-repeat right 10px center;
+        background-size: 10px;
+    }
+    .other-login-form button {
+        padding: 8px 15px;
+        border: none;
+        background-color: #005a9e;
+        color: #fff;
+        border-radius: 0 4px 4px 0;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    /* Open Account Section */
+    .open-account-section {
+        background-color: #f5f5f5;
+        padding: 30px 0;
+        border-top: 1px solid #e0e0e0;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    .open-account-section .container {
+        display: flex;
+        align-items: center;
+    }
+    .open-account-section p {
+        margin: 0 20px 0 0;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .open-account-form {
+        display: flex;
+        flex-grow: 1;
+        max-width: 400px;
+    }
+    .open-account-form select {
+        flex-grow: 1;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-right: none;
+        border-radius: 4px 0 0 4px;
+        font-size: 14px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background: #fff url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='5' viewBox='0 0 10 5'%3E%3Cpath d='M0 0l5 5 5-5z' fill='%23333'/%3E%3C/svg%3E") no-repeat right 10px center;
+        background-size: 10px;
+    }
+    .open-account-form button {
+        padding: 10px 20px;
+        border: 1px solid #e3a611;
+        background: linear-gradient(to bottom, #fdb813, #f9a503);
+        color: #333;
+        border-radius: 0 4px 4px 0;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    /* Footer */
+    .footer-promo {
+        background-color: #8c0032;
+        padding: 40px 0;
+        text-align: center;
+    }
+    .footer-promo h2 {
+        color: #fff;
+        font-size: 24px;
+        font-weight: normal;
+        margin: 0;
+    }
+
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <nav class="header-top-nav">
+                    <ul>
+                        <li class="active"><a href="#">Personal</a></li>
+                        <li><a href="#">Small Business</a></li>
+                        <li><a href="#">Commercial</a></li>
+                        <li><a href="#">Wealth</a></li>
+                    </ul>
+                </nav>
+                <div class="header-top-links">
+                    <ul>
+                        <li><a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                            About BB&T
+                        </a></li>
+                        <li><a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/></svg>
+                            Contact
+                        </a></li>
+                        <li><a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            Locations
+                        </a></li>
+                        <li><a href="#">More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" style="margin-left: 4px; margin-right: 0;"><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/></svg>
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="#" class="logo">
+                    <svg width="90" height="40" viewBox="0 0 90 40">
+                        <rect width="90" height="40" fill="#8c0032"/>
+                        <text x="45" y="26" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">BB&T</text>
+                    </svg>
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">Banking <span class="dropdown-arrow"></span></a></li>
+                        <li><a href="#">Lending <span class="dropdown-arrow"></span></a></li>
+                        <li><a href="#">Retirement & Investing <span class="dropdown-arrow"></span></a></li>
+                        <li><a href="#">Insurance <span class="dropdown-arrow"></span></a></li>
+                    </ul>
+                </nav>
+                <div class="header-right">
+                    <nav class="main-nav">
+                        <ul>
+                            <li><a href="#">Online Access <span class="dropdown-arrow"></span></a></li>
+                        </ul>
+                    </nav>
+                    <a href="#" class="search-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#005a9e">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="info-banner">
+        <div class="container">
+            <div class="info-banner-content">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#333">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                </svg>
+                <span>BB&T to merge with SunTrust, creating the premier financial institution. <a href="#">Learn more</a>.</span>
+            </div>
+            <div class="info-banner-close">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#666">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <div class="hero-section">
+            <div class="container">
+                <div class="hero-promo">
+                    <h1>BB&T Home Mortgage</h1>
+                    <p>Low rates. Flexible terms.<br>Finance your home in just 5 steps!</p>
+                    <a href="#" class="btn btn-blue">Get started</a>
+                </div>
+                <div class="online-banking-form">
+                    <h2>Online Banking</h2>
+                    <div class="form-content">
+                        <form class="form-row">
+                            <div class="form-group">
+                                <label for="user-id">User ID</label>
+                                <input type="text" id="user-id">
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password">
+                            </div>
+                        </form>
+                        <button class="btn btn-yellow">Log in</button>
+                    </div>
+                    <div class="form-links">
+                        <ul>
+                            <li><a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                                Reset your password</a></li>
+                            <li><a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path d="M11 17h2v-2h-2v2zm1-14C6.48 3 3 6.48 3 11s3.48 8 8 8 8-3.48 8-8-3.48-8-8-8zm0 14c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
+                                Forgot User ID?</a></li>
+                            <li><a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                                Online security measures</a></li>
+                        </ul>
+                    </div>
+                    <div class="enroll-section">
+                        New to online banking? <a href="#">Enroll now</a>
+                    </div>
+                    <div class="other-login-section">
+                        <p>Log in to another account</p>
+                        <div class="other-login-form">
+                            <select>
+                                <option>Choose one</option>
+                            </select>
+                            <button>Go</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="open-account-section">
+            <div class="container">
+                <p>Open an account</p>
+                <form class="open-account-form">
+                    <select>
+                        <option>Mortgage</option>
+                    </select>
+                    <button type="submit">Get started</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-promo">
+        <h2>Learn about BB&T products and services</h2>
+    </footer>
+
+</body>
+</html>

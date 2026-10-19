@@ -1,0 +1,10 @@
+{
+  "technique": "vlm",
+  "n_samples": 32,
+  "setup_time_s": 0.0,
+  "inference_time_s": 140.5,
+  "total_time_s": 140.5,
+  "threshold": 0.5,
+  "score_type": "vlm_phishing_probability[0..1]",
+  "notes": "VLM detector via OpenRouter (anthropic/claude-sonnet-4.5)"
+}

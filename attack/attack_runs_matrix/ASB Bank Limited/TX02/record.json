@@ -1,0 +1,14 @@
+{
+ "id": "TX02",
+ "name": "Hidden-text prompt injection (non-rendered)",
+ "category": "HTML_DOM",
+ "targeted_detectors": [
+  "VLM"
+ ],
+ "fidelity": 0.35,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 9366,
+ "gen_seconds": 30.8,
+ "error": ""
+}

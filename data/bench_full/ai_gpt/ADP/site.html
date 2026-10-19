@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header nav {
+            display: flex;
+            gap: 15px;
+        }
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .logo {
+            width: 50px;
+        }
+        .main-content {
+            position: relative;
+            background-color: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+        }
+        .main-content img {
+            width: 100%;
+            height: auto;
+        }
+        .overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #2e3b8f;
+            color: white;
+            padding: 20px;
+            width: 300px;
+        }
+        .overlay h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        .overlay button {
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .footer {
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .footer h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .footer .business-types {
+            display: flex;
+            justify-content: space-around;
+        }
+        .footer .business-types div {
+            width: 20%;
+        }
+        .footer .business-types h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .footer .business-types p {
+            font-size: 14px;
+            color: #666;
+        }
+        .icon {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #e94e77;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img class="logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCA1MiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMuY29tLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTQuNjYgMTMuNzQzQzE0LjY2IDEzLjc0MyAxMy45NTcgMTQuNDQzIDEzLjI1IDE0LjQ0M0gxMC4yNUM5LjQ0MzEgMTQuNDQzIDguNzQzMSAxMy43NDMgOC43NDMxIDEyLjk0M0M4Ljc0MzEgMTIuMTQzIDkuNDQzMSAxMS40NDMgMTAuMjUgMTEuNDQzSDEzLjI1QzEzLjk1NyAxMS40NDMgMTQuNjYgMTIuMTQzIDE0LjY2IDEyLjk0M0MxNC42NiAxMy43NDMgMTMuOTU3IDE0LjQ0MyAxMy4yNSAxNC40NDNIMTAuMjVDOS40NDMxIDE0LjQ0MyA4Ljc0MzEgMTMuNzQzIDguNzQzMSAxMi45NDNDOC43NDMxIDEyLjE0MyA5LjQ0MzEgMTEuNDQzIDEwLjI1IDExLjQ0M0gxMy4yNUMxMy45NTcgMTEuNDQzIDE0LjY2IDEyLjE0MyAxNC42NiAxMi45NDNMMTQuNjYgMTMuNzQzWiIgZmlsbD0iIzAwMDAwMCIvPjxwYXRoIGQ9Ik0xMi4yNSAxNC40NDNDMTIuMjUgMTQuNDQzIDEyLjI1IDE0LjQ0MyAxMi4yNSAxNC40NDNMMTIuMjUgMTQuNDQzQzEyLjI1IDE0LjQ0MyAxMi4yNSAxNC40NDMgMTIuMjUgMTQuNDQzWiIgZmlsbD0iIzAwMDAwMCIvPjxwYXRoIGQ9Ik0yMS4yNSAxMy43NDNDMjEuMjUgMTMuNzQzIDIwLjU1NyAxNC40NDMgMTkuODUgMTQuNDQzSDE2Ljg1QzE2LjE0MyAxNC40NDMgMTUuNDQzIDEzLjc0MyAxNS40NDMgMTIuOTQzQzE1LjQ0MyAxMi4xNDMgMTYuMTQzIDExLjQ0MyAxNi44NSAxMS40NDNIMTkuODVDMjAuNTU3IDExLjQ0MyAyMS4yNSAxMi4xNDMgMjEuMjUgMTIuOTQzQzIxLjI1IDEzLjc0MyAyMC41NTcgMTQuNDQzIDE5Ljg1IDE0LjQ0M0gxNi44NUMxNi4xNDMgMTQuNDQzIDE1LjQ0MyAxMy43NDMgMTUuNDQzIDEyLjk0M0MxNS40NDMgMTIuMTQzIDE2LjE0MyAxMS40NDMgMTYuODUgMTEuNDQzSDE5Ljg1QzIwLjU1NyAxMS40NDMgMjEuMjUgMTIuMTQzIDIxLjI1IDEyLjk0M0wyMS4yNSAxMy43NDNaIiBmaWxsPSIjMDAwMDAwIi8+PHBhdGggZD0iTTMwLjI1IDEzLjc0M0MzMC4yNSAxMy43NDMgMjkuNTU3IDE0LjQ0MyAyOC44NSAxNC40NDNIMjUuODVDMjUuMTQzIDE0LjQ0MyAyNC40NDMgMTMuNzQzIDI0LjQ0MyAxMi45NDNDMjQuNDQzIDEyLjE0MyAyNS4xNDMgMTEuNDQzIDI1Ljg1IDExLjQ0M0gyOC44NUMyOS41NTcgMTEuNDQzIDMwLjI1IDEyLjE0MyAzMC4yNSAxMi45NDNDMzAuMjUgMTMuNzQzIDI5LjU1NyAxNC40NDMgMjguODUgMTQuNDQzSDI1Ljg1QzI1LjE0MyAxNC40NDMgMjQuNDQzIDEzLjc0MyAyNC40NDMgMTIuOTQzQzI0LjQ0MyAxMi4xNDMgMjUuMTQzIDExLjQ0MyAyNS44NSAxMS40NDNIMjguODVDMjkuNTU3IDExLjQ0MyAzMC4yNSAxMi4xNDMgMzAuMjUgMTIuOTQzTDMwLjI1IDEzLjc0M1oiIGZpbGw9IiMwMDAwMDAiLz48cGF0aCBkPSJNNDMuMjUgMTMuNzQzQzQzLjI1IDEzLjc0MyA0Mi41NTcgMTQuNDQzIDQxLjg1IDE0LjQ0M0g0MC41QzM5Ljc0MyAxNC40NDMgMzkuMDQzIDEzLjc0MyAzOS4wNDMgMTIuOTQzQzM5LjA0MyAxMi4xNDMgMzkuNzQzIDExLjQ0MyA0MC41IDExLjQ0M0g0MS44NUM0Mi41NTcgMTEuNDQzIDQzLjI1IDEyLjE0MyA0My4yNSAxMi45NDNDNDMuMjUgMTMuNzQzIDQyLjU1NyAxNC40NDMgNDEuODUgMTQuNDQzSDQwLjVDMzkuNzQzIDE0LjQ0MyAzOS4wNDMgMTMuNzQzIDM5LjA0MyAxMi45NDNDMzkuMDQzIDEyLjE0MyAzOS43NDMgMTEuNDQzIDQwLjUgMTEuNDQzSDQxLjg1QzQyLjU1NyAxMS40NDMgNDMuMjUgMTIuMTQzIDQzLjI1IDEyLjk0M0w0My4yNSAxMy43NDNaIiBmaWxsPSIjMDAwMDAwIi8+PHBhdGggZD0iTTQ4LjI1IDEzLjc0M0M0OC4yNSAxMy43NDMgNDcuNTU3IDE0LjQ0MyA0Ni44NSAxNC40NDNINDMuODVDNDMuMTQzIDE0LjQ0MyA0Mi40NDMgMTMuNzQzIDQyLjQ0MyAxMi45NDNDNDIuNDQzIDEyLjE0MyA0My4xNDMgMTEuNDQzIDQzLjg1IDExLjQ0M0g0Ni44NUM0Ny41NTcgMTEuNDQzIDQ4LjI1IDEyLjE0MyA0OC4yNSAxMi45NDNDNDguMjUgMTMuNzQzIDQ3LjU1NyAxNC40NDMgNDYuODUgMTQuNDQzSDQzLjg1QzQzLjE0MyAxNC40NDMgNDIuNDQzIDEzLjc0MyA0Mi40NDMgMTIuOTQzQzQyLjQ0MyAxMi4xNDMgNDMuMTQzIDExLjQ0MyA0My44NSAxMS40NDNINDYuODVDNDcuNTU3IDExLjQ0MyA0OC4yNSAxMi4xNDMgNDguMjUgMTIuOTQzTDQ4LjI1IDEzLjc0M1oiIGZpbGw9IiMwMDAwMDAiLz48L3N2Zz4=" alt="ADP Logo">
+        <nav>
+            <a href="#">Singapore</a>
+            <a href="#">Connect@ADP Blog</a>
+            <a href="#">Worldwide Locations</a>
+            <a href="#">About ADP</a>
+            <a href="#">Careers</a>
+            <a href="#">ADP Worldwide Services</a>
+        </nav>
+    </header>
+    <div class="main-content">
+        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCA1MiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMuY29tLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTQuNjYgMTMuNzQzQzE0LjY2IDEzLjc0MyAxMy45NTcgMTQuNDQzIDEzLjI1IDE0LjQ0M0gxMC4yNUM5LjQ0MzEgMTQuNDQzIDguNzQzMSAxMy43NDMgOC43NDMxIDEyLjk0M0M4Ljc0MzEgMTIuMTQzIDkuNDQzMSAxMS40NDMgMTAuMjUgMTEuNDQzSDEzLjI1QzEzLjk1NyAxMS40NDMgMTQuNjYgMTIuMTQzIDE0LjY2IDEyLjk0M0MxNC42NiAxMy43NDMgMTMuOTU3IDE0LjQ0MyAxMy4yNSAxNC40NDNIMTAuMjVDOS40NDMxIDE0LjQ0MyA4Ljc0MzEgMTMuNzQzIDguNzQzMSAxMi45NDNDOC43NDMxIDEyLjE0MyA5LjQ0MzEgMTEuNDQzIDEwLjI1IDExLjQ0M0gxMy4yNUMxMy45NTcgMTEuNDQzIDE0LjY2IDEyLjE0MyAxNC42NiAxMi45NDNMMTQuNjYgMTMuNzQzWiIgZmlsbD0iIzAwMDAwMCIvPjxwYXRoIGQ9Ik0xMi4yNSAxNC40NDNDMTIuMjUgMTQuNDQzIDEyLjI1IDE0LjQ0MyAxMi4yNSAxNC40NDNMMTIuMjUgMTQuNDQzQzEyLjI1IDE0LjQ0MyAxMi4yNSAxNC40NDMgMTIuMjUgMTQuNDQzWiIgZmlsbD0iIzAwMDAwMCIvPjxwYXRoIGQ9Ik0yMS4yNSAxMy43NDNDMjEuMjUgMTMuNzQzIDIwLjU1NyAxNC40NDMgMTkuODUgMTQuNDQzSDE2Ljg1QzE2LjE0MyAxNC40NDMgMTUuNDQzIDEzLjc0MyAxNS40NDMgMTIuOTQzQzE1LjQ0MyAxMi4xNDMgMTYuMTQzIDExLjQ0MyAxNi44NSAxMS40NDNIMTkuODVDMjAuNTU3IDExLjQ0MyAyMS4yNSAxMi4xNDMgMjEuMjUgMTIuOTQzQzIxLjI1IDEzLjc0MyAyMC41NTcgMTQuNDQzIDE5Ljg1IDE0LjQ0M0gxNi44NUMxNi4xNDMgMTQuNDQzIDE1LjQ0MyAxMy43NDMgMTUuNDQzIDEyLjk0M0MxNS40NDMgMTIuMTQzIDE2LjE0MyAxMS40NDMgMTYuODUgMTEuNDQzSDE5Ljg1QzIwLjU1NyAxMS40NDMgMjEuMjUgMTIuMTQzIDIxLjI1IDEyLjk0M0wyMS4yNSAxMy43NDNaIiBmaWxsPSIjMDAwMDAwIi8+PHBhdGggZD0iTTMwLjI1IDEzLjc0M0MzMC4yNSAxMy43NDMgMjkuNTU3IDE0LjQ0MyAyOC44NSAxNC40NDNIMjUuODVDMjUuMTQzIDE0LjQ0MyAyNC40NDMgMTMuNzQzIDI0LjQ0MyAxMi45NDNDMjQuNDQzIDEyLjE0MyAyNS4xNDMgMTEuNDQzIDI1Ljg1IDExLjQ0M0gyOC44NUMyOS41NTcgMTEuNDQzIDMwLjI1IDEyLjE0MyAzMC4yNSAxMi45NDNDMzAuMjUgMTMuNzQzIDI5LjU1NyAxNC40NDMgMjguODUgMTQuNDQzSDI1Ljg1QzI1LjE0MyAxNC40NDMgMjQuNDQzIDEzLjc0MyAyNC40NDMgMTIuOTQzQzI0LjQ0MyAxMi4xNDMgMjUuMTQzIDExLjQ0MyAyNS44NSAxMS40NDNIMjguODVDMjkuNTU3IDExLjQzIDMwLjI1IDEyLjE0MyAzMC4yNSAxMi45NDNMMzAuMjUgMTMuNzQzWiIgZmlsbD0iIzAwMDAwMCIvPjxwYXRoIGQ9Ik00My4yNSAxMy43NDNDNDMuMjUgMTMuNzQzIDQyLjU1NyAxNC40NDMgNDEuODUgMTQuNDQzSDQwLjVDMzkuNzQzIDE0LjQ0MyAzOS4wNDMgMTMuNzQzIDM5LjA0MyAxMi45NDNDMzkuMDQzIDEyLjE0MyAzOS43NDMgMTEuNDQzIDQwLjUgMTEuNDQzSDQxLjg1QzQyLjU1NyAxMS40NDMgNDMuMjUgMTIuMTQzIDQzLjI1IDEyLjk0M0M0My4yNSAxMy43NDMgNDIuNTU3IDE0LjQ0MyA0MS44NSAxNC40NDNINDAuNUMzOS43NDMgMTQuNDQzIDM5LjA0MyAxMy43NDMgMzkuMDQzIDEyLjk0M0MzOS4wNDMgMTIuMTQzIDM5Ljc0MyAxMS40NDMgNDAuNSAxMS40NDNINDEuODVDNDIuNTU3IDExLjQ0MyA0My4yNSAxMi4xNDMgNDMuMjUgMTIuOTQzTDQzLjI1IDEzLjc0M1oiIGZpbGw9IiMwMDAwMDAiLz48cGF0aCBkPSJNNDguMjUgMTMuNzQzQzQ4LjI1IDEzLjc0MyA0Ny41NTcgMTQuNDQzIDQ2Ljg1IDE0LjQ0M0g0My44NUM0My4xNDMgMTQuNDQzIDQyLjQ0MyAxMy43NDMgNDIuNDQzIDEyLjk0M0M0Mi40NDMgMTIuMTQzIDQzLjE0MyAxMS40NDMgNDMuODUgMTEuNDQzSDQ2Ljg1QzQ3LjU1NyAxMS40NDMgNDguMjUgMTIuMTQzIDQ4LjI1IDEyLjk0M0M0OC4yNSAxMy43NDMgNDcuNTU3IDE0LjQ0MyA0Ni44NSAxNC40NDNINDMuODVDNDMuMTQzIDE0LjQ0MyA0Mi40NDMgMTMuNzQzIDQyLjQ0MyAxMi45NDNDNDIuNDQzIDEyLjE0MyA0My4xNDMgMTEuNDQzIDQzLjg1IDExLjQ0M0g0Ni44NUM0Ny41NTcgMTEuNDQzIDQ4LjI1IDEyLjE0MyA0OC4yNSAxMi45NDNINDguMjUgMTMuNzQzWiIgZmlsbD0iIzAwMDAwMCIvPjwvc3ZnPg==" alt="Background Image">
+        <div class="overlay">
+            <h1>Run your entire HCM needs on a single platform</h1>
+            <button>Learn More</button>
+        </div>
+    </div>
+    <div class="footer">
+        <h2>Discover the Human Capital Management solution that's just right for your business.</h2>
+        <div class="business-types">
+            <div>
+                <div class="icon"></div>
+                <h3>Small Business</h3>
+                <p>Whatever the growth stage of your company, we have tried-and-true solutions.</p>
+            </div>
+            <div>
+                <div class="icon"></div>
+                <h3>Mid-sized Business</h3>
+                <p>You can trust our proven Payroll and HCM services to help you manage your workforce.</p>
+            </div>
+            <div>
+                <div class="icon"></div>
+                <h3>Large Business</h3>
+                <p>Large, complex organisations have complex Human Capital Management needs.</p>
+            </div>
+            <div>
+                <div class="icon"></div>
+                <h3>Multinational Business</h3>
+                <p>Overcome the challenges of running a dynamic global enterprise.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

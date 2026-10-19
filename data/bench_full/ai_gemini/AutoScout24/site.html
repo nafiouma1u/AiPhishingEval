@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoScout24</title>
+    <style>
+        :root {
+            --as24-blue: #004479;
+            --as24-orange: #ff8100;
+            --as24-grey-dark: #333333;
+            --as24-grey-medium: #6c757d;
+            --as24-grey-light: #f2f2f2;
+            --as24-border-color: #ced4da;
+            --as24-white: #ffffff;
+            --as24-button-blue: #4a6c8c;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--as24-grey-light);
+            color: var(--as24-grey-dark);
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header */
+        .main-header {
+            background-color: var(--as24-white);
+            border-bottom: 1px solid var(--as24-border-color);
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            margin-right: 30px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 12px;
+            line-height: 1;
+        }
+
+        .logo-auto {
+            background-color: var(--as24-blue);
+            color: var(--as24-white);
+            padding: 4px 8px;
+            border-radius: 3px 3px 0 0;
+        }
+
+        .logo-scout {
+            background-color: var(--as24-orange);
+            color: var(--as24-white);
+            padding: 4px 8px;
+            border-radius: 0 0 3px 3px;
+        }
+
+        .main-nav a {
+            color: var(--as24-grey-dark);
+            text-decoration: none;
+            padding: 15px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .main-nav a:hover {
+            color: var(--as24-orange);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .user-nav a {
+            color: var(--as24-grey-dark);
+            text-decoration: none;
+            padding: 15px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .user-nav a svg {
+            margin-left: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #7d7e80;
+            background-image: linear-gradient(to top, rgba(40, 38, 37, 0.8), rgba(120, 120, 125, 0.6));
+            padding: 40px 0;
+            position: relative;
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .search-box {
+            background-color: var(--as24-white);
+            padding: 20px;
+            border-radius: 4px;
+            width: 550px;
+            flex-shrink: 0;
+        }
+        
+        .hero-text {
+            color: var(--as24-white);
+            font-size: 42px;
+            font-weight: bold;
+            line-height: 1.2;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        /* Search Box Content */
+        .vehicle-tabs {
+            display: flex;
+            border-bottom: 1px solid var(--as24-border-color);
+            margin-bottom: 20px;
+        }
+
+        .vehicle-tab {
+            padding: 10px 20px;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            border: 1px solid transparent;
+            border-bottom: none;
+            position: relative;
+            color: var(--as24-grey-medium);
+        }
+
+        .vehicle-tab.active {
+            border-color: var(--as24-border-color);
+            border-radius: 4px 4px 0 0;
+            background-color: var(--as24-white);
+            color: var(--as24-orange);
+            bottom: -1px;
+        }
+        
+        .vehicle-tab.active svg {
+            fill: var(--as24-orange);
+        }
+        
+        .vehicle-tab svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--as24-grey-medium);
+        }
+
+        .search-options {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .custom-checkbox {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .custom-checkbox input {
+            display: none;
+        }
+
+        .custom-checkbox .checkmark {
+            width: 18px;
+            height: 18px;
+            border: 1px solid var(--as24-border-color);
+            border-radius: 3px;
+            margin-right: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--as24-white);
+        }
+
+        .custom-checkbox input:checked + .checkmark {
+            background-color: var(--as24-blue);
+            border-color: var(--as24-blue);
+        }
+
+        .custom-checkbox input:checked + .checkmark svg {
+            display: block;
+        }
+
+        .custom-checkbox .checkmark svg {
+            display: none;
+            width: 12px;
+            height: 12px;
+            fill: var(--as24-white);
+        }
+
+        .search-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .search-form-grid-3 {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .form-field {
+            position: relative;
+        }
+
+        .form-field input, .form-field .select-imitation {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--as24-border-color);
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+            background-color: var(--as24-white);
+        }
+        
+        .select-imitation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--as24-grey-dark);
+        }
+
+        .select-imitation-flag {
+            padding-left: 40px !important;
+        }
+
+        .form-field .flag-icon {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 15px;
+        }
+
+        .form-field .arrow-icon {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .cross-border-check {
+            margin-bottom: 20px;
+        }
+
+        .search-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .refine-search {
+            color: var(--as24-blue);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .results-button {
+            background-color: var(--as24-orange);
+            color: var(--as24-white);
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        
+        /* Content Section */
+        .content-section {
+            padding: 40px 0;
+            background-color: var(--as24-white);
+        }
+        
+        .content-section h2 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .car-listings {
+            display: flex;
+            gap: 20px;
+            position: relative;
+            align-items: center;
+        }
+        
+        .car-card {
+            border: 1px solid var(--as24-border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            width: 20%;
+            flex-shrink: 0;
+        }
+        
+        .car-image-placeholder {
+            height: 150px;
+            background-color: #e9ecef;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #adb5bd;
+            font-size: 12px;
+        }
+
+        .car-image-placeholder::before {
+            content: 'Image Placeholder';
+        }
+        
+        .card-banner {
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            background-color: rgba(255, 255, 255, 0.8);
+            color: #333;
+            padding: 2px 5px;
+            font-size: 9px;
+            border-radius: 2px;
+            font-weight: bold;
+        }
+
+        .card-banner-red {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #dc3545;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            line-height: 1;
+        }
+        
+        .car-info {
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .car-info h3 {
+            margin: 0 0 5px 0;
+            font-size: 16px;
+            color: var(--as24-blue);
+        }
+        
+        .car-info p {
+            margin: 0;
+            color: var(--as24-grey-medium);
+        }
+
+        .carousel-arrow {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 1px solid var(--as24-border-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            position: absolute;
+            right: -20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        /* Cookie Banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #f8f9fa;
+            border-top: 1px solid var(--as24-border-color);
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            z-index: 1001;
+        }
+        
+        .cookie-banner p {
+            margin: 0;
+            font-size: 13px;
+        }
+        
+        .cookie-banner a {
+            color: var(--as24-blue);
+            text-decoration: underline;
+        }
+        
+        .cookie-banner button {
+            background-color: var(--as24-button-blue);
+            color: var(--as24-white);
+            border: none;
+            padding: 10px 25px;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="header-left">
+                <div class="logo">
+                    <span class="logo-auto">AUTO</span>
+                    <span class="logo-scout">SCOUT 24</span>
+                </div>
+                <nav class="main-nav">
+                    <a href="#">Used and New Cars</a>
+                    <a href="#">Motorbikes</a>
+                    <a href="#">Trucks</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <nav class="user-nav">
+                    <a href="#">My AutoScout24 <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"></path></svg></a>
+                    <a href="#">English <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"></path></svg></a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="search-box">
+                    <div class="vehicle-tabs">
+                        <div class="vehicle-tab active">
+                            <svg viewBox="0 0 512 512"><path d="M139.7 336.01c-23.3-3.3-33.3-11.1-37-21.3-4.3-11.5 1-25.3 15.3-33.1 13.1-7.1 33.3-6.4 46-5.3l2.6.2c1.3.1 2.5.2 3.8.3 12.8 1.1 25.8 2.3 38.3 2.3 25.9 0 52.4-2.3 76.8-5.6 22.1-3 42.1-5.6 57.8-5.6 21.3 0 38.5 3.6 49.6 9.9 16.5 9.4 22.8 28.1 15.5 45.3-10.2 24.1-42.5 35.8-84.9 35.8-24.3 0-48.3-3.3-71.1-7.1-23.3-3.9-46.5-7.8-68.9-7.8-10.2 0-20.1 1-29.6 2.1zm-10.2-115.9c-14.5 24.3-31.5 73.3-34.1 83.4-2 7.8 1.2 13.1 8.5 15.5 7.3 2.5 15.3.2 20.1-5.9 2.8-3.6 32.9-43.9 32.9-43.9s26.3 38.5 29.1 42.1c4.8 6.1 12.8 8.4 20.1 5.9 7.3-2.5 10.5-7.8 8.5-15.5-2.6-10.2-19.5-59.2-34.1-83.4-15-25-41.5-25-49.5 0zm201.8-21.3c-12.8 0-23.5 10.5-23.5 23.5s10.8 23.5 23.5 23.5 23.5-10.5 23.5-23.5-10.7-23.5-23.5-23.5zm129.2 0c-12.8 0-23.5 10.5-23.5 23.5s10.8 23.5 23.5 23.5 23.5-10.5 23.5-23.5-10.7-23.5-23.5-23.5zM499.4 155.7c-19.5-33.1-61-60.8-112.4-60.8H125.1c-51.4 0-92.9 27.7-112.4 60.8-3.3 5.6-3.3 12.3 0 17.8 19.5 33.1 61 60.8 112.4 60.8h261.8c51.4 0 92.9-27.7 112.4-60.8 3.4-5.5 3.4-12.2.1-17.8z"/></svg>
+                        </div>
+                        <div class="vehicle-tab">
+                            <svg viewBox="0 0 512 512"><path d="M384 256c0 35.3-28.7 64-64 64s-64-28.7-64-64 28.7-64 64-64 64 28.7 64 64zm48 0c0-61.9-50.1-112-112-112s-112 50.1-112 112 50.1 112 112 112 112-50.1 112-112zM256 320c-44.2 0-80 35.8-80 80s35.8 80 80 80 80-35.8 80-80-35.8-80-80-80zm0 112c-17.7 0-32-14.3-32-32s14.3-32 32-32 32 14.3 32 32-14.3 32-32 32zM496 256c0 13.3-10.7 24-24 24h-32c0 53-43 96-96 96s-96-43-96-96H48c-13.3 0-24-10.7-24-24s10.7-24 24-24h16.2C82.2 155.4 160.3 80 256 80s173.8 75.4 191.8 152H472c13.3 0 24 10.7 24 24zM96 256c0-88.4 71.6-160 160-160s160 71.6 160 160H96z"/></svg>
+                        </div>
+                        <div class="vehicle-tab">
+                            <svg viewBox="0 0 640 512"><path d="M112 192V48c0-8.8-7.2-16-16-16H16C7.2 32 0 39.2 0 48v144c0 8.8 7.2 16 16 16h80c8.8 0 16-7.2 16-16zM624 32H464c-8.8 0-16 7.2-16 16v16c0 8.8 7.2 16 16 16h128v112h-48c-8.8 0-16 7.2-16 16v16c0 8.8 7.2 16 16 16h48v32h-48c-8.8 0-16 7.2-16 16v16c0 8.8 7.2 16 16 16h48v32h-48c-8.8 0-16 7.2-16 16v16c0 8.8 7.2 16 16 16h48v32H160V320h32c8.8 0 16-7.2 16-16v-16c0-8.8-7.2-16-16-16h-32v-32h32c8.8 0 16-7.2 16-16v-16c0-8.8-7.2-16-16-16h-32V96h320v96c0 8.8 7.2 16 16 16h16c8.8 0 16-7.2 16-16V48c0-8.8-7.2-16-16-16zM160 448h320v-64H160v64zM128 416c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32zm384 0c-17.7 0-32 14.3-32 32s14.3 32 32 32 32-14.3 32-32-14.3-32-32-32z"/></svg>
+                        </div>
+                        <div class="vehicle-tab">
+                            <svg viewBox="0 0 640 512"><path d="M624 352h-16V243.9c0-12.7-5.1-24.9-14.1-33.9L494 110.1c-9-9-21.2-14.1-33.9-14.1H416V48c0-26.5-21.5-48-48-48H48C21.5 0 0 21.5 0 48v320c0 26.5 21.5 48 48 48h16c0 53 43 96 96 96s96-43 96-96h128c0 53 43 96 96 96s96-43 96-96h48c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16zM160 464c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48zm320 0c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48zm80-208H416V144h44.1l99.9 99.9V256z"/></svg>
+                        </div>
+                    </div>
+                    <div class="search-options">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" checked>
+                            <span class="checkmark">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            New
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" checked>
+                            <span class="checkmark">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Used
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" checked>
+                            <span class="checkmark">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Pre-registered
+                        </label>
+                    </div>
+                    <div class="search-form-grid">
+                        <div class="form-field">
+                            <div class="select-imitation">
+                                <span>Make</span>
+                                <svg class="arrow-icon" width="12" height="12" viewBox="0 0 24 24" fill="#6c757d"><path d="M7 10l5 5 5-5z"></path></svg>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <div class="select-imitation">
+                                <span>Model</span>
+                                <svg class="arrow-icon" width="12" height="12" viewBox="0 0 24 24" fill="#6c757d"><path d="M7 10l5 5 5-5z"></path></svg>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <div class="select-imitation">
+                                <span>First Registration</span>
+                                <svg class="arrow-icon" width="12" height="12" viewBox="0 0 24 24" fill="#6c757d"><path d="M7 10l5 5 5-5z"></path></svg>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <div class="select-imitation">
+                                <span>Price to (€)</span>
+                                <svg class="arrow-icon" width="12" height="12" viewBox="0 0 24 24" fill="#6c757d"><path d="M7 10l5 5 5-5z"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="search-form-grid-3">
+                        <div class="form-field">
+                            <svg class="flag-icon" viewBox="0 0 20 15"><rect width="20" height="15" fill="#003399"></rect></svg>
+                            <div class="select-imitation select-imitation-flag">
+                                <span>Europe</span>
+                                <svg class="arrow-icon" width="12" height="12" viewBox="0 0 24 24" fill="#6c757d"><path d="M7 10l5 5 5-5z"></path></svg>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <input type="text" placeholder="City/ZIP">
+                        </div>
+                        <div class="form-field">
+                            <div class="select-imitation">
+                                <span>Radius</span>
+                                <svg class="arrow-icon" width="12" height="12" viewBox="0 0 24 24" fill="#6c757d"><path d="M7 10l5 5 5-5z"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cross-border-check">
+                        <label class="custom-checkbox">
+                            <input type="checkbox">
+                            <span class="checkmark">
+                                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            </span>
+                            Cross-border
+                        </label>
+                    </div>
+                    <div class="search-actions">
+                        <a href="#" class="refine-search">Refine Search</a>
+                        <button class="results-button">2,306,462 results</button>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    There's an<br>Autoscout in<br>everyone.
+                </div>
+            </div>
+        </section>
+        
+        <section class="content-section">
+            <div class="container">
+                <h2>New and used cars</h2>
+                <div class="car-listings">
+                    <div class="car-card">
+                        <div class="car-image-placeholder">
+                            <div class="card-banner">BodemerAuto</div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Nissan</h3>
+                            <p>Details about the car</p>
+                        </div>
+                    </div>
+                    <div class="car-card">
+                        <div class="car-image-placeholder">
+                            <div class="card-banner">BodemerAuto</div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Renault</h3>
+                            <p>Details about the car</p>
+                        </div>
+                    </div>
+                    <div class="car-card">
+                        <div class="car-image-placeholder">
+                            <div class="card-banner">BodemerAuto</div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Renault</h3>
+                            <p>Details about the car</p>
+                        </div>
+                    </div>
+                    <div class="car-card">
+                        <div class="car-image-placeholder">
+                            <div class="card-banner">BodemerAuto</div>
+                            <div class="card-banner-red">3<br>ANS</div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Renault</h3>
+                            <p>Details about the car</p>
+                        </div>
+                    </div>
+                    <div class="car-card">
+                        <div class="car-image-placeholder">
+                            <div class="card-banner">BodemerAuto</div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Renault</h3>
+                            <p>Details about the car</p>
+                        </div>
+                    </div>
+                    <div class="carousel-arrow">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#333333"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cookie-banner">
+        <p>We use cookies to tailor our services and online advertising. By using our website you agree to the usage of these cookies as described in our <a href="#">data privacy statement</a>.</p>
+        <button>OK</button>
+    </div>
+
+</body>
+</html>

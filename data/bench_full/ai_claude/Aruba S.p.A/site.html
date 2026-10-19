@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aruba S.p.A - Certificazioni</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .top-bar {
+            background: linear-gradient(135deg, #2d2d2d 0%, #4a4a4a 100%);
+            color: white;
+            padding: 8px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-bar-left {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .top-bar-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+        .top-bar-right {
+            display: flex;
+            gap: 15px;
+            font-size: 13px;
+        }
+        .header {
+            background: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo-text {
+            font-size: 42px;
+            font-weight: bold;
+            color: #ff6600;
+        }
+        .logo-tagline {
+            font-size: 11px;
+            color: #333;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: -5px;
+        }
+        .nav {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .nav-item {
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+        .nav-item.red {
+            color: #ff0000;
+        }
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            border: 2px solid;
+        }
+        .btn-webmail {
+            background: white;
+            color: #0066cc;
+            border-color: #0066cc;
+        }
+        .btn-area {
+            background: #ff6600;
+            color: white;
+            border-color: #ff6600;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            grid-template-rows: repeat(4, 130px);
+            gap: 0;
+        }
+        .grid-item {
+            background-size: cover;
+            background-position: center;
+        }
+        .grid-orange {
+            background: #ff6600;
+        }
+        .grid-blue {
+            background: linear-gradient(135deg, #e8f4ff 0%, #b8d9f5 100%);
+        }
+        .grid-datacenter {
+            background: linear-gradient(135deg, #1a1a1a 0%, #3d3d3d 100%);
+        }
+        .grid-office {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+        }
+        .content {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 48px;
+            color: #ff6600;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+        .intro-text {
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+        .intro-text a {
+            color: #ff6600;
+        }
+        .cert-section {
+            background: #f9f9f9;
+            padding: 30px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 4px solid #ff6600;
+        }
+        .cert-title {
+            font-size: 28px;
+            font-style: italic;
+            color: #333;
+        }
+        .cert-logo {
+            width: 180px;
+            height: 100px;
+        }
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(80, 80, 80, 0.95);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .cookie-banner a {
+            color: white;
+            text-decoration: underline;
+        }
+        .cookie-btn {
+            background: #4a4a4a;
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            margin-top: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .icon-circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #00cc00;
+            display: inline-block;
+        }
+        .icon-help {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: white;
+            border: 2px solid #666;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <div class="top-bar-item">
+                <span>🌐</span>
+                <span>Hosting</span>
+            </div>
+            <div class="top-bar-item">
+                <span>💡</span>
+                <span>PEC</span>
+            </div>
+            <div class="top-bar-item">
+                <span>🖥️</span>
+                <span>Server</span>
+            </div>
+            <div class="top-bar-item">
+                <span>☁️</span>
+                <span>Cloud</span>
+            </div>
+            <div class="top-bar-item">
+                <span>✓</span>
+                <span>Pratiche</span>
+            </div>
+            <div class="top-bar-item">
+                <span>📋</span>
+                <span>Rivenditori</span>
+            </div>
+        </div>
+        <div class="top-bar-right">
+            <span>Italiano ▼</span>
+            <span>|</span>
+            <span>rinnovi</span>
+            <span>|</span>
+            <span>pagamenti</span>
+            <span>|</span>
+            <span class="icon-circle"></span>
+            <span class="icon-help">?</span>
+        </div>
+    </div>
+
+    <div class="header">
+        <div class="logo">
+            <div>
+                <div class="logo-text">aruba.it</div>
+                <div class="logo-tagline">The Web Company</div>
+            </div>
+        </div>
+        <div class="nav">
+            <div class="nav-item">PRODOTTI e SERVIZI ▼</div>
+            <div class="nav-item">AZIENDA ▼</div>
+            <div class="nav-item">GDPR READY</div>
+            <div class="nav-item">DATA CENTER</div>
+            <div class="nav-item">MAGAZINE</div>
+            <div class="nav-item red">RACING TEAM</div>
+        </div>
+        <div class="nav-buttons">
+            <button class="btn btn-webmail">✉ webmail</button>
+            <button class="btn btn-area">👤 area clienti</button>
+        </div>
+    </div>
+
+    <div class="hero-grid">
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-datacenter"></div>
+        <div class="grid-item grid-datacenter"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-datacenter"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-datacenter"></div>
+        <div class="grid-item grid-datacenter"></div>
+        
+        <div class="grid-item grid-blue"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-datacenter"></div>
+        <div class="grid-item grid-datacenter"></div>
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-blue"></div>
+        
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-orange"></div>
+        
+        <div class="grid-item grid-blue"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-office"></div>
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-orange"></div>
+        <div class="grid-item grid-blue"></div>
+    </div>
+
+    <div class="content">
+        <h1>Certificazioni Gruppo Aruba</h1>
+        <p class="intro-text">Offriamo servizi certificati per qualità, energia, sicurezza e prodotto. Vedi anche i nostri <a href="#">accreditamenti</a>.</p>
+
+        <div class="cert-section">
+            <div class="cert-title">Certificazione ISO 9001:2015</div>
+            <svg class="cert-logo" viewBox="0 0 180 100">
+                <rect x="0" y="0" width="100" height="100" fill="#cc0000"/>
+                <text x="50" y="35" text-anchor="middle" fill="white" font-size="14" font-weight="bold">ISO 9001</text>
+                <text x="50" y="55" text-anchor="middle" fill="white" font-size="10">BUREAU VERITAS</text>
+                <text x="50" y="70" text-anchor="middle" fill="white" font-size="9">Certification</text>
+                <circle cx="140" cy="50" r="35" fill="none" stroke="#666" stroke-width="2"/>
+                <path d="M 140 20 L 145 45 L 170 50 L 145 55 L 140 80 L 135 55 L 110 50 L 135 45 Z" fill="#666"/>
+            </svg>
+        </div>
+
+        <div class="cert-section">
+            <div class="cert-title">Certificazione ISO 27001:2013</div>
+            <svg class="cert-logo" viewBox="0 0 180 100">
+                <rect x="0" y="0" width="100" height="100" fill="#cc0000"/>
+                <text x="50" y="35" text-anchor="middle" fill="white" font-size="14" font-weight="bold">ISO 27001</text>
+                <text x="50" y="55" text-anchor="middle" fill="white" font-size="10">BUREAU VERITAS</text>
+                <text x="50" y="70" text-anchor="middle" fill="white" font-size="9">Certification</text>
+                <circle cx="140" cy="50" r="35" fill="none" stroke="#666" stroke-width="2"/>
+                <path d="M 140 20 L 145 45 L 170 50 L 145 55 L 140 80 L 135 55 L 110 50 L 135 45 Z" fill="#666"/>
+            </svg>
+        </div>
+
+        <div class="cert-section">
+            <div class="cert-title">Certificazione ISO 14001:2015</div>
+            <svg class="cert-logo" viewBox="0 0 180 100">
+                <rect x="0" y="0" width="100" height="100" fill="#cc0000"/>
+                <text x="50" y="35" text-anchor="middle" fill="white" font-size="14" font-weight="bold">ISO 14001</text>
+                <text x="50" y="55" text-anchor="middle" fill="white" font-size="10">BUREAU VERITAS</text>
+                <text x="50" y="70" text-anchor="middle" fill="white" font-size="9">Certification</text>
+                <circle cx="140" cy="50" r="35" fill="none" stroke="#666" stroke-width="2"/>
+                <path d="M 140 20 L 145 45 L 170 50 L 145 55 L 140 80 L 135 55 L 110 50 L 135 45 Z" fill="#666"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="cookie-banner">
+        <p>Per offrirti un'esperienza di navigazione sempre migliore, questo sito utilizza cookie propri e di terze parti, partner selezionati. I cookie di terze parti potranno anche essere di profilazione.</p>
+        <p>Se vuoi saperne di più e ricevere indicazioni sull'uso dei cookie, o se vuoi negare il consenso all'uso dei cookie, clicca <a href="#">qui</a>.</p>
+        <p>Cliccando su <strong>ACCETTO</strong> presti il tuo consenso all'utilizzo dei cookie impiegati dal nostro sito.</p>
+        <button class="cookie-btn">ACCETTO</button>
+    </div>
+</body>
+</html>

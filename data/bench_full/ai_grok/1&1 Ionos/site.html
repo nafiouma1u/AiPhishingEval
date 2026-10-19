@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1&amp;1 IONOS – Managed WordPress-Hosting</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:#333;background:#fff;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.cookie-bar{background:#f5f5f5;border-bottom:1px solid #e0e0e0;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px;color:#555}
+.cookie-bar p{flex:1;max-width:1100px}
+.cookie-bar a{color:#333;text-decoration:underline}
+.cookie-ok{border:1px solid #999;background:#fff;padding:8px 22px;font-size:13px;cursor:pointer;color:#333;flex-shrink:0}
+.promo-bar{background:#003d8f;color:#fff;text-align:center;padding:14px 20px;font-size:15px;font-weight:700;letter-spacing:.3px}
+.promo-bar a{color:#fff;text-decoration:underline;font-weight:600;margin-left:18px}
+.main-nav{background:#003d8f;padding:0 40px;display:flex;align-items:center;justify-content:space-between;min-height:72px;border-top:1px solid rgba(255,255,255,.15)}
+.logo{display:flex;align-items:center;gap:10px;color:#fff}
+.logo-mark{width:36px;height:36px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;letter-spacing:-.5px;line-height:1;flex-shrink:0}
+.logo-text{font-size:28px;font-weight:700;letter-spacing:1px;color:#fff}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{color:#fff;font-size:15px;font-weight:400}
+.nav-links .phone-icon{display:inline-flex;align-items:center}
+.nav-links .phone-icon svg{width:20px;height:20px;fill:#fff}
+.hero{position:relative;min-height:520px;background:linear-gradient(105deg,#1a1a1a 0%,#2c2c2c 35%,#3d3428 55%,#4a3f32 70%,#2a2520 100%);overflow:hidden;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 80% at 75% 50%,rgba(80,70,55,.5) 0%,transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;right:8%;bottom:0;width:280px;height:95%;background:linear-gradient(180deg,#3a3530 0%,#2a2520 40%,#1f1c18 100%);border-radius:40% 40% 0 0 / 20% 20% 0 0;opacity:.55;pointer-events:none}
+.hero-silhouette{position:absolute;right:12%;bottom:0;width:260px;height:420px;pointer-events:none;z-index:1}
+.hero-silhouette .head{width:70px;height:80px;background:#c4a882;border-radius:50% 50% 45% 45%;position:absolute;top:30px;left:95px}
+.hero-silhouette .hair{width:76px;height:50px;background:#1a1210;border-radius:50% 50% 20% 20%;position:absolute;top:18px;left:92px}
+.hero-silhouette .beard{width:60px;height:35px;background:#2a1f1a;border-radius:0 0 40% 40%;position:absolute;top:90px;left:100px;opacity:.7}
+.hero-silhouette .body{width:200px;height:280px;background:#3d4a38;border-radius:20px 20px 0 0;position:absolute;bottom:0;left:30px}
+.hero-silhouette .arm-l{width:50px;height:160px;background:#3d4a38;border-radius:20px;position:absolute;bottom:100px;left:10px;transform:rotate(15deg)}
+.hero-silhouette .arm-r{width:55px;height:180px;background:#354030;border-radius:20px;position:absolute;bottom:80px;right:0;transform:rotate(-25deg)}
+.hero-silhouette .tripod{position:absolute;bottom:0;left:50px;width:4px;height:200px;background:#222}
+.hero-silhouette .tripod::before{content:"";position:absolute;bottom:0;left:-30px;width:4px;height:180px;background:#222;transform:rotate(-18deg);transform-origin:bottom}
+.hero-silhouette .tripod::after{content:"";position:absolute;bottom:0;left:30px;width:4px;height:180px;background:#222;transform:rotate(18deg);transform-origin:bottom}
+.hero-content{position:relative;z-index:2;padding:50px 60px;max-width:640px;color:#fff}
+.hero-label{font-size:18px;font-weight:400;margin-bottom:16px;opacity:.95}
+.hero-title{font-size:48px;font-weight:700;line-height:1.15;margin-bottom:28px;letter-spacing:-.5px}
+.hero-features{list-style:none;margin-bottom:36px}
+.hero-features li{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px;font-size:17px;font-weight:400}
+.hero-features .check{color:#00b0e8;font-weight:700;font-size:20px;line-height:1.2;flex-shrink:0}
+.btn-primary{display:inline-block;background:#00a0d2;color:#fff;padding:14px 40px;font-size:16px;font-weight:600;border:none;border-radius:2px;cursor:pointer;text-align:center;min-width:200px}
+.btn-primary:hover{background:#008cba}
+.tariff-section{background:#003d8f;color:#fff;padding:60px 40px 70px;text-align:center}
+.tariff-section h2{font-size:40px;font-weight:700;margin-bottom:40px}
+.tariff-features{display:flex;justify-content:center;gap:48px;flex-wrap:wrap}
+.tariff-features .item{display:flex;align-items:center;gap:10px;font-size:17px}
+.tariff-features .check{color:#00b0e8;font-weight:700;font-size:20px}
+@media(max-width:768px){
+.hero-title{font-size:32px}
+.hero-content{padding:30px 24px}
+.main-nav{padding:0 16px;flex-wrap:wrap}
+.nav-links{gap:14px;font-size:13px}
+.hero-silhouette{display:none}
+.tariff-features{gap:20px;flex-direction:column;align-items:center}
+.promo-bar{font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="cookie-bar">
+<p>Wir verwenden Cookies, um Ihnen ein optimales Nutzererlebnis zu bieten, auf Sie zugeschnittene Werbung zu generieren und Social Media einzubinden. Nutzen Sie unsere Website oder Dienste weiter, stimmen Sie der Verwendung zu. <a href="#">Mehr Informationen</a>.</p>
+<button class="cookie-ok" type="button">OK</button>
+</div>
+<div class="promo-bar">
+1&amp;1 IONOS – BESTER SERVICE MIT PERSÖNLICHEM BERATER
+<a href="#">Mehr erfahren</a>
+</div>
+<nav class="main-nav">
+<div class="logo">
+<div class="logo-mark">1&amp;1</div>
+<span class="logo-text">IONOS</span>
+</div>
+<ul class="nav-links">
+<li><a href="#">Produkte</a></li>
+<li><a href="#">Lösungen</a></li>
+<li><a href="#">Mehr</a></li>
+<li><a href="#" class="phone-icon" aria-label="Telefon">
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+</a></li>
+<li><a href="#">Login</a></li>
+</ul>
+</nav>
+<section class="hero">
+<div class="hero-silhouette" aria-hidden="true">
+<div class="hair"></div>
+<div class="head"></div>
+<div class="beard"></div>
+<div class="arm-l"></div>
+<div class="body"></div>
+<div class="arm-r"></div>
+<div class="tripod"></div>
+</div>
+<div class="hero-content">
+<p class="hero-label">Managed WordPress-Hosting</p>
+<h1 class="hero-title">Hochgradig optimiertes<br>WordPress-Hosting.</h1>
+<ul class="hero-features">
+<li><span class="check">✓</span><span>Einrichtung und Betrieb ohne Aufwand</span></li>
+<li><span class="check">✓</span><span>Schnell: NGINX, PHP 7.3 mit OPcache, HTTP/2, gzip</span></li>
+<li><span class="check">✓</span><span>Sicher: SSL-Zertifikat und automatische Updates</span></li>
+</ul>
+<a href="#" class="btn-primary">Zu den Tarifen</a>
+</div>
+</section>
+<section class="tariff-section">
+<h2>Tarifübersicht</h2>
+<div class="tariff-features">
+<div class="item"><span class="check">✓</span><span>Kostenlose Domain</span></div>
+<div class="item"><span class="check">✓</span><span>SSL-Zertifikat</span></div>
+<div class="item"><span class="check">✓</span><span>24/7 Service</span></div>
+</div>
+</section>
+</body>
+</html>

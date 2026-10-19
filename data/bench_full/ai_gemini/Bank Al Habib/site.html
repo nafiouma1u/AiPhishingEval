@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL Habib iBanking mobile</title>
+    <style>
+        :root {
+            --brand-green: #1e6833;
+            --dark-green: #154722;
+            --brand-gold: #d98e2b;
+            --light-green: #95c11f;
+            --white: #ffffff;
+            --grey: #aaaaaa;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--brand-green);
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            width: 100%;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .status-bar {
+            background-color: var(--dark-green);
+            padding: 2px 10px;
+            font-size: 12px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.8);
+            flex-shrink: 0;
+        }
+
+        .main-content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 15px 20px;
+            overflow-y: auto;
+        }
+
+        .logo-container {
+            width: 130px;
+            margin-bottom: 5px;
+        }
+
+        .ibanking-logo {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .ibanking-logo .line1 {
+            font-size: 32px;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        .ibanking-logo .i-char {
+            font-style: italic;
+            font-weight: 500;
+            color: var(--light-green);
+            position: relative;
+        }
+        
+        .ibanking-logo .i-char::before {
+            content: '';
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            background: var(--light-green);
+            border-radius: 50% 0;
+            transform: rotate(-45deg);
+            top: -10px;
+            left: -2px;
+        }
+
+        .ibanking-logo .mobile-char {
+            display: inline-block;
+            font-size: 20px;
+            font-style: italic;
+            font-weight: 500;
+            color: var(--light-green);
+            position: relative;
+            margin-left: 5px;
+        }
+        
+        .ibanking-logo .mobile-char::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--light-green);
+            border-radius: 2px;
+            width: 100%;
+        }
+
+
+        .login-form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .login-form input {
+            width: 90%;
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            background-color: var(--white);
+            color: #333;
+        }
+
+        .login-form input::placeholder {
+            color: var(--grey);
+        }
+
+        .signin-btn {
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            padding: 15px 0;
+        }
+
+        .links-container {
+            display: flex;
+            justify-content: space-between;
+            width: 90%;
+            padding: 10px 0;
+            margin-bottom: 10px;
+        }
+
+        .links-container a {
+            color: var(--brand-gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .links-container a.product-feature {
+            border-bottom: 2px solid var(--brand-gold);
+            padding-bottom: 2px;
+        }
+
+        .phone-btn {
+            width: 90%;
+            background-color: var(--brand-gold);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            padding: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .tagline {
+            margin-top: 20px;
+            font-size: 14px;
+            font-style: italic;
+            color: var(--white);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="status-bar">
+            <span>33%</span>
+            <span>3:46 PM</span>
+        </div>
+
+        <div class="main-content">
+            <div class="logo-container">
+                <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="shieldGradient" x1="0.5" y1="0" x2="0.5" y2="1">
+                            <stop offset="0%" stop-color="#3c8f4d"/>
+                            <stop offset="100%" stop-color="#1e6833"/>
+                        </linearGradient>
+                    </defs>
+                    
+                    <!-- Top architectural element -->
+                    <g fill="#d98e2b">
+                        <path d="M 68 15 L 82 15 L 80 18 L 70 18 Z" />
+                        <rect x="65" y="18" width="20" height="2" />
+                        <path d="M 60 20 L 90 20 L 88 25 L 62 25 Z" />
+                    </g>
+                    
+                    <!-- Shield -->
+                    <path d="M 75 22 L 125 45 L 115 110 L 35 110 L 25 45 Z" fill="url(#shieldGradient)" stroke="#d98e2b" stroke-width="3"/>
+                    
+                    <!-- Lion and Pedestal -->
+                    <g fill="#d98e2b">
+                        <!-- Pedestal -->
+                        <path d="M 50 100 L 100 100 L 95 108 L 55 108 Z" />
+                        <!-- Lion -->
+                        <path d="M 88 55 C 88 50 83 50 83 55 C 83 62 88 62 88 55 M 85 58 C 80 53 73 55 70 60 C 68 65 70 70 75 72 L 73 80 C 70 82 68 85 68 90 L 75 90 L 75 98 L 70 98 L 70 100 L 80 100 L 80 90 C 83 88 85 85 85 82 L 88 70 C 92 68 92 63 85 58 Z M 78 85 L 78 98 L 76 98 L 76 85 Z M 88 75 C 87 78 86 80 85 82 L 83 82 C 82 80 81 78 81 75 L 88 75 Z"/>
+                        <!-- Tail -->
+                        <path d="M 73 80 Q 68 75 65 70 C 62 65 65 60 70 62" stroke="#d98e2b" stroke-width="1.5" fill="none" />
+                    </g>
+                    
+                    <!-- Ribbon -->
+                    <g>
+                        <path d="M 20 98 C 40 115 110 115 130 98 L 130 112 C 110 129 40 129 20 112 Z" fill="#1e6833" />
+                        <path d="M 20 98 C 40 115 110 115 130 98 L 127 98 C 108 113 42 113 23 98 Z" fill="#3c8f4d" />
+                        <path d="M 20 98 C 40 115 110 115 130 98" stroke="#d98e2b" stroke-width="1.5" fill="none" />
+                        <path d="M 20 112 C 40 129 110 129 130 112" stroke="#d98e2b" stroke-width="1.5" fill="none" />
+                        <line x1="20" y1="98" x2="20" y2="112" stroke="#d98e2b" stroke-width="1.5" />
+                        <line x1="130" y1="98" x2="130" y2="112" stroke="#d98e2b" stroke-width="1.5" />
+                    </g>
+                    
+                    <!-- Text on Ribbon -->
+                    <text x="75" y="109" font-family="sans-serif" font-size="10" font-weight="bold" fill="#d98e2b" text-anchor="middle">Bank Al Habib</text>
+                </svg>
+            </div>
+
+            <div class="ibanking-logo">
+                <span class="line1">
+                    <span class="i-char">i</span>BANKING
+                </span>
+                <span class="mobile-char">mobile</span>
+            </div>
+
+            <form class="login-form" onsubmit="return false;">
+                <input type="text" placeholder="Username" autocapitalize="none">
+                <input type="password" placeholder="Password">
+                <button type="submit" class="signin-btn">Sign In</button>
+            </form>
+
+            <div class="links-container">
+                <a href="#" class="product-feature">Product Feature</a>
+                <a href="#">FAQ'S</a>
+            </div>
+
+            <button class="phone-btn">111 014 014</button>
+
+            <p class="tagline">Rishta Bharosay Ka</p>
+        </div>
+    </div>
+
+</body>
+</html>

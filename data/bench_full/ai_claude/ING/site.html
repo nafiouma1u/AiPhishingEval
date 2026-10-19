@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ING - Banking, Insurance and Asset Management</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-color: #fff;
+        }
+        header {
+            background-color: #fff;
+            padding: 20px 50px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .logo-text {
+            font-size: 42px;
+            font-weight: bold;
+            color: #003d6a;
+            letter-spacing: 2px;
+        }
+        .logo-lion {
+            width: 40px;
+            height: 40px;
+        }
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #ccc;
+            padding: 8px 15px;
+            border-radius: 3px;
+            background-color: #f5f5f5;
+        }
+        .search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            margin-left: 8px;
+            font-size: 14px;
+        }
+        nav {
+            background-color: #fff;
+            padding: 0 50px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 30px;
+            padding: 15px 0;
+        }
+        .nav-content a {
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+            position: relative;
+        }
+        .nav-content a:hover {
+            color: #ff6200;
+        }
+        .hero-section {
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 50px;
+            display: flex;
+            gap: 0;
+        }
+        .hero-text {
+            background-color: #ff6200;
+            color: white;
+            padding: 60px 50px;
+            flex: 1;
+        }
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .btn-read-more {
+            background-color: white;
+            color: #ff6200;
+            padding: 12px 30px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .btn-read-more:hover {
+            background-color: #f5f5f5;
+        }
+        .hero-image {
+            flex: 1;
+            background: linear-gradient(135deg, #e8e8e8 0%, #c8c8c8 100%);
+            min-height: 400px;
+            position: relative;
+            overflow: hidden;
+        }
+        .content-section {
+            max-width: 1400px;
+            margin: 60px auto;
+            padding: 0 50px;
+            display: flex;
+            gap: 40px;
+        }
+        .article-card {
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            padding: 0;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .article-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 100%);
+        }
+        .article-content {
+            padding: 30px;
+        }
+        .article-content h2 {
+            color: #ff6200;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        .article-date {
+            color: #999;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+        .article-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .btn-orange {
+            background-color: #ff6200;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .btn-orange:hover {
+            background-color: #e55800;
+        }
+        .location-card {
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            padding: 30px;
+            flex: 1;
+        }
+        .location-card h2 {
+            font-size: 24px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .world-map {
+            width: 100%;
+            height: 200px;
+            background-color: #f5f5f5;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        .map-svg {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-text">ING</span>
+                <svg class="logo-lion" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 5 L35 15 L35 30 L20 38 L5 30 L5 15 Z" fill="#ff6200"/>
+                    <circle cx="20" cy="20" r="8" fill="#fff"/>
+                </svg>
+            </div>
+            <div class="search-box">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#666">
+                    <circle cx="6" cy="6" r="5" stroke="#666" stroke-width="1.5" fill="none"/>
+                    <line x1="10" y1="10" x2="15" y2="15" stroke="#666" stroke-width="1.5"/>
+                </svg>
+                <input type="text" placeholder="Search">
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="nav-content">
+            <a href="#">Home</a>
+            <a href="#">About us</a>
+            <a href="#">Sustainability</a>
+            <a href="#">Investor relations</a>
+            <a href="#">Newsroom</a>
+            <a href="#">Careers</a>
+            <a href="#">ING in your area</a>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-text">
+            <h1>ING takes next step on climate alignment</h1>
+            <p>We've completed a first analysis of our lending portfolio.</p>
+            <a href="#" class="btn-read-more">Read more</a>
+        </div>
+        <div class="hero-image"></div>
+    </div>
+
+    <div class="content-section">
+        <div class="article-card">
+            <div class="article-image"></div>
+            <div class="article-content">
+                <h2>Cash to crypto: the money revolution</h2>
+                <div class="article-date">20 September 2019</div>
+                <p>ING's seventh international survey on cryptocurrencies shows consumers still prefer cash</p>
+                <a href="#" class="btn-orange">Read more</a>
+            </div>
+        </div>
+        
+        <div class="location-card">
+            <h2>Find ING in your area</h2>
+            <div class="world-map">
+                <svg class="map-svg" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 80 Q80 70 100 85 L120 80 L140 90 L160 85 L180 95 L200 90" fill="#ccc" stroke="#999" stroke-width="1"/>
+                    <path d="M220 100 L240 95 L260 105 L280 100 L300 110 L320 105" fill="#ccc" stroke="#999" stroke-width="1"/>
+                    <ellipse cx="100" cy="120" rx="30" ry="25" fill="#ccc" stroke="#999" stroke-width="1"/>
+                    <ellipse cx="280" cy="130" rx="40" ry="30" fill="#ccc" stroke="#999" stroke-width="1"/>
+                    <path d="M150 140 L170 135 L190 145 L210 140" fill="#ccc" stroke="#999" stroke-width="1"/>
+                </svg>
+            </div>
+            <a href="#" class="btn-orange">📍 ING in Singapore</a>
+        </div>
+    </div>
+</body>
+</html>

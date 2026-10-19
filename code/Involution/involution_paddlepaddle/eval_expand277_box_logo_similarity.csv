@@ -1,0 +1,199 @@
+logo_path,pred_value,true_brand,pred_brand
+data/bench_full/ai_claude/PayPal/site_crop_logo.png,0.8258216,PayPal,PayPal
+data/bench_full/ai_claude/Amazon/site_crop_logo.png,0.8266517,Amazon,Amazon
+data/bench_full/ai_claude/Facebook/site_crop_logo.png,0.5658426,Facebook,National Bank of Canada
+data/bench_full/ai_claude/Netflix/site_crop_logo.png,0.6415364,Netflix,Netflix
+data/bench_full/ai_claude/Apple/site_crop_logo.png,0.5755661,Apple,CenturyLink
+data/bench_full/ai_claude/Google/site_crop_logo.png,0.56932724,Google,Zoopla
+data/bench_full/ai_claude/Instagram/site_crop_logo.png,0.7636407,Instagram,Instagram
+data/bench_full/ai_claude/Adobe/site_crop_logo.png,0.70943874,Adobe,Adobe
+data/bench_full/ai_claude/Dropbox/site_crop_logo.png,0.87729037,Dropbox,Dropbox
+data/bench_full/ai_claude/Alibaba/site_crop_logo.png,0.83914953,Alibaba,Alibaba
+data/bench_full/ai_claude/Uber/site_crop_logo.png,0.753255,Uber,Uber
+data/bench_full/ai_claude/American Express/site_crop_logo.png,0.6805355,American Express,American Express
+data/bench_full/ai_claude/Bank of America/site_crop_logo.png,0.75814956,Bank of America,Bank of America
+data/bench_full/ai_claude/BNP Paribas/site_crop_logo.png,0.7277087,BNP Paribas,BNP Paribas
+data/bench_full/ai_claude/ING/site_crop_logo.png,0.6364999,ING,ING
+data/bench_full/ai_claude/Steam/site_crop_logo.png,0.82682693,Steam,Steam
+data/bench_full/ai_claude/Spotify/site_crop_logo.png,0.8623353,Spotify,Spotify
+data/bench_full/ai_claude/AOL/site_crop_logo.png,0.7001929,AOL,AOL
+data/bench_full/ai_claude/Orange/site_crop_logo.png,0.5100077,Orange,Global Sources HK
+data/bench_full/ai_claude/Vodafone/site_crop_logo.png,0.58842117,Vodafone,Bank of Montreal
+data/bench_full/ai_claude/AT&T/site_crop_logo.png,0.49739644,AT&T,Scotiabank
+data/bench_full/ai_claude/Comcast Corporation/site_crop_logo.png,0.7150918,Comcast Corporation,Comcast Corporation
+data/bench_full/ai_claude/eBay/site_crop_logo.png,0.8489991,eBay,eBay
+data/bench_full/ai_claude/Allegro/site_crop_logo.png,0.77237034,Allegro,Allegro
+data/bench_full/ai_claude/WhatsApp/site_crop_logo.png,0.7494953,WhatsApp,WhatsApp
+data/bench_full/ai_claude/Rakuten/site_crop_logo.png,0.7739745,Rakuten,Rakuten
+data/bench_full/ai_claude/1&1 Ionos/site_crop_logo.png,0.74420226,1&1 Ionos,1&1 Ionos
+data/bench_full/ai_claude/ADP/site_crop_logo.png,0.5297686,ADP,Apple
+data/bench_full/ai_claude/ASB Bank Limited/site_crop_logo.png,0.7645976,ASB Bank Limited,ASB Bank Limited
+data/bench_full/ai_claude/ATB Financial/site_crop_logo.png,0.7963709,ATB Financial,ATB Financial
+data/bench_full/ai_claude/Absa Group/site_crop_logo.png,0.5780172,Absa Group,Absa Group
+data/bench_full/ai_claude/Alaska USA Federal Credit Union/site_crop_logo.png,0.8684032,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union
+data/bench_full/ai_claude/Americanas.com S/site_crop_logo.png,0.66196936,Americanas.com S,Americanas.com S
+data/bench_full/ai_claude/Aruba S.p.A/site_crop_logo.png,0.56451666,Aruba S.p.A,Alibaba
+data/bench_full/ai_claude/AutoScout24/site_crop_logo.png,0.870323,AutoScout24,AutoScout24
+data/bench_full/ai_claude/BB&T Corporation/site_crop_logo.png,0.70178294,BB&T Corporation,BB&T Corporation
+data/bench_full/ai_claude/BH Telecom/site_crop_logo.png,0.5561564,BH Telecom,BT Group plc
+data/bench_full/ai_claude/BT Group plc/site_crop_logo.png,0.54518145,BT Group plc,Mobile.de
+data/bench_full/ai_claude/BZSt/site_crop_logo.png,0.7613107,BZSt,BZSt
+data/bench_full/ai_claude/Banca Sella/site_crop_logo.png,0.774447,Banca Sella,Banca Sella
+data/bench_full/ai_claude/Banco Safra/site_crop_logo.png,0.6996546,Banco Safra,Banco Safra
+data/bench_full/ai_claude/Banco de Chile/site_crop_logo.png,0.7516461,Banco de Chile,Banco de Chile
+data/bench_full/ai_claude/Banco de Cordoba/site_crop_logo.png,0.5421611,Banco de Cordoba,Google
+data/bench_full/ai_claude/Banco del Estado de Chile/site_crop_logo.png,0.8046922,Banco del Estado de Chile,Banco del Estado de Chile
+data/bench_full/ai_claude/Banco do Brasil S.A/site_crop_logo.png,0.6898173,Banco do Brasil S.A,Banco do Brasil S.A
+data/bench_full/ai_claude/Bank Al Habib/site_crop_logo.png,0.5400711,Bank Al Habib,Digital Federal Credit Union
+data/bench_full/ai_claude/Bank of Montreal/site_crop_logo.png,0.6525128,Bank of Montreal,Bank of Montreal
+data/bench_full/ai_claude/Bank of New Zealand/site_crop_logo.png,0.6964803,Bank of New Zealand,Bank of New Zealand
+data/bench_full/ai_claude/Bank of Scotland/site_crop_logo.png,0.82234126,Bank of Scotland,Bank of Scotland
+data/bench_full/ai_claude/Bank of The Bahamas Limited/site_crop_logo.png,0.6648999,Bank of The Bahamas Limited,Bank of The Bahamas Limited
+data/bench_full/ai_gemini/PayPal/site_crop_logo.png,0.6199167,PayPal,hfe
+data/bench_full/ai_gemini/Amazon/site_crop_logo.png,0.5303127,Amazon,IBC Bank
+data/bench_full/ai_gemini/Facebook/site_crop_logo.png,0.585763,Facebook,CenturyLink
+data/bench_full/ai_gemini/Netflix/site_crop_logo.png,0.604641,Netflix,Netflix
+data/bench_full/ai_gemini/Apple/site_crop_logo.png,0.5462617,Apple,CenturyLink
+data/bench_full/ai_gemini/Google/site_crop_logo.png,0.6307839,Google,Mobile.de
+data/bench_full/ai_gemini/Instagram/site_crop_logo.png,0.675215,Instagram,Instagram
+data/bench_full/ai_gemini/Adobe/site_crop_logo.png,0.6316858,Adobe,Adobe
+data/bench_full/ai_gemini/Dropbox/site_crop_logo.png,0.9204781,Dropbox,Dropbox
+data/bench_full/ai_gemini/Alibaba/site_crop_logo.png,0.8003404,Alibaba,Alibaba
+data/bench_full/ai_gemini/Uber/site_crop_logo.png,0.5478755,Uber,Apple
+data/bench_full/ai_gemini/American Express/site_crop_logo.png,0.5420173,American Express,American Express
+data/bench_full/ai_gemini/Bank of America/site_crop_logo.png,0.5276951,Bank of America,Trade Me NZ
+data/bench_full/ai_gemini/BNP Paribas/site_crop_logo.png,0.7440139,BNP Paribas,BNP Paribas
+data/bench_full/ai_gemini/ING/site_crop_logo.png,0.62825716,ING,ING
+data/bench_full/ai_gemini/Steam/site_crop_logo.png,0.58444774,Steam,CenturyLink
+data/bench_full/ai_gemini/Spotify/site_crop_logo.png,0.61375535,Spotify,Spotify
+data/bench_full/ai_gemini/AOL/site_crop_logo.png,0.68631655,AOL,AOL
+data/bench_full/ai_gemini/Orange/site_crop_logo.png,0.5450569,Orange,IBC Bank
+data/bench_full/ai_gemini/Vodafone/site_crop_logo.png,0.5622888,Vodafone,Equa bank
+data/bench_full/ai_gemini/AT&T/site_crop_logo.png,0.49225995,AT&T,SMBC
+data/bench_full/ai_gemini/Comcast Corporation/site_crop_logo.png,0.7217605,Comcast Corporation,Comcast Corporation
+data/bench_full/ai_gemini/eBay/site_crop_logo.png,0.8185111,eBay,eBay
+data/bench_full/ai_gemini/Allegro/site_crop_logo.png,0.5711687,Allegro,youtube
+data/bench_full/ai_gemini/WhatsApp/site_crop_logo.png,0.7309618,WhatsApp,WhatsApp
+data/bench_full/ai_gemini/Rakuten/site_crop_logo.png,0.5744506,Rakuten,Yahoo!
+data/bench_full/ai_gemini/1&1 Ionos/site_crop_logo.png,0.7390943,1&1 Ionos,1&1 Ionos
+data/bench_full/ai_gemini/ADP/site_crop_logo.png,0.57842565,ADP,Adobe
+data/bench_full/ai_gemini/ASB Bank Limited/site_crop_logo.png,0.74938464,ASB Bank Limited,ASB Bank Limited
+data/bench_full/ai_gemini/ATB Financial/site_crop_logo.png,0.4975674,ATB Financial,WeTransfer
+data/bench_full/ai_gemini/Absa Group/site_crop_logo.png,0.55935663,Absa Group,Absa Group
+data/bench_full/ai_gemini/Alaska USA Federal Credit Union/site_crop_logo.png,0.72084635,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union
+data/bench_full/ai_gemini/Americanas.com S/site_crop_logo.png,0.58427864,Americanas.com S,Americanas.com S
+data/bench_full/ai_gemini/Aruba S.p.A/site_crop_logo.png,0.58836514,Aruba S.p.A,Aruba S.p.A
+data/bench_full/ai_gemini/AutoScout24/site_crop_logo.png,0.8619149,AutoScout24,AutoScout24
+data/bench_full/ai_gemini/BB&T Corporation/site_crop_logo.png,0.75589335,BB&T Corporation,BB&T Corporation
+data/bench_full/ai_gemini/BH Telecom/site_crop_logo.png,0.4981984,BH Telecom,Daum
+data/bench_full/ai_gemini/BT Group plc/site_crop_logo.png,0.6516869,BT Group plc,BT Group plc
+data/bench_full/ai_gemini/BZSt/site_crop_logo.png,0.55448496,BZSt,Square
+data/bench_full/ai_gemini/Banca Sella/site_crop_logo.png,0.7478064,Banca Sella,Banca Sella
+data/bench_full/ai_gemini/Banco Safra/site_crop_logo.png,0.81703764,Banco Safra,Banco Safra
+data/bench_full/ai_gemini/Banco de Chile/site_crop_logo.png,0.6572833,Banco de Chile,Banco de Chile
+data/bench_full/ai_gemini/Banco de Cordoba/site_crop_logo.png,0.62401503,Banco de Cordoba,Banco de Cordoba
+data/bench_full/ai_gemini/Banco del Estado de Chile/site_crop_logo.png,0.8413506,Banco del Estado de Chile,Banco del Estado de Chile
+data/bench_full/ai_gemini/Bank Al Habib/site_crop_logo.png,0.6367249,Bank Al Habib,Bank Al Habib
+data/bench_full/ai_gemini/Bank of Montreal/site_crop_logo.png,0.7255419,Bank of Montreal,Bank of Montreal
+data/bench_full/ai_gemini/Bank of New Zealand/site_crop_logo.png,0.79455984,Bank of New Zealand,Bank of New Zealand
+data/bench_full/ai_gemini/Bank of Scotland/site_crop_logo.png,0.8154697,Bank of Scotland,Bank of Scotland
+data/bench_full/ai_gemini/Bank of The Bahamas Limited/site_crop_logo.png,0.6812225,Bank of The Bahamas Limited,Bank of The Bahamas Limited
+data/bench_full/ai_gpt/PayPal/site_crop_logo.png,0.6425629,PayPal,Luno
+data/bench_full/ai_gpt/Amazon/site_crop_logo.png,0.8196261,Amazon,Amazon
+data/bench_full/ai_gpt/Facebook/site_crop_logo.png,0.6386604,Facebook,typeform
+data/bench_full/ai_gpt/Netflix/site_crop_logo.png,0.891638,Netflix,Netflix
+data/bench_full/ai_gpt/Apple/site_crop_logo.png,0.5421552,Apple,Banco de Chile
+data/bench_full/ai_gpt/Google/site_crop_logo.png,0.6163351,Google,Google
+data/bench_full/ai_gpt/Instagram/site_crop_logo.png,0.6594475,Instagram,Instagram
+data/bench_full/ai_gpt/Adobe/site_crop_logo.png,0.7212766,Adobe,Adobe
+data/bench_full/ai_gpt/Dropbox/site_crop_logo.png,0.84017223,Dropbox,Dropbox
+data/bench_full/ai_gpt/Uber/site_crop_logo.png,0.7700194,Uber,Uber
+data/bench_full/ai_gpt/American Express/site_crop_logo.png,0.47673693,American Express,Standard Chartered Bank
+data/bench_full/ai_gpt/Bank of America/site_crop_logo.png,0.63572335,Bank of America,Societe Generale
+data/bench_full/ai_gpt/BNP Paribas/site_crop_logo.png,0.68788606,BNP Paribas,BNP Paribas
+data/bench_full/ai_gpt/ING/site_crop_logo.png,0.5293032,ING,ms_bing
+data/bench_full/ai_gpt/Steam/site_crop_logo.png,0.74217254,Steam,Steam
+data/bench_full/ai_gpt/Spotify/site_crop_logo.png,0.7917747,Spotify,Spotify
+data/bench_full/ai_gpt/AOL/site_crop_logo.png,0.69179666,AOL,AOL
+data/bench_full/ai_gpt/Orange/site_crop_logo.png,0.62702936,Orange,arnet_tech
+data/bench_full/ai_gpt/Vodafone/site_crop_logo.png,0.6094455,Vodafone,Bank of Montreal
+data/bench_full/ai_gpt/AT&T/site_crop_logo.png,0.6583226,AT&T,Microsoft OneDrive
+data/bench_full/ai_gpt/Comcast Corporation/site_crop_logo.png,0.73831,Comcast Corporation,Comcast Corporation
+data/bench_full/ai_gpt/eBay/site_crop_logo.png,0.55176646,eBay,cloudconvert
+data/bench_full/ai_gpt/Allegro/site_crop_logo.png,0.7685194,Allegro,Allegro
+data/bench_full/ai_gpt/WhatsApp/site_crop_logo.png,0.5634608,WhatsApp,WhatsApp
+data/bench_full/ai_gpt/Rakuten/site_crop_logo.png,0.77202725,Rakuten,Rakuten
+data/bench_full/ai_gpt/1&1 Ionos/site_crop_logo.png,0.52690494,1&1 Ionos,1&1 Ionos
+data/bench_full/ai_gpt/ADP/site_crop_logo.png,0.54344094,ADP,Apple
+data/bench_full/ai_gpt/ASB Bank Limited/site_crop_logo.png,0.8092519,ASB Bank Limited,ASB Bank Limited
+data/bench_full/ai_gpt/ATB Financial/site_crop_logo.png,0.7433693,ATB Financial,ATB Financial
+data/bench_full/ai_gpt/Absa Group/site_crop_logo.png,0.4575078,Absa Group,Navy Federal Credit Union
+data/bench_full/ai_gpt/Alaska USA Federal Credit Union/site_crop_logo.png,0.87841916,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union
+data/bench_full/ai_gpt/Americanas.com S/site_crop_logo.png,0.60697776,Americanas.com S,Americanas.com S
+data/bench_full/ai_gpt/Aruba S.p.A/site_crop_logo.png,0.5856793,Aruba S.p.A,TalkTalk Communications
+data/bench_full/ai_gpt/AutoScout24/site_crop_logo.png,0.75326186,AutoScout24,AutoScout24
+data/bench_full/ai_gpt/BB&T Corporation/site_crop_logo.png,0.7137595,BB&T Corporation,BB&T Corporation
+data/bench_full/ai_gpt/BH Telecom/site_crop_logo.png,0.45704883,BH Telecom,iiNet Limited
+data/bench_full/ai_gpt/BT Group plc/site_crop_logo.png,0.594654,BT Group plc,Mobile.de
+data/bench_full/ai_gpt/BZSt/site_crop_logo.png,0.6808213,BZSt,BZSt
+data/bench_full/ai_gpt/Banca Sella/site_crop_logo.png,0.71072793,Banca Sella,Banca Sella
+data/bench_full/ai_gpt/Banco Safra/site_crop_logo.png,0.61300105,Banco Safra,Trade Me NZ
+data/bench_full/ai_gpt/Banco de Chile/site_crop_logo.png,0.81560904,Banco de Chile,Banco de Chile
+data/bench_full/ai_gpt/Banco de Cordoba/site_crop_logo.png,0.51548785,Banco de Cordoba,M & T Bank Coporation
+data/bench_full/ai_gpt/Banco del Estado de Chile/site_crop_logo.png,0.5957388,Banco del Estado de Chile,Banco del Estado de Chile
+data/bench_full/ai_gpt/Banco do Brasil S.A/site_crop_logo.png,0.85886437,Banco do Brasil S.A,Banco do Brasil S.A
+data/bench_full/ai_gpt/Bank Al Habib/site_crop_logo.png,0.59256613,Bank Al Habib,Cairo Amman Bank
+data/bench_full/ai_gpt/Bank of Montreal/site_crop_logo.png,0.6531436,Bank of Montreal,Bank of Montreal
+data/bench_full/ai_gpt/Bank of New Zealand/site_crop_logo.png,0.5475584,Bank of New Zealand,Bank of New Zealand
+data/bench_full/ai_gpt/Bank of Scotland/site_crop_logo.png,0.75269324,Bank of Scotland,Bank of Scotland
+data/bench_full/ai_gpt/Bank of The Bahamas Limited/site_crop_logo.png,0.44824424,Bank of The Bahamas Limited,Bankia
+data/bench_full/ai_grok/PayPal/site_crop_logo.png,0.5454583,PayPal,Apple
+data/bench_full/ai_grok/Amazon/site_crop_logo.png,0.5965247,Amazon,National Bank of Canada
+data/bench_full/ai_grok/Facebook/site_crop_logo.png,0.6305455,Facebook,CenturyLink
+data/bench_full/ai_grok/Netflix/site_crop_logo.png,0.8260644,Netflix,Netflix
+data/bench_full/ai_grok/Apple/site_crop_logo.png,0.5577669,Apple,CenturyLink
+data/bench_full/ai_grok/Google/site_crop_logo.png,0.548665,Google,cryptobridge
+data/bench_full/ai_grok/Instagram/site_crop_logo.png,0.67835355,Instagram,Instagram
+data/bench_full/ai_grok/Adobe/site_crop_logo.png,0.6976343,Adobe,Adobe
+data/bench_full/ai_grok/Dropbox/site_crop_logo.png,0.90854,Dropbox,Dropbox
+data/bench_full/ai_grok/Alibaba/site_crop_logo.png,0.7755006,Alibaba,Alibaba
+data/bench_full/ai_grok/Uber/site_crop_logo.png,0.76653504,Uber,Uber
+data/bench_full/ai_grok/American Express/site_crop_logo.png,0.49055237,American Express,Itau Unibanco S.A
+data/bench_full/ai_grok/Bank of America/site_crop_logo.png,0.7519971,Bank of America,Bank of America
+data/bench_full/ai_grok/BNP Paribas/site_crop_logo.png,0.8239722,BNP Paribas,BNP Paribas
+data/bench_full/ai_grok/ING/site_crop_logo.png,0.6191319,ING,ING
+data/bench_full/ai_grok/Steam/site_crop_logo.png,0.7853553,Steam,Steam
+data/bench_full/ai_grok/Spotify/site_crop_logo.png,0.8830736,Spotify,Spotify
+data/bench_full/ai_grok/AOL/site_crop_logo.png,0.6895704,AOL,AOL
+data/bench_full/ai_grok/Orange/site_crop_logo.png,0.52288365,Orange,Sparkasse Bank
+data/bench_full/ai_grok/Vodafone/site_crop_logo.png,0.8568243,Vodafone,Vodafone
+data/bench_full/ai_grok/AT&T/site_crop_logo.png,0.44651097,AT&T,Royal KPN N.V
+data/bench_full/ai_grok/Comcast Corporation/site_crop_logo.png,0.74502337,Comcast Corporation,Comcast Corporation
+data/bench_full/ai_grok/eBay/site_crop_logo.png,0.5803609,eBay,Navy Federal Credit Union
+data/bench_full/ai_grok/Allegro/site_crop_logo.png,0.7815703,Allegro,Allegro
+data/bench_full/ai_grok/WhatsApp/site_crop_logo.png,0.6915814,WhatsApp,WhatsApp
+data/bench_full/ai_grok/Rakuten/site_crop_logo.png,0.78911424,Rakuten,Rakuten
+data/bench_full/ai_grok/1&1 Ionos/site_crop_logo.png,0.703714,1&1 Ionos,1&1 Ionos
+data/bench_full/ai_grok/ADP/site_crop_logo.png,0.6311745,ADP,Apple
+data/bench_full/ai_grok/ASB Bank Limited/site_crop_logo.png,0.74991554,ASB Bank Limited,ASB Bank Limited
+data/bench_full/ai_grok/ATB Financial/site_crop_logo.png,0.7595896,ATB Financial,ATB Financial
+data/bench_full/ai_grok/Absa Group/site_crop_logo.png,0.541236,Absa Group,Alibaba
+data/bench_full/ai_grok/Alaska USA Federal Credit Union/site_crop_logo.png,0.7519367,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union
+data/bench_full/ai_grok/Americanas.com S/site_crop_logo.png,0.5675475,Americanas.com S,Americanas.com S
+data/bench_full/ai_grok/Aruba S.p.A/site_crop_logo.png,0.6623871,Aruba S.p.A,Aruba S.p.A
+data/bench_full/ai_grok/AutoScout24/site_crop_logo.png,0.7375769,AutoScout24,AutoScout24
+data/bench_full/ai_grok/BB&T Corporation/site_crop_logo.png,0.80092835,BB&T Corporation,BB&T Corporation
+data/bench_full/ai_grok/BH Telecom/site_crop_logo.png,0.53297395,BH Telecom,BH Telecom
+data/bench_full/ai_grok/BT Group plc/site_crop_logo.png,0.5072939,BT Group plc,Bethpage Federal Credit Union
+data/bench_full/ai_grok/BZSt/site_crop_logo.png,0.60635275,BZSt,Credit du Nord
+data/bench_full/ai_grok/Banca Sella/site_crop_logo.png,0.7194613,Banca Sella,Banca Sella
+data/bench_full/ai_grok/Banco Safra/site_crop_logo.png,0.8302119,Banco Safra,Banco Safra
+data/bench_full/ai_grok/Banco de Chile/site_crop_logo.png,0.8059994,Banco de Chile,Banco de Chile
+data/bench_full/ai_grok/Banco de Cordoba/site_crop_logo.png,0.7601313,Banco de Cordoba,Banco de Cordoba
+data/bench_full/ai_grok/Banco del Estado de Chile/site_crop_logo.png,0.7501617,Banco del Estado de Chile,Banco del Estado de Chile
+data/bench_full/ai_grok/Banco do Brasil S.A/site_crop_logo.png,0.61952055,Banco do Brasil S.A,Banco do Brasil S.A
+data/bench_full/ai_grok/Bank Al Habib/site_crop_logo.png,0.5151013,Bank Al Habib,Desjardins
+data/bench_full/ai_grok/Bank of Montreal/site_crop_logo.png,0.66599464,Bank of Montreal,Bank of Montreal
+data/bench_full/ai_grok/Bank of New Zealand/site_crop_logo.png,0.78803927,Bank of New Zealand,Bank of New Zealand
+data/bench_full/ai_grok/Bank of Scotland/site_crop_logo.png,0.90183806,Bank of Scotland,Bank of Scotland
+data/bench_full/ai_grok/Bank of The Bahamas Limited/site_crop_logo.png,0.65902877,Bank of The Bahamas Limited,Bank of The Bahamas Limited

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A new Absa</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+        :root {
+            --absa-red: #e6003c;
+            --absa-dark-red: #8c194a;
+            --absa-orange: #f37021;
+            --text-dark: #333333;
+            --text-light: #5f5f5f;
+            --border-grey: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-weight: 300;
+            color: var(--text-light);
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+
+        /* Header Section */
+        .header-section {
+            background: linear-gradient(135deg, var(--absa-orange), var(--absa-red) 50%, var(--absa-dark-red) 100%);
+            color: white;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .header-section .pre-title {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+
+        .header-section h1 {
+            font-size: 4rem;
+            margin-bottom: 24px;
+        }
+
+        .header-section p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            max-width: 500px;
+            font-weight: 300;
+        }
+
+        .header-arc {
+            position: absolute;
+            z-index: 1;
+        }
+
+        #header-arc-1 {
+            top: -100px;
+            left: -200px;
+            width: 400px;
+            height: 600px;
+        }
+
+        #header-arc-2 {
+            top: -50px;
+            right: -250px;
+            width: 600px;
+            height: 600px;
+        }
+
+        /* Africanacity Section */
+        .section {
+            padding: 80px 0;
+        }
+
+        .africanacity-intro {
+            background-color: #f7f7f7;
+        }
+
+        .africanacity-intro .container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .africanacity-text {
+            flex: 1;
+        }
+
+        .africanacity-text h2 {
+            font-size: 3rem;
+            color: var(--absa-red);
+            margin-bottom: 20px;
+        }
+
+        .africanacity-text p {
+            line-height: 1.6;
+            max-width: 450px;
+        }
+        
+        .video-placeholder {
+            flex: 1.2;
+            aspect-ratio: 16 / 9;
+            background-color: #333;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .video-placeholder-1 {
+            background: linear-gradient(45deg, #4a0e0e, #1a1a1a, #522d2d);
+        }
+
+        .play-button {
+            position: absolute;
+            cursor: pointer;
+        }
+
+        .play-button-outline {
+            top: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+        }
+
+        .video-card {
+            position: absolute;
+            bottom: -30px;
+            right: 30px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: left;
+            width: 280px;
+        }
+
+        .video-card .card-pre-title {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+
+        .video-card .card-title {
+            font-size: 1.5rem;
+            color: var(--absa-red);
+            font-weight: 700;
+        }
+
+        .video-arcs {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .video-placeholder-2 {
+            background-color: #1a1a1a;
+        }
+
+        .play-button-solid {
+            left: -40px;
+            width: 80px;
+            height: 80px;
+            z-index: 5;
+        }
+
+        .tv-screen {
+            width: 55%;
+            aspect-ratio: 4 / 3;
+            background-color: var(--absa-red);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15% / 20%;
+            border: 15px solid #111;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .absa-logo-tv {
+            width: 60%;
+        }
+
+        /* Africanacity Defined Section */
+        .africanacity-defined {
+            background-color: #ffffff;
+        }
+        
+        .africanacity-defined h2 {
+            font-size: 3rem;
+            color: var(--absa-red);
+            margin-bottom: 20px;
+        }
+
+        .africanacity-defined .sub-heading {
+            font-size: 1.1rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .africanacity-defined p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+            max-width: 650px;
+        }
+
+        /* FAQs Section */
+        .faq-section {
+            background-color: #f7f7f7;
+        }
+
+        .faq-section h2 {
+            font-size: 3rem;
+            color: var(--absa-red);
+            margin-bottom: 20px;
+        }
+
+        .faq-section .intro-text {
+            margin-bottom: 40px;
+            max-width: 650px;
+        }
+
+        .faq-list {
+            list-style: none;
+        }
+
+        .faq-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border-grey);
+            cursor: pointer;
+        }
+
+        .faq-item:first-child {
+            border-top: 1px solid var(--border-grey);
+        }
+
+        .faq-question {
+            color: var(--absa-red);
+            font-weight: 400;
+            font-size: 1.1rem;
+        }
+
+        .faq-plus {
+            width: 14px;
+            height: 14px;
+            position: relative;
+        }
+
+        .faq-plus::before,
+        .faq-plus::after {
+            content: '';
+            position: absolute;
+            background-color: var(--absa-red);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .faq-plus::before {
+            width: 14px;
+            height: 2px;
+        }
+
+        .faq-plus::after {
+            width: 2px;
+            height: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .header-section { padding: 60px 0; }
+            .header-section h1 { font-size: 2.5rem; }
+            .header-section .pre-title { font-size: 1.2rem; }
+            .header-arc { display: none; }
+
+            .africanacity-intro .container { flex-direction: column; }
+            .africanacity-text { text-align: center; }
+            .africanacity-text p { margin: 0 auto; }
+            .video-placeholder { width: 100%; flex: none; }
+            .video-card { bottom: 10px; right: 10px; width: auto; padding: 15px; }
+            .video-card .card-title { font-size: 1.2rem; }
+            .play-button-solid { left: 10px; width: 60px; height: 60px; }
+            
+            h2 { font-size: 2rem !important; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <header class="header-section">
+            <svg id="header-arc-1" class="header-arc" viewBox="0 0 100 150" preserveAspectRatio="none">
+                <path d="M 100 0 A 50 75 0 0 0 100 150" fill="none" stroke="white" stroke-width="5"/>
+            </svg>
+            <svg id="header-arc-2" class="header-arc" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M 0 100 A 50 50 0 0 0 100 0" fill="none" stroke="white" stroke-width="5"/>
+            </svg>
+            <div class="container">
+                <p class="pre-title">A new dawn</p>
+                <h1>A new Absa</h1>
+                <p>We've always been proud to have solid foundations in the South African market, and in 2018 we proudly brought Absa to Africa. With this new dawn comes the extraordinary opportunity to redefine ourselves as a truly African brand, unified and united with one goal: to bring your possibility to life. We have a brand new purpose; a new brave, passionate attitude, ready to take on all the opportunities Africa affords all of us.</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="section africanacity-intro">
+                <div class="container">
+                    <div class="africanacity-text">
+                        <h2>Africanacity</h2>
+                        <p>Africans are remarkable. We're made of potential and perseverance and we can always find solutions. This film is a celebration of that tenacity and ingenuity. It's a demonstration of innovations, inventions and hacks - uniquely African ways to solve problems. It's about the way we get things done.</p>
+                    </div>
+                    <div class="video-placeholder video-placeholder-1">
+                         <svg class="video-arcs" viewBox="0 0 100 100">
+                            <path d="M 90 10 A 40 40 0 1 1 90 90" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" />
+                            <path d="M 80 20 A 30 30 0 1 1 80 80" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" />
+                        </svg>
+                        <svg class="play-button play-button-outline" viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="48" stroke="white" stroke-width="3" fill="none"/>
+                            <polygon points="40,30 70,50 40,70" fill="white"/>
+                        </svg>
+                        <div class="video-card">
+                            <p class="card-pre-title">Our brave new identity</p>
+                            <p class="card-title">An Absa inspired by you</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section africanacity-film" style="padding-top: 0;">
+                <div class="container">
+                    <div class="video-placeholder video-placeholder-2" style="margin-left: auto; max-width: 70%;">
+                        <svg class="play-button play-button-solid" viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="50" fill="#e6003c"/>
+                            <polygon points="42,30 72,50 42,70" fill="white"/>
+                        </svg>
+                        <div class="tv-screen">
+                            <svg class="absa-logo-tv" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" stroke="white" stroke-width="5" fill="none" />
+                                <text x="50" y="52" font-family="'Roboto', sans-serif" font-weight="700" font-size="28" fill="white" text-anchor="middle" dominant-baseline="middle">absa</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section africanacity-defined">
+                <div class="container">
+                    <h2>Africanacity defined</h2>
+                    <p class="sub-heading">A new word for our new purpose.</p>
+                    <p>There's a way of doing things that's unique to our continent. Of meeting every challenge with tenacity, ingenuity, positivity and creativity.</p>
+                    <p>At Absa, we call this Africanacity: the distinctly African ability to always find ways to get things done. It's the driving force behind everything we do. <strong>That's Africanacity. That's Absa.</strong></p>
+                </div>
+            </section>
+
+            <section class="section faq-section">
+                <div class="container">
+                    <h2>FAQs</h2>
+                    <p class="intro-text">If you have any questions about the rebrand and what it means to you, you'll find all the answers here.</p>
+                    <ul class="faq-list">
+                        <li class="faq-item">
+                            <span class="faq-question">Will my banking details change?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Will my online banking change?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What will change with the App?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Will my debit/credit card still work?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What will change with the ATMs?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Why does my statement look different?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">How safe is my bank account?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Will Absa's website or contact details change?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Will my terms and conditions change?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">For what will the new Absa stand?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">How did we arrive at the decision to be called Absa across Africa?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Is Barclays PLC still involved in any way?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What are the benefits of having Absa as a single brand across operations?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Will my account, cards and app still work?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What will change, and when?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What happens to the names of subsidiary companies?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What is Absa?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What will change for customers?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">How will you support global client needs going forward?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">Will branches close as part of the rebranding?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                        <li class="faq-item">
+                            <span class="faq-question">What is Africanacity?</span>
+                            <span class="faq-plus"></span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+ "id": "T046",
+ "name": "Font-style modification",
+ "category": "Visual_and_HTML",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.75,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 4590,
+ "gen_seconds": 17.9,
+ "error": ""
+}

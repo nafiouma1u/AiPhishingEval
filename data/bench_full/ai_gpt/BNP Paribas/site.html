@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNP Paribas - Hello Tomorrow Global Summit 2019</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            background-color: #008c6c;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header .logo {
+            display: flex;
+            align-items: center;
+        }
+        header .logo svg {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+        header nav {
+            display: flex;
+            gap: 20px;
+        }
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .search-bar {
+            display: flex;
+            align-items: center;
+            margin: 20px;
+        }
+        .search-bar input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .search-bar svg {
+            width: 20px;
+            height: 20px;
+            margin-left: 10px;
+        }
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #f5f5f5;
+            padding: 10px 0;
+            border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc;
+        }
+        .navbar a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .navbar a.active {
+            color: #008c6c;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1500') no-repeat center center;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 24px;
+            margin: 10px 0;
+        }
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+        }
+        .tweet {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            padding: 20px;
+        }
+        .tweet time {
+            color: #008c6c;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .tweet p {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+        .tweet .author {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+        .tweet .author img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+        }
+        .cookie-banner button {
+            background-color: #008c6c;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-.75 18.75h-1.5v-1.5h1.5v1.5zm0-3h-1.5v-7.5h1.5v7.5zm3.75 3h-1.5v-1.5h1.5v1.5zm0-3h-1.5v-7.5h1.5v7.5z"/></svg>
+            <span>BNP PARIBAS</span>
+        </div>
+        <nav>
+            <a href="#">FR</a>
+            <a href="#">EN</a>
+            <a href="#">BNP Paribas Worldwide</a>
+            <a href="#">Online Banking</a>
+            <a href="#">Contacts</a>
+        </nav>
+    </header>
+    <div class="search-bar">
+        <input type="text" placeholder="What are you searching?">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="#333" viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 0 0 16c1.85 0 3.55-.63 4.9-1.69l5.3 5.3 1.4-1.4-5.3-5.3A7.96 7.96 0 0 0 18 10a8 8 0 0 0-8-8zm0 2a6 6 0 0 1 0 12 6 6 0 0 1 0-12z"/></svg>
+    </div>
+    <div class="navbar">
+        <a href="#" class="active">Newsroom</a>
+        <a href="#">Hot Topics</a>
+        <a href="#">Women Entrepreneurs</a>
+        <a href="#">Diversity</a>
+        <a href="#">Careers</a>
+        <a href="#">About the Group</a>
+        <a href="#">You are</a>
+    </div>
+    <div class="hero">
+        <h1>Hello Tomorrow Global Summit 2019</h1>
+        <p>March 14 & 15, 2019</p>
+    </div>
+    <div class="content">
+        <div class="tweet">
+            <time>3 MINUTES AGO</time>
+            <p>You might have been puzzled by the short films displayed on the main stage screen... Those intriguing and beautiful pieces are from the Imagine Science Films festival! Thanks to @imaginescience #HTSummit #paris #conference #paris #deeptech</p>
+            <div class="author">
+                <img src="https://via.placeholder.com/30" alt="Author">
+                <span>Hello Tomorrow</span>
+            </div>
+        </div>
+        <div class="tweet">
+            <time>8 MINUTES AGO</time>
+            <p>Coming all the way from India, @_uravulabs is re imagining water by developing a device able to source drinking water from thin air #HTSummit #HTChallenge https://t.co/QG52vSNXRa</p>
+            <div class="author">
+                <img src="https://via.placeholder.com/30" alt="Author">
+                <span>Hello Tomorrow</span>
+            </div>
+        </div>
+        <div class="tweet">
+            <time>9 MINUTES AGO</time>
+            <p>What's the point of recycling your old phone? It contains - among many metals - gold! Instead of mining it,</p>
+            <div class="author">
+                <img src="https://via.placeholder.com/30" alt="Author">
+                <span>Hello Tomorrow</span>
+            </div>
+        </div>
+    </div>
+    <div class="cookie-banner">
+        <span>BNP Paribas uses cookies to offer you a better browsing experience. By using our site, you accept our cookie policy</span>
+        <button>OK</button>
+    </div>
+</body>
+</html>

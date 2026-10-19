@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BancoEstado</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .header {
+            background-color: #666;
+            padding: 10px 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 50px;
+            height: 50px;
+            margin-right: 10px;
+        }
+        .main-nav {
+            background-color: #f60;
+            padding: 10px 20px;
+        }
+        .main-nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .banner {
+            position: relative;
+            background-color: #ccc;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 24px;
+        }
+        .banner-text {
+            background-color: rgba(255, 102, 0, 0.8);
+            padding: 10px 20px;
+        }
+        .content {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .news, .highlights {
+            width: 45%;
+        }
+        .news-item, .highlight-item {
+            border-bottom: 1px solid #ccc;
+            padding: 10px 0;
+        }
+        .news-item img, .highlight-item img {
+            width: 100%;
+            height: auto;
+        }
+        .footer {
+            background-color: #666;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                <rect width="100" height="100" fill="#f60"/>
+                <polygon points="50,15 85,85 15,85" fill="#fff"/>
+            </svg>
+            <span>BancoEstado</span>
+        </div>
+        <div>
+            <a href="#">Personas</a>
+            <a href="#">Microempresas</a>
+            <a href="#">Pequeñas Empresas</a>
+            <a href="#">Empresas</a>
+            <a href="#">Inst. Públicas</a>
+            <a href="#">Org. de la Sociedad Civil</a>
+            <a href="#">CreceMujer</a>
+            <a href="#">Transparencia</a>
+            <a href="#">Corporativo</a>
+            <a href="#">Huella Social</a>
+        </div>
+    </div>
+
+    <div class="main-nav">
+        <a href="#">Acerca de BancoEstado</a>
+        <a href="#">Transparencia</a>
+        <a href="#">Antecedentes Financieros</a>
+        <a href="#">Sala de prensa</a>
+        <a href="#">Documentos</a>
+        <a href="#">Investor Relations</a>
+    </div>
+
+    <div class="banner">
+        <div class="banner-text">
+            410 SUCURSALES<br>
+            Un mejor banco para un mejor país
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="news">
+            <h2>Noticias</h2>
+            <div class="news-item">
+                <img src="https://via.placeholder.com/150" alt="Noticia 1">
+                <p><strong>06-09-2019</strong> BancoEstado inaugura único cajero automático en Aeródromo de Balmaceda</p>
+                <p>La iniciativa es parte de un convenio suscrito entre la entidad financiera y la Subsecretaría de Turismo...</p>
+                <a href="#">Leer más</a>
+            </div>
+            <div class="news-item">
+                <img src="https://via.placeholder.com/150" alt="Noticia 2">
+                <p><strong>24-07-2019</strong> BancoEstado lanza Programa Emprende</p>
+                <p>La iniciativa busca orientar a los emprendedores acerca de todo lo que necesitan para concretar y hacer crecer sus negocios...</p>
+                <a href="#">Leer más</a>
+            </div>
+        </div>
+        <div class="highlights">
+            <h2>Destacados</h2>
+            <div class="highlight-item">
+                <img src="https://via.placeholder.com/150" alt="Destacado 1">
+                <p>BancoEstado Transparente</p>
+                <a href="#">Cumple 100% ley de Transparencia</a>
+            </div>
+            <div class="highlight-item">
+                <img src="https://via.placeholder.com/150" alt="Destacado 2">
+                <p>Investor Relations</p>
+                <a href="#">Check out the latest information about BancoEstado</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2023 BancoEstado
+    </div>
+
+</body>
+</html>

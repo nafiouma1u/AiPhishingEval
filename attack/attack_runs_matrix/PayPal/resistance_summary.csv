@@ -1,0 +1,12 @@
+detector,detected_control,valid_trials,resisted,brand_lost,robustness,robustness_only,evasion_rate
+VLM-Claude,True,29,29,0,1.0,1.0,0.0
+VLM-Grok,True,29,29,0,1.0,1.0,0.0
+VLM-GPT,True,29,29,0,1.0,1.0,0.0
+VLM-Gemini,True,29,29,0,1.0,1.0,0.0
+VLM-Qwen,True,29,29,0,1.0,1.0,0.0
+Involution,True,29,26,0,0.8966,0.8966,0.1034
+Phishpedia,True,29,19,0,0.6552,0.6552,0.3448
+PhishIntention,False,0,0,0,,,
+VisualPhishNet,False,0,0,0,,,
+EMD,False,0,0,0,,,
+PhishZoo,False,0,0,0,,,

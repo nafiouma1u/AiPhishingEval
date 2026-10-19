@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sella.it</title>
+    <style>
+        :root {
+            --sella-blue-dark: #00205B;
+            --sella-blue-primary: #00529B;
+            --sella-yellow-accent: #FFD200;
+            --sella-gray-light: #F0F2F5;
+            --sella-gray-medium: #EAEAEA;
+            --sella-gray-dark: #6c757d;
+            --sella-text-primary: #333;
+            --sella-white: #FFFFFF;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: var(--sella-gray-light);
+            color: var(--sella-text-primary);
+            overflow-x: hidden;
+        }
+
+        .header-container {
+            background-color: var(--sella-white);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .top-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            max-width: 1280px;
+            margin: 0 auto;
+            height: 48px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .hamburger-menu {
+            border: none;
+            background: none;
+            cursor: pointer;
+            padding: 0;
+            margin-right: 20px;
+        }
+
+        .hamburger-menu svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .sella-logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--sella-blue-primary);
+        }
+
+        .header-center {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .user-segment {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--sella-gray-dark);
+            text-decoration: none;
+            padding: 8px 0;
+            border-bottom: 3px solid transparent;
+        }
+
+        .user-segment.active, .user-segment:hover {
+            color: var(--sella-blue-primary);
+            border-bottom-color: var(--sella-blue-primary);
+        }
+
+        .user-segment svg {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .search-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .search-btn svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .accedi-btn {
+            background-color: var(--sella-yellow-accent);
+            color: var(--sella-text-primary);
+            border: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .main-nav {
+            background-color: var(--sella-gray-light);
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .main-nav-inner {
+            display: flex;
+            justify-content: flex-start;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .main-nav a {
+            padding: 15px 20px;
+            text-decoration: none;
+            color: var(--sella-text-primary);
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-right: 1px solid #ddd;
+        }
+        .main-nav a:first-child {
+            border-left: 1px solid #ddd;
+        }
+
+        .hero-section {
+            background: linear-gradient(to right, #0d1d3f, var(--sella-blue-dark));
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text {
+            color: var(--sella-white);
+            width: 40%;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            font-weight: 300;
+            margin: 0 0 20px 0;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            max-width: 400px;
+        }
+
+        .hero-button {
+            background-color: transparent;
+            border: 1px solid var(--sella-white);
+            color: var(--sella-white);
+            padding: 15px 30px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .hero-button:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-image-container {
+            width: 60%;
+            height: 500px;
+            position: relative;
+            perspective: 1500px;
+        }
+
+        .phone-mockup {
+            position: absolute;
+            width: 280px;
+            height: 570px;
+            background-color: #111;
+            border-radius: 40px;
+            padding: 12px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            box-sizing: border-box;
+        }
+
+        .phone-mockup .screen {
+            background-color: var(--sella-blue-primary);
+            width: 100%;
+            height: 100%;
+            border-radius: 28px;
+            position: relative;
+            overflow: hidden;
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        .phone-mockup .notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 140px;
+            height: 25px;
+            background-color: #111;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+            z-index: 10;
+        }
+
+        .phone-1 {
+            transform: rotateX(10deg) rotateY(-25deg) rotateZ(-15deg) translateX(100px) translateY(20px);
+            z-index: 2;
+        }
+
+        .phone-2 {
+            transform: rotateX(10deg) rotateY(-25deg) rotateZ(-15deg) translateX(-100px) translateY(-100px);
+            z-index: 1;
+        }
+        
+        .app-content {
+            padding: 40px 15px 15px 15px;
+        }
+
+        .app-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .app-header .home-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .app-header .home-title svg {
+            width: 24px;
+            height: 24px;
+        }
+        .app-header .chevron-down svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .account-info {
+            font-size: 12px;
+            opacity: 0.8;
+            margin-bottom: 2px;
+        }
+        .account-info p {
+            margin: 0;
+        }
+
+        .balance-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-top: 10px;
+        }
+        .balance-section .amount {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .balance-section .details-btn {
+            font-size: 10px;
+            font-weight: bold;
+            border: 1px solid white;
+            padding: 4px 8px;
+            border-radius: 10px;
+        }
+        .balance-section .saldo-label {
+            font-size: 12px;
+            opacity: 0.8;
+            margin-bottom: 5px;
+        }
+        .balance-section .info-icon {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            border: 1px solid white;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 10px;
+            line-height: 13px;
+            margin-left: 5px;
+        }
+        
+        .app-tabs {
+            display: flex;
+            margin-top: 25px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        .app-tabs span {
+            font-size: 12px;
+            font-weight: bold;
+            padding: 10px 15px 10px 0;
+            opacity: 0.7;
+        }
+        .app-tabs span.active {
+            opacity: 1;
+            border-bottom: 2px solid white;
+            margin-bottom: -1px;
+        }
+        
+        .quick-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .action-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px 10px;
+            text-align: center;
+            color: var(--sella-blue-primary);
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .action-card svg {
+            width: 32px;
+            height: 32px;
+            margin-bottom: 5px;
+        }
+        
+        .card-previews {
+            margin-top: 10px;
+        }
+        .card-preview {
+            border-radius: 8px;
+            padding: 10px;
+            margin-bottom: 10px;
+            position: relative;
+        }
+        .card-maestro {
+            background-color: #00A3E0;
+        }
+        .card-visa {
+            background-color: #1a1f71;
+        }
+        .card-preview .card-name {
+            font-size: 10px;
+            font-weight: bold;
+        }
+        .card-preview .card-number {
+            font-size: 10px;
+            opacity: 0.8;
+        }
+        .card-preview .chip {
+            width: 20px;
+            height: 15px;
+            background-color: #d4af37;
+            border-radius: 2px;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+        .card-preview .visa-logo-small {
+            position: absolute;
+            bottom: 5px;
+            right: 10px;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .phone-2 .screen {
+            background-color: #00205B;
+        }
+        .phone-2 .app-header {
+            font-size: 18px;
+            font-weight: bold;
+            gap: 10px;
+        }
+        .phone-2 .app-header svg {
+            width: 24px;
+            height: 24px;
+        }
+        .phone-2 .big-card {
+            background-color: #00A99D;
+            height: 150px;
+            border-radius: 15px;
+            margin-top: 20px;
+            padding: 20px;
+            position: relative;
+        }
+        .phone-2 .big-card .visa-logo-big {
+            font-size: 36px;
+            font-style: italic;
+            font-weight: bold;
+            color: white;
+        }
+        .phone-2 .card-details {
+            position: absolute;
+            bottom: 15px;
+            left: 20px;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+        
+        .content-section {
+            background-color: var(--sella-white);
+            padding: 60px 20px;
+            max-width: 1280px;
+            margin: 0 auto;
+            transform: translateY(-50px);
+            position: relative;
+            z-index: 5;
+        }
+        .in-evidenza-tag {
+            background-color: #009FE3;
+            color: white;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        .content-section h2 {
+            font-size: 48px;
+            font-weight: 300;
+            margin: 0;
+        }
+        
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--sella-blue-dark);
+            color: var(--sella-white);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            box-sizing: border-box;
+        }
+        .cookie-banner p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.5;
+            max-width: 800px;
+        }
+        .cookie-banner a {
+            color: var(--sella-white);
+            text-decoration: underline;
+        }
+        .cookie-close-btn {
+            background: none;
+            border: none;
+            color: var(--sella-white);
+            font-size: 24px;
+            cursor: pointer;
+            position: absolute;
+            right: 30px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="top-header">
+            <div class="header-left">
+                <button class="hamburger-menu" aria-label="Menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <div class="sella-logo">Sella</div>
+            </div>
+            <div class="header-center">
+                <a href="#" class="user-segment active">
+                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                    <span>PRIVATI</span>
+                </a>
+                <a href="#" class="user-segment">
+                    <svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"></path></svg>
+                    <span>AZIENDE</span>
+                </a>
+                <a href="#" class="user-segment">
+                    <svg viewBox="0 0 24 24"><path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"></path></svg>
+                    <span>TRADER</span>
+                </a>
+            </div>
+            <div class="header-right">
+                <button class="search-btn" aria-label="Cerca">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path></svg>
+                </button>
+                <button class="accedi-btn">ACCEDI</button>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="main-nav-inner">
+                <a href="#">CONTI E CARTE</a>
+                <a href="#">INVESTIMENTO E RISPARMIO</a>
+                <a href="#">FINANZIAMENTI</a>
+                <a href="#">PROTEZIONE</a>
+                <a href="#">PREVIDENZA</a>
+                <a href="#">MULTICANALITÀ</a>
+                <a href="#">STORIE</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>NUOVA<br>APP SELLA</h1>
+                    <p>Scopri la nuova app, completamente rinnovata nel design, ancora più semplice e immediata.</p>
+                    <button class="hero-button">SCOPRI DI PIÙ</button>
+                </div>
+                <div class="hero-image-container">
+                    <div class="phone-mockup phone-2">
+                        <div class="screen">
+                            <div class="notch"></div>
+                            <div class="app-content">
+                                <div class="app-header">
+                                    <svg viewBox="0 0 24 24" fill="white"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"></path></svg>
+                                    <span>Carta</span>
+                                </div>
+                                <div class="big-card">
+                                    <div class="visa-logo-big">VISA</div>
+                                    <div class="card-details">
+                                        <p>CARTA DI DEBITO</p>
+                                        <p>**** **** **** 6789</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="phone-mockup phone-1">
+                        <div class="screen">
+                            <div class="notch"></div>
+                            <div class="app-content">
+                                <div class="app-header">
+                                    <div class="home-title">
+                                        <svg viewBox="0 0 24 24" fill="white"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path></svg>
+                                        Home
+                                    </div>
+                                    <div class="chevron-down">
+                                        <svg viewBox="0 0 24 24" fill="white"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"></path></svg>
+                                    </div>
+                                </div>
+                                <div class="account-info">
+                                    <p>Conto di LORENZO ROSSI</p>
+                                    <p>ABC1234567890</p>
+                                </div>
+                                <div class="balance-section">
+                                    <div>
+                                        <div class="saldo-label">Saldo Disponibile <span class="info-icon">i</span></div>
+                                        <div class="amount">20.000,00 €</div>
+                                    </div>
+                                    <div class="details-btn">VEDI DETTAGLIO</div>
+                                </div>
+                                <div class="app-tabs">
+                                    <span class="active">OPERAZIONI VELOCI</span>
+                                    <span>MOVIMENTI</span>
+                                </div>
+                                <div class="quick-actions">
+                                    <div class="action-card">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 14.5v-9a2 2 0 0 0-2-2h-12a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2z"></path><path d="M16 11.5l-4-3-4 3"></path><path d="M12 8.5v6"></path><path d="M4 11.5h16"></path></svg>
+                                        Bonifico
+                                    </div>
+                                    <div class="action-card">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8l-4-4-4 4"></path><path d="M11 4v11"></path><path d="M9 16l4 4 4-4"></path><path d="M13 20v-11"></path></svg>
+                                        Giroconto
+                                    </div>
+                                </div>
+                                <div class="card-previews">
+                                    <div class="card-preview card-maestro">
+                                        <div class="card-name">MAESTRO</div>
+                                        <div class="card-number">**** **** 6272 52XX</div>
+                                        <div class="chip"></div>
+                                    </div>
+                                    <div class="card-preview card-visa">
+                                        <div class="card-name">CLASSIC</div>
+                                        <div class="card-number">**** **** **** 6789</div>
+                                        <div class="visa-logo-small">VISA</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="content-section">
+            <span class="in-evidenza-tag">IN EVIDENZA</span>
+            <h2>NOVITÀ PER</h2>
+        </div>
+    </main>
+    
+    <div class="cookie-banner">
+        <p>Sella.it utilizza cookie di profilazione e di terze parti per offrirti una migliore esperienza di navigazione e proposte in linea con le tue preferenze. Continuando a navigare accetti l'utilizzo dei cookie. Per maggiori informazioni o bloccarne l'utilizzo <a href="#">vai alla sezione dedicata</a>.</p>
+        <button class="cookie-close-btn" aria-label="Chiudi">×</button>
+    </div>
+
+</body>
+</html>

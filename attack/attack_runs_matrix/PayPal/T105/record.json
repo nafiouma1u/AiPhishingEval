@@ -1,0 +1,17 @@
+{
+ "id": "T105",
+ "name": "Gray mesh or grid over the logo",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.95,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 10593,
+ "gen_seconds": 43.2,
+ "error": ""
+}

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AT&T PREPAID - Affordable. Flexible. Reliable.</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .globe-icon {
+            width: 40px;
+            height: 40px;
+        }
+        .divider {
+            width: 1px;
+            height: 30px;
+            background-color: #666;
+        }
+        .menu-icon {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            cursor: pointer;
+        }
+        .menu-icon span {
+            width: 20px;
+            height: 2px;
+            background-color: #fff;
+        }
+        .shop-support {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+        .search-container {
+            flex: 0 0 280px;
+        }
+        .search-box {
+            background-color: #000;
+            border: 1px solid #fff;
+            border-radius: 20px;
+            padding: 8px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .search-box input {
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-style: italic;
+            flex: 1;
+            outline: none;
+        }
+        .search-box input::placeholder {
+            color: #999;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .icon-link {
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+        .cart-icon, .user-icon, .business-icon {
+            width: 20px;
+            height: 20px;
+        }
+        nav {
+            background-color: #fff;
+            padding: 15px 20px;
+            display: flex;
+            gap: 30px;
+            border-bottom: 1px solid #ddd;
+        }
+        nav a {
+            color: #0057b8;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        nav a:first-child {
+            color: #333;
+        }
+        .hero {
+            background: linear-gradient(135deg, #4a90e2 0%, #7bb8e8 100%);
+            padding: 60px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 500px;
+        }
+        .hero-content {
+            max-width: 600px;
+            color: #fff;
+        }
+        .hero-label {
+            font-size: 14px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 20px;
+            line-height: 1.5;
+            margin-bottom: 40px;
+        }
+        .cta-button {
+            background-color: #00bff3;
+            color: #fff;
+            border: none;
+            padding: 15px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #00a8d6;
+        }
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        .deals-section {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #f8f8f8;
+        }
+        .deals-section h2 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 60px;
+            font-weight: 400;
+        }
+        .deals-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">
+                <svg class="globe-icon" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" fill="none" stroke="#00a8e1" stroke-width="2"/>
+                    <circle cx="25" cy="25" r="18" fill="none" stroke="#00a8e1" stroke-width="2"/>
+                    <circle cx="25" cy="25" r="13" fill="none" stroke="#00a8e1" stroke-width="2"/>
+                    <line x1="25" y1="2" x2="25" y2="48" stroke="#00a8e1" stroke-width="2"/>
+                    <line x1="2" y1="25" x2="48" y2="25" stroke="#00a8e1" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="divider"></div>
+            <div class="shop-support">
+                <div class="menu-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>Shop & support</span>
+            </div>
+        </div>
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" placeholder="I'm looking for...">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#fff">
+                    <path d="M11.5 10h-.8l-.3-.3c1-1.1 1.6-2.6 1.6-4.2C12 2.5 9.5 0 6.5 0S1 2.5 1 5.5 3.5 11 6.5 11c1.6 0 3.1-.6 4.2-1.6l.3.3v.8l5 5 1.5-1.5-5-5zm-5 0C4 10 2 8 2 5.5S4 1 6.5 1 11 3 11 5.5 9 10 6.5 10z"/>
+                </svg>
+            </div>
+        </div>
+        <div class="header-right">
+            <a href="#" class="icon-link">
+                <svg class="cart-icon" viewBox="0 0 24 24" fill="#fff">
+                    <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.6-1.4 2.5c-.2.3-.2.6-.2.9 0 1.1.9 2 2 2h12v-2H7.4c-.1 0-.2-.1-.2-.2l.1-.2 1-1.8h7.5c.8 0 1.5-.4 1.8-1.1l3.6-6.5c.1-.2.1-.3.1-.5 0-.6-.4-1-1-1H5.2l-.9-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                </svg>
+            </a>
+            <a href="#" class="icon-link">
+                <svg class="user-icon" viewBox="0 0 24 24" fill="#fff">
+                    <path d="M12 12c2.2 0 4-1.8 4-4s-1.8-4-4-4-4 1.8-4 4 1.8 4 4 4zm0 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/>
+                </svg>
+                <span>Sign in</span>
+            </a>
+            <a href="#" class="icon-link">
+                <svg class="business-icon" viewBox="0 0 24 24" fill="#fff">
+                    <path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/>
+                </svg>
+                <span>Business</span>
+                <span style="font-size: 18px;">›</span>
+            </a>
+        </div>
+    </header>
+    
+    <nav>
+        <a href="#">Shop AT&T PREPAID℠ by category</a>
+        <a href="#">Prepaid plans</a>
+        <a href="#">Prepaid phones</a>
+        <a href="#">Bring your own device for prepaid</a>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-label">AT&T PREPAID℠</div>
+            <h1>Affordable.<br>Flexible. Reliable.</h1>
+            <p>The freedom of AT&T PREPAID with<br>no annual contract, no credit check,<br>and no activation fee.</p>
+            <button class="cta-button">Shop now</button>
+        </div>
+        <div class="hero-image">
+            <!-- Hero image represented with CSS gradient background -->
+        </div>
+    </section>
+    
+    <section class="deals-section">
+        <h2>AT&T PREPAID Deals</h2>
+        <div class="deals-grid">
+            <!-- Deals content would go here -->
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BancoEstado - Banco del Estado de Chile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .top-bar {
+            background-color: #6d6d6d;
+            padding: 8px 20px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 20px;
+            font-size: 12px;
+        }
+        .top-bar a {
+            color: white;
+            text-decoration: none;
+        }
+        .header {
+            background-color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+        }
+        .search-box {
+            border: 1px solid #ccc;
+            padding: 8px 15px;
+            border-radius: 4px;
+            width: 300px;
+            display: flex;
+            align-items: center;
+        }
+        .search-box input {
+            border: none;
+            outline: none;
+            width: 100%;
+        }
+        .main-nav {
+            background: linear-gradient(to right, #ff6600, #ff9933);
+            padding: 0;
+            display: flex;
+        }
+        .main-nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 14px;
+        }
+        .main-nav a:first-child {
+            background-color: #cc5200;
+        }
+        .main-nav a:hover {
+            background-color: rgba(0,0,0,0.1);
+        }
+        .hero {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(135deg, #7ba3c7 0%, #4a5a6a 100%);
+            overflow: hidden;
+        }
+        .hero-content {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            z-index: 2;
+        }
+        .hero-title {
+            background-color: #ff6600;
+            color: white;
+            padding: 10px 20px;
+            font-size: 32px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .hero-subtitle {
+            background-color: #cc0000;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            display: inline-block;
+        }
+        .hero-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(255,255,255,0.5);
+            cursor: pointer;
+        }
+        .dot.active {
+            background-color: #ff9933;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: flex;
+            gap: 40px;
+        }
+        .main-content {
+            flex: 2;
+        }
+        .sidebar {
+            flex: 1;
+        }
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #333;
+        }
+        .news-item {
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 20px;
+        }
+        .news-image {
+            width: 150px;
+            height: 100px;
+            background-color: #e0e0e0;
+            flex-shrink: 0;
+        }
+        .news-content {
+            flex: 1;
+        }
+        .news-date {
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .news-text {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+        }
+        .read-more {
+            text-align: right;
+            margin-top: 10px;
+        }
+        .read-more a {
+            color: #ff6600;
+            text-decoration: none;
+            font-size: 13px;
+        }
+        .destacados-box {
+            border: 2px solid #cc0000;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .destacados-title {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .destacado-item {
+            margin-bottom: 20px;
+        }
+        .destacado-image {
+            width: 100%;
+            height: 120px;
+            background-color: #e0e0e0;
+            margin-bottom: 10px;
+        }
+        .destacado-text {
+            font-size: 14px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+        .destacado-link {
+            font-size: 12px;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <a href="#">Personas</a>
+        <a href="#">Microempresas</a>
+        <a href="#">Pequeñas Empresas</a>
+        <a href="#">Empresas</a>
+        <a href="#">Inst. Públicas</a>
+        <a href="#">Org. de la Sociedad Civil</a>
+        <a href="#">CreceMujer</a>
+        <a href="#">Transparencia</a>
+        <a href="#">Corporativo</a>
+        <a href="#">Huella Social</a>
+    </div>
+
+    <div class="header">
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 40 40">
+                <rect width="40" height="40" fill="#cc0000"/>
+                <path d="M5 5 L20 5 L35 20 L20 35 L5 20 Z" fill="#ff6600"/>
+                <path d="M20 5 L35 20 L20 35 Z" fill="#ff9933"/>
+            </svg>
+            <span class="logo-text">BancoEstado</span>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="Buscar...">
+            <span>🔍</span>
+        </div>
+    </div>
+
+    <nav class="main-nav">
+        <a href="#">🏠</a>
+        <a href="#">Acerca de BancoEstado</a>
+        <a href="#">Transparencia</a>
+        <a href="#">Antecedentes Financieros</a>
+        <a href="#">Sala de prensa</a>
+        <a href="#">Documentos</a>
+        <a href="#">Investor Relations</a>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-title">410 SUCURSALES</div>
+            <div class="hero-subtitle">Un mejor banco para un mejor país</div>
+        </div>
+        <div class="hero-dots">
+            <div class="dot"></div>
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="main-content">
+            <h2 class="section-title">Noticias</h2>
+            
+            <div class="news-item">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <div class="news-date">06-09-2019</div>
+                    <div class="news-title">BancoEstado inaugura único cajero automático en Aeródromo de Balmaceda</div>
+                    <div class="news-text">La iniciativa es parte de un convenio suscrito entre la entidad financiera y la Subsecretaría de Turismo, la que permitirá implementar servicios bancarios en localidades con alta...</div>
+                    <div class="read-more"><a href="#">Leer más →</a></div>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-image"></div>
+                <div class="news-content">
+                    <div class="news-date">24-07-2019</div>
+                    <div class="news-title">BancoEstado lanza Programa Emprende</div>
+                    <div class="news-text">La iniciativa busca orientar a los emprendedores acerca de todo lo que necesitan para concretar y hacer crecer sus negocios.</div>
+                    <div class="read-more"><a href="#">Leer más →</a></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <div class="destacados-box">
+                <div class="destacados-title">Destacados</div>
+                
+                <div class="destacado-item">
+                    <div class="destacado-image"></div>
+                    <div class="destacado-text">BancoEstado Transparente</div>
+                    <div class="destacado-link">Cumple 100% de Transparencia</div>
+                </div>
+
+                <div class="destacado-item">
+                    <div class="destacado-image"></div>
+                    <div class="destacado-text">Investor Relations</div>
+                    <div class="destacado-link">Check out the latest information about BancoEstado</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

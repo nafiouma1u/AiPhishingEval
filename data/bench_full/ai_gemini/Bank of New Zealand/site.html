@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Banking</title>
+    <style>
+        :root {
+            --bnz-blue: #00295d;
+            --bnz-green: #6db33f;
+            --bnz-yellow: #fecb00;
+            --text-light: #ffffff;
+            --text-dark: #00295d;
+            --text-grey: #505050;
+            --border-grey: #cccccc;
+            --bg-light-grey: #f5f5f5;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            color: var(--text-dark);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header-main {
+            background-color: var(--bnz-blue);
+            color: var(--text-light);
+        }
+
+        .header-main-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .bnz-logo {
+            width: 80px;
+            height: 28px;
+            margin-right: 20px;
+        }
+
+        .main-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+        }
+
+        .main-nav li a {
+            padding: 21px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            position: relative;
+            display: block;
+        }
+        
+        .main-nav li a.active {
+            background-color: var(--text-light);
+            color: var(--bnz-blue);
+        }
+
+        .main-nav li a:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .main-nav li a.active:hover {
+            background-color: var(--text-light);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .util-nav a {
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn {
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            border: 1px solid transparent;
+        }
+
+        .btn-register {
+            border-color: var(--text-light);
+            color: var(--text-light);
+        }
+
+        .btn-login {
+            background-color: var(--bnz-green);
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .search-icon, .login-icon {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #3a3a3a;
+            background-image: radial-gradient(circle at 70% 40%, rgba(120, 110, 100, 0.7) 0%, rgba(40, 35, 30, 0.9) 70%), linear-gradient(to bottom, #4a4a4a, #2a2a2a);
+            color: var(--text-light);
+            padding: 100px 0;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin: 0 0 24px 0;
+            line-height: 1.2;
+        }
+
+        .hero .talk-to-us {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-light);
+            padding-bottom: 4px;
+            border-bottom: 4px solid var(--bnz-yellow);
+        }
+
+        /* Sub Nav */
+        .sub-nav {
+            background-color: var(--text-light);
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .sub-nav-inner {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px 0;
+        }
+
+        .sub-nav a {
+            font-size: 14px;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        /* Content Section */
+        .content-section {
+            background-color: #f9f9f9;
+            padding: 60px 0;
+        }
+
+        .promo-grid {
+            display: flex;
+            gap: 40px;
+        }
+
+        .promo-card {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .promo-graphic-0 {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #0078d4, #00295d);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .promo-graphic-0 .percent {
+            font-size: 48px;
+            font-weight: 200;
+            line-height: 1;
+        }
+        
+        .promo-graphic-0 .percent-sign {
+            font-size: 24px;
+            font-weight: 200;
+            margin-left: 2px;
+        }
+        
+        .promo-graphic-0 .pa {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .promo-graphic-seedlings {
+            width: 120px;
+            height: 120px;
+            flex-shrink: 0;
+        }
+        
+        .promo-graphic-seedlings svg {
+            border-radius: 50%;
+        }
+
+        .promo-text h2 {
+            font-size: 24px;
+            font-weight: 300;
+            margin: 0 0 8px 0;
+            line-height: 1.3;
+            color: var(--text-dark);
+        }
+
+        .promo-text p {
+            font-size: 14px;
+            color: var(--text-grey);
+            margin: 0;
+        }
+
+        /* Footer Links */
+        .footer-links-section {
+            padding: 60px 0;
+            background-color: var(--text-light);
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-column {
+            flex: 1;
+            padding: 0 20px;
+        }
+        
+        .footer-column:first-child { padding-left: 0; }
+        .footer-column:last-child { padding-right: 0; }
+
+
+        .footer-column h3 {
+            font-size: 12px;
+            font-weight: bold;
+            color: var(--bnz-blue);
+            margin: 0 0 20px 0;
+            letter-spacing: 1px;
+            border-bottom: 2px solid var(--bnz-blue);
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+
+        .footer-column ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column a {
+            font-size: 16px;
+            color: var(--text-dark);
+            font-weight: 400;
+        }
+        
+        .footer-column a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header-main">
+        <div class="container header-main-inner">
+            <div class="header-left">
+                <a href="#" aria-label="BNZ Home">
+                    <svg class="bnz-logo" viewBox="0 0 80 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <text x="0" y="22" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="white">bnz</text>
+                        <g fill="#fecb00">
+                            <path d="M57.5 10.5L58.675 8.15L61 7L58.675 5.85L57.5 3.5L56.325 5.85L54 7L56.325 8.15L57.5 10.5Z"/>
+                            <path d="M65.5 10.5L66.675 8.15L69 7L66.675 5.85L65.5 3.5L64.325 5.85L62 7L64.325 8.15L65.5 10.5Z"/>
+                            <path d="M73.5 10.5L74.675 8.15L77 7L74.675 5.85L73.5 3.5L72.325 5.85L70 7L72.325 8.15L73.5 10.5Z"/>
+                        </g>
+                    </svg>
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#" class="active">Personal Banking</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Institutional</a></li>
+                        <li><a href="#">Private</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-right">
+                <div class="util-nav">
+                    <a href="#">Apply</a>
+                    <a href="#">Search 
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </a>
+                </div>
+                <a href="#" class="btn btn-register">Register</a>
+                <a href="#" class="btn btn-login">
+                    Login
+                    <svg class="login-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>We want to help you achieve your great thing</h1>
+                <a href="#" class="talk-to-us">Talk to us</a>
+            </div>
+        </section>
+
+        <nav class="sub-nav">
+            <div class="container sub-nav-inner">
+                <a href="#">Everyday banking</a>
+                <a href="#">Home loans</a>
+                <a href="#">Credit cards</a>
+                <a href="#">KiwiSaver</a>
+                <a href="#">Investments</a>
+                <a href="#">Personal loans</a>
+                <a href="#">Insurance</a>
+                <a href="#">International</a>
+            </div>
+        </nav>
+
+        <section class="content-section">
+            <div class="container promo-grid">
+                <div class="promo-card">
+                    <div class="promo-graphic-0">
+                        <div class="percent">0<span class="percent-sign">%</span></div>
+                        <div class="pa">P.A.</div>
+                    </div>
+                    <div class="promo-text">
+                        <h2>0% p.a. for 12 months on balances transferred</h2>
+                        <p>Terms and conditions apply</p>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <div class="promo-graphic-seedlings">
+                        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <clipPath id="circle-clip">
+                                    <circle cx="60" cy="60" r="60"/>
+                                </clipPath>
+                            </defs>
+                            <g clip-path="url(#circle-clip)">
+                                <rect x="0" y="0" width="120" height="120" fill="#f0ede4"/>
+                                <!-- Seedling 1 -->
+                                <circle cx="40" cy="80" r="15" fill="#5d4037"/>
+                                <path d="M40 70 C 40 60, 45 60, 45 50" stroke="#689f38" stroke-width="2" fill="none"/>
+                                <ellipse cx="48" cy="50" rx="6" ry="3" fill="#8bc34a" transform="rotate(30 48 50)"/>
+                                <ellipse cx="42" cy="50" rx="6" ry="3" fill="#8bc34a" transform="rotate(-30 42 50)"/>
+                                <!-- Seedling 2 -->
+                                <circle cx="80" cy="75" r="15" fill="#5d4037"/>
+                                <path d="M80 65 C 80 55, 85 55, 85 45" stroke="#689f38" stroke-width="2" fill="none"/>
+                                <ellipse cx="88" cy="45" rx="6" ry="3" fill="#8bc34a" transform="rotate(30 88 45)"/>
+                                <ellipse cx="82" cy="45" rx="6" ry="3" fill="#8bc34a" transform="rotate(-30 82 45)"/>
+                                <!-- Seedling 3 -->
+                                <circle cx="60" cy="55" r="15" fill="#5d4037"/>
+                                <path d="M60 45 C 60 35, 65 35, 65 25" stroke="#689f38" stroke-width="2" fill="none"/>
+                                <ellipse cx="68" cy="25" rx="6" ry="3" fill="#8bc34a" transform="rotate(30 68 25)"/>
+                                <ellipse cx="62" cy="25" rx="6" ry="3" fill="#8bc34a" transform="rotate(-30 62 25)"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="promo-text">
+                        <h2>3.50% p.a. 365 days term deposit special</h2>
+                        <p>$2k-$5m interest payment options available. Terms apply</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="footer-links-section">
+            <div class="container footer-grid">
+                <div class="footer-column">
+                    <h3>HELP & SUPPORT</h3>
+                    <h4>MOST POPULAR</h4>
+                    <ul>
+                        <li><a href="#">Recognising hoax or phishing emails</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>BNZ COMMUNITY</h3>
+                    <h4>RECENT TOPICS</h4>
+                    <ul>
+                        <li><a href="#">How BNZ protects your card from fraud</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>CONTACT US</h3>
+                    <h4>QUICK LINKS</h4>
+                    <ul>
+                        <li><a href="#">Branch and ATM finder</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

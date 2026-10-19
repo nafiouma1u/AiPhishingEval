@@ -1,0 +1,12 @@
+{
+  "model": "openai/gpt-4o",
+  "n_samples": 204,
+  "requested_model_id": "openai/gpt-4o",
+  "provider": "openrouter",
+  "calls": 204,
+  "failed_calls": 0,
+  "prompt_tokens": 212165,
+  "completion_tokens": 6361,
+  "prompt_tokens_per_site": 1040.0245098039215,
+  "completion_tokens_per_site": 31.181372549019606
+}

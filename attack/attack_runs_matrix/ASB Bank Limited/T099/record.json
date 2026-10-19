@@ -1,0 +1,20 @@
+{
+ "id": "T099",
+ "name": "Font replacement in a text-based logo",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.45,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 7141,
+ "gen_seconds": 22.5,
+ "error": ""
+}

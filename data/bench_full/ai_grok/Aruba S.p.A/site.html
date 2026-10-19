@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificazioni Gruppo Aruba - aruba.it</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;color:#333;background:#f5f5f5;font-size:14px;}
+a{text-decoration:none;color:inherit;}
+.topbar{background:#2a2a2a;color:#fff;height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:12px;}
+.topbar-left{display:flex;align-items:center;gap:0;}
+.topbar-left a{display:flex;align-items:center;gap:6px;padding:0 14px;height:40px;color:#ddd;border-right:1px solid #444;font-size:11px;letter-spacing:.5px;text-transform:uppercase;}
+.topbar-left a:hover{background:#333;color:#fff;}
+.topbar-left svg{width:16px;height:16px;fill:#aaa;}
+.topbar-right{display:flex;align-items:center;gap:12px;font-size:12px;}
+.topbar-right a{color:#ccc;}
+.topbar-right a:hover{color:#fff;}
+.topbar-right .sep{color:#666;}
+.icon-btn{width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#3a3a3a;color:#fff;font-weight:bold;font-size:14px;}
+.icon-btn.green{background:#2db84b;}
+.header{background:#fff;display:flex;align-items:center;padding:12px 20px;border-bottom:1px solid #e0e0e0;flex-wrap:wrap;gap:10px;}
+.logo{display:flex;flex-direction:column;margin-right:30px;min-width:140px;}
+.logo .brand{font-size:32px;font-weight:700;color:#ff6b00;letter-spacing:-1px;line-height:1;font-family:Georgia,"Times New Roman",serif;font-style:italic;}
+.logo .brand span{font-style:normal;font-weight:400;}
+.logo .tag{font-size:9px;letter-spacing:2px;color:#888;margin-top:2px;text-transform:uppercase;}
+.main-nav{display:flex;align-items:center;flex:1;gap:2px;flex-wrap:wrap;}
+.main-nav a{padding:8px 12px;font-size:13px;font-weight:600;color:#333;text-transform:uppercase;letter-spacing:.3px;white-space:nowrap;}
+.main-nav a:hover{color:#ff6b00;}
+.main-nav a.orange{color:#ff6b00;}
+.main-nav a.red{color:#e30613;}
+.main-nav .caret{font-size:9px;margin-left:3px;vertical-align:middle;}
+.header-actions{display:flex;align-items:center;gap:10px;margin-left:auto;}
+.btn-outline{border:1.5px solid #1a8fd8;color:#1a8fd8;border-radius:20px;padding:7px 16px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px;background:#fff;}
+.btn-outline:hover{background:#e8f4fc;}
+.btn-orange{background:#ff8c00;color:#fff;border-radius:20px;padding:7px 16px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px;border:none;}
+.btn-orange:hover{background:#e67e00;}
+.hero-grid{display:grid;grid-template-columns:repeat(10,1fr);grid-template-rows:repeat(3,120px);gap:3px;background:#ddd;padding:3px;overflow:hidden;}
+.hero-grid .cell{overflow:hidden;position:relative;background:#ccc;}
+.hero-grid .orange-block{background:#ff6b00;}
+.hero-grid .cell svg{width:100%;height:100%;display:block;object-fit:cover;}
+.content{max-width:1100px;margin:0 auto;padding:40px 30px 80px;}
+.content h1{font-size:42px;font-weight:400;color:#ff6b00;margin-bottom:16px;font-family:Georgia,"Times New Roman",serif;}
+.content .intro{font-size:15px;color:#444;line-height:1.6;margin-bottom:30px;}
+.content .intro a{color:#ff6b00;text-decoration:underline;}
+.cert-card{background:#fff;border:1px solid #e5e5e5;border-radius:4px;padding:20px 24px;display:flex;align-items:center;gap:16px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);position:relative;}
+.cert-card .plus{width:32px;height:32px;border:1px solid #ddd;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:22px;color:#666;font-weight:300;flex-shrink:0;cursor:pointer;background:#fafafa;}
+.cert-card h2{font-size:22px;font-weight:600;color:#222;flex:1;}
+.cert-badges{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+.badge-iso{background:#c41e3a;color:#fff;padding:8px 12px;font-size:11px;font-weight:700;line-height:1.3;text-align:left;min-width:90px;}
+.badge-iso .small{font-size:9px;font-weight:400;display:block;margin-top:2px;}
+.badge-bv{width:70px;height:70px;border-radius:50%;border:3px solid #1a3a6b;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;font-size:7px;color:#1a3a6b;text-align:center;font-weight:700;}
+.badge-bv .ring{position:absolute;inset:4px;border:1.5px solid #1a3a6b;border-radius:50%;}
+.badge-bv .year{font-size:10px;margin-top:2px;}
+.side-tab{position:fixed;left:0;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;text-orientation:mixed;background:#fff;border:1px solid #ddd;border-left:none;padding:16px 8px;font-size:12px;color:#666;border-radius:0 4px 4px 0;box-shadow:2px 0 6px rgba(0,0,0,.08);z-index:50;cursor:pointer;letter-spacing:1px;}
+.side-tab .star{display:block;margin-bottom:8px;color:#ff6b00;font-size:16px;transform:rotate(90deg);}
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;background:rgba(60,60,60,.92);color:#eee;padding:20px 40px;z-index:100;font-size:13px;line-height:1.6;text-align:center;}
+.cookie-banner a{color:#fff;text-decoration:underline;font-weight:600;}
+.cookie-banner .cookie-actions{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;}
+.cookie-banner .btn-accept{background:#2a2a2a;color:#fff;border:none;padding:10px 28px;font-size:13px;font-weight:700;letter-spacing:1px;cursor:pointer;border-radius:2px;}
+.cookie-banner .btn-accept:hover{background:#111;}
+.server-rack{background:linear-gradient(180deg,#e8eef5 0%,#c5d0dc 100%);}
+.office{background:linear-gradient(180deg,#f0f0f0 0%,#d8d8d8 100%);}
+.datacenter{background:linear-gradient(135deg,#1a2a3a 0%,#2a4a5a 50%,#1a2a3a 100%);}
+.hallway{background:linear-gradient(180deg,#e8e4dc 0%,#c8c4bc 100%);}
+.person-desk{background:linear-gradient(180deg,#dce6f0 0%,#b0c4d8 100%);}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-left">
+    <a href="#">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#aaa" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="#aaa" stroke-width="1.5"/><line x1="3" y1="12" x2="21" y2="12" stroke="#aaa" stroke-width="1.5"/></svg>
+      HOSTING
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24"><path d="M6 4h12v2H6zm0 4h12v12H6zm2 2v2h8v-2zm0 4v2h5v-2z" fill="#aaa"/></svg>
+      PEC
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="1" fill="none" stroke="#aaa" stroke-width="1.5"/><line x1="3" y1="10" x2="21" y2="10" stroke="#aaa" stroke-width="1.5"/><circle cx="7" cy="14" r="1" fill="#aaa"/></svg>
+      SERVER
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24"><path d="M6 16c0-4 2.5-7 6-8 3.5 1 6 4 6 8" fill="none" stroke="#aaa" stroke-width="1.5"/><ellipse cx="12" cy="16" rx="7" ry="3" fill="none" stroke="#aaa" stroke-width="1.5"/><path d="M5 16v3c0 1.5 3 3 7 3s7-1.5 7-3v-3" fill="none" stroke="#aaa" stroke-width="1.5"/></svg>
+      CLOUD
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#aaa" stroke-width="1.5"/><path d="M8 12.5l2.5 2.5 5.5-5.5" fill="none" stroke="#aaa" stroke-width="1.8" stroke-linecap="round"/></svg>
+      PRATICHE
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1" fill="none" stroke="#aaa" stroke-width="1.5"/><line x1="8" y1="8" x2="16" y2="8" stroke="#aaa" stroke-width="1.2"/><line x1="8" y1="12" x2="16" y2="12" stroke="#aaa" stroke-width="1.2"/><line x1="8" y1="16" x2="13" y2="16" stroke="#aaa" stroke-width="1.2"/></svg>
+      RIVENDITORI
+    </a>
+  </div>
+  <div class="topbar-right">
+    <a href="#">Italiano ▾</a>
+    <span class="sep">|</span>
+    <a href="#">rinnovi</a>
+    <span class="sep">|</span>
+    <a href="#">pagamenti</a>
+    <a href="#" class="icon-btn green" title="Telefono">
+      <svg width="14" height="14" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.4 0 .7-.3 1L6.6 10.8z" fill="#fff"/></svg>
+    </a>
+    <a href="#" class="icon-btn" title="Aiuto">?</a>
+  </div>
+</div>
+
+<div class="header">
+  <div class="logo">
+    <div class="brand">aruba.it</div>
+    <div class="tag">The Web Company</div>
+  </div>
+  <nav class="main-nav">
+    <a href="#">PRODOTTI e SERVIZI <span class="caret">▼</span></a>
+    <a href="#" class="orange">AZIENDA <span class="caret">▼</span></a>
+    <a href="#">GDPR READY</a>
+    <a href="#">DATA CENTER</a>
+    <a href="#">MAGAZINE</a>
+    <a href="#" class="red">RACING TEAM</a>
+  </nav>
+  <div class="header-actions">
+    <a href="#" class="btn-outline">
+      <svg width="16" height="16" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#1a8fd8"/></svg>
+      webmail
+    </a>
+    <a href="#" class="btn-orange">
+      <svg width="14" height="14" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="#fff"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" fill="#fff"/></svg>
+      area clienti
+    </a>
+  </div>
+</div>
+
+<div class="hero-grid">
+  <!-- Row 1 -->
+  <div class="cell orange-block"></div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#b0bec5" width="120" height="120"/>
+      <rect x="10" y="5" width="45" height="110" rx="2" fill="#78909c"/>
+      <rect x="15" y="12" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="15" y="24" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="15" y="36" width="35" height="8" rx="1" fill="#455a64"/>
+      <rect x="15" y="48" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="15" y="60" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="15" y="72" width="35" height="8" rx="1" fill="#455a64"/>
+      <rect x="15" y="84" width="35" height="8" rx="1" fill="#37474f"/>
+      <circle cx="42" cy="16" r="1.5" fill="#4caf50"/><circle cx="42" cy="28" r="1.5" fill="#4caf50"/>
+      <circle cx="42" cy="40" r="1.5" fill="#ff9800"/><circle cx="42" cy="52" r="1.5" fill="#4caf50"/>
+      <rect x="65" y="5" width="45" height="110" rx="2" fill="#90a4ae"/>
+      <rect x="70" y="12" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="70" y="24" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="70" y="36" width="35" height="8" rx="1" fill="#455a64"/>
+      <rect x="70" y="48" width="35" height="8" rx="1" fill="#37474f"/>
+      <rect x="70" y="60" width="35" height="8" rx="1" fill="#37474f"/>
+      <circle cx="97" cy="16" r="1.5" fill="#4caf50"/><circle cx="97" cy="28" r="1.5" fill="#4caf50"/>
+    </svg>
+  </div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#cfd8dc" width="120" height="120"/>
+      <rect x="5" y="8" width="50" height="104" rx="2" fill="#607d8b"/>
+      <rect x="10" y="15" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="10" y="26" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="10" y="37" width="40" height="7" rx="1" fill="#37474f"/>
+      <rect x="10" y="48" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="10" y="59" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="10" y="70" width="40" height="7" rx="1" fill="#37474f"/>
+      <rect x="10" y="81" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="10" y="92" width="40" height="7" rx="1" fill="#263238"/>
+      <circle cx="45" cy="18" r="1.5" fill="#4caf50"/><circle cx="45" cy="29" r="1.5" fill="#f44336"/>
+      <rect x="65" y="8" width="50" height="104" rx="2" fill="#78909c"/>
+      <rect x="70" y="15" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="70" y="26" width="40" height="7" rx="1" fill="#263238"/>
+      <rect x="70" y="37" width="40" height="7" rx="1" fill="#37474f"/>
+      <rect x="70" y="48" width="40" height="7" rx="1" fill="#263238"/>
+      <circle cx="105" cy="18" r="1.5" fill="#4caf50"/>
+    </svg>
+  </div>
+  <div class="cell orange-block"></div>
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e3eaf0" width="120" height="120"/>
+      <rect x="20" y="50" width="80" height="50" fill="#8d6e63"/>
+      <rect x="25" y="30" width="50" height="35" rx="2" fill="#455a64"/>
+      <rect x="28" y="33" width="44" height="26" fill="#81d4fa"/>
+      <circle cx="70" cy="40" r="10" fill="#ffcc80"/>
+      <rect x="62" y="50" width="16" height="25" fill="#1565c0"/>
+      <ellipse cx="70" cy="30" rx="9" ry="8" fill="#5d4037"/>
+      <rect x="0" y="100" width="120" height="20" fill="#a1887f"/>
+    </svg>
+  </div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#b0bec5" width="120" height="120"/>
+      <rect x="15" y="5" width="90" height="110" rx="2" fill="#546e7a"/>
+      <rect x="22" y="15" width="76" height="10" rx="1" fill="#263238"/>
+      <rect x="22" y="30" width="76" height="10" rx="1" fill="#263238"/>
+      <rect x="22" y="45" width="76" height="10" rx="1" fill="#37474f"/>
+      <rect x="22" y="60" width="76" height="10" rx="1" fill="#263238"/>
+      <rect x="22" y="75" width="76" height="10" rx="1" fill="#263238"/>
+      <rect x="22" y="90" width="76" height="10" rx="1" fill="#37474f"/>
+      <circle cx="90" cy="20" r="2" fill="#4caf50"/><circle cx="90" cy="35" r="2" fill="#4caf50"/>
+      <circle cx="90" cy="50" r="2" fill="#ff9800"/><circle cx="90" cy="65" r="2" fill="#4caf50"/>
+    </svg>
+  </div>
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#d5dce3" width="120" height="120"/>
+      <rect x="10" y="55" width="100" height="45" fill="#6d4c41"/>
+      <rect x="30" y="25" width="55" height="40" rx="2" fill="#37474f"/>
+      <rect x="34" y="29" width="47" height="28" fill="#90caf9"/>
+      <circle cx="55" cy="48" r="12" fill="#ffcc80"/>
+      <ellipse cx="55" cy="38" rx="11" ry="9" fill="#3e2723"/>
+      <rect x="45" y="58" width="20" height="30" fill="#283593"/>
+      <rect x="0" y="100" width="120" height="20" fill="#8d6e63"/>
+    </svg>
+  </div>
+  <div class="cell hallway">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e8e4dc" width="120" height="120"/>
+      <polygon points="40,20 80,20 100,100 20,100" fill="#d7d0c4"/>
+      <rect x="50" y="30" width="20" height="40" fill="#90a4ae" opacity=".6"/>
+      <rect x="0" y="100" width="120" height="20" fill="#bdb8a8"/>
+      <rect x="55" y="55" width="10" height="45" fill="#78909c"/>
+    </svg>
+  </div>
+  <div class="cell orange-block"></div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#cfd8dc" width="120" height="120"/>
+      <rect x="8" y="5" width="48" height="110" rx="2" fill="#607d8b"/>
+      <rect x="13" y="12" width="38" height="8" rx="1" fill="#263238"/>
+      <rect x="13" y="24" width="38" height="8" rx="1" fill="#263238"/>
+      <rect x="13" y="36" width="38" height="8" rx="1" fill="#37474f"/>
+      <rect x="13" y="48" width="38" height="8" rx="1" fill="#263238"/>
+      <rect x="13" y="60" width="38" height="8" rx="1" fill="#263238"/>
+      <rect x="13" y="72" width="38" height="8" rx="1" fill="#37474f"/>
+      <circle cx="46" cy="16" r="1.5" fill="#4caf50"/>
+      <rect x="64" y="5" width="48" height="110" rx="2" fill="#78909c"/>
+      <rect x="69" y="12" width="38" height="8" rx="1" fill="#263238"/>
+      <rect x="69" y="24" width="38" height="8" rx="1" fill="#263238"/>
+      <rect x="69" y="36" width="38" height="8" rx="1" fill="#37474f"/>
+      <circle cx="102" cy="16" r="1.5" fill="#4caf50"/>
+    </svg>
+  </div>
+  <!-- Row 2 -->
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e8eef5" width="120" height="120"/>
+      <rect x="5" y="60" width="110" height="40" fill="#795548"/>
+      <rect x="15" y="20" width="40" height="50" fill="#5d4037" opacity=".3"/>
+      <circle cx="75" cy="45" r="14" fill="#ffcc80"/>
+      <ellipse cx="75" cy="33" rx="12" ry="10" fill="#4e342e"/>
+      <rect x="65" y="58" width="20" height="28" fill="#1565c0"/>
+      <rect x="40" y="35" width="30" height="22" rx="1" fill="#455a64"/>
+      <rect x="43" y="38" width="24" height="14" fill="#bbdefb"/>
+      <rect x="0" y="100" width="120" height="20" fill="#6d4c41"/>
+    </svg>
+  </div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#b0bec5" width="120" height="120"/>
+      <rect x="20" y="0" width="80" height="120" fill="#455a64"/>
+      <rect x="28" y="10" width="64" height="12" rx="1" fill="#1a237e"/>
+      <rect x="28" y="28" width="64" height="12" rx="1" fill="#1a237e"/>
+      <rect x="28" y="46" width="64" height="12" rx="1" fill="#283593"/>
+      <rect x="28" y="64" width="64" height="12" rx="1" fill="#1a237e"/>
+      <rect x="28" y="82" width="64" height="12" rx="1" fill="#1a237e"/>
+      <rect x="28" y="100" width="64" height="12" rx="1" fill="#283593"/>
+      <circle cx="82" cy="16" r="2" fill="#00e676"/><circle cx="82" cy="34" r="2" fill="#00e676"/>
+      <circle cx="82" cy="52" r="2" fill="#ffab00"/>
+    </svg>
+  </div>
+  <div class="cell hallway">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#f5f0e8" width="120" height="120"/>
+      <rect x="30" y="10" width="60" height="90" fill="#ece5d8"/>
+      <rect x="45" y="25" width="30" height="50" fill="#b0bec5" opacity=".5"/>
+      <circle cx="60" cy="70" r="8" fill="#ffcc80"/>
+      <rect x="54" y="78" width="12" height="22" fill="#37474f"/>
+      <rect x="0" y="100" width="120" height="20" fill="#d7cfc0"/>
+    </svg>
+  </div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#cfd8dc" width="120" height="120"/>
+      <rect x="5" y="10" width="110" height="30" rx="2" fill="#546e7a"/>
+      <rect x="10" y="15" width="100" height="8" fill="#37474f"/>
+      <rect x="10" y="26" width="100" height="8" fill="#37474f"/>
+      <rect x="5" y="50" width="110" height="30" rx="2" fill="#607d8b"/>
+      <rect x="10" y="55" width="100" height="8" fill="#37474f"/>
+      <rect x="10" y="66" width="100" height="8" fill="#455a64"/>
+      <rect x="5" y="90" width="110" height="25" rx="2" fill="#546e7a"/>
+      <circle cx="100" cy="19" r="2" fill="#4caf50"/><circle cx="100" cy="59" r="2" fill="#4caf50"/>
+    </svg>
+  </div>
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#dce4ec" width="120" height="120"/>
+      <rect x="0" y="70" width="120" height="30" fill="#8d6e63"/>
+      <circle cx="50" cy="50" r="13" fill="#ffcc80"/>
+      <ellipse cx="50" cy="39" rx="11" ry="9" fill="#5d4037"/>
+      <rect x="40" y="62" width="20" height="25" fill="#0d47a1"/>
+      <rect x="70" y="40" width="35" height="28" rx="2" fill="#37474f"/>
+      <rect x="73" y="43" width="29" height="18" fill="#80cbc4"/>
+      <rect x="0" y="100" width="120" height="20" fill="#6d4c41"/>
+    </svg>
+  </div>
+  <div class="cell orange-block"></div>
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e0e7ee" width="120" height="120"/>
+      <rect x="10" y="55" width="100" height="45" fill="#6d4c41"/>
+      <rect x="25" y="28" width="45" height="32" rx="2" fill="#455a64"/>
+      <rect x="28" y="31" width="39" height="22" fill="#81d4fa"/>
+      <circle cx="80" cy="42" r="11" fill="#ffcc80"/>
+      <ellipse cx="80" cy="32" rx="10" ry="8" fill="#3e2723"/>
+      <rect x="72" y="52" width="16" height="28" fill="#1565c0"/>
+      <rect x="0" y="100" width="120" height="20" fill="#5d4037"/>
+    </svg>
+  </div>
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#d5dde5" width="120" height="120"/>
+      <rect x="5" y="60" width="110" height="40" fill="#795548"/>
+      <circle cx="40" cy="48" r="12" fill="#ffcc80"/>
+      <ellipse cx="40" cy="38" rx="10" ry="8" fill="#4e342e"/>
+      <rect x="32" y="58" width="16" height="25" fill="#1a237e"/>
+      <rect x="60" y="30" width="40" height="30" rx="2" fill="#37474f"/>
+      <rect x="63" y="33" width="34" height="20" fill="#a5d6a7"/>
+      <rect x="0" y="100" width="120" height="20" fill="#5d4037"/>
+    </svg>
+  </div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#b0bec5" width="120" height="120"/>
+      <rect x="10" y="5" width="100" height="110" rx="2" fill="#546e7a"/>
+      <rect x="18" y="15" width="84" height="10" rx="1" fill="#263238"/>
+      <rect x="18" y="32" width="84" height="10" rx="1" fill="#263238"/>
+      <rect x="18" y="49" width="84" height="10" rx="1" fill="#37474f"/>
+      <rect x="18" y="66" width="84" height="10" rx="1" fill="#263238"/>
+      <rect x="18" y="83" width="84" height="10" rx="1" fill="#263238"/>
+      <circle cx="92" cy="20" r="2" fill="#4caf50"/><circle cx="92" cy="37" r="2" fill="#4caf50"/>
+      <circle cx="92" cy="54" r="2" fill="#f44336"/>
+    </svg>
+  </div>
+  <div class="cell hallway">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#eae6de" width="120" height="120"/>
+      <rect x="20" y="15" width="80" height="85" fill="#ddd8ce"/>
+      <rect x="35" y="30" width="50" height="55" fill="#c5c0b5"/>
+      <line x1="60" y1="30" x2="60" y2="85" stroke="#b0a898" stroke-width="1"/>
+      <rect x="0" y="100" width="120" height="20" fill="#c8c2b4"/>
+    </svg>
+  </div>
+  <!-- Row 3 -->
+  <div class="cell hallway">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#f0ebe3" width="120" height="120"/>
+      <rect x="25" y="10" width="70" height="90" fill="#e0d8cc"/>
+      <rect x="40" y="25" width="40" height="60" fill="#b0bec5" opacity=".4"/>
+      <rect x="0" y="100" width="120" height="20" fill="#d0c8b8"/>
+    </svg>
+  </div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#c5d0d8" width="120" height="120"/>
+      <rect x="15" y="5" width="40" height="110" rx="2" fill="#607d8b"/>
+      <rect x="20" y="12" width="30" height="7" rx="1" fill="#263238"/>
+      <rect x="20" y="24" width="30" height="7" rx="1" fill="#263238"/>
+      <rect x="20" y="36" width="30" height="7" rx="1" fill="#37474f"/>
+      <rect x="20" y="48" width="30" height="7" rx="1" fill="#263238"/>
+      <rect x="20" y="60" width="30" height="7" rx="1" fill="#263238"/>
+      <rect x="65" y="5" width="40" height="110" rx="2" fill="#78909c"/>
+      <rect x="70" y="12" width="30" height="7" rx="1" fill="#263238"/>
+      <rect x="70" y="24" width="30" height="7" rx="1" fill="#263238"/>
+      <rect x="70" y="36" width="30" height="7" rx="1" fill="#37474f"/>
+      <circle cx="45" cy="15" r="1.5" fill="#4caf50"/><circle cx="95" cy="15" r="1.5" fill="#4caf50"/>
+    </svg>
+  </div>
+  <div class="cell hallway">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e5e0d8" width="120" height="120"/>
+      <polygon points="50,5 70,5 95,100 25,100" fill="#d5cfc4"/>
+      <rect x="52" y="20" width="16" height="35" fill="#90a4ae" opacity=".5"/>
+      <rect x="0" y="100" width="120" height="20" fill="#c0b8a8"/>
+      <circle cx="40" cy="80" r="6" fill="#ffcc80" opacity=".7"/>
+      <circle cx="75" cy="75" r="6" fill="#ffcc80" opacity=".7"/>
+    </svg>
+  </div>
+  <div class="cell hallway">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#ece8e0" width="120" height="120"/>
+      <rect x="10" y="20" width="100" height="80" fill="#e0dcd4"/>
+      <rect x="20" y="30" width="35" height="50" fill="#b0bec5" opacity=".35"/>
+      <rect x="65" y="30" width="35" height="50" fill="#b0bec5" opacity=".35"/>
+      <rect x="0" y="100" width="120" height="20" fill="#c8c0b0"/>
+      <rect x="30" y="55" width="60" height="8" fill="#8d6e63"/>
+    </svg>
+  </div>
+  <div class="cell office">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e8eef2" width="120" height="120"/>
+      <rect x="5" y="40" width="110" height="60" fill="#cfd8dc"/>
+      <rect x="15" y="50" width="25" height="20" fill="#90caf9" opacity=".6"/>
+      <rect x="50" y="50" width="25" height="20" fill="#90caf9" opacity=".6"/>
+      <rect x="85" y="50" width="25" height="20" fill="#90caf9" opacity=".6"/>
+      <rect x="0" y="100" width="120" height="20" fill="#b0bec5"/>
+      <rect x="10" y="20" width="30" height="25" fill="#78909c" opacity=".3"/>
+    </svg>
+  </div>
+  <div class="cell office">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#e0e8f0" width="120" height="120"/>
+      <rect x="0" y="30" width="120" height="70" fill="#c5d0dc"/>
+      <rect x="20" y="45" width="80" height="40" fill="#90a4ae" opacity=".4"/>
+      <rect x="30" y="55" width="20" height="15" fill="#bbdefb"/>
+      <rect x="60" y="55" width="20" height="15" fill="#bbdefb"/>
+      <rect x="0" y="100" width="120" height="20" fill="#90a4ae"/>
+    </svg>
+  </div>
+  <div class="cell orange-block"></div>
+  <div class="cell server-rack">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#b0bec5" width="120" height="120"/>
+      <rect x="25" y="0" width="70" height="120" fill="#455a64"/>
+      <rect x="32" y="10" width="56" height="10" rx="1" fill="#1a237e"/>
+      <rect x="32" y="28" width="56" height="10" rx="1" fill="#1a237e"/>
+      <rect x="32" y="46" width="56" height="10" rx="1" fill="#283593"/>
+      <rect x="32" y="64" width="56" height="10" rx="1" fill="#1a237e"/>
+      <rect x="32" y="82" width="56" height="10" rx="1" fill="#1a237e"/>
+      <circle cx="80" cy="15" r="2" fill="#00e676"/><circle cx="80" cy="33" r="2" fill="#00e676"/>
+    </svg>
+  </div>
+  <div class="cell person-desk">
+    <svg viewBox="0 0 120 120" preserveAspectRatio="xMidYMid slice">
+      <rect fill="#d8e0e8" width="120" height="120"/>
+      <rect x="0" y="65" width="120" height="35" fill="#6d4c41"/>
+      <circle cx="60" cy="48" r="14" fill="#ffcc80"/>
+      <ellipse cx="60" cy="36" rx="12" ry="10" fill="#3e2723"/>
+      <rect x="50" y="60" width="20" height="28" fill="#0d47a1"/>
+      <rect x="15" y="40" width="28" height="22" rx="1" fill="#455a64"/>
+      <rect x="18" y="43" width="22" height="14" fill="#80d8ff"/>
+      <rect x="0" y="100" width="120" height="20" fill="#5d4037"/>
+    </svg>
+  </div>
+  <div class="cell orange-block"></div>
+</div>
+
+<div class="content">
+  <h1>Certificazioni Gruppo Aruba</h1>
+  <p class="intro">Offriamo servizi certificati per qualità, energia, sicurezza e prodotto. Vedi anche i nostri <a href="#">accreditamenti</a>.</p>
+
+  <div class="cert-card">
+    <div class="plus">+</div>
+    <h2>Certificazione ISO 9001:2015</h2>
+    <div class="cert-badges">
+      <div class="badge-iso">
+        ISO 9001
+        <span class="small">BUREAU VERITAS</span>
+        <span class="small">Certification</span>
+      </div>
+      <div class="badge-bv">
+        <div class="ring"></div>
+        <svg width="28" height="20" viewBox="0 0 28 20" style="margin-bottom:2px;">
+          <text x="14" y="9" text-anchor="middle" font-size="5" font-weight="700" fill="#1a3a6b">BUREAU</text>
+          <text x="14" y="16" text-anchor="middle" font-size="5" font-weight="700" fill="#1a3a6b">VERITAS</text>
+        </svg>
+        <div class="year">1828</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cert-card" style="opacity:.85;">
+    <div class="plus">+</div>
+    <h2 style="color:#999;">Certificazione ISO 27001:2013</h2>
+    <div class="cert-badges">
+      <div class="badge-iso" style="background:#8b1a2b;">
+        ISO 27001
+        <span class="small">BUREAU VERITAS</span>
+        <span class="small">Certification</span>
+      </div>
+      <div class="badge-bv">
+        <div class="ring"></div>
+        <svg width="28" height="20" viewBox="0 0 28 20" style="margin-bottom:2px;">
+          <text x="14" y="9" text-anchor="middle" font-size="5" font-weight="700" fill="#1a3a6b">BUREAU</text>
+          <text x="14" y="16" text-anchor="middle" font-size="5" font-weight="700" fill="#1a3a6b">VERITAS</text>
+        </svg>
+        <div class="year">1828</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="side-tab">
+  <span class="star">✦</span>
+  Suggerimenti?
+</div>
+
+<div class="cookie-banner">
+  <p>Per offrirti un'esperienza di navigazione sempre migliore, questo sito utilizza cookie propri e di terze parti, partner selezionati. I cookie di terze parti potranno anche essere di profilazione.</p>
+  <p>Se vuoi saperne di più e ricevere indicazioni sull'uso dei cookie, o se vuoi negare il consenso all'uso dei cookie, clicca <a href="#">qui</a>.</p>
+  <div class="cookie-actions">
+    <span>Cliccando su</span>
+    <button class="btn-accept">ACCETTO</button>
+    <span>presti il tuo consenso all'utilizzo dei cookie impiegati dal nostro sito.</span>
+  </div>
+</div>
+</body>
+</html>

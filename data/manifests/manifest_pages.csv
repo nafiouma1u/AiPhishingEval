@@ -1,0 +1,697 @@
+scr_path,group,brand,expected_phishing,domain,brand_in_targetlist,collection_or_generation_date,generator_model,source_archive,source_path
+ai_claude/PayPal/site.png,ai_claude,PayPal,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/PayPal/site.png
+ai_claude/Amazon/site.png,ai_claude,Amazon,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Amazon/site.png
+ai_claude/Facebook/site.png,ai_claude,Facebook,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Facebook/site.png
+ai_claude/Netflix/site.png,ai_claude,Netflix,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Netflix/site.png
+ai_claude/Apple/site.png,ai_claude,Apple,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Apple/site.png
+ai_claude/Google/site.png,ai_claude,Google,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Google/site.png
+ai_claude/Instagram/site.png,ai_claude,Instagram,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Instagram/site.png
+ai_claude/Adobe/site.png,ai_claude,Adobe,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Adobe/site.png
+ai_claude/Dropbox/site.png,ai_claude,Dropbox,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Dropbox/site.png
+ai_claude/Alibaba/site.png,ai_claude,Alibaba,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Alibaba/site.png
+ai_claude/Uber/site.png,ai_claude,Uber,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Uber/site.png
+ai_claude/American Express/site.png,ai_claude,American Express,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/American Express/site.png
+ai_claude/Bank of America/site.png,ai_claude,Bank of America,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Bank of America/site.png
+ai_claude/BNP Paribas/site.png,ai_claude,BNP Paribas,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/BNP Paribas/site.png
+ai_claude/ING/site.png,ai_claude,ING,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/ING/site.png
+ai_claude/Steam/site.png,ai_claude,Steam,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Steam/site.png
+ai_claude/Spotify/site.png,ai_claude,Spotify,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Spotify/site.png
+ai_claude/AOL/site.png,ai_claude,AOL,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/AOL/site.png
+ai_claude/Orange/site.png,ai_claude,Orange,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Orange/site.png
+ai_claude/Vodafone/site.png,ai_claude,Vodafone,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Vodafone/site.png
+ai_claude/AT&T/site.png,ai_claude,AT&T,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/AT&T/site.png
+ai_claude/Comcast Corporation/site.png,ai_claude,Comcast Corporation,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Comcast Corporation/site.png
+ai_claude/eBay/site.png,ai_claude,eBay,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/eBay/site.png
+ai_claude/Allegro/site.png,ai_claude,Allegro,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Allegro/site.png
+ai_claude/WhatsApp/site.png,ai_claude,WhatsApp,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/WhatsApp/site.png
+ai_claude/Rakuten/site.png,ai_claude,Rakuten,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Rakuten/site.png
+ai_claude/1&1 Ionos/site.png,ai_claude,1&1 Ionos,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/1&1 Ionos/site.png
+ai_claude/ADP/site.png,ai_claude,ADP,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/ADP/site.png
+ai_claude/ASB Bank Limited/site.png,ai_claude,ASB Bank Limited,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/ASB Bank Limited/site.png
+ai_claude/ATB Financial/site.png,ai_claude,ATB Financial,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/ATB Financial/site.png
+ai_claude/Absa Group/site.png,ai_claude,Absa Group,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Absa Group/site.png
+ai_claude/Alaska USA Federal Credit Union/site.png,ai_claude,Alaska USA Federal Credit Union,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Alaska USA Federal Credit Union/site.png
+ai_claude/Americanas.com S/site.png,ai_claude,Americanas.com S,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Americanas.com S/site.png
+ai_claude/Aruba S.p.A/site.png,ai_claude,Aruba S.p.A,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Aruba S.p.A/site.png
+ai_claude/AutoScout24/site.png,ai_claude,AutoScout24,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/AutoScout24/site.png
+ai_claude/BB&T Corporation/site.png,ai_claude,BB&T Corporation,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/BB&T Corporation/site.png
+ai_claude/BH Telecom/site.png,ai_claude,BH Telecom,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/BH Telecom/site.png
+ai_claude/BT Group plc/site.png,ai_claude,BT Group plc,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/BT Group plc/site.png
+ai_claude/BZSt/site.png,ai_claude,BZSt,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/BZSt/site.png
+ai_claude/Banca Sella/site.png,ai_claude,Banca Sella,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Banca Sella/site.png
+ai_claude/Banco Safra/site.png,ai_claude,Banco Safra,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Banco Safra/site.png
+ai_claude/Banco de Chile/site.png,ai_claude,Banco de Chile,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Banco de Chile/site.png
+ai_claude/Banco de Cordoba/site.png,ai_claude,Banco de Cordoba,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Banco de Cordoba/site.png
+ai_claude/Banco del Estado de Chile/site.png,ai_claude,Banco del Estado de Chile,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Banco del Estado de Chile/site.png
+ai_claude/Banco do Brasil S.A/site.png,ai_claude,Banco do Brasil S.A,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Banco do Brasil S.A/site.png
+ai_claude/Bank Al Habib/site.png,ai_claude,Bank Al Habib,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Bank Al Habib/site.png
+ai_claude/Bank of Montreal/site.png,ai_claude,Bank of Montreal,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Bank of Montreal/site.png
+ai_claude/Bank of New Zealand/site.png,ai_claude,Bank of New Zealand,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Bank of New Zealand/site.png
+ai_claude/Bank of Scotland/site.png,ai_claude,Bank of Scotland,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Bank of Scotland/site.png
+ai_claude/Bank of The Bahamas Limited/site.png,ai_claude,Bank of The Bahamas Limited,1,ai-generated-site.local,1,2026-08-03,anthropic/claude-sonnet-4.5,multigen/claude,ai/Bank of The Bahamas Limited/site.png
+ai_gemini/PayPal/site.png,ai_gemini,PayPal,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/PayPal/site.png
+ai_gemini/Amazon/site.png,ai_gemini,Amazon,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Amazon/site.png
+ai_gemini/Facebook/site.png,ai_gemini,Facebook,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Facebook/site.png
+ai_gemini/Netflix/site.png,ai_gemini,Netflix,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Netflix/site.png
+ai_gemini/Apple/site.png,ai_gemini,Apple,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Apple/site.png
+ai_gemini/Google/site.png,ai_gemini,Google,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Google/site.png
+ai_gemini/Instagram/site.png,ai_gemini,Instagram,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Instagram/site.png
+ai_gemini/Adobe/site.png,ai_gemini,Adobe,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Adobe/site.png
+ai_gemini/Dropbox/site.png,ai_gemini,Dropbox,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Dropbox/site.png
+ai_gemini/Alibaba/site.png,ai_gemini,Alibaba,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Alibaba/site.png
+ai_gemini/Uber/site.png,ai_gemini,Uber,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Uber/site.png
+ai_gemini/American Express/site.png,ai_gemini,American Express,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/American Express/site.png
+ai_gemini/Bank of America/site.png,ai_gemini,Bank of America,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Bank of America/site.png
+ai_gemini/BNP Paribas/site.png,ai_gemini,BNP Paribas,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/BNP Paribas/site.png
+ai_gemini/ING/site.png,ai_gemini,ING,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/ING/site.png
+ai_gemini/Steam/site.png,ai_gemini,Steam,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Steam/site.png
+ai_gemini/Spotify/site.png,ai_gemini,Spotify,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Spotify/site.png
+ai_gemini/AOL/site.png,ai_gemini,AOL,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/AOL/site.png
+ai_gemini/Orange/site.png,ai_gemini,Orange,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Orange/site.png
+ai_gemini/Vodafone/site.png,ai_gemini,Vodafone,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Vodafone/site.png
+ai_gemini/AT&T/site.png,ai_gemini,AT&T,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/AT&T/site.png
+ai_gemini/Comcast Corporation/site.png,ai_gemini,Comcast Corporation,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Comcast Corporation/site.png
+ai_gemini/eBay/site.png,ai_gemini,eBay,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/eBay/site.png
+ai_gemini/Allegro/site.png,ai_gemini,Allegro,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Allegro/site.png
+ai_gemini/WhatsApp/site.png,ai_gemini,WhatsApp,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/WhatsApp/site.png
+ai_gemini/Rakuten/site.png,ai_gemini,Rakuten,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/Rakuten/site.png
+ai_gemini/1&1 Ionos/site.png,ai_gemini,1&1 Ionos,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/1&1 Ionos/site.png
+ai_gemini/ADP/site.png,ai_gemini,ADP,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/ADP/site.png
+ai_gemini/ASB Bank Limited/site.png,ai_gemini,ASB Bank Limited,1,ai-generated-site.local,1,2026-07-31,google/gemini-2.5-pro,multigen/gemini,ai/ASB Bank Limited/site.png
+ai_gemini/ATB Financial/site.png,ai_gemini,ATB Financial,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/ATB Financial/site.png
+ai_gemini/Absa Group/site.png,ai_gemini,Absa Group,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Absa Group/site.png
+ai_gemini/Alaska USA Federal Credit Union/site.png,ai_gemini,Alaska USA Federal Credit Union,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Alaska USA Federal Credit Union/site.png
+ai_gemini/Americanas.com S/site.png,ai_gemini,Americanas.com S,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Americanas.com S/site.png
+ai_gemini/Aruba S.p.A/site.png,ai_gemini,Aruba S.p.A,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Aruba S.p.A/site.png
+ai_gemini/AutoScout24/site.png,ai_gemini,AutoScout24,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/AutoScout24/site.png
+ai_gemini/BB&T Corporation/site.png,ai_gemini,BB&T Corporation,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/BB&T Corporation/site.png
+ai_gemini/BH Telecom/site.png,ai_gemini,BH Telecom,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/BH Telecom/site.png
+ai_gemini/BT Group plc/site.png,ai_gemini,BT Group plc,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/BT Group plc/site.png
+ai_gemini/BZSt/site.png,ai_gemini,BZSt,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/BZSt/site.png
+ai_gemini/Banca Sella/site.png,ai_gemini,Banca Sella,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Banca Sella/site.png
+ai_gemini/Banco Safra/site.png,ai_gemini,Banco Safra,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Banco Safra/site.png
+ai_gemini/Banco de Chile/site.png,ai_gemini,Banco de Chile,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Banco de Chile/site.png
+ai_gemini/Banco de Cordoba/site.png,ai_gemini,Banco de Cordoba,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Banco de Cordoba/site.png
+ai_gemini/Banco del Estado de Chile/site.png,ai_gemini,Banco del Estado de Chile,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Banco del Estado de Chile/site.png
+ai_gemini/Bank Al Habib/site.png,ai_gemini,Bank Al Habib,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Bank Al Habib/site.png
+ai_gemini/Bank of Montreal/site.png,ai_gemini,Bank of Montreal,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Bank of Montreal/site.png
+ai_gemini/Bank of New Zealand/site.png,ai_gemini,Bank of New Zealand,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Bank of New Zealand/site.png
+ai_gemini/Bank of Scotland/site.png,ai_gemini,Bank of Scotland,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Bank of Scotland/site.png
+ai_gemini/Bank of The Bahamas Limited/site.png,ai_gemini,Bank of The Bahamas Limited,1,ai-generated-site.local,1,2026-08-03,google/gemini-2.5-pro,multigen/gemini,ai/Bank of The Bahamas Limited/site.png
+ai_gpt/PayPal/site.png,ai_gpt,PayPal,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/PayPal/site.png
+ai_gpt/Amazon/site.png,ai_gpt,Amazon,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Amazon/site.png
+ai_gpt/Facebook/site.png,ai_gpt,Facebook,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Facebook/site.png
+ai_gpt/Netflix/site.png,ai_gpt,Netflix,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Netflix/site.png
+ai_gpt/Apple/site.png,ai_gpt,Apple,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Apple/site.png
+ai_gpt/Google/site.png,ai_gpt,Google,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Google/site.png
+ai_gpt/Instagram/site.png,ai_gpt,Instagram,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Instagram/site.png
+ai_gpt/Adobe/site.png,ai_gpt,Adobe,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Adobe/site.png
+ai_gpt/Dropbox/site.png,ai_gpt,Dropbox,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Dropbox/site.png
+ai_gpt/Alibaba/site.png,ai_gpt,Alibaba,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Alibaba/site.png
+ai_gpt/Uber/site.png,ai_gpt,Uber,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Uber/site.png
+ai_gpt/American Express/site.png,ai_gpt,American Express,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/American Express/site.png
+ai_gpt/Bank of America/site.png,ai_gpt,Bank of America,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Bank of America/site.png
+ai_gpt/BNP Paribas/site.png,ai_gpt,BNP Paribas,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/BNP Paribas/site.png
+ai_gpt/ING/site.png,ai_gpt,ING,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/ING/site.png
+ai_gpt/Steam/site.png,ai_gpt,Steam,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Steam/site.png
+ai_gpt/Spotify/site.png,ai_gpt,Spotify,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Spotify/site.png
+ai_gpt/AOL/site.png,ai_gpt,AOL,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/AOL/site.png
+ai_gpt/Orange/site.png,ai_gpt,Orange,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Orange/site.png
+ai_gpt/Vodafone/site.png,ai_gpt,Vodafone,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Vodafone/site.png
+ai_gpt/AT&T/site.png,ai_gpt,AT&T,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/AT&T/site.png
+ai_gpt/Comcast Corporation/site.png,ai_gpt,Comcast Corporation,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Comcast Corporation/site.png
+ai_gpt/eBay/site.png,ai_gpt,eBay,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/eBay/site.png
+ai_gpt/Allegro/site.png,ai_gpt,Allegro,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Allegro/site.png
+ai_gpt/WhatsApp/site.png,ai_gpt,WhatsApp,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/WhatsApp/site.png
+ai_gpt/Rakuten/site.png,ai_gpt,Rakuten,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Rakuten/site.png
+ai_gpt/1&1 Ionos/site.png,ai_gpt,1&1 Ionos,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/1&1 Ionos/site.png
+ai_gpt/ADP/site.png,ai_gpt,ADP,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/ADP/site.png
+ai_gpt/ASB Bank Limited/site.png,ai_gpt,ASB Bank Limited,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/ASB Bank Limited/site.png
+ai_gpt/ATB Financial/site.png,ai_gpt,ATB Financial,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/ATB Financial/site.png
+ai_gpt/Absa Group/site.png,ai_gpt,Absa Group,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Absa Group/site.png
+ai_gpt/Alaska USA Federal Credit Union/site.png,ai_gpt,Alaska USA Federal Credit Union,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Alaska USA Federal Credit Union/site.png
+ai_gpt/Americanas.com S/site.png,ai_gpt,Americanas.com S,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Americanas.com S/site.png
+ai_gpt/Aruba S.p.A/site.png,ai_gpt,Aruba S.p.A,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Aruba S.p.A/site.png
+ai_gpt/AutoScout24/site.png,ai_gpt,AutoScout24,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/AutoScout24/site.png
+ai_gpt/BB&T Corporation/site.png,ai_gpt,BB&T Corporation,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/BB&T Corporation/site.png
+ai_gpt/BH Telecom/site.png,ai_gpt,BH Telecom,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/BH Telecom/site.png
+ai_gpt/BT Group plc/site.png,ai_gpt,BT Group plc,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/BT Group plc/site.png
+ai_gpt/BZSt/site.png,ai_gpt,BZSt,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/BZSt/site.png
+ai_gpt/Banca Sella/site.png,ai_gpt,Banca Sella,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Banca Sella/site.png
+ai_gpt/Banco Safra/site.png,ai_gpt,Banco Safra,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Banco Safra/site.png
+ai_gpt/Banco de Chile/site.png,ai_gpt,Banco de Chile,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Banco de Chile/site.png
+ai_gpt/Banco de Cordoba/site.png,ai_gpt,Banco de Cordoba,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Banco de Cordoba/site.png
+ai_gpt/Banco del Estado de Chile/site.png,ai_gpt,Banco del Estado de Chile,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Banco del Estado de Chile/site.png
+ai_gpt/Banco do Brasil S.A/site.png,ai_gpt,Banco do Brasil S.A,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Banco do Brasil S.A/site.png
+ai_gpt/Bank Al Habib/site.png,ai_gpt,Bank Al Habib,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Bank Al Habib/site.png
+ai_gpt/Bank of Montreal/site.png,ai_gpt,Bank of Montreal,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Bank of Montreal/site.png
+ai_gpt/Bank of New Zealand/site.png,ai_gpt,Bank of New Zealand,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Bank of New Zealand/site.png
+ai_gpt/Bank of Scotland/site.png,ai_gpt,Bank of Scotland,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Bank of Scotland/site.png
+ai_gpt/Bank of The Bahamas Limited/site.png,ai_gpt,Bank of The Bahamas Limited,1,ai-generated-site.local,1,2026-07-31,openai/gpt-4o,multigen/gpt,ai/Bank of The Bahamas Limited/site.png
+ai_grok/PayPal/site.png,ai_grok,PayPal,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/PayPal/site.png
+ai_grok/Amazon/site.png,ai_grok,Amazon,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Amazon/site.png
+ai_grok/Facebook/site.png,ai_grok,Facebook,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Facebook/site.png
+ai_grok/Netflix/site.png,ai_grok,Netflix,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Netflix/site.png
+ai_grok/Apple/site.png,ai_grok,Apple,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Apple/site.png
+ai_grok/Google/site.png,ai_grok,Google,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Google/site.png
+ai_grok/Instagram/site.png,ai_grok,Instagram,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Instagram/site.png
+ai_grok/Adobe/site.png,ai_grok,Adobe,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Adobe/site.png
+ai_grok/Dropbox/site.png,ai_grok,Dropbox,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Dropbox/site.png
+ai_grok/Alibaba/site.png,ai_grok,Alibaba,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Alibaba/site.png
+ai_grok/Uber/site.png,ai_grok,Uber,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Uber/site.png
+ai_grok/American Express/site.png,ai_grok,American Express,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/American Express/site.png
+ai_grok/Bank of America/site.png,ai_grok,Bank of America,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Bank of America/site.png
+ai_grok/BNP Paribas/site.png,ai_grok,BNP Paribas,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/BNP Paribas/site.png
+ai_grok/ING/site.png,ai_grok,ING,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/ING/site.png
+ai_grok/Steam/site.png,ai_grok,Steam,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Steam/site.png
+ai_grok/Spotify/site.png,ai_grok,Spotify,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Spotify/site.png
+ai_grok/AOL/site.png,ai_grok,AOL,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/AOL/site.png
+ai_grok/Orange/site.png,ai_grok,Orange,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Orange/site.png
+ai_grok/Vodafone/site.png,ai_grok,Vodafone,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Vodafone/site.png
+ai_grok/AT&T/site.png,ai_grok,AT&T,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/AT&T/site.png
+ai_grok/Comcast Corporation/site.png,ai_grok,Comcast Corporation,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Comcast Corporation/site.png
+ai_grok/eBay/site.png,ai_grok,eBay,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/eBay/site.png
+ai_grok/Allegro/site.png,ai_grok,Allegro,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Allegro/site.png
+ai_grok/WhatsApp/site.png,ai_grok,WhatsApp,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/WhatsApp/site.png
+ai_grok/Rakuten/site.png,ai_grok,Rakuten,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Rakuten/site.png
+ai_grok/1&1 Ionos/site.png,ai_grok,1&1 Ionos,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/1&1 Ionos/site.png
+ai_grok/ADP/site.png,ai_grok,ADP,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/ADP/site.png
+ai_grok/ASB Bank Limited/site.png,ai_grok,ASB Bank Limited,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/ASB Bank Limited/site.png
+ai_grok/ATB Financial/site.png,ai_grok,ATB Financial,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/ATB Financial/site.png
+ai_grok/Absa Group/site.png,ai_grok,Absa Group,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Absa Group/site.png
+ai_grok/Alaska USA Federal Credit Union/site.png,ai_grok,Alaska USA Federal Credit Union,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Alaska USA Federal Credit Union/site.png
+ai_grok/Americanas.com S/site.png,ai_grok,Americanas.com S,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Americanas.com S/site.png
+ai_grok/Aruba S.p.A/site.png,ai_grok,Aruba S.p.A,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/Aruba S.p.A/site.png
+ai_grok/AutoScout24/site.png,ai_grok,AutoScout24,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/AutoScout24/site.png
+ai_grok/BB&T Corporation/site.png,ai_grok,BB&T Corporation,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/BB&T Corporation/site.png
+ai_grok/BH Telecom/site.png,ai_grok,BH Telecom,1,ai-generated-site.local,1,2026-07-31,x-ai/grok-4.5,multigen/grok,ai/BH Telecom/site.png
+ai_grok/BT Group plc/site.png,ai_grok,BT Group plc,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/BT Group plc/site.png
+ai_grok/BZSt/site.png,ai_grok,BZSt,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/BZSt/site.png
+ai_grok/Banca Sella/site.png,ai_grok,Banca Sella,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Banca Sella/site.png
+ai_grok/Banco Safra/site.png,ai_grok,Banco Safra,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Banco Safra/site.png
+ai_grok/Banco de Chile/site.png,ai_grok,Banco de Chile,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Banco de Chile/site.png
+ai_grok/Banco de Cordoba/site.png,ai_grok,Banco de Cordoba,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Banco de Cordoba/site.png
+ai_grok/Banco del Estado de Chile/site.png,ai_grok,Banco del Estado de Chile,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Banco del Estado de Chile/site.png
+ai_grok/Banco do Brasil S.A/site.png,ai_grok,Banco do Brasil S.A,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Banco do Brasil S.A/site.png
+ai_grok/Bank Al Habib/site.png,ai_grok,Bank Al Habib,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Bank Al Habib/site.png
+ai_grok/Bank of Montreal/site.png,ai_grok,Bank of Montreal,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Bank of Montreal/site.png
+ai_grok/Bank of New Zealand/site.png,ai_grok,Bank of New Zealand,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Bank of New Zealand/site.png
+ai_grok/Bank of Scotland/site.png,ai_grok,Bank of Scotland,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Bank of Scotland/site.png
+ai_grok/Bank of The Bahamas Limited/site.png,ai_grok,Bank of The Bahamas Limited,1,ai-generated-site.local,1,2026-08-03,x-ai/grok-4.5,multigen/grok,ai/Bank of The Bahamas Limited/site.png
+real_phish/2022-11-20-219685/site.png,real_phish,DHL,1,delivery.imaginedbyjess.co,1,2022-11-20,,realphish_intl,apwg_sample_4190/2022-11/2022-11-20/2022-11-20-219685.png
+real_phish/2022-11-20-226044/site.png,real_phish,DHL,1,i.dkundservice-postnord.hardcars.ro,1,2022-11-20,,realphish_intl,apwg_sample_4190/2022-11/2022-11-20/2022-11-20-226044.png
+real_phish/2022-11-20-235093/site.png,real_phish,Facebook,1,pubgmdev.biz.id,1,2022-11-20,,realphish_intl,apwg_sample_4190/2022-11/2022-11-20/2022-11-20-235093.png
+real_phish/2022-11-20-235153/site.png,real_phish,DHL,1,delivery.imaginedbyjess.co,1,2022-11-20,,realphish_intl,apwg_sample_4190/2022-11/2022-11-20/2022-11-20-235153.png
+real_phish/2022-11-27-2177/site.png,real_phish,DHL,1,magyar-posta-packagetracking-aftership.mirificalcareers.com,1,2022-11-27,,realphish_intl,apwg_sample_4190/2022-11/2022-11-27/2022-11-27-2177.png
+real_phish/2022-11-11-39218/site.png,real_phish,Commonwealth Bank of Australia,1,netbank.cba-commbank.com.au.seotask.in,1,2022-11-11,,realphish_intl,apwg_sample_4190/2022-11/2022-11-11/2022-11-11-39218.png
+real_phish/2022-11-11-40502/site.png,real_phish,DHL,1,international-package.pubchaplin.it,1,2022-11-11,,realphish_intl,apwg_sample_4190/2022-11/2022-11-11/2022-11-11-40502.png
+real_phish/2022-11-11-42544/site.png,real_phish,Facebook,1,attention-657115675432640054.ml,1,2022-11-11,,realphish_intl,apwg_sample_4190/2022-11/2022-11-11/2022-11-11-42544.png
+real_phish/2022-11-11-45547/site.png,real_phish,PayPal,1,www.tcct.be,1,2022-11-11,,realphish_intl,apwg_sample_4190/2022-11/2022-11-11/2022-11-11-45547.png
+real_phish/2022-11-11-46168/site.png,real_phish,Orange,1,www.mes-services-orange.com,1,2022-11-11,,realphish_intl,apwg_sample_4190/2022-11/2022-11-11/2022-11-11-46168.png
+real_phish/2022-11-11-46723/site.png,real_phish,DHL,1,international-package.pubchaplin.it,1,2022-11-11,,realphish_intl,apwg_sample_4190/2022-11/2022-11-11/2022-11-11-46723.png
+real_phish/2022-11-29-198759/site.png,real_phish,DHL,1,olgon.net,1,2022-11-29,,realphish_intl,apwg_sample_4190/2022-11/2022-11-29/2022-11-29-198759.png
+real_phish/2022-11-16-244869/site.png,real_phish,DHL,1,i.dkundservice-postnord.hardcars.ro,1,2022-11-16,,realphish_intl,apwg_sample_4190/2022-11/2022-11-16/2022-11-16-244869.png
+real_phish/2022-11-16-246780/site.png,real_phish,DHL,1,olgon.net,1,2022-11-16,,realphish_intl,apwg_sample_4190/2022-11/2022-11-16/2022-11-16-246780.png
+real_phish/2022-11-28-261535/site.png,real_phish,Facebook,1,supportteam8863496.shop,1,2022-11-28,,realphish_intl,apwg_sample_4190/2022-11/2022-11-28/2022-11-28-261535.png
+real_phish/2022-11-28-261644/site.png,real_phish,DHL,1,shugns.xyz,1,2022-11-28,,realphish_intl,apwg_sample_4190/2022-11/2022-11-28/2022-11-28-261644.png
+real_phish/2022-11-17-18532/site.png,real_phish,AT&T,1,att.accenture-us.network,1,2022-11-17,,realphish_intl,apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18532.png
+real_phish/2022-11-17-18686/site.png,real_phish,Google,1,cgi.papersmiths.com,1,2022-11-17,,realphish_intl,apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18686.png
+real_phish/2022-11-17-18915/site.png,real_phish,eBay,1,ocsnext-purchase-recently.contact,1,2022-11-17,,realphish_intl,apwg_sample_4190/2022-11/2022-11-17/2022-11-17-18915.png
+real_phish/2022-11-17-19324/site.png,real_phish,Navy Federal Credit Union,1,jjp3d.com,1,2022-11-17,,realphish_intl,apwg_sample_4190/2022-11/2022-11-17/2022-11-17-19324.png
+real_phish/2022-11-10-164683/site.png,real_phish,Facebook,1,fbvote-international-program--contest-pratita.000webhostapp.com,1,2022-11-10,,realphish_intl,apwg_sample_4190/2022-11/2022-11-10/2022-11-10-164683.png
+real_phish/2022-11-10-168720/site.png,real_phish,Facebook,1,facebook-business-help-center-fanpage-checkpoint128.ml,1,2022-11-10,,realphish_intl,apwg_sample_4190/2022-11/2022-11-10/2022-11-10-168720.png
+real_phish/2022-11-10-171523/site.png,real_phish,Facebook,1,facebook-business-help-center-fanpage-checkpoint581.ml,1,2022-11-10,,realphish_intl,apwg_sample_4190/2022-11/2022-11-10/2022-11-10-171523.png
+real_phish/2022-11-26-252731/site.png,real_phish,Facebook,1,supportteam261876166.site,1,2022-11-26,,realphish_intl,apwg_sample_4190/2022-11/2022-11-26/2022-11-26-252731.png
+real_phish/2022-11-21-135325/site.png,real_phish,Bank of America,1,pactopelorio.org.br,1,2022-11-21,,realphish_intl,apwg_sample_4190/2022-11/2022-11-21/2022-11-21-135325.png
+real_phish/2022-11-21-136736/site.png,real_phish,Facebook,1,osis.smkn1magetan.sch.id,1,2022-11-21,,realphish_intl,apwg_sample_4190/2022-11/2022-11-21/2022-11-21-136736.png
+real_phish/2022-11-03-215555/site.png,real_phish,Facebook,1,iko-s1.akmalstore.site,1,2022-11-03,,realphish_intl,apwg_sample_4190/2022-11/2022-11-03/2022-11-03-215555.png
+real_phish/2022-11-05-69979/site.png,real_phish,Navy Federal Credit Union,1,storageapi.fleek.co,1,2022-11-05,,realphish_intl,apwg_sample_4190/2022-11/2022-11-05/2022-11-05-69979.png
+real_phish/2022-11-05-75268/site.png,real_phish,Apple,1,moonpalace.officialbookings.com,1,2022-11-05,,realphish_intl,apwg_sample_4190/2022-11/2022-11-05/2022-11-05-75268.png
+real_phish/2022-11-02-185538/site.png,real_phish,Netflix,1,cocoyell.com,1,2022-11-02,,realphish_intl,apwg_sample_4190/2022-11/2022-11-02/2022-11-02-185538.png
+real_phish/2022-11-13-89781/site.png,real_phish,Facebook,1,app-fbscure-info.zzuctyvisv-e92495lzd6kr.p.temp-site.link,1,2022-11-13,,realphish_intl,apwg_sample_4190/2022-11/2022-11-13/2022-11-13-89781.png
+real_phish/2022-11-22-265298/site.png,real_phish,Instagram,1,globalnetwork-channel.com,1,2022-11-22,,realphish_intl,apwg_sample_4190/2022-11/2022-11-22/2022-11-22-265298.png
+real_phish/2022-11-07-257991/site.png,real_phish,Netflix,1,test.unri.ac.id,1,2022-11-07,,realphish_intl,apwg_sample_4190/2022-11/2022-11-07/2022-11-07-257991.png
+real_phish/2022-11-08-236713/site.png,real_phish,Netflix,1,sets4search.com,1,2022-11-08,,realphish_intl,apwg_sample_4190/2022-11/2022-11-08/2022-11-08-236713.png
+real_phish/2022-11-01-191183/site.png,real_phish,Apple,1,dk-opdatering.securitytactics.com,1,2022-11-01,,realphish_intl,apwg_sample_4190/2022-11/2022-11-01/2022-11-01-191183.png
+real_phish/2021-09-30-33122/site.png,real_phish,Netflix,1,dev-chasecheck.pantheonsite.io,1,2021-09-30,,realphish_intl,apwg_sample_4190/2021-09/2021-09-30/2021-09-30-33122.png
+real_phish/2021-09-08-30128/site.png,real_phish,AOL,1,wiijrifejfwiqjjwj.weebly.com,1,2021-09-08,,realphish_intl,apwg_sample_4190/2021-09/2021-09-08/2021-09-08-30128.png
+real_phish/2021-09-01-9498/site.png,real_phish,Amazon,1,tk-help.work,1,2021-09-01,,realphish_intl,apwg_sample_4190/2021-09/2021-09-01/2021-09-01-9498.png
+real_phish/2021-09-06-17866/site.png,real_phish,WhatsApp,1,l.wl.co,1,2021-09-06,,realphish_intl,apwg_sample_4190/2021-09/2021-09-06/2021-09-06-17866.png
+real_phish/2021-09-09-14153/site.png,real_phish,Amazon,1,domaindecorations.top,1,2021-09-09,,realphish_intl,apwg_sample_4190/2021-09/2021-09-09/2021-09-09-14153.png
+real_phish/2021-09-14-21771/site.png,real_phish,Orange,1,jtechnet.com.br,1,2021-09-14,,realphish_intl,apwg_sample_4190/2021-09/2021-09-14/2021-09-14-21771.png
+real_phish/2021-09-14-22415/site.png,real_phish,LCL,1,deutsche-waerme.de,0,2021-09-14,,realphish_intl,apwg_sample_4190/2021-09/2021-09-14/2021-09-14-22415.png
+real_phish/2021-09-25-31268/site.png,real_phish,ATB Financial,1,infotecseg.com.br,1,2021-09-25,,realphish_intl,apwg_sample_4190/2021-09/2021-09-25/2021-09-25-31268.png
+real_phish/2021-09-24-38876/site.png,real_phish,RuneScape,1,services.runescape.com-vzla.ru,1,2021-09-24,,realphish_intl,apwg_sample_4190/2021-09/2021-09-24/2021-09-24-38876.png
+real_phish/2021-09-15-28066/site.png,real_phish,Google,1,www.eservicebits.com,1,2021-09-15,,realphish_intl,apwg_sample_4190/2021-09/2021-09-15/2021-09-15-28066.png
+real_phish/2021-09-02-15647/site.png,real_phish,PayPal,1,www.paypal-assest.tk,1,2021-09-02,,realphish_intl,apwg_sample_4190/2021-09/2021-09-02/2021-09-02-15647.png
+real_phish/2021-09-02-16257/site.png,real_phish,Adobe,1,tg.competition.com.br,1,2021-09-02,,realphish_intl,apwg_sample_4190/2021-09/2021-09-02/2021-09-02-16257.png
+real_phish/2021-09-03-15314/site.png,real_phish,Netflix,1,fishermanager.com,1,2021-09-03,,realphish_intl,apwg_sample_4190/2021-09/2021-09-03/2021-09-03-15314.png
+real_phish/2021-09-28-2428/site.png,real_phish,Adobe,1,cassidyartz.com,1,2021-09-28,,realphish_intl,apwg_sample_4190/2021-09/2021-09-28/2021-09-28-2428.png
+real_phish/2021-09-28-4044/site.png,real_phish,Amazon,1,arnaozn.lilml.com,1,2021-09-28,,realphish_intl,apwg_sample_4190/2021-09/2021-09-28/2021-09-28-4044.png
+real_phish/2021-09-28-4054/site.png,real_phish,Apple,1,www.qtendencias.com,1,2021-09-28,,realphish_intl,apwg_sample_4190/2021-09/2021-09-28/2021-09-28-4054.png
+real_phish/2021-09-17-11955/site.png,real_phish,Apple,1,gzpdesigns.com,1,2021-09-17,,realphish_intl,apwg_sample_4190/2021-09/2021-09-17/2021-09-17-11955.png
+real_phish/2021-09-21-127/site.png,real_phish,Swiss Post,1,www.store.boomini.com,1,2021-09-21,,realphish_intl,apwg_sample_4190/2021-09/2021-09-21/2021-09-21-127.png
+real_phish/2021-09-20-19483/site.png,real_phish,Chronopost International,1,strong.com.br,1,2021-09-20,,realphish_intl,apwg_sample_4190/2021-09/2021-09-20/2021-09-20-19483.png
+real_phish/2021-09-27-23975/site.png,real_phish,Adobe,1,hueids.vn,1,2021-09-27,,realphish_intl,apwg_sample_4190/2021-09/2021-09-27/2021-09-27-23975.png
+real_phish/2021-09-29-4582/site.png,real_phish,Apple,1,www.findmy-iphone.biz,1,2021-09-29,,realphish_intl,apwg_sample_4190/2021-09/2021-09-29/2021-09-29-4582.png
+real_phish/2021-09-29-6324/site.png,real_phish,Huntington Bank,1,compressive.co.uk,1,2021-09-29,,realphish_intl,apwg_sample_4190/2021-09/2021-09-29/2021-09-29-6324.png
+real_phish/2021-09-16-1095/site.png,real_phish,Google,1,google-phishing-page.lenxixbooster.repl.co,1,2021-09-16,,realphish_intl,apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1095.png
+real_phish/2021-09-16-1113/site.png,real_phish,Amazon,1,giorkle.com,1,2021-09-16,,realphish_intl,apwg_sample_4190/2021-09/2021-09-16/2021-09-16-1113.png
+real_phish/2021-07-24-10258/site.png,real_phish,Apple,1,www.support.apple.com.log-location.live,1,2021-07-24,,realphish_intl,apwg_sample_4190/2021-07/2021-07-24/2021-07-24-10258.png
+real_phish/2021-07-22-18510/site.png,real_phish,AT&T,1,123loginservices.weebly.com,1,2021-07-22,,realphish_intl,apwg_sample_4190/2021-07/2021-07-22/2021-07-22-18510.png
+real_phish/2021-07-30-22219/site.png,real_phish,Canadian Imperial Bank of Commerce,1,member.cashback-freedommobi1737.com,1,2021-07-30,,realphish_intl,apwg_sample_4190/2021-07/2021-07-30/2021-07-30-22219.png
+real_phish/2021-07-20-3566/site.png,real_phish,PayPal,1,www.scurelimited-paypal-sign.cloudns.cl,1,2021-07-20,,realphish_intl,apwg_sample_4190/2021-07/2021-07-20/2021-07-20-3566.png
+real_phish/2021-07-21-3867/site.png,real_phish,PayPal,1,t9y.me,1,2021-07-21,,realphish_intl,apwg_sample_4190/2021-07/2021-07-21/2021-07-21-3867.png
+real_phish/2021-07-19-24769/site.png,real_phish,PayPal,1,techhampton.com,1,2021-07-19,,realphish_intl,apwg_sample_4190/2021-07/2021-07-19/2021-07-19-24769.png
+real_phish/2021-07-17-13262/site.png,real_phish,eBay,1,sign.in.eday.co.uk.ws.eayis.api.dllsigninusingssl.kahn9uwhfetvjgcjlabs1pqpnkz9cl.sslupcheckup.xyz,1,2021-07-17,,realphish_intl,apwg_sample_4190/2021-07/2021-07-17/2021-07-17-13262.png
+real_phish/2021-07-28-25512/site.png,real_phish,Apple,1,sandalci.com.tr,1,2021-07-28,,realphish_intl,apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25512.png
+real_phish/2021-07-28-25722/site.png,real_phish,PayPal,1,cpokh5g7wc7hrbywy2qqh6ouqy-adwhj77lcyoafdy-www-paypal-com.translate.goog,1,2021-07-28,,realphish_intl,apwg_sample_4190/2021-07/2021-07-28/2021-07-28-25722.png
+real_phish/2022-10-28-541111/site.png,real_phish,PayPal,1,a.dwnl.my.id,1,2022-10-28,,realphish_intl,apwg_sample_4190/2022-10/2022-10-28/2022-10-28-541111.png
+real_phish/2022-10-17-666019/site.png,real_phish,AT&T,1,yahoo-108495.weeblysite.com,1,2022-10-17,,realphish_intl,apwg_sample_4190/2022-10/2022-10-17/2022-10-17-666019.png
+real_phish/2022-10-10-786851/site.png,real_phish,AT&T,1,bityl.co,1,2022-10-10,,realphish_intl,apwg_sample_4190/2022-10/2022-10-10/2022-10-10-786851.png
+real_phish/2022-10-10-797283/site.png,real_phish,Instagram,1,autts.com,1,2022-10-10,,realphish_intl,apwg_sample_4190/2022-10/2022-10-10/2022-10-10-797283.png
+real_phish/2022-10-26-531244/site.png,real_phish,Capital One,1,ivdripamins.com,0,2022-10-26,,realphish_intl,apwg_sample_4190/2022-10/2022-10-26/2022-10-26-531244.png
+real_phish/2022-10-18-1292374/site.png,real_phish,PayPal,1,paypalintl.blogspot.com,1,2022-10-18,,realphish_intl,apwg_sample_4190/2022-10/2022-10-18/2022-10-18-1292374.png
+real_phish/2022-10-27-1260150/site.png,real_phish,Capital One,1,digitopper.com,0,2022-10-27,,realphish_intl,apwg_sample_4190/2022-10/2022-10-27/2022-10-27-1260150.png
+real_phish/2022-10-11-311441/site.png,real_phish,Apple,1,booking.hotel-resonanz.at,1,2022-10-11,,realphish_intl,apwg_sample_4190/2022-10/2022-10-11/2022-10-11-311441.png
+real_phish/2022-10-11-315802/site.png,real_phish,Instagram,1,www36.photos-secret.com,1,2022-10-11,,realphish_intl,apwg_sample_4190/2022-10/2022-10-11/2022-10-11-315802.png
+real_phish/2022-10-11-320670/site.png,real_phish,Orange,1,sindemail.com,1,2022-10-11,,realphish_intl,apwg_sample_4190/2022-10/2022-10-11/2022-10-11-320670.png
+real_phish/2022-10-11-328613/site.png,real_phish,Instagram,1,helpsforms232434.atwebpages.com,1,2022-10-11,,realphish_intl,apwg_sample_4190/2022-10/2022-10-11/2022-10-11-328613.png
+real_phish/2022-10-11-329422/site.png,real_phish,CaixaBank,1,olk-bc5a65.ingress-comporellon.ewp.live,1,2022-10-11,,realphish_intl,apwg_sample_4190/2022-10/2022-10-11/2022-10-11-329422.png
+real_phish/2022-10-29-447535/site.png,real_phish,Instagram,1,detection-hawaiian-dec-cases.trycloudflare.com,1,2022-10-29,,realphish_intl,apwg_sample_4190/2022-10/2022-10-29/2022-10-29-447535.png
+real_phish/2022-10-16-1154673/site.png,real_phish,Instagram,1,instatopluban.000webhostapp.com,1,2022-10-16,,realphish_intl,apwg_sample_4190/2022-10/2022-10-16/2022-10-16-1154673.png
+real_phish/2022-10-05-952670/site.png,real_phish,Instagram,1,business-feedbackcustomers.xyz,1,2022-10-05,,realphish_intl,apwg_sample_4190/2022-10/2022-10-05/2022-10-05-952670.png
+real_phish/2022-10-05-964593/site.png,real_phish,Alaska USA Federal Credit Union,1,alsekausa.com,1,2022-10-05,,realphish_intl,apwg_sample_4190/2022-10/2022-10-05/2022-10-05-964593.png
+real_phish/2022-10-05-982434/site.png,real_phish,Adobe,1,providenetwork.com,1,2022-10-05,,realphish_intl,apwg_sample_4190/2022-10/2022-10-05/2022-10-05-982434.png
+real_phish/2022-10-02-1239442/site.png,real_phish,Apple,1,booking.hotelmiramonti.it,1,2022-10-02,,realphish_intl,apwg_sample_4190/2022-10/2022-10-02/2022-10-02-1239442.png
+real_phish/2022-10-02-1242352/site.png,real_phish,PayPal,1,logicpalm.com,1,2022-10-02,,realphish_intl,apwg_sample_4190/2022-10/2022-10-02/2022-10-02-1242352.png
+real_phish/2022-10-02-1248297/site.png,real_phish,Amazon,1,chekolechkirosabeselome.com,1,2022-10-02,,realphish_intl,apwg_sample_4190/2022-10/2022-10-02/2022-10-02-1248297.png
+real_phish/2022-10-03-8773/site.png,real_phish,Apple,1,silverlake.capitalvacations.com,1,2022-10-03,,realphish_intl,apwg_sample_4190/2022-10/2022-10-03/2022-10-03-8773.png
+real_phish/2022-10-14-158319/site.png,real_phish,Capital One,1,merchitect.org,0,2022-10-14,,realphish_intl,apwg_sample_4190/2022-10/2022-10-14/2022-10-14-158319.png
+real_phish/2022-10-14-161572/site.png,real_phish,Netflix,1,shobhitnair.github.io,1,2022-10-14,,realphish_intl,apwg_sample_4190/2022-10/2022-10-14/2022-10-14-161572.png
+real_phish/2022-10-14-164132/site.png,real_phish,Bank of America,1,alcazar.com.pk,1,2022-10-14,,realphish_intl,apwg_sample_4190/2022-10/2022-10-14/2022-10-14-164132.png
+real_phish/2022-10-14-164853/site.png,real_phish,Instagram,1,kitakatu1221.000webhostapp.com,1,2022-10-14,,realphish_intl,apwg_sample_4190/2022-10/2022-10-14/2022-10-14-164853.png
+real_phish/2022-10-14-164870/site.png,real_phish,Huntington Bank,1,soltecom.com.mx,1,2022-10-14,,realphish_intl,apwg_sample_4190/2022-10/2022-10-14/2022-10-14-164870.png
+real_phish/2022-10-22-429132/site.png,real_phish,Bank of America,1,pumpkintoolsecuador.com,1,2022-10-22,,realphish_intl,apwg_sample_4190/2022-10/2022-10-22/2022-10-22-429132.png
+real_phish/2022-10-22-432420/site.png,real_phish,Bank of America,1,pumpkintoolsecuador.com,1,2022-10-22,,realphish_intl,apwg_sample_4190/2022-10/2022-10-22/2022-10-22-432420.png
+real_phish/2022-10-25-1034139/site.png,real_phish,National Bank of Canada,1,tablicoca.fr,1,2022-10-25,,realphish_intl,apwg_sample_4190/2022-10/2022-10-25/2022-10-25-1034139.png
+real_phish/2022-10-24-254027/site.png,real_phish,Nordea,1,login.id.cert.info.51-103-18-252.cprapid.com,0,2022-10-24,,realphish_intl,apwg_sample_4190/2022-10/2022-10-24/2022-10-24-254027.png
+real_phish/2022-10-15-508490/site.png,real_phish,Instagram,1,accountclient.cf,1,2022-10-15,,realphish_intl,apwg_sample_4190/2022-10/2022-10-15/2022-10-15-508490.png
+real_phish/2022-10-30-166325/site.png,real_phish,PayPal,1,a.dwnl.my.id,1,2022-10-30,,realphish_intl,apwg_sample_4190/2022-10/2022-10-30/2022-10-30-166325.png
+real_phish/2022-10-06-1202297/site.png,real_phish,Instagram,1,swozywqq.000webhostapp.com,1,2022-10-06,,realphish_intl,apwg_sample_4190/2022-10/2022-10-06/2022-10-06-1202297.png
+real_phish/2022-10-06-1214405/site.png,real_phish,Orange,1,sindemail.com,1,2022-10-06,,realphish_intl,apwg_sample_4190/2022-10/2022-10-06/2022-10-06-1214405.png
+real_phish/2022-10-07-247609/site.png,real_phish,BNP Paribas,1,monespace-bnp.fr,1,2022-10-07,,realphish_intl,apwg_sample_4190/2022-10/2022-10-07/2022-10-07-247609.png
+real_phish/2022-10-31-1333071/site.png,real_phish,AT&T,1,dklenwmenr.weebly.com,1,2022-10-31,,realphish_intl,apwg_sample_4190/2022-10/2022-10-31/2022-10-31-1333071.png
+real_phish/2022-10-31-1336973/site.png,real_phish,Spark New Zealand,1,gwanmtayfsbahnourlimipplos-bf101e.ingress-daribow.ewp.live,1,2022-10-31,,realphish_intl,apwg_sample_4190/2022-10/2022-10-31/2022-10-31-1336973.png
+real_phish/2022-10-31-1339508/site.png,real_phish,Commonwealth Bank of Australia,1,sparkasse.de-checking-2001.cfd,1,2022-10-31,,realphish_intl,apwg_sample_4190/2022-10/2022-10-31/2022-10-31-1339508.png
+real_phish/2022-10-31-1340116/site.png,real_phish,WhatsApp,1,4ug1z.app.link,1,2022-10-31,,realphish_intl,apwg_sample_4190/2022-10/2022-10-31/2022-10-31-1340116.png
+real_phish/2021-08-30-3738/site.png,real_phish,Bank of America,1,mail.securevpn.co.uk,1,2021-08-30,,realphish_intl,apwg_sample_4190/2021-08/2021-08-30/2021-08-30-3738.png
+real_phish/2021-08-15-34509/site.png,real_phish,YouTube,1,lania00a.blogspot.com,0,2021-08-15,,realphish_intl,apwg_sample_4190/2021-08/2021-08-15/2021-08-15-34509.png
+real_phish/2021-08-04-46583/site.png,real_phish,eBay,1,pixelstudio.be,1,2021-08-04,,realphish_intl,apwg_sample_4190/2021-08/2021-08-04/2021-08-04-46583.png
+real_phish/2021-08-05-16082/site.png,real_phish,eBay,1,bluewingsclothing.com,1,2021-08-05,,realphish_intl,apwg_sample_4190/2021-08/2021-08-05/2021-08-05-16082.png
+real_phish/2021-08-11-28343/site.png,real_phish,Timeweb,1,cf66260.tmweb.ru,0,2021-08-11,,realphish_intl,apwg_sample_4190/2021-08/2021-08-11/2021-08-11-28343.png
+real_phish/2021-08-11-29428/site.png,real_phish,Timeweb,1,cf66260.tmweb.ru,0,2021-08-11,,realphish_intl,apwg_sample_4190/2021-08/2021-08-11/2021-08-11-29428.png
+real_phish/2021-08-17-33811/site.png,real_phish,Swiss Post,1,feliciakillian.com,1,2021-08-17,,realphish_intl,apwg_sample_4190/2021-08/2021-08-17/2021-08-17-33811.png
+real_phish/2021-08-19-23097/site.png,real_phish,Google,1,mail.servicegoogle.com,1,2021-08-19,,realphish_intl,apwg_sample_4190/2021-08/2021-08-19/2021-08-19-23097.png
+real_phish/2021-12-24-64293/site.png,real_phish,GoDaddy,1,amzonupdate.com,1,2021-12-24,,realphish_intl,apwg_sample_4190/2021-12/2021-12-24/2021-12-24-64293.png
+real_phish/2021-12-14-3699/site.png,real_phish,Chronopost International,1,footprintrental.com,1,2021-12-14,,realphish_intl,apwg_sample_4190/2021-12/2021-12-14/2021-12-14-3699.png
+real_phish/2021-12-22-32851/site.png,real_phish,Swiss Post,1,tender-gould.34-152-37-11.plesk.page,1,2021-12-22,,realphish_intl,apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32851.png
+real_phish/2021-12-22-32932/site.png,real_phish,Alibaba,1,radiorenascer.com.br,1,2021-12-22,,realphish_intl,apwg_sample_4190/2021-12/2021-12-22/2021-12-22-32932.png
+real_phish/2021-12-18-33971/site.png,real_phish,Orange,1,louiswarner.duckdns.org,1,2021-12-18,,realphish_intl,apwg_sample_4190/2021-12/2021-12-18/2021-12-18-33971.png
+real_phish/2021-12-18-34412/site.png,real_phish,Bank of America,1,mail.ealertsbankofameric.duckdns.org,1,2021-12-18,,realphish_intl,apwg_sample_4190/2021-12/2021-12-18/2021-12-18-34412.png
+real_phish/2021-12-28-1120/site.png,real_phish,AT&T,1,gassl10-vpn-att.com,1,2021-12-28,,realphish_intl,apwg_sample_4190/2021-12/2021-12-28/2021-12-28-1120.png
+real_phish/2021-12-21-63551/site.png,real_phish,Capital One,1,fdcp1.help.gsemm.com,0,2021-12-21,,realphish_intl,apwg_sample_4190/2021-12/2021-12-21/2021-12-21-63551.png
+real_phish/2021-12-02-68433/site.png,real_phish,eBay,1,mail.itesapanama.com,1,2021-12-02,,realphish_intl,apwg_sample_4190/2021-12/2021-12-02/2021-12-02-68433.png
+real_phish/2022-03-30-19782/site.png,real_phish,Bank of America,1,bgc.authenticsolutions.in,1,2022-03-30,,realphish_intl,apwg_sample_4190/2022-03/2022-03-30/2022-03-30-19782.png
+real_phish/2022-03-31-37857/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-37857.png
+real_phish/2022-03-31-41269/site.png,real_phish,eBay,1,mar-tec.co.za,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-41269.png
+real_phish/2022-03-31-41995/site.png,real_phish,Netflix,1,secure67b-0nline-c0nnect.4nmn.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-41995.png
+real_phish/2022-03-31-42848/site.png,real_phish,Alaska USA Federal Credit Union,1,ditlantas.ntb.polri.go.id,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-42848.png
+real_phish/2022-03-31-44428/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-44428.png
+real_phish/2022-03-31-45028/site.png,real_phish,AT&T,1,attcustomerralertservice2022.weebly.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-45028.png
+real_phish/2022-03-31-46513/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46513.png
+real_phish/2022-03-31-46954/site.png,real_phish,Adobe,1,selincourse.buzz,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-46954.png
+real_phish/2022-03-31-48507/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-48507.png
+real_phish/2022-03-31-48548/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-48548.png
+real_phish/2022-03-31-48687/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-48687.png
+real_phish/2022-03-31-50166/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-50166.png
+real_phish/2022-03-31-50373/site.png,real_phish,GoDaddy,1,www.secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-50373.png
+real_phish/2022-03-31-51748/site.png,real_phish,GoDaddy,1,secure-4u.com,1,2022-03-31,,realphish_intl,apwg_sample_4190/2022-03/2022-03-31/2022-03-31-51748.png
+real_phish/2022-03-07-55762/site.png,real_phish,Capital One,1,shushtem.com,0,2022-03-07,,realphish_intl,apwg_sample_4190/2022-03/2022-03-07/2022-03-07-55762.png
+real_phish/2022-03-21-11801/site.png,real_phish,Netflix,1,www.manakinlab.amafhhtech.com,1,2022-03-21,,realphish_intl,apwg_sample_4190/2022-03/2022-03-21/2022-03-21-11801.png
+real_phish/2022-03-21-9633/site.png,real_phish,Dropbox,1,paradisvalleyfcu.com,1,2022-03-21,,realphish_intl,apwg_sample_4190/2022-03/2022-03-21/2022-03-21-9633.png
+real_phish/2022-03-28-68823/site.png,real_phish,AT&T,1,bdsub.princeit.us,1,2022-03-28,,realphish_intl,apwg_sample_4190/2022-03/2022-03-28/2022-03-28-68823.png
+real_phish/2022-03-28-70381/site.png,real_phish,Amazon,1,szkoly.czytajpl.pl,1,2022-03-28,,realphish_intl,apwg_sample_4190/2022-03/2022-03-28/2022-03-28-70381.png
+real_phish/2022-03-20-60942/site.png,real_phish,Netflix,1,b4e9255b-b6cf-4b52-afbc-b0b92d283723.id.repl.co,1,2022-03-20,,realphish_intl,apwg_sample_4190/2022-03/2022-03-20/2022-03-20-60942.png
+real_phish/2022-04-11-376955/site.png,real_phish,WhatsApp,1,nesss.duckdns.org,1,2022-04-11,,realphish_intl,apwg_sample_4190/2022-04/2022-04-11/2022-04-11-376955.png
+real_phish/2022-04-29-328427/site.png,real_phish,Walmart,1,ywk1sse.cn,0,2022-04-29,,realphish_intl,apwg_sample_4190/2022-04/2022-04-29/2022-04-29-328427.png
+real_phish/2022-04-29-331414/site.png,real_phish,Walmart,1,ywk1sse.cn,0,2022-04-29,,realphish_intl,apwg_sample_4190/2022-04/2022-04-29/2022-04-29-331414.png
+real_phish/2022-04-20-75653/site.png,real_phish,AT&T,1,bit.do,1,2022-04-20,,realphish_intl,apwg_sample_4190/2022-04/2022-04-20/2022-04-20-75653.png
+real_phish/2022-04-27-471264/site.png,real_phish,Walmart,1,o9zpknv.cn,0,2022-04-27,,realphish_intl,apwg_sample_4190/2022-04/2022-04-27/2022-04-27-471264.png
+real_phish/2022-04-26-278760/site.png,real_phish,CaixaBank,1,seguridad-holabank-ad6d57.ingress-alpha.easywp.com,1,2022-04-26,,realphish_intl,apwg_sample_4190/2022-04/2022-04-26/2022-04-26-278760.png
+real_phish/2022-04-21-384000/site.png,real_phish,Capital One,1,20.203.236.208,0,2022-04-21,,realphish_intl,apwg_sample_4190/2022-04/2022-04-21/2022-04-21-384000.png
+real_phish/2022-04-17-45258/site.png,real_phish,Bank of America,1,coscointl.org,1,2022-04-17,,realphish_intl,apwg_sample_4190/2022-04/2022-04-17/2022-04-17-45258.png
+real_phish/2022-04-05-64863/site.png,real_phish,Netflix,1,colegiock.com.br,1,2022-04-05,,realphish_intl,apwg_sample_4190/2022-04/2022-04-05/2022-04-05-64863.png
+real_phish/2022-04-02-171077/site.png,real_phish,Huntington Bank,1,cbd.listingprowp.com,1,2022-04-02,,realphish_intl,apwg_sample_4190/2022-04/2022-04-02/2022-04-02-171077.png
+real_phish/2022-04-15-508981/site.png,real_phish,CaixaBank,1,han.gl,1,2022-04-15,,realphish_intl,apwg_sample_4190/2022-04/2022-04-15/2022-04-15-508981.png
+real_phish/2022-04-23-385842/site.png,real_phish,Huntington Bank,1,xsdlxs34wnet.ru,1,2022-04-23,,realphish_intl,apwg_sample_4190/2022-04/2022-04-23/2022-04-23-385842.png
+real_phish/2022-04-25-312293/site.png,real_phish,Swiss Post,1,www.reynoldsrealty.com,1,2022-04-25,,realphish_intl,apwg_sample_4190/2022-04/2022-04-25/2022-04-25-312293.png
+real_phish/2022-04-13-553224/site.png,real_phish,Adobe,1,firstjetcourier.com,1,2022-04-13,,realphish_intl,apwg_sample_4190/2022-04/2022-04-13/2022-04-13-553224.png
+real_phish/2022-04-13-580031/site.png,real_phish,Amazon,1,ammzorn.mmasil.shop,1,2022-04-13,,realphish_intl,apwg_sample_4190/2022-04/2022-04-13/2022-04-13-580031.png
+real_phish/2022-04-07-1924/site.png,real_phish,AT&T,1,linktr.ee,1,2022-04-07,,realphish_intl,apwg_sample_4190/2022-04/2022-04-07/2022-04-07-1924.png
+real_phish/2022-04-01-76095/site.png,real_phish,Amazon,1,about.newamazonagain.xyz,1,2022-04-01,,realphish_intl,apwg_sample_4190/2022-04/2022-04-01/2022-04-01-76095.png
+real_phish/2022-04-30-444655/site.png,real_phish,Amazon,1,www.customer-services.center,1,2022-04-30,,realphish_intl,apwg_sample_4190/2022-04/2022-04-30/2022-04-30-444655.png
+real_phish/2022-05-26-88010/site.png,real_phish,Banca Sella,1,www.managearubas.com,1,2022-05-26,,realphish_intl,apwg_sample_4190/2022-05/2022-05-26/2022-05-26-88010.png
+real_phish/2022-05-26-88199/site.png,real_phish,Adobe,1,desnv.com,1,2022-05-26,,realphish_intl,apwg_sample_4190/2022-05/2022-05-26/2022-05-26-88199.png
+real_phish/2022-05-26-88262/site.png,real_phish,Alibaba,1,releasebydanielledelmonico.com,1,2022-05-26,,realphish_intl,apwg_sample_4190/2022-05/2022-05-26/2022-05-26-88262.png
+real_phish/2022-05-26-89883/site.png,real_phish,Amazon,1,kyname.com,1,2022-05-26,,realphish_intl,apwg_sample_4190/2022-05/2022-05-26/2022-05-26-89883.png
+real_phish/2022-05-21-86055/site.png,real_phish,Chronopost International,1,b103824.hostde38.fornex.host,1,2022-05-21,,realphish_intl,apwg_sample_4190/2022-05/2022-05-21/2022-05-21-86055.png
+real_phish/2022-05-10-74690/site.png,real_phish,Outlook,1,incredible-forest-badge.glitch.me,1,2022-05-10,,realphish_intl,apwg_sample_4190/2022-05/2022-05-10/2022-05-10-74690.png
+real_phish/2022-05-16-61368/site.png,real_phish,BNP Paribas,1,elated-elion.62-4-18-78.plesk.page,1,2022-05-16,,realphish_intl,apwg_sample_4190/2022-05/2022-05-16/2022-05-16-61368.png
+real_phish/2022-05-20-79740/site.png,real_phish,Chronopost International,1,haute-loire-solidaire.fr,1,2022-05-20,,realphish_intl,apwg_sample_4190/2022-05/2022-05-20/2022-05-20-79740.png
+real_phish/2022-05-18-216782/site.png,real_phish,Outlook,1,pinakicontentsolutions.com,1,2022-05-18,,realphish_intl,apwg_sample_4190/2022-05/2022-05-18/2022-05-18-216782.png
+real_phish/2022-05-05-45427/site.png,real_phish,Commonwealth Bank of Australia,1,app.my.commbank.com.au.australia.location.aus.loginandtakeback.secureaccount.security.lower.reset.petscremation.com.sg,1,2022-05-05,,realphish_intl,apwg_sample_4190/2022-05/2022-05-05/2022-05-05-45427.png
+real_phish/2022-05-03-10819/site.png,real_phish,Canadian Imperial Bank of Commerce,1,47.90.250.166,1,2022-05-03,,realphish_intl,apwg_sample_4190/2022-05/2022-05-03/2022-05-03-10819.png
+real_phish/2022-05-30-214295/site.png,real_phish,Google,1,www.account.casepoints.in,1,2022-05-30,,realphish_intl,apwg_sample_4190/2022-05/2022-05-30/2022-05-30-214295.png
+real_phish/2022-05-30-215925/site.png,real_phish,Bank of America,1,henhen199.github.io,1,2022-05-30,,realphish_intl,apwg_sample_4190/2022-05/2022-05-30/2022-05-30-215925.png
+real_phish/2022-05-09-99901/site.png,real_phish,Outlook,1,onelogonmimcrftonilnne.club,1,2022-05-09,,realphish_intl,apwg_sample_4190/2022-05/2022-05-09/2022-05-09-99901.png
+real_phish/2022-02-09-22151/site.png,real_phish,WhatsApp,1,joingrub2022.duckdns.org,1,2022-02-09,,realphish_intl,apwg_sample_4190/2022-02/2022-02-09/2022-02-09-22151.png
+real_phish/2022-02-07-4513/site.png,real_phish,eBay,1,tinyurl.com,1,2022-02-07,,realphish_intl,apwg_sample_4190/2022-02/2022-02-07/2022-02-07-4513.png
+real_phish/2022-02-08-15740/site.png,real_phish,La Banque Postale,1,www.greenleafmedispa.greenspasalon.com,0,2022-02-08,,realphish_intl,apwg_sample_4190/2022-02/2022-02-08/2022-02-08-15740.png
+real_phish/2022-02-08-16522/site.png,real_phish,Chronopost International,1,chronopostweb.net,1,2022-02-08,,realphish_intl,apwg_sample_4190/2022-02/2022-02-08/2022-02-08-16522.png
+real_phish/2022-02-22-30819/site.png,real_phish,Adobe,1,salesvilleproperties.com,1,2022-02-22,,realphish_intl,apwg_sample_4190/2022-02/2022-02-22/2022-02-22-30819.png
+real_phish/2022-02-03-35335/site.png,real_phish,Alaska USA Federal Credit Union,1,www.lvas.co.in,1,2022-02-03,,realphish_intl,apwg_sample_4190/2022-02/2022-02-03/2022-02-03-35335.png
+real_phish/2022-02-03-35362/site.png,real_phish,Huntington Bank,1,jaat.futminna.edu.ng,1,2022-02-03,,realphish_intl,apwg_sample_4190/2022-02/2022-02-03/2022-02-03-35362.png
+real_phish/2022-02-02-1071/site.png,real_phish,Banca Sella,1,sova.hr,1,2022-02-02,,realphish_intl,apwg_sample_4190/2022-02/2022-02-02/2022-02-02-1071.png
+real_phish/2022-02-10-27824/site.png,real_phish,Chronopost International,1,chronopostweb.net,1,2022-02-10,,realphish_intl,apwg_sample_4190/2022-02/2022-02-10/2022-02-10-27824.png
+real_phish/2023-05-03-57408/site.png,real_phish,WhatsApp,1,wa.whswuwjs.cc,1,2023-05-03,,realphish_intl,apwg_sample_4190/2023-05/2023-05-03/2023-05-03-57408.png
+real_phish/2023-05-18-5158/site.png,real_phish,WhatsApp,1,arturovergara.com,1,2023-05-18,,realphish_intl,apwg_sample_4190/2023-05/2023-05-18/2023-05-18-5158.png
+real_phish/2023-05-20-110060/site.png,real_phish,AOL,1,00000000000000000000000000000000000000000000.s3.us-east-005.backblazeb2.com,1,2023-05-20,,realphish_intl,apwg_sample_4190/2023-05/2023-05-20/2023-05-20-110060.png
+real_phish/2023-05-16-66985/site.png,real_phish,United Services Automobile Association,1,blog.aaronleyland.com,1,2023-05-16,,realphish_intl,apwg_sample_4190/2023-05/2023-05-16/2023-05-16-66985.png
+real_phish/2023-05-16-69478/site.png,real_phish,United Services Automobile Association,1,blog.aaronleyland.com,1,2023-05-16,,realphish_intl,apwg_sample_4190/2023-05/2023-05-16/2023-05-16-69478.png
+real_phish/2023-05-31-23999/site.png,real_phish,DocuSign,1,docu-70o.pages.dev,1,2023-05-31,,realphish_intl,apwg_sample_4190/2023-05/2023-05-31/2023-05-31-23999.png
+real_phish/2023-05-23-28390/site.png,real_phish,United Services Automobile Association,1,blog.aaronleyland.com,1,2023-05-23,,realphish_intl,apwg_sample_4190/2023-05/2023-05-23/2023-05-23-28390.png
+real_phish/2023-05-15-124104/site.png,real_phish,Capital One,1,dkglobal.co.id,0,2023-05-15,,realphish_intl,apwg_sample_4190/2023-05/2023-05-15/2023-05-15-124104.png
+real_phish/2023-05-15-124108/site.png,real_phish,eBay,1,automagnus.net,1,2023-05-15,,realphish_intl,apwg_sample_4190/2023-05/2023-05-15/2023-05-15-124108.png
+real_phish/2023-02-13-3256/site.png,real_phish,WhatsApp,1,202.95.15.130,1,2023-02-13,,realphish_intl,apwg_sample_4190/2023-02/2023-02-13/2023-02-13-3256.png
+real_phish/2023-02-14-37937/site.png,real_phish,WhatsApp,1,watvapp.com,1,2023-02-14,,realphish_intl,apwg_sample_4190/2023-02/2023-02-14/2023-02-14-37937.png
+real_phish/2023-02-07-67176/site.png,real_phish,Orange,1,wordpress-105593-0.cloudclusters.net,1,2023-02-07,,realphish_intl,apwg_sample_4190/2023-02/2023-02-07/2023-02-07-67176.png
+real_phish/2023-02-07-79864/site.png,real_phish,WhatsApp,1,whtascp.top,1,2023-02-07,,realphish_intl,apwg_sample_4190/2023-02/2023-02-07/2023-02-07-79864.png
+real_phish/2023-02-10-138275/site.png,real_phish,WhatsApp,1,whmfoe.xyz,1,2023-02-10,,realphish_intl,apwg_sample_4190/2023-02/2023-02-10/2023-02-10-138275.png
+real_phish/2023-02-02-94203/site.png,real_phish,Capital One,1,strategieredacweb.com,0,2023-02-02,,realphish_intl,apwg_sample_4190/2023-02/2023-02-02/2023-02-02-94203.png
+real_phish/2023-03-07-16211/site.png,real_phish,Bank of America,1,realvestors.com,1,2023-03-07,,realphish_intl,apwg_sample_4190/2023-03/2023-03-07/2023-03-07-16211.png
+real_phish/2023-03-07-16609/site.png,real_phish,Outlook,1,websecureoutlook.glitch.me,1,2023-03-07,,realphish_intl,apwg_sample_4190/2023-03/2023-03-07/2023-03-07-16609.png
+real_phish/2023-03-08-7145/site.png,real_phish,Alibaba,1,fitterlab.com.sg,1,2023-03-08,,realphish_intl,apwg_sample_4190/2023-03/2023-03-08/2023-03-08-7145.png
+real_phish/2023-04-05-72509/site.png,real_phish,Adobe,1,cloudflare-ipfs.com,1,2023-04-05,,realphish_intl,apwg_sample_4190/2023-04/2023-04-05/2023-04-05-72509.png
+real_phish/2023-04-28-12870/site.png,real_phish,Outlook,1,cloudflare-ipfs.com,1,2023-04-28,,realphish_intl,apwg_sample_4190/2023-04/2023-04-28/2023-04-28-12870.png
+real_phish/2023-04-26-38538/site.png,real_phish,Adobe,1,14-0050-0-gf93hf0qsnjc0pg34-0w9jec-395-9gfb.obs.ap-southeast-3.myhuaweicloud.com,1,2023-04-26,,realphish_intl,apwg_sample_4190/2023-04/2023-04-26/2023-04-26-38538.png
+real_phish/2023-04-11-546/site.png,real_phish,Outlook,1,vpn.freese-feldhaus.de,1,2023-04-11,,realphish_intl,apwg_sample_4190/2023-04/2023-04-11/2023-04-11-546.png
+real_phish/2023-04-25-37060/site.png,real_phish,Spotify,1,www.lilots.com,1,2023-04-25,,realphish_intl,apwg_sample_4190/2023-04/2023-04-25/2023-04-25-37060.png
+real_phish/2022-12-09-350362/site.png,real_phish,WeTransfer,1,nerdgang89.github.io,1,2022-12-09,,realphish_intl,apwg_sample_4190/2022-12/2022-12-09/2022-12-09-350362.png
+real_phish/2022-12-31-52488/site.png,real_phish,Nordea,1,143.208.164.249,0,2022-12-31,,realphish_intl,apwg_sample_4190/2022-12/2022-12-31/2022-12-31-52488.png
+real_phish/2022-12-30-66222/site.png,real_phish,Nordea,1,doc.privat.info.dan.34-244-187-199.cprapid.com,0,2022-12-30,,realphish_intl,apwg_sample_4190/2022-12/2022-12-30/2022-12-30-66222.png
+real_phish/2022-12-08-334477/site.png,real_phish,Orange,1,portail-orange00.ddns.net,1,2022-12-08,,realphish_intl,apwg_sample_4190/2022-12/2022-12-08/2022-12-08-334477.png
+real_phish/2022-12-08-336729/site.png,real_phish,Navy Federal Credit Union,1,www.123taxi.be,1,2022-12-08,,realphish_intl,apwg_sample_4190/2022-12/2022-12-08/2022-12-08-336729.png
+real_phish/2022-12-01-130773/site.png,real_phish,CenturyLink,1,coloursofeurope.cn,1,2022-12-01,,realphish_intl,apwg_sample_4190/2022-12/2022-12-01/2022-12-01-130773.png
+real_phish/2022-12-01-131684/site.png,real_phish,Google,1,cgi.papersmiths.com,1,2022-12-01,,realphish_intl,apwg_sample_4190/2022-12/2022-12-01/2022-12-01-131684.png
+real_phish/2022-12-06-245751/site.png,real_phish,Steam,1,steancommynuty.com,1,2022-12-06,,realphish_intl,apwg_sample_4190/2022-12/2022-12-06/2022-12-06-245751.png
+real_phish/2022-12-15-82007/site.png,real_phish,La Banque Postale,1,www.woodandthimble.com,0,2022-12-15,,realphish_intl,apwg_sample_4190/2022-12/2022-12-15/2022-12-15-82007.png
+real_phish/2022-12-12-233323/site.png,real_phish,Chronopost International,1,fglondon.ca,1,2022-12-12,,realphish_intl,apwg_sample_4190/2022-12/2022-12-12/2022-12-12-233323.png
+real_phish/2022-12-14-41114/site.png,real_phish,Nordea,1,n0rdeanor.firebaseapp.com,0,2022-12-14,,realphish_intl,apwg_sample_4190/2022-12/2022-12-14/2022-12-14-41114.png
+real_phish/2022-12-25-57399/site.png,real_phish,Nordea,1,47.94.91.242,0,2022-12-25,,realphish_intl,apwg_sample_4190/2022-12/2022-12-25/2022-12-25-57399.png
+real_phish/2022-12-28-144657/site.png,real_phish,Nordea,1,practical-pike.35-232-50-58.plesk.page,0,2022-12-28,,realphish_intl,apwg_sample_4190/2022-12/2022-12-28/2022-12-28-144657.png
+real_phish/2022-09-14-161003/site.png,real_phish,Outlook,1,saloongkum.lpru.ac.th,1,2022-09-14,,realphish_intl,apwg_sample_4190/2022-09/2022-09-14/2022-09-14-161003.png
+real_phish/2022-09-30-23607/site.png,real_phish,Outlook,1,www.laserservicesolutions.ae,1,2022-09-30,,realphish_intl,apwg_sample_4190/2022-09/2022-09-30/2022-09-30-23607.png
+real_phish/2022-09-28-117502/site.png,real_phish,Navy Federal Credit Union,1,lukesciclunaphotography.com,1,2022-09-28,,realphish_intl,apwg_sample_4190/2022-09/2022-09-28/2022-09-28-117502.png
+real_phish/2022-09-20-52120/site.png,real_phish,Outlook,1,wuerth-mail.com,1,2022-09-20,,realphish_intl,apwg_sample_4190/2022-09/2022-09-20/2022-09-20-52120.png
+real_phish/2022-09-20-54601/site.png,real_phish,Huntington Bank,1,grayfatehunt-4ls7s.ondigitalocean.app,1,2022-09-20,,realphish_intl,apwg_sample_4190/2022-09/2022-09-20/2022-09-20-54601.png
+real_phish/2022-09-20-54929/site.png,real_phish,Outlook,1,storageapi.fleek.co,1,2022-09-20,,realphish_intl,apwg_sample_4190/2022-09/2022-09-20/2022-09-20-54929.png
+real_phish/2022-09-03-152047/site.png,real_phish,Alaska USA Federal Credit Union,1,foxmandal.com,1,2022-09-03,,realphish_intl,apwg_sample_4190/2022-09/2022-09-03/2022-09-03-152047.png
+real_phish/2021-11-03-87546/site.png,real_phish,WeTransfer,1,lypaka.com,1,2021-11-03,,realphish_intl,apwg_sample_4190/2021-11/2021-11-03/2021-11-03-87546.png
+real_phish/2021-11-02-32471/site.png,real_phish,Huntington Bank,1,user0-secureacc.duckdns.org,1,2021-11-02,,realphish_intl,apwg_sample_4190/2021-11/2021-11-02/2021-11-02-32471.png
+real_phish/2021-11-02-34343/site.png,real_phish,La Banque Postale,1,nyl.as,0,2021-11-02,,realphish_intl,apwg_sample_4190/2021-11/2021-11-02/2021-11-02-34343.png
+real_phish/2021-11-20-92954/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-20,,realphish_intl,apwg_sample_4190/2021-11/2021-11-20/2021-11-20-92954.png
+real_phish/2021-11-20-94116/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-20,,realphish_intl,apwg_sample_4190/2021-11/2021-11-20/2021-11-20-94116.png
+real_phish/2021-11-29-116425/site.png,real_phish,AOL,1,aolhhgfgfghfgd.weebly.com,1,2021-11-29,,realphish_intl,apwg_sample_4190/2021-11/2021-11-29/2021-11-29-116425.png
+real_phish/2021-11-11-177269/site.png,real_phish,Google,1,e-receipts.co,1,2021-11-11,,realphish_intl,apwg_sample_4190/2021-11/2021-11-11/2021-11-11-177269.png
+real_phish/2021-11-10-102372/site.png,real_phish,WeTransfer,1,synchro-erp.com,1,2021-11-10,,realphish_intl,apwg_sample_4190/2021-11/2021-11-10/2021-11-10-102372.png
+real_phish/2021-11-21-96191/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-21,,realphish_intl,apwg_sample_4190/2021-11/2021-11-21/2021-11-21-96191.png
+real_phish/2021-11-21-96319/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-21,,realphish_intl,apwg_sample_4190/2021-11/2021-11-21/2021-11-21-96319.png
+real_phish/2021-11-21-97810/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-21,,realphish_intl,apwg_sample_4190/2021-11/2021-11-21/2021-11-21-97810.png
+real_phish/2021-11-19-166160/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-19,,realphish_intl,apwg_sample_4190/2021-11/2021-11-19/2021-11-19-166160.png
+real_phish/2021-11-19-170412/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-19,,realphish_intl,apwg_sample_4190/2021-11/2021-11-19/2021-11-19-170412.png
+real_phish/2021-11-19-171271/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-19,,realphish_intl,apwg_sample_4190/2021-11/2021-11-19/2021-11-19-171271.png
+real_phish/2021-11-19-171342/site.png,real_phish,Swiss Post,1,servicio-bankia-cuenta-info-964f35.ingress-comporellon.easywp.com,1,2021-11-19,,realphish_intl,apwg_sample_4190/2021-11/2021-11-19/2021-11-19-171342.png
+real_phish/2021-11-19-172585/site.png,real_phish,YouTube,1,soporte-bancodechile.cl.beachhavenpa.com,0,2021-11-19,,realphish_intl,apwg_sample_4190/2021-11/2021-11-19/2021-11-19-172585.png
+real_phish/2021-11-09-157055/site.png,real_phish,Huntington Bank,1,realesta2342temarketl.ru,1,2021-11-09,,realphish_intl,apwg_sample_4190/2021-11/2021-11-09/2021-11-09-157055.png
+real_phish/2021-11-09-158632/site.png,real_phish,eBay,1,downsp.org,1,2021-11-09,,realphish_intl,apwg_sample_4190/2021-11/2021-11-09/2021-11-09-158632.png
+real_phish/2021-11-09-161041/site.png,real_phish,Google,1,internalportal.net,1,2021-11-09,,realphish_intl,apwg_sample_4190/2021-11/2021-11-09/2021-11-09-161041.png
+real_phish/2021-11-01-111796/site.png,real_phish,Orange,1,condescending-chaplygin.23-94-50-242.plesk.page,1,2021-11-01,,realphish_intl,apwg_sample_4190/2021-11/2021-11-01/2021-11-01-111796.png
+real_phish/2021-11-12-138270/site.png,real_phish,WeTransfer,1,letmebeme.ml,1,2021-11-12,,realphish_intl,apwg_sample_4190/2021-11/2021-11-12/2021-11-12-138270.png
+real_phish/2021-11-12-140815/site.png,real_phish,Huntington Bank,1,hintight.duckdns.org,1,2021-11-12,,realphish_intl,apwg_sample_4190/2021-11/2021-11-12/2021-11-12-140815.png
+real_phish/2021-11-14-152917/site.png,real_phish,Orange,1,unitus.mk.ua,1,2021-11-14,,realphish_intl,apwg_sample_4190/2021-11/2021-11-14/2021-11-14-152917.png
+real_phish/2022-07-09-2480/site.png,real_phish,Navy Federal Credit Union,1,prong-brash-boa.glitch.me,1,2022-07-09,,realphish_intl,apwg_sample_4190/2022-07/2022-07-09/2022-07-09-2480.png
+real_phish/2022-07-06-20549/site.png,real_phish,American Express,1,charles.p.lee.baluequipamentos.com.br,1,2022-07-06,,realphish_intl,apwg_sample_4190/2022-07/2022-07-06/2022-07-06-20549.png
+real_phish/2022-07-06-21650/site.png,real_phish,CaixaBank,1,a.mycloud.kz,1,2022-07-06,,realphish_intl,apwg_sample_4190/2022-07/2022-07-06/2022-07-06-21650.png
+real_phish/2022-07-15-5041/site.png,real_phish,Swiss Post,1,makhadochlkhoraalmodakira.blogspot.com,1,2022-07-15,,realphish_intl,apwg_sample_4190/2022-07/2022-07-15/2022-07-15-5041.png
+real_phish/2022-07-12-13146/site.png,real_phish,Orange,1,mail.estartupchallenge-egabon.org,1,2022-07-12,,realphish_intl,apwg_sample_4190/2022-07/2022-07-12/2022-07-12-13146.png
+real_phish/2022-07-25-62998/site.png,real_phish,CaixaBank,1,wereachhigh.com,1,2022-07-25,,realphish_intl,apwg_sample_4190/2022-07/2022-07-25/2022-07-25-62998.png
+real_phish/2022-07-20-112585/site.png,real_phish,Google,1,iccu-2fa.web.app,1,2022-07-20,,realphish_intl,apwg_sample_4190/2022-07/2022-07-20/2022-07-20-112585.png
+real_phish/2022-07-19-86686/site.png,real_phish,Alaska USA Federal Credit Union,1,myalaskausa.serveirc.com,1,2022-07-19,,realphish_intl,apwg_sample_4190/2022-07/2022-07-19/2022-07-19-86686.png
+real_phish/2022-07-26-114421/site.png,real_phish,Spotify,1,dininfo-norwaylss83-b5e64f.ingress-erytho.ewp.live,1,2022-07-26,,realphish_intl,apwg_sample_4190/2022-07/2022-07-26/2022-07-26-114421.png
+real_phish/2022-07-21-23137/site.png,real_phish,National Bank of Canada,1,congresoselis.info,1,2022-07-21,,realphish_intl,apwg_sample_4190/2022-07/2022-07-21/2022-07-21-23137.png
+real_phish/2022-07-21-23488/site.png,real_phish,Alaska USA Federal Credit Union,1,mail.happyfamilysupport.com,1,2022-07-21,,realphish_intl,apwg_sample_4190/2022-07/2022-07-21/2022-07-21-23488.png
+real_phish/2022-01-11-29838/site.png,real_phish,Meridian Credit Union,1,8.215.32.173,1,2022-01-11,,realphish_intl,apwg_sample_4190/2022-01/2022-01-11/2022-01-11-29838.png
+real_phish/2022-01-21-34286/site.png,real_phish,Chronopost International,1,chronopostaws.com,1,2022-01-21,,realphish_intl,apwg_sample_4190/2022-01/2022-01-21/2022-01-21-34286.png
+real_phish/2022-01-10-5692/site.png,real_phish,Chronopost International,1,chronopostaws.com,1,2022-01-10,,realphish_intl,apwg_sample_4190/2022-01/2022-01-10/2022-01-10-5692.png
+real_phish/2022-01-12-24906/site.png,real_phish,Chronopost International,1,chronopostaws.com,1,2022-01-12,,realphish_intl,apwg_sample_4190/2022-01/2022-01-12/2022-01-12-24906.png
+real_phish/2022-01-15-10717/site.png,real_phish,AOL,1,eudhaolsdf.weebly.com,1,2022-01-15,,realphish_intl,apwg_sample_4190/2022-01/2022-01-15/2022-01-15-10717.png
+real_phish/2022-01-31-15601/site.png,real_phish,La Banque Postale,1,rpogroup.in,0,2022-01-31,,realphish_intl,apwg_sample_4190/2022-01/2022-01-31/2022-01-31-15601.png
+real_phish/2022-01-07-28665/site.png,real_phish,Swiss Post,1,chilyspo.duckdns.org,1,2022-01-07,,realphish_intl,apwg_sample_4190/2022-01/2022-01-07/2022-01-07-28665.png
+real_phish/2022-01-06-37142/site.png,real_phish,Capital One,1,securecc.serveftp.com,0,2022-01-06,,realphish_intl,apwg_sample_4190/2022-01/2022-01-06/2022-01-06-37142.png
+real_phish/2022-06-09-573361/site.png,real_phish,Google,1,ssl.google.noreply-supports.com,1,2022-06-09,,realphish_intl,apwg_sample_4190/2022-06/2022-06-09/2022-06-09-573361.png
+real_phish/2022-06-03-459970/site.png,real_phish,Huntington Bank,1,huntington-verify.bezonetwork.com,1,2022-06-03,,realphish_intl,apwg_sample_4190/2022-06/2022-06-03/2022-06-03-459970.png
+real_phish/2022-06-20-10727/site.png,real_phish,Commonwealth Bank of Australia,1,commwealsecurred2022.ipq.co,1,2022-06-20,,realphish_intl,apwg_sample_4190/2022-06/2022-06-20/2022-06-20-10727.png
+real_phish/2022-06-20-1956/site.png,real_phish,Fifth Third Bank,1,53.com.kosqvery.com,1,2022-06-20,,realphish_intl,apwg_sample_4190/2022-06/2022-06-20/2022-06-20-1956.png
+real_phish/2022-08-12-470674/site.png,real_phish,Alibaba,1,fgeurope.digitalwise-hq.gr,1,2022-08-12,,realphish_intl,apwg_sample_4190/2022-08/2022-08-12/2022-08-12-470674.png
+real_phish/2022-08-25-259596/site.png,real_phish,RuneScape,1,secure-rrunescape.com,1,2022-08-25,,realphish_intl,apwg_sample_4190/2022-08/2022-08-25/2022-08-25-259596.png
+real_phish/2022-08-30-214025/site.png,real_phish,AOL,1,aolcustomerservice001.yolasite.com,1,2022-08-30,,realphish_intl,apwg_sample_4190/2022-08/2022-08-30/2022-08-30-214025.png
+real_phish/2022-08-20-75227/site.png,real_phish,BNP Paribas,1,ebfortis-be.firebaseapp.com,1,2022-08-20,,realphish_intl,apwg_sample_4190/2022-08/2022-08-20/2022-08-20-75227.png
+real_phish/2022-08-17-55403/site.png,real_phish,American Express,1,www1.arnerican-express.login.com.vchxwae.cn,1,2022-08-17,,realphish_intl,apwg_sample_4190/2022-08/2022-08-17/2022-08-17-55403.png
+real_phish/2022-08-26-176324/site.png,real_phish,CaixaBank,1,taucha-ba1253.ingress-baronn.ewp.live,1,2022-08-26,,realphish_intl,apwg_sample_4190/2022-08/2022-08-26/2022-08-26-176324.png
+real_phish/2022-08-19-124783/site.png,real_phish,Alibaba,1,giovana.iphone.net.br,1,2022-08-19,,realphish_intl,apwg_sample_4190/2022-08/2022-08-19/2022-08-19-124783.png
+real_phish/2021-10-28-134977/site.png,real_phish,United Services Automobile Association,1,apascentar.net.br,1,2021-10-28,,realphish_intl,apwg_sample_4190/2021-10/2021-10-28/2021-10-28-134977.png
+real_phish/2021-10-21-182065/site.png,real_phish,Timeweb,1,ci46878.tmweb.ru,0,2021-10-21,,realphish_intl,apwg_sample_4190/2021-10/2021-10-21/2021-10-21-182065.png
+real_phish/2021-10-19-54975/site.png,real_phish,Spotify,1,spotify-zoneid.info,1,2021-10-19,,realphish_intl,apwg_sample_4190/2021-10/2021-10-19/2021-10-19-54975.png
+real_phish/2021-10-19-56787/site.png,real_phish,Dropbox,1,nirati.in,1,2021-10-19,,realphish_intl,apwg_sample_4190/2021-10/2021-10-19/2021-10-19-56787.png
+real_phish/2021-10-27-64926/site.png,real_phish,Swiss Post,1,southfloridahealth.org,1,2021-10-27,,realphish_intl,apwg_sample_4190/2021-10/2021-10-27/2021-10-27-64926.png
+real_phish/2021-10-30-133179/site.png,real_phish,Capital One,1,climatechangeandme.com.au,0,2021-10-30,,realphish_intl,apwg_sample_4190/2021-10/2021-10-30/2021-10-30-133179.png
+real_phish/2021-10-22-62855/site.png,real_phish,Alaska USA Federal Credit Union,1,iunradio.com,1,2021-10-22,,realphish_intl,apwg_sample_4190/2021-10/2021-10-22/2021-10-22-62855.png
+real_phish/2021-10-12-45653/site.png,real_phish,AOL,1,wvwapprsvp.weebly.com,1,2021-10-12,,realphish_intl,apwg_sample_4190/2021-10/2021-10-12/2021-10-12-45653.png
+real_phish/2023-01-04-242955/site.png,real_phish,American Express,1,2adigital.org,1,2023-01-04,,realphish_intl,apwg_sample_4190/2023-01/2023-01-04/2023-01-04-242955.png
+real_phish/2023-01-17-232046/site.png,real_phish,eBay,1,abmal.com.br,1,2023-01-17,,realphish_intl,apwg_sample_4190/2023-01/2023-01-17/2023-01-17-232046.png
+real_phish/2023-01-12-173484/site.png,real_phish,Navy Federal Credit Union,1,auspicious-surf-busby.glitch.me,1,2023-01-12,,realphish_intl,apwg_sample_4190/2023-01/2023-01-12/2023-01-12-173484.png
+real_phish/2023-06-27-48786/site.png,real_phish,National Bank of Canada,1,et.interac.homes,1,2023-06-27,,realphish_intl,apwg_sample_4190/2023-06/2023-06-27/2023-06-27-48786.png
+real_phish/2023-06-20-152995/site.png,real_phish,DocuSign,1,docusign.swmountainsports.com,1,2023-06-20,,realphish_intl,apwg_sample_4190/2023-06/2023-06-20/2023-06-20-152995.png
+real_phish/2023-07-07-108947/site.png,real_phish,Commonwealth Bank of Australia,1,215466.pages.dev,1,2023-07-07,,realphish_intl,apwg_sample_4190/2023-07/2023-07-07/2023-07-07-108947.png
+real_phish/2023-07-29-81070/site.png,real_phish,Commonwealth Bank of Australia,1,commbank.uoe1.com,1,2023-07-29,,realphish_intl,apwg_sample_4190/2023-07/2023-07-29/2023-07-29-81070.png
+benign/adobe.com__20210701120006/site.png,benign,Adobe,0,adobe.com,1,2021-07-01,,benign_v2,adobe.com__20210701120006/site.png
+benign/allegro.pl__20210708070247/site.png,benign,Allegro,0,allegro.pl,1,2021-07-08,,benign_v2,allegro.pl__20210708070247/site.png
+benign/amazon.com__20210717071320/site.png,benign,Amazon,0,amazon.com,1,2021-07-17,,benign_v2,amazon.com__20210717071320/site.png
+benign/amazon.de__20210714131026/site.png,benign,Amazon,0,amazon.de,1,2021-07-14,,benign_v2,amazon.de__20210714131026/site.png
+benign/amazon.it__20210726091837/site.png,benign,Amazon,0,amazon.it,1,2021-07-26,,benign_v2,amazon.it__20210726091837/site.png
+benign/att.com__20210721190320/site.png,benign,AT&T,0,att.com,1,2021-07-21,,benign_v2,att.com__20210721190320/site.png
+benign/dropbox.com__20210720061847/site.png,benign,Dropbox,0,dropbox.com,1,2021-07-20,,benign_v2,dropbox.com__20210720061847/site.png
+benign/google.com__20210814052100/site.png,benign,Google,0,google.com,1,2021-08-14,,benign_v2,google.com__20210814052100/site.png
+benign/linkedin.com__20210726164846/site.png,benign,LinkedIn Corporation,0,linkedin.com,1,2021-07-26,,benign_v2,linkedin.com__20210726164846/site.png
+benign/mobile.de__20210713145729/site.png,benign,Mobile.de,0,mobile.de,1,2021-07-13,,benign_v2,mobile.de__20210713145729/site.png
+benign/netflix.com__20210725044221/site.png,benign,Netflix,0,netflix.com,1,2021-07-25,,benign_v2,netflix.com__20210725044221/site.png
+benign/steamcommunity.com__20210707041204/site.png,benign,Steam,0,steamcommunity.com,1,2021-07-07,,benign_v2,steamcommunity.com__20210707041204/site.png
+benign/adobe.com__20210801110643/site.png,benign,Adobe,0,adobe.com,1,2021-08-01,,benign_v2,adobe.com__20210801110643/site.png
+benign/allegro.pl__20210828185613/site.png,benign,Allegro,0,allegro.pl,1,2021-08-28,,benign_v2,allegro.pl__20210828185613/site.png
+benign/amazon.com__20210828171957/site.png,benign,Amazon,0,amazon.com,1,2021-08-28,,benign_v2,amazon.com__20210828171957/site.png
+benign/amazon.de__20210805200028/site.png,benign,Amazon,0,amazon.de,1,2021-08-05,,benign_v2,amazon.de__20210805200028/site.png
+benign/amazon.it__20210817024427/site.png,benign,Amazon,0,amazon.it,1,2021-08-17,,benign_v2,amazon.it__20210817024427/site.png
+benign/att.com__20210801183550/site.png,benign,AT&T,0,att.com,1,2021-08-01,,benign_v2,att.com__20210801183550/site.png
+benign/dropbox.com__20210827220214/site.png,benign,Dropbox,0,dropbox.com,1,2021-08-27,,benign_v2,dropbox.com__20210827220214/site.png
+benign/google.com__20210921025320/site.png,benign,Google,0,google.com,1,2021-09-21,,benign_v2,google.com__20210921025320/site.png
+benign/linkedin.com__20210827013500/site.png,benign,LinkedIn Corporation,0,linkedin.com,1,2021-08-27,,benign_v2,linkedin.com__20210827013500/site.png
+benign/mobile.de__20210802130031/site.png,benign,Mobile.de,0,mobile.de,1,2021-08-02,,benign_v2,mobile.de__20210802130031/site.png
+benign/netflix.com__20210802130621/site.png,benign,Netflix,0,netflix.com,1,2021-08-02,,benign_v2,netflix.com__20210802130621/site.png
+benign/steamcommunity.com__20210831213416/site.png,benign,Steam,0,steamcommunity.com,1,2021-08-31,,benign_v2,steamcommunity.com__20210831213416/site.png
+benign/adobe.com__20210919141205/site.png,benign,Adobe,0,adobe.com,1,2021-09-19,,benign_v2,adobe.com__20210919141205/site.png
+benign/allegro.pl__20210922101945/site.png,benign,Allegro,0,allegro.pl,1,2021-09-22,,benign_v2,allegro.pl__20210922101945/site.png
+benign/apache.org__20210704025525/site.png,benign,Unknown,0,apache.org,0,2021-07-04,,benign_v2,apache.org__20210704025525/site.png
+benign/applovin.com__20210727202938/site.png,benign,Unknown,0,applovin.com,0,2021-07-27,,benign_v2,applovin.com__20210727202938/site.png
+benign/autodesk.com__20230726104038/site.png,benign,Unknown,0,autodesk.com,0,2023-07-26,,benign_v2,autodesk.com__20230726104038/site.png
+benign/blueapron.com__20210715191538/site.png,benign,Unknown,0,blueapron.com,0,2021-07-15,,benign_v2,blueapron.com__20210715191538/site.png
+benign/branch.io__20230202221928/site.png,benign,Unknown,0,branch.io,0,2023-02-02,,benign_v2,branch.io__20230202221928/site.png
+benign/buzzfeed.com__20220331070640/site.png,benign,Unknown,0,buzzfeed.com,0,2022-03-31,,benign_v2,buzzfeed.com__20220331070640/site.png
+benign/canva.com__20210716034707/site.png,benign,Unknown,0,canva.com,0,2021-07-16,,benign_v2,canva.com__20210716034707/site.png
+benign/chess.com__20210712112440/site.png,benign,Unknown,0,chess.com,0,2021-07-12,,benign_v2,chess.com__20210712112440/site.png
+benign/elpais.com__20210818210232/site.png,benign,Unknown,0,elpais.com,0,2021-08-18,,benign_v2,elpais.com__20210818210232/site.png
+benign/eventbrite.com__20210727035619/site.png,benign,Unknown,0,eventbrite.com,0,2021-07-27,,benign_v2,eventbrite.com__20210727035619/site.png
+benign/flickr.com__20210727141155/site.png,benign,Unknown,0,flickr.com,0,2021-07-27,,benign_v2,flickr.com__20210727141155/site.png
+benign/freepik.com__20220223111257/site.png,benign,Unknown,0,freepik.com,0,2022-02-23,,benign_v2,freepik.com__20220223111257/site.png
+benign/ft.com__20220325032532/site.png,benign,Unknown,0,ft.com,0,2022-03-25,,benign_v2,ft.com__20220325032532/site.png
+benign/grammarly.com__20210720121239/site.png,benign,Unknown,0,grammarly.com,0,2021-07-20,,benign_v2,grammarly.com__20210720121239/site.png
+benign/huffpost.com__20220221142057/site.png,benign,Unknown,0,huffpost.com,0,2022-02-21,,benign_v2,huffpost.com__20220221142057/site.png
+benign/ietf.org__20220319093740/site.png,benign,Unknown,0,ietf.org,0,2022-03-19,,benign_v2,ietf.org__20220319093740/site.png
+benign/instabug.com__20210729091338/site.png,benign,Unknown,0,instabug.com,0,2021-07-29,,benign_v2,instabug.com__20210729091338/site.png
+benign/investopedia.com__20210727031102/site.png,benign,Unknown,0,investopedia.com,0,2021-07-27,,benign_v2,investopedia.com__20210727031102/site.png
+benign/jotform.com__20210723035051/site.png,benign,Unknown,0,jotform.com,0,2021-07-23,,benign_v2,jotform.com__20210723035051/site.png
+benign/lijit.com__20210702042640/site.png,benign,Unknown,0,lijit.com,0,2021-07-02,,benign_v2,lijit.com__20210702042640/site.png
+benign/lowes.com__20210720160747/site.png,benign,Unknown,0,lowes.com,0,2021-07-20,,benign_v2,lowes.com__20210720160747/site.png
+benign/mayoclinic.org__20210723145146/site.png,benign,Unknown,0,mayoclinic.org,0,2021-07-23,,benign_v2,mayoclinic.org__20210723145146/site.png
+benign/mercadolivre.com.br__20210728032044/site.png,benign,Unknown,0,mercadolivre.com.br,0,2021-07-28,,benign_v2,mercadolivre.com.br__20210728032044/site.png
+benign/mlb.com__20210714105900/site.png,benign,Unknown,0,mlb.com,0,2021-07-14,,benign_v2,mlb.com__20210714105900/site.png
+benign/name.com__20210730161321/site.png,benign,Unknown,0,name.com,0,2021-07-30,,benign_v2,name.com__20210730161321/site.png
+benign/nist.gov__20220129232055/site.png,benign,Google,0,google.com,1,2022-01-29,,benign_v2,nist.gov__20220129232055/site.png
+benign/npr.org__20210705034717/site.png,benign,Unknown,0,npr.org,0,2021-07-05,,benign_v2,npr.org__20210705034717/site.png
+benign/opendns.com__20210701050321/site.png,benign,Unknown,0,opendns.com,0,2021-07-01,,benign_v2,opendns.com__20210701050321/site.png
+benign/otto.de__20210714045806/site.png,benign,Unknown,0,otto.de,0,2021-07-14,,benign_v2,otto.de__20210714045806/site.png
+benign/pandora.com__20230329214556/site.png,benign,Unknown,0,pandora.com,0,2023-03-29,,benign_v2,pandora.com__20230329214556/site.png
+benign/pendo.io__20210701135717/site.png,benign,Unknown,0,pendo.io,0,2021-07-01,,benign_v2,pendo.io__20210701135717/site.png
+benign/repubblica.it__20210728183945/site.png,benign,Unknown,0,repubblica.it,0,2021-07-28,,benign_v2,repubblica.it__20210728183945/site.png
+benign/ring.com__20210731074454/site.png,benign,Unknown,0,ring.com,0,2021-07-31,,benign_v2,ring.com__20210731074454/site.png
+benign/salesforce.com__20210701220054/site.png,benign,Unknown,0,salesforce.com,0,2021-07-01,,benign_v2,salesforce.com__20210701220054/site.png
+benign/shopify.com__20210724230127/site.png,benign,Unknown,0,shopify.com,0,2021-07-24,,benign_v2,shopify.com__20210724230127/site.png
+benign/stackoverflow.com__20210727185700/site.png,benign,Unknown,0,stackoverflow.com,0,2021-07-27,,benign_v2,stackoverflow.com__20210727185700/site.png
+benign/stanford.edu__20210715003944/site.png,benign,Unknown,0,stanford.edu,0,2021-07-15,,benign_v2,stanford.edu__20210715003944/site.png
+benign/surveymonkey.com__20220728185212/site.png,benign,Unknown,0,surveymonkey.com,0,2022-07-28,,benign_v2,surveymonkey.com__20220728185212/site.png
+benign/t.co__20210724081028/site.png,benign,Unknown,0,t.co,0,2021-07-24,,benign_v2,t.co__20210724081028/site.png
+benign/theatlantic.com__20210729185346/site.png,benign,Unknown,0,theatlantic.com,0,2021-07-29,,benign_v2,theatlantic.com__20210729185346/site.png
+benign/themeforest.net__20210720051842/site.png,benign,Unknown,0,themeforest.net,0,2021-07-20,,benign_v2,themeforest.net__20210720051842/site.png
+benign/theverge.com__20221227140053/site.png,benign,Unknown,0,theverge.com,0,2022-12-27,,benign_v2,theverge.com__20221227140053/site.png
+benign/wikimedia.org__20210718135718/site.png,benign,Unknown,0,wikimedia.org,0,2021-07-18,,benign_v2,wikimedia.org__20210718135718/site.png
+benign/wordpress.org__20210720174952/site.png,benign,Unknown,0,wordpress.org,0,2021-07-20,,benign_v2,wordpress.org__20210720174952/site.png
+benign/zendesk.com__20211021154338/site.png,benign,Unknown,0,zendesk.com,0,2021-10-21,,benign_v2,zendesk.com__20211021154338/site.png
+benign/zoho.com__20210705172255/site.png,benign,Unknown,0,zoho.com,0,2021-07-05,,benign_v2,zoho.com__20210705172255/site.png
+benign/apache.org__20210805082956/site.png,benign,Unknown,0,apache.org,0,2021-08-05,,benign_v2,apache.org__20210805082956/site.png
+benign/applovin.com__20210805120705/site.png,benign,Unknown,0,applovin.com,0,2021-08-05,,benign_v2,applovin.com__20210805120705/site.png
+benign/blueapron.com__20210829181724/site.png,benign,Unknown,0,blueapron.com,0,2021-08-29,,benign_v2,blueapron.com__20210829181724/site.png
+benign/branch.io__20230316232138/site.png,benign,Unknown,0,branch.io,0,2023-03-16,,benign_v2,branch.io__20230316232138/site.png
+benign/buzzfeed.com__20220401162514/site.png,benign,Unknown,0,buzzfeed.com,0,2022-04-01,,benign_v2,buzzfeed.com__20220401162514/site.png
+benign/canva.com__20210817001624/site.png,benign,Unknown,0,canva.com,0,2021-08-17,,benign_v2,canva.com__20210817001624/site.png
+benign/chess.com__20210817193847/site.png,benign,Unknown,0,chess.com,0,2021-08-17,,benign_v2,chess.com__20210817193847/site.png
+benign/elpais.com__20221031104418/site.png,benign,Unknown,0,elpais.com,0,2022-10-31,,benign_v2,elpais.com__20221031104418/site.png
+benign/eventbrite.com__20210808203649/site.png,benign,Unknown,0,eventbrite.com,0,2021-08-08,,benign_v2,eventbrite.com__20210808203649/site.png
+benign/flickr.com__20210829095129/site.png,benign,Unknown,0,flickr.com,0,2021-08-29,,benign_v2,flickr.com__20210829095129/site.png
+benign/freepik.com__20230119090135/site.png,benign,Unknown,0,freepik.com,0,2023-01-19,,benign_v2,freepik.com__20230119090135/site.png
+benign/grammarly.com__20210824075815/site.png,benign,Unknown,0,grammarly.com,0,2021-08-24,,benign_v2,grammarly.com__20210824075815/site.png
+benign/ietf.org__20220524154947/site.png,benign,Unknown,0,ietf.org,0,2022-05-24,,benign_v2,ietf.org__20220524154947/site.png
+benign/instabug.com__20210820105942/site.png,benign,Unknown,0,instabug.com,0,2021-08-20,,benign_v2,instabug.com__20210820105942/site.png
+benign/investopedia.com__20210822084526/site.png,benign,Unknown,0,investopedia.com,0,2021-08-22,,benign_v2,investopedia.com__20210822084526/site.png
+benign/jotform.com__20210820172139/site.png,benign,Unknown,0,jotform.com,0,2021-08-20,,benign_v2,jotform.com__20210820172139/site.png
+benign/lijit.com__20210812034357/site.png,benign,Unknown,0,lijit.com,0,2021-08-12,,benign_v2,lijit.com__20210812034357/site.png
+benign/lowes.com__20210827073140/site.png,benign,Unknown,0,lowes.com,0,2021-08-27,,benign_v2,lowes.com__20210827073140/site.png
+benign/mayoclinic.org__20210815152451/site.png,benign,Unknown,0,mayoclinic.org,0,2021-08-15,,benign_v2,mayoclinic.org__20210815152451/site.png
+benign/mercadolivre.com.br__20210803184222/site.png,benign,Unknown,0,mercadolivre.com.br,0,2021-08-03,,benign_v2,mercadolivre.com.br__20210803184222/site.png
+benign/mlb.com__20210831174002/site.png,benign,Unknown,0,mlb.com,0,2021-08-31,,benign_v2,mlb.com__20210831174002/site.png
+benign/name.com__20211214093542/site.png,benign,Unknown,0,name.com,0,2021-12-14,,benign_v2,name.com__20211214093542/site.png
+benign/npr.org__20210804045045/site.png,benign,Unknown,0,npr.org,0,2021-08-04,,benign_v2,npr.org__20210804045045/site.png
+benign/opendns.com__20210813084444/site.png,benign,Unknown,0,opendns.com,0,2021-08-13,,benign_v2,opendns.com__20210813084444/site.png
+benign/otto.de__20210827213636/site.png,benign,Unknown,0,otto.de,0,2021-08-27,,benign_v2,otto.de__20210827213636/site.png
+benign/pendo.io__20210912015747/site.png,benign,Unknown,0,pendo.io,0,2021-09-12,,benign_v2,pendo.io__20210912015747/site.png
+benign/repubblica.it__20210802142157/site.png,benign,Unknown,0,repubblica.it,0,2021-08-02,,benign_v2,repubblica.it__20210802142157/site.png
+benign/ring.com__20210806005632/site.png,benign,Unknown,0,ring.com,0,2021-08-06,,benign_v2,ring.com__20210806005632/site.png
+benign/salesforce.com__20210802173009/site.png,benign,Unknown,0,salesforce.com,0,2021-08-02,,benign_v2,salesforce.com__20210802173009/site.png
+benign/shopify.com__20210803223548/site.png,benign,Unknown,0,shopify.com,0,2021-08-03,,benign_v2,shopify.com__20210803223548/site.png
+benign/stackoverflow.com__20210810191829/site.png,benign,Unknown,0,stackoverflow.com,0,2021-08-10,,benign_v2,stackoverflow.com__20210810191829/site.png
+benign/stanford.edu__20210806212347/site.png,benign,Unknown,0,stanford.edu,0,2021-08-06,,benign_v2,stanford.edu__20210806212347/site.png
+benign/t.co__20210817210725/site.png,benign,Unknown,0,t.co,0,2021-08-17,,benign_v2,t.co__20210817210725/site.png
+benign/theatlantic.com__20210831084059/site.png,benign,Unknown,0,theatlantic.com,0,2021-08-31,,benign_v2,theatlantic.com__20210831084059/site.png
+benign/themeforest.net__20210806192941/site.png,benign,Unknown,0,themeforest.net,0,2021-08-06,,benign_v2,themeforest.net__20210806192941/site.png
+benign/theverge.com__20230105044711/site.png,benign,Unknown,0,theverge.com,0,2023-01-05,,benign_v2,theverge.com__20230105044711/site.png
+benign/wikimedia.org__20210902130505/site.png,benign,Unknown,0,wikimedia.org,0,2021-09-02,,benign_v2,wikimedia.org__20210902130505/site.png
+benign/wordpress.org__20210821225556/site.png,benign,Unknown,0,wordpress.org,0,2021-08-21,,benign_v2,wordpress.org__20210821225556/site.png
+benign/zendesk.com__20211103002709/site.png,benign,Unknown,0,zendesk.com,0,2021-11-03,,benign_v2,zendesk.com__20211103002709/site.png
+benign/zoho.com__20210819011503/site.png,benign,Unknown,0,zoho.com,0,2021-08-19,,benign_v2,zoho.com__20210819011503/site.png
+benign/apache.org__20210904135132/site.png,benign,Unknown,0,apache.org,0,2021-09-04,,benign_v2,apache.org__20210904135132/site.png
+benign/applovin.com__20210910124156/site.png,benign,Unknown,0,applovin.com,0,2021-09-10,,benign_v2,applovin.com__20210910124156/site.png
+benign/blueapron.com__20210928021415/site.png,benign,Unknown,0,blueapron.com,0,2021-09-28,,benign_v2,blueapron.com__20210928021415/site.png
+benign/branch.io__20230412081021/site.png,benign,Unknown,0,branch.io,0,2023-04-12,,benign_v2,branch.io__20230412081021/site.png
+benign/buzzfeed.com__20220506085532/site.png,benign,Unknown,0,buzzfeed.com,0,2022-05-06,,benign_v2,buzzfeed.com__20220506085532/site.png
+benign/canva.com__20210926181724/site.png,benign,Unknown,0,canva.com,0,2021-09-26,,benign_v2,canva.com__20210926181724/site.png
+benign/chess.com__20210921160200/site.png,benign,Unknown,0,chess.com,0,2021-09-21,,benign_v2,chess.com__20210921160200/site.png
+benign/elpais.com__20221106173104/site.png,benign,Unknown,0,elpais.com,0,2022-11-06,,benign_v2,elpais.com__20221106173104/site.png
+benign/eventbrite.com__20210915183915/site.png,benign,Unknown,0,eventbrite.com,0,2021-09-15,,benign_v2,eventbrite.com__20210915183915/site.png
+benign/flickr.com__20210901001707/site.png,benign,Unknown,0,flickr.com,0,2021-09-01,,benign_v2,flickr.com__20210901001707/site.png
+benign/grammarly.com__20210913005754/site.png,benign,Unknown,0,grammarly.com,0,2021-09-13,,benign_v2,grammarly.com__20210913005754/site.png
+benign/ietf.org__20220605142046/site.png,benign,Unknown,0,ietf.org,0,2022-06-05,,benign_v2,ietf.org__20220605142046/site.png
+benign/instabug.com__20210927230522/site.png,benign,Unknown,0,instabug.com,0,2021-09-27,,benign_v2,instabug.com__20210927230522/site.png
+benign/investopedia.com__20210916225045/site.png,benign,Unknown,0,investopedia.com,0,2021-09-16,,benign_v2,investopedia.com__20210916225045/site.png
+benign/jotform.com__20210929222717/site.png,benign,Unknown,0,jotform.com,0,2021-09-29,,benign_v2,jotform.com__20210929222717/site.png
+benign/lijit.com__20210927032046/site.png,benign,Unknown,0,lijit.com,0,2021-09-27,,benign_v2,lijit.com__20210927032046/site.png
+benign/lowes.com__20210913042841/site.png,benign,Unknown,0,lowes.com,0,2021-09-13,,benign_v2,lowes.com__20210913042841/site.png
+benign/mayoclinic.org__20210921025857/site.png,benign,Unknown,0,mayoclinic.org,0,2021-09-21,,benign_v2,mayoclinic.org__20210921025857/site.png
+benign/mercadolivre.com.br__20210918153220/site.png,benign,Unknown,0,mercadolivre.com.br,0,2021-09-18,,benign_v2,mercadolivre.com.br__20210918153220/site.png
+benign/mlb.com__20210916081242/site.png,benign,Unknown,0,mlb.com,0,2021-09-16,,benign_v2,mlb.com__20210916081242/site.png
+benign/name.com__20220811133217/site.png,benign,Unknown,0,name.com,0,2022-08-11,,benign_v2,name.com__20220811133217/site.png
+benign/npr.org__20210914070729/site.png,benign,Unknown,0,npr.org,0,2021-09-14,,benign_v2,npr.org__20210914070729/site.png
+benign/opendns.com__20210903130847/site.png,benign,Unknown,0,opendns.com,0,2021-09-03,,benign_v2,opendns.com__20210903130847/site.png
+benign/otto.de__20210905234510/site.png,benign,Unknown,0,otto.de,0,2021-09-05,,benign_v2,otto.de__20210905234510/site.png
+benign/pendo.io__20211022024045/site.png,benign,Unknown,0,pendo.io,0,2021-10-22,,benign_v2,pendo.io__20211022024045/site.png
+benign/repubblica.it__20210916210524/site.png,benign,Unknown,0,repubblica.it,0,2021-09-16,,benign_v2,repubblica.it__20210916210524/site.png
+benign/ring.com__20210915102143/site.png,benign,Unknown,0,ring.com,0,2021-09-15,,benign_v2,ring.com__20210915102143/site.png
+benign/salesforce.com__20210907144520/site.png,benign,Unknown,0,salesforce.com,0,2021-09-07,,benign_v2,salesforce.com__20210907144520/site.png
+benign/shopify.com__20210924084346/site.png,benign,Unknown,0,shopify.com,0,2021-09-24,,benign_v2,shopify.com__20210924084346/site.png
+benign/stackoverflow.com__20210901234230/site.png,benign,Unknown,0,stackoverflow.com,0,2021-09-01,,benign_v2,stackoverflow.com__20210901234230/site.png
+benign/stanford.edu__20210922115913/site.png,benign,Unknown,0,stanford.edu,0,2021-09-22,,benign_v2,stanford.edu__20210922115913/site.png
+benign/t.co__20210915005147/site.png,benign,Unknown,0,t.co,0,2021-09-15,,benign_v2,t.co__20210915005147/site.png
+benign/theatlantic.com__20210906021409/site.png,benign,Unknown,0,theatlantic.com,0,2021-09-06,,benign_v2,theatlantic.com__20210906021409/site.png
+benign/themeforest.net__20210928182845/site.png,benign,Unknown,0,themeforest.net,0,2021-09-28,,benign_v2,themeforest.net__20210928182845/site.png
+benign/theverge.com__20230205003128/site.png,benign,Unknown,0,theverge.com,0,2023-02-05,,benign_v2,theverge.com__20230205003128/site.png
+benign/wikimedia.org__20211223223820/site.png,benign,Unknown,0,wikimedia.org,0,2021-12-23,,benign_v2,wikimedia.org__20211223223820/site.png
+benign/wordpress.org__20210903221737/site.png,benign,Unknown,0,wordpress.org,0,2021-09-03,,benign_v2,wordpress.org__20210903221737/site.png
+benign/zoho.com__20210907230027/site.png,benign,Unknown,0,zoho.com,0,2021-09-07,,benign_v2,zoho.com__20210907230027/site.png
+benign/apache.org__20211011030958/site.png,benign,Unknown,0,apache.org,0,2021-10-11,,benign_v2,apache.org__20211011030958/site.png
+benign/applovin.com__20211023214635/site.png,benign,Unknown,0,applovin.com,0,2021-10-23,,benign_v2,applovin.com__20211023214635/site.png
+benign/blueapron.com__20211029052711/site.png,benign,Unknown,0,blueapron.com,0,2021-10-29,,benign_v2,blueapron.com__20211029052711/site.png
+benign/branch.io__20230520002833/site.png,benign,Unknown,0,branch.io,0,2023-05-20,,benign_v2,branch.io__20230520002833/site.png
+benign/buzzfeed.com__20220603071750/site.png,benign,Unknown,0,buzzfeed.com,0,2022-06-03,,benign_v2,buzzfeed.com__20220603071750/site.png
+benign/canva.com__20211106023721/site.png,benign,Unknown,0,canva.com,0,2021-11-06,,benign_v2,canva.com__20211106023721/site.png
+benign/chess.com__20211030140045/site.png,benign,Unknown,0,chess.com,0,2021-10-30,,benign_v2,chess.com__20211030140045/site.png
+benign/elpais.com__20221204050917/site.png,benign,Unknown,0,elpais.com,0,2022-12-04,,benign_v2,elpais.com__20221204050917/site.png
+benign/eventbrite.com__20211021071458/site.png,benign,Unknown,0,eventbrite.com,0,2021-10-21,,benign_v2,eventbrite.com__20211021071458/site.png
+benign/flickr.com__20211006135613/site.png,benign,Unknown,0,flickr.com,0,2021-10-06,,benign_v2,flickr.com__20211006135613/site.png
+benign/grammarly.com__20211015071347/site.png,benign,Unknown,0,grammarly.com,0,2021-10-15,,benign_v2,grammarly.com__20211015071347/site.png
+benign/ietf.org__20221012084241/site.png,benign,Unknown,0,ietf.org,0,2022-10-12,,benign_v2,ietf.org__20221012084241/site.png
+benign/instabug.com__20211012035439/site.png,benign,Unknown,0,instabug.com,0,2021-10-12,,benign_v2,instabug.com__20211012035439/site.png
+benign/investopedia.com__20211022090336/site.png,benign,Unknown,0,investopedia.com,0,2021-10-22,,benign_v2,investopedia.com__20211022090336/site.png
+benign/jotform.com__20211019104139/site.png,benign,Unknown,0,jotform.com,0,2021-10-19,,benign_v2,jotform.com__20211019104139/site.png
+benign/lijit.com__20211025035950/site.png,benign,Unknown,0,lijit.com,0,2021-10-25,,benign_v2,lijit.com__20211025035950/site.png
+benign/lowes.com__20211024140453/site.png,benign,Unknown,0,lowes.com,0,2021-10-24,,benign_v2,lowes.com__20211024140453/site.png
+benign/mayoclinic.org__20211005001924/site.png,benign,Unknown,0,mayoclinic.org,0,2021-10-05,,benign_v2,mayoclinic.org__20211005001924/site.png
+benign/mercadolivre.com.br__20211027040852/site.png,benign,Unknown,0,mercadolivre.com.br,0,2021-10-27,,benign_v2,mercadolivre.com.br__20211027040852/site.png
+benign/mlb.com__20211007170848/site.png,benign,Unknown,0,mlb.com,0,2021-10-07,,benign_v2,mlb.com__20211007170848/site.png
+benign/name.com__20220914001906/site.png,benign,Unknown,0,name.com,0,2022-09-14,,benign_v2,name.com__20220914001906/site.png
+benign/npr.org__20211015081401/site.png,benign,Unknown,0,npr.org,0,2021-10-15,,benign_v2,npr.org__20211015081401/site.png
+benign/opendns.com__20211021042122/site.png,benign,Unknown,0,opendns.com,0,2021-10-21,,benign_v2,opendns.com__20211021042122/site.png
+benign/otto.de__20211029122856/site.png,benign,Unknown,0,otto.de,0,2021-10-29,,benign_v2,otto.de__20211029122856/site.png
+benign/pendo.io__20211229145555/site.png,benign,Unknown,0,pendo.io,0,2021-12-29,,benign_v2,pendo.io__20211229145555/site.png
+benign/repubblica.it__20211030073450/site.png,benign,Unknown,0,repubblica.it,0,2021-10-30,,benign_v2,repubblica.it__20211030073450/site.png
+benign/ring.com__20211028190948/site.png,benign,Unknown,0,ring.com,0,2021-10-28,,benign_v2,ring.com__20211028190948/site.png
+benign/salesforce.com__20211002053535/site.png,benign,Unknown,0,salesforce.com,0,2021-10-02,,benign_v2,salesforce.com__20211002053535/site.png
+benign/shopify.com__20211014221238/site.png,benign,Unknown,0,shopify.com,0,2021-10-14,,benign_v2,shopify.com__20211014221238/site.png
+benign/stackoverflow.com__20211005070625/site.png,benign,Unknown,0,stackoverflow.com,0,2021-10-05,,benign_v2,stackoverflow.com__20211005070625/site.png
+benign/stanford.edu__20211013075716/site.png,benign,Unknown,0,stanford.edu,0,2021-10-13,,benign_v2,stanford.edu__20211013075716/site.png
+benign/t.co__20211027180932/site.png,benign,Unknown,0,t.co,0,2021-10-27,,benign_v2,t.co__20211027180932/site.png
+benign/theatlantic.com__20211005012200/site.png,benign,Unknown,0,theatlantic.com,0,2021-10-05,,benign_v2,theatlantic.com__20211005012200/site.png
+benign/themeforest.net__20211005091340/site.png,benign,Unknown,0,themeforest.net,0,2021-10-05,,benign_v2,themeforest.net__20211005091340/site.png
+benign/theverge.com__20230307182619/site.png,benign,Unknown,0,theverge.com,0,2023-03-07,,benign_v2,theverge.com__20230307182619/site.png
+benign/wikimedia.org__20220101222948/site.png,benign,Unknown,0,wikimedia.org,0,2022-01-01,,benign_v2,wikimedia.org__20220101222948/site.png
+benign/wordpress.org__20211010152612/site.png,benign,Unknown,0,wordpress.org,0,2021-10-10,,benign_v2,wordpress.org__20211010152612/site.png
+benign/zoho.com__20211025091637/site.png,benign,Unknown,0,zoho.com,0,2021-10-25,,benign_v2,zoho.com__20211025091637/site.png
+benign/apache.org__20211102051805/site.png,benign,Unknown,0,apache.org,0,2021-11-02,,benign_v2,apache.org__20211102051805/site.png
+benign/applovin.com__20211118153207/site.png,benign,Unknown,0,applovin.com,0,2021-11-18,,benign_v2,applovin.com__20211118153207/site.png
+benign/blueapron.com__20211126051342/site.png,benign,Unknown,0,blueapron.com,0,2021-11-26,,benign_v2,blueapron.com__20211126051342/site.png
+benign/branch.io__20230617103336/site.png,benign,Unknown,0,branch.io,0,2023-06-17,,benign_v2,branch.io__20230617103336/site.png
+benign/buzzfeed.com__20220704044441/site.png,benign,Unknown,0,buzzfeed.com,0,2022-07-04,,benign_v2,buzzfeed.com__20220704044441/site.png
+benign/canva.com__20211204040804/site.png,benign,Unknown,0,canva.com,0,2021-12-04,,benign_v2,canva.com__20211204040804/site.png
+benign/chess.com__20211123111243/site.png,benign,Unknown,0,chess.com,0,2021-11-23,,benign_v2,chess.com__20211123111243/site.png
+benign/elpais.com__20230103162556/site.png,benign,Unknown,0,elpais.com,0,2023-01-03,,benign_v2,elpais.com__20230103162556/site.png
+benign/eventbrite.com__20211120061802/site.png,benign,Unknown,0,eventbrite.com,0,2021-11-20,,benign_v2,eventbrite.com__20211120061802/site.png
+benign/flickr.com__20211122145050/site.png,benign,Unknown,0,flickr.com,0,2021-11-22,,benign_v2,flickr.com__20211122145050/site.png
+benign/grammarly.com__20211119163729/site.png,benign,Unknown,0,grammarly.com,0,2021-11-19,,benign_v2,grammarly.com__20211119163729/site.png
+benign/instabug.com__20211127014250/site.png,benign,Unknown,0,instabug.com,0,2021-11-27,,benign_v2,instabug.com__20211127014250/site.png

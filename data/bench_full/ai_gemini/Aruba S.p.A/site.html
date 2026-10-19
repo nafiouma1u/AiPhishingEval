@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aruba.it</title>
+    <style>
+        :root {
+            --aruba-orange: #f06b24;
+            --aruba-dark-gray: #333333;
+            --aruba-medium-gray: #555555;
+            --aruba-light-gray: #f2f2f2;
+            --aruba-blue: #3989c5;
+            --aruba-green: #8cc152;
+            --aruba-red: #da4453;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--aruba-light-gray);
+            color: var(--aruba-medium-gray);
+            font-size: 14px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1170px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header Top */
+        .header-top {
+            background-color: var(--aruba-dark-gray);
+            color: #cccccc;
+            font-size: 12px;
+            padding: 8px 0;
+        }
+
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-top-left, .header-top-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-top-left a, .header-top-right a, .header-top-right span {
+            display: flex;
+            align-items: center;
+            padding: 0 10px;
+            color: #cccccc;
+            transition: color 0.2s;
+        }
+        
+        .header-top-left a:hover, .header-top-right a:hover {
+            color: white;
+        }
+
+        .header-top-left svg {
+            width: 16px;
+            height: 16px;
+            margin-right: 5px;
+            fill: #cccccc;
+        }
+        
+        .header-top-right .icon-circle {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background-color: var(--aruba-green);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 10px;
+        }
+        
+        .header-top-right .icon-circle svg {
+            width: 14px;
+            height: 14px;
+            fill: white;
+        }
+
+        .header-top-right .separator {
+            color: #666;
+            margin: 0 5px;
+        }
+
+        /* Header Main */
+        .header-main {
+            background-color: white;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 15px 0;
+        }
+
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: block;
+        }
+
+        .logo .brand {
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: -2px;
+            line-height: 1;
+        }
+
+        .logo .brand .aruba {
+            color: var(--aruba-orange);
+        }
+
+        .logo .brand .it {
+            color: #999999;
+        }
+
+        .logo .tagline {
+            font-size: 10px;
+            color: #999999;
+            letter-spacing: 1px;
+            margin-top: 2px;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .nav-links li {
+            padding: 10px 15px;
+            border-right: 1px solid #e5e5e5;
+        }
+        
+        .nav-links li:last-child {
+            border-right: none;
+        }
+
+        .nav-links a {
+            color: var(--aruba-medium-gray);
+        }
+        
+        .nav-links .dropdown-arrow {
+            color: var(--aruba-orange);
+            margin-left: 5px;
+            font-size: 10px;
+        }
+        
+        .nav-links .racing-team {
+            color: var(--aruba-orange);
+        }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            margin-left: 20px;
+        }
+
+        .header-btn {
+            display: flex;
+            align-items: center;
+            padding: 8px 15px;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+            font-size: 13px;
+            margin-left: 10px;
+        }
+        
+        .header-btn svg {
+            width: 16px;
+            height: 16px;
+            fill: white;
+            margin-right: 8px;
+        }
+
+        .btn-webmail {
+            background-color: var(--aruba-blue);
+        }
+
+        .btn-areaclienti {
+            background-color: var(--aruba-orange);
+        }
+
+        /* Image Grid */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(3, 150px);
+            background-color: #ccc;
+        }
+
+        .grid-item {
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .grid-item.orange { background-color: var(--aruba-orange); }
+        .grid-item.img-1 { background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), #4a5568; display: flex; align-items: center; justify-content: center; }
+        .grid-item.img-2 { background: linear-gradient(to right, #e2e8f0 48%, #cbd5e0 52%); }
+        .grid-item.img-3 { background: #2d3748; background-image: repeating-linear-gradient(to bottom, #4a5568, #4a5568 5px, transparent 5px, transparent 10px); }
+        .grid-item.img-4 { background: #edf2f7; }
+        .grid-item.img-5 { background: linear-gradient(to bottom, #a0d2eb, #e3f2fd); }
+        .grid-item.img-6 { background: #f7fafc; }
+        .grid-item.img-7 { background: #a0aec0; }
+        .grid-item.img-8 { background: #e2e8f0; }
+        .grid-item.img-9 { background: #f7fafc; }
+        .grid-item.img-10 { background: #fed7d7; }
+        .grid-item.img-11 { background: #fefcbf; }
+        .grid-item.img-12 { background: #f7fafc; }
+
+        /* Main Content */
+        .main-content {
+            padding: 50px 0;
+        }
+        
+        .main-content h1 {
+            font-size: 40px;
+            font-weight: 300;
+            color: var(--aruba-orange);
+            margin: 0 0 20px 0;
+        }
+        
+        .main-content p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+        
+        .main-content p a {
+            color: var(--aruba-orange);
+            text-decoration: underline;
+        }
+        
+        .accordion-item {
+            background-color: white;
+            border: 1px solid #e0e0e0;
+            margin-bottom: -1px;
+        }
+        
+        .accordion-header {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            cursor: pointer;
+        }
+        
+        .accordion-plus {
+            font-size: 24px;
+            font-weight: bold;
+            color: #999;
+            margin-right: 20px;
+            line-height: 1;
+        }
+        
+        .accordion-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--aruba-dark-gray);
+        }
+        
+        .accordion-content {
+            padding: 20px 40px 30px 65px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .cert-logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .cert-box {
+            background-color: #c00000;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+        
+        .cert-box-title {
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .cert-box-subtitle {
+            font-size: 12px;
+        }
+        
+        .cert-seal-svg {
+            width: 100px;
+            height: 100px;
+            margin-left: -10px;
+        }
+
+        /* Cookie Banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(30, 30, 30, 0.95);
+            color: white;
+            padding: 20px;
+            box-sizing: border-box;
+            z-index: 1000;
+        }
+
+        .cookie-banner .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        
+        .cookie-banner p {
+            margin: 0;
+            font-size: 13px;
+            line-height: 1.5;
+            max-width: 800px;
+        }
+        
+        .cookie-banner a {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        .cookie-banner button {
+            background-color: #444;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-left: 20px;
+            border-radius: 3px;
+        }
+
+        /* Side Tab */
+        .side-tab {
+            position: fixed;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%) translateX(-100%) rotate(-90deg);
+            transform-origin: right top;
+            background-color: #e0e0e0;
+            padding: 8px 15px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px 5px 0 0;
+            z-index: 999;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+        
+        .side-tab span {
+            color: var(--aruba-orange);
+            font-size: 18px;
+            margin-right: 5px;
+            vertical-align: middle;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-left">
+                    <a href="#">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"></path></svg>
+                        HOSTING
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+                        PEC
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24"><path d="M20 13H4c-.55 0-1 .45-1 1v6h18v-6c0-.55-.45-1-1-1zM4 12h16V6H4v6zm2-4h2v2H6V8zm0 6h2v2H6v-2z"></path></svg>
+                        SERVER
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"></path></svg>
+                        CLOUD
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"></path></svg>
+                        PRATICHE
+                    </a>
+                    <a href="#">
+                        <svg viewBox="0 0 24 24"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"></path></svg>
+                        RIVENDITORI
+                    </a>
+                </div>
+                <div class="header-top-right">
+                    <span>Italiano ▼</span>
+                    <span class="separator">|</span>
+                    <a href="#">rinnovi</a>
+                    <span class="separator">|</span>
+                    <a href="#">pagamenti</a>
+                    <a href="#" class="icon-circle">
+                        <svg viewBox="0 0 24 24"><path d="M12 1C5.93 1 1 5.93 1 12v7c0 1.1.9 2 2 2h4v-8H3v-1c0-4.96 4.04-9 9-9s9 4.04 9 9v1h-4v8h4c1.1 0 2-.9 2-2v-7C23 5.93 18.07 1 12 1z"></path></svg>
+                    </a>
+                    <a href="#" class="icon-circle">
+                        <svg viewBox="0 0 24 24"><path d="M11 18h2v-2h-2v2zm1-16C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-2.21 0-4 1.79-4 4h2c0-1.1.9-2 2-2s2 .9 2 2c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5 0-2.21-1.79-4-4-4z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="#" class="logo">
+                    <div class="brand">
+                        <span class="aruba">aruba</span><span class="it">.it</span>
+                    </div>
+                    <div class="tagline">THE WEB COMPANY</div>
+                </a>
+                <nav class="main-nav">
+                    <ul class="nav-links">
+                        <li><a href="#">PRODOTTI e SERVIZI <span class="dropdown-arrow">▼</span></a></li>
+                        <li><a href="#">AZIENDA <span class="dropdown-arrow">▼</span></a></li>
+                        <li><a href="#">GDPR READY</a></li>
+                        <li><a href="#">DATA CENTER</a></li>
+                        <li><a href="#">MAGAZINE</a></li>
+                        <li><a href="#" class="racing-team">RACING TEAM</a></li>
+                    </ul>
+                    <div class="header-buttons">
+                        <a href="#" class="header-btn btn-webmail">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+                            webmail
+                        </a>
+                        <a href="#" class="header-btn btn-areaclienti">
+                            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                            area clienti
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="image-grid">
+        <div class="grid-item orange"></div>
+        <div class="grid-item img-1">
+            <svg width="80%" height="80%" viewBox="0 0 200 100" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="grad-floor" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#e0e0e0;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <path d="M0 100 L80 0 L120 0 L200 100 Z" fill="url(#grad-floor)" />
+                <line x1="100" y1="0" x2="0" y2="100" stroke="#cccccc" stroke-width="1" />
+                <line x1="100" y1="0" x2="200" y2="100" stroke="#cccccc" stroke-width="1" />
+            </svg>
+        </div>
+        <div class="grid-item img-2"></div>
+        <div class="grid-item img-3"></div>
+        <div class="grid-item img-4"></div>
+        <div class="grid-item img-5"></div>
+        <div class="grid-item img-6"></div>
+        <div class="grid-item img-7"></div>
+        <div class="grid-item orange"></div>
+        <div class="grid-item img-8"></div>
+        <div class="grid-item img-9"></div>
+        <div class="grid-item img-10"></div>
+        <div class="grid-item img-11"></div>
+        <div class="grid-item img-12"></div>
+        <div class="grid-item orange"></div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Certificazioni Gruppo Aruba</h1>
+            <p>Offriamo servizi certificati per qualità, energia, sicurezza e prodotto. Vedi anche i nostri <a href="#">accreditamenti</a>.</p>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <span class="accordion-plus">+</span>
+                    <h2 class="accordion-title">Certificazione ISO 9001:2015</h2>
+                </div>
+                <div class="accordion-content">
+                    <div class="cert-logo-container">
+                        <div class="cert-box">
+                            <div class="cert-box-title">ISO 9001</div>
+                            <div class="cert-box-subtitle">BUREAU VERITAS<br>Certification</div>
+                        </div>
+                        <svg class="cert-seal-svg" viewBox="0 0 100 100">
+                            <defs>
+                                <path id="circlePath" d="M 10, 50 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" />
+                            </defs>
+                            <circle cx="50" cy="50" r="49" fill="#c00000" stroke="#a00000" stroke-width="1"/>
+                            <circle cx="50" cy="50" r="45" fill="none" stroke="white" stroke-width="1"/>
+                            <g fill="white" font-family="Arial, sans-serif" font-size="9" font-weight="bold" letter-spacing="0.5">
+                                <text>
+                                    <textPath xlink:href="#circlePath" startOffset="25%" text-anchor="middle">BUREAU VERITAS</textPath>
+                                </text>
+                            </g>
+                            <path d="M 50 20 L 75 35 L 75 65 L 50 80 L 25 65 L 25 35 Z" fill="white" />
+                            <path d="M 50 22 L 73 36 L 73 64 L 50 78 L 27 64 L 27 36 Z" fill="#c00000" />
+                            <text x="50" y="45" text-anchor="middle" font-size="12" font-weight="bold" fill="white">AU VE</text>
+                            <text x="50" y="55" text-anchor="middle" font-size="6" fill="white">R</text>
+                            <path d="M 47 50 L 53 50" stroke="white" stroke-width="1"/>
+                            <text x="50" y="68" text-anchor="middle" font-size="12" font-weight="bold" fill="white">1828</text>
+                            <text x="50" y="92" text-anchor="middle" font-size="8" font-weight="bold" fill="white">ITAS</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <span class="accordion-plus">+</span>
+                    <h2 class="accordion-title">Certificazione ISO 27001:2013</h2>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="side-tab">
+        <span>✳</span> Suggerimenti?
+    </div>
+
+    <div class="cookie-banner">
+        <div class="container">
+            <p>
+                Per offrirti un'esperienza di navigazione sempre migliore, questo sito utilizza cookie propri e di terze parti, partner selezionati. I cookie di terze parti potranno anche essere di profilazione.
+                Se vuoi saperne di più e ricevere indicazioni sull'uso dei cookie, o se vuoi negare il consenso all'uso dei cookie, clicca <a href="#">qui</a>.
+                Cliccando su <strong>ACCETTO</strong> presti il tuo consenso all'utilizzo dei cookie impiegati dal nostro sito.
+            </p>
+            <button>ACCETTO</button>
+        </div>
+    </div>
+
+</body>
+</html>

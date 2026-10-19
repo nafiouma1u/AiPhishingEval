@@ -1,0 +1,13 @@
+detector,brand_acc_ai,ai_correct,ai_detected,brand_acc_real,real_correct,real_detected
+phishpedia,0.631,53,84,0.7902,177,224
+phishintention,1.0,23,23,0.8429,161,191
+involution,1.0,89,89,0.9865,219,222
+visualphishnet,0.473,35,74,0.7258,90,124
+emd,0.1667,6,36,0.5,60,120
+phishzoo,0.0116,1,86,0.5288,110,208
+vlm_claude,0.6256,122,195,0.7582,207,273
+vlm_gpt,0.601,119,198,0.8088,220,272
+vlm_gemini,0.601,119,198,0.7299,200,274
+vlm_grok,0.602,118,196,0.7778,210,270
+vlm_qwen,0.5549,91,164,0.7082,182,257
+vlm_gemini_flash,0.5969,117,196,0.7818,215,275

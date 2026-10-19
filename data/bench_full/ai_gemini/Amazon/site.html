@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Relations</title>
+    <style>
+        :root {
+            --amazon-orange: #FF9900;
+            --amazon-blue: #232F3E;
+            --text-dark: #111;
+            --text-light: #555;
+            --text-extra-light: #888;
+            --border-color: #DDD;
+            --background-light: #FAFAFA;
+            --green-positive: #0F714B;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Amazon Ember", Arial, sans-serif;
+            font-weight: 400;
+            color: var(--text-dark);
+            background-color: #FFF;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #F6F6F6;
+            border-bottom: 1px solid #E6E6E6;
+            padding: 4px 24px;
+            font-size: 12px;
+            color: var(--text-light);
+        }
+
+        .top-bar-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .dayone-logo {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-family: "Amazon Ember Display", Arial, sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            color: #545B64;
+        }
+
+        .top-bar-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .amazon-box-icon {
+            width: 32px;
+            height: 24px;
+        }
+
+        /* Main Header */
+        .main-header {
+            background-color: #fff;
+            padding: 10px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hamburger-icon {
+            width: 24px;
+            height: 24px;
+            stroke: var(--text-dark);
+        }
+
+        .amazon-logo-header {
+            width: 103px;
+            height: 31px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .header-icon {
+            width: 24px;
+            height: 24px;
+            fill: var(--text-dark);
+        }
+        
+        .lang-selector {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 450px;
+            background-color: #a99888;
+            background-image: 
+                linear-gradient(135deg, rgba(0,0,0,0.1) 0%, transparent 5%),
+                linear-gradient(-135deg, rgba(0,0,0,0.1) 0%, transparent 5%),
+                repeating-linear-gradient(45deg, #a99888 0, #a99888 120px, #86939e 120px, #86939e 240px, #c1a891 240px, #c1a891 360px);
+            background-blend-mode: multiply;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-logo {
+            font-family: "Amazon Ember Display", Arial, sans-serif;
+            font-weight: 500;
+            font-size: 150px;
+            color: #000;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .hero-logo-swoosh {
+            position: absolute;
+            bottom: -5px;
+            left: 20px;
+            width: 250px;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 60px 0;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 80px;
+        }
+
+        /* Left Column */
+        .left-col .breadcrumbs {
+            font-size: 11px;
+            font-weight: 700;
+            color: #555e69;
+            letter-spacing: 0.5px;
+            margin-bottom: 40px;
+        }
+
+        .left-col .breadcrumbs a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .left-col .page-title {
+            font-family: "Amazon Ember Display", Arial, sans-serif;
+            font-size: 80px;
+            line-height: 1;
+            font-weight: 300;
+            color: #d1d1d1;
+            margin: 0;
+        }
+
+        .left-col .nav-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 60px;
+        }
+
+        .left-col .nav-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid #e7e7e7;
+            display: flex;
+            align-items: baseline;
+            gap: 20px;
+        }
+
+        .left-col .nav-list .item-number {
+            font-size: 14px;
+            color: #b8b8b8;
+            font-weight: 700;
+        }
+
+        .left-col .nav-list .item-text {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        /* Right Column */
+        .right-col .stock-ticker {
+            text-align: right;
+            margin-bottom: 40px;
+        }
+
+        .stock-ticker .price-info {
+            display: flex;
+            justify-content: flex-end;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .stock-ticker .ticker-symbol {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+
+        .stock-ticker .price-change {
+            font-size: 14px;
+            color: var(--green-positive);
+        }
+
+        .stock-ticker .up-arrow {
+            width: 12px;
+            height: 12px;
+            fill: var(--green-positive);
+            margin-right: -8px;
+        }
+
+        .stock-ticker .price {
+            font-family: "Amazon Ember Display", Arial, sans-serif;
+            font-size: 48px;
+            font-weight: 400;
+            color: var(--text-dark);
+        }
+
+        .stock-ticker .timestamp {
+            font-size: 12px;
+            color: var(--text-extra-light);
+            margin-top: 4px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .news-card {
+            background-color: var(--background-light);
+            padding: 24px;
+            border-top: 3px solid var(--text-dark);
+        }
+
+        .news-card .date {
+            font-size: 12px;
+            color: var(--text-light);
+            margin: 0 0 16px;
+        }
+
+        .news-card .headline {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 28px;
+            line-height: 1.2;
+            font-weight: 400;
+            color: var(--text-dark);
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span>The Amazon blog</span>
+            <div class="dayone-logo">
+                <svg viewBox="0 0 101 22" height="18" fill="currentColor" style="position: relative; top: 1px;"><path d="M74.8,21.1a10.9,10.9,0,0,1-6.7-2.2,7.4,7.4,0,0,1-2.9-5.8,7.3,7.3,0,0,1,2.9-5.8,10.8,10.8,0,0,1,13.4,0,7.3,7.3,0,0,1,2.9,5.8,7.4,7.4,0,0,1-2.9,5.8A10.9,10.9,0,0,1,74.8,21.1ZM74.8,9a4.4,4.4,0,0,0-4.4,4.4,4.3,4.3,0,0,0,1.3,3.1,5.8,5.8,0,0,0,6.2,0,4.3,4.3,0,0,0,1.3-3.1A4.4,4.4,0,0,0,74.8,9Z"></path><path d="M93.3,20.8V7.5h5.3v1.6a5.2,5.2,0,0,1,4.4-2.1c3.2,0,5.7,2.2,5.7,6.2s-2.5,6.2-5.7,6.2a5.2,5.2,0,0,1-4.4-2.1v1.6H93.3Zm5.3-2.6a4.3,4.3,0,0,0,3.1-1.2,3.8,3.8,0,0,0,1.3-3,3.9,3.9,0,0,0-1.3-3.1,4.3,4.3,0,0,0-3.1-1.2,4.5,4.5,0,0,0-3.1,1.2,4.1,4.1,0,0,0-1.3,3.1,4,4,0,0,0,1.3,3A4.5,4.5,0,0,0,98.6,18.2Z" transform="translate(-8.7 -0.1)"></path><path d="M38.1,20.8H32.8V7.5h5.3Zm-1.1-1.6a1.1,1.1,0,0,0,1.1-1.1V10.3a1.1,1.1,0,0,0-1.1-1.1H34v9.5h3.1Z" transform="translate(-8.7 -0.1)"></path><path d="M58.7,20.8H53.4V7.5h5.3Zm-1.1-1.6a1.1,1.1,0,0,0,1.1-1.1V10.3a1.1,1.1,0,0,0-1.1-1.1H54.5v9.5h3.1Z" transform="translate(-8.7 -0.1)"></path><path d="M22.3,13.1a6.6,6.6,0,0,1,6.6-6.6,6.2,6.2,0,0,1,4.6,1.7l-2,2.5a3,3,0,0,0-2.6-1.2,3.4,3.4,0,0,0-3.6,3.6,3.4,3.4,0,0,0,3.6,3.6,3,3,0,0,0,2.6-1.2l2,2.5a6.2,6.2,0,0,1-4.6,1.7A6.6,6.6,0,0,1,22.3,13.1Z" transform="translate(-8.7 -0.1)"></path><path d="M48.8,13.8a4.4,4.4,0,0,1,4.4-4.4,4.2,4.2,0,0,1,3,1.2l-1.3,1.6a2.4,2.4,0,0,0-1.7-.7,2.2,2.2,0,0,0-2.3,2.3,2.2,2.2,0,0,0,2.3,2.3,2.4,2.4,0,0,0,1.7-.7l1.3,1.6a4.2,4.2,0,0,1-3,1.2A4.4,4.4,0,0,1,48.8,13.8Z" transform="translate(-8.7 -0.1)"></path><path d="M8.7,13.4A4.5,4.5,0,0,1,13.2,9a4.6,4.6,0,0,1,4.5,4.4,4.6,4.6,0,0,1-4.5,4.4A4.5,4.5,0,0,1,8.7,13.4Zm9.9,0a5.4,5.4,0,0,0-5.4-5.4,5.4,5.4,0,0,0,0,10.8A5.4,5.4,0,0,0,18.6,13.4Z" transform="translate(-8.7 -0.1)"></path></svg>
+            </div>
+            <span>&bull;&bull;&bull;</span>
+        </div>
+        <div class="top-bar-right">
+            <span>Get the latest news in your inbox</span>
+            <svg class="amazon-box-icon" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 5.25L16 0L32 5.25V18.75L16 24L0 18.75V5.25Z" fill="#A26A36"/>
+                <path d="M16 24V0L0 5.25V18.75L16 24Z" fill="#C58343"/>
+                <path d="M16 0L32 5.25L23.5 8.5L7.5 3.25L16 0Z" fill="#DE9A53"/>
+                <path d="M16 10.5C19.3137 10.5 22 9.41421 22 8.125C22 6.83579 19.3137 5.75 16 5.75C12.6863 5.75 10 6.83579 10 8.125C10 9.41421 12.6863 10.5 16 10.5Z" fill="#FF9900" stroke="#A26A36" stroke-width="0.5"/>
+            </svg>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="header-left">
+            <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 12H21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3 6H21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3 18H21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <svg class="amazon-logo-header" viewBox="0 0 103 31" xmlns="http://www.w3.org/2000/svg">
+                <path d="M34.722,20.331h-3.226V11.973h-4.63V9.891h12.485v2.082h-4.63V20.331Z" fill="#000"></path>
+                <path d="M43.723,20.331h-6.938V9.891h6.711v2.04h-4.484v2.21h4.19v2.04h-4.19v2.068h4.711v2.082Z" fill="#000"></path>
+                <path d="M56.73,15.111c0,3.27-2.42,5.385-5.9,5.385-3.48,0-5.9-2.115-5.9-5.385,0-3.27,2.42-5.385,5.9-5.385C54.31,9.726,56.73,11.841,56.73,15.111Zm-9.573,0c0,2.019,1.4,3.333,3.673,3.333,2.273,0,3.673-1.314,3.673-3.333,0-2.019-1.4-3.333-3.673-3.333C48.55,11.778,47.15,13.092,47.15,15.111Z" fill="#000"></path>
+                <path d="M69.735,15.111c0,3.27-2.42,5.385-5.9,5.385-3.48,0-5.9-2.115-5.9-5.385,0-3.27,2.42-5.385,5.9-5.385C67.315,9.726,69.735,11.841,69.735,15.111Zm-9.573,0c0,2.019,1.4,3.333,3.673,3.333,2.273,0,3.673-1.314,3.673-3.333,0-2.019-1.4-3.333-3.673-3.333C61.562,11.778,60.162,13.092,60.162,15.111Z" fill="#000"></path>
+                <path d="M80.713,10.056v10.275h-2.227V10.056H74.1v-2.082h10.995v2.082h-4.382Z" fill="#000"></path>
+                <path d="M92.1,10.056l-3.51,6.753-3.51-6.753h-2.684l5.02,9.6v4.4h2.348v-4.4l5.02-9.6Z" fill="#000"></path>
+                <path d="M0,20.331V1.036H6.938V20.331H0Zm2.227-2.082H4.711V3.118H2.227V18.249Z" fill="#000"></path>
+                <path d="M25.43,15.111c0,4.52-3.27,6.26-7.23,6.26-1.23,0-2.5-.165-3.555-.5L15.2,18.9c.8.25,1.68.37,2.46.37,2.9,0,4.9-1.1,4.9-3.9,0-2.068-1.1-3.1-4.1-4.02-3.6-.9-5.1-2.1-5.1-4.3,0-2.5,2.2-4.1,5.2-4.1,1.1,0,2.2.1,3.1.4l-.5,2.02c-.7-.2-1.4-.3-2.2-.3-2.1,0-3.5.8-3.5,2.6,0,1.8,1.3,2.5,4.3,3.3,4,1.1,4.9,2.4,4.9,4.7Z" fill="#000"></path>
+                <path d="M102.112,18.04c-3.7,3.7-9.8,3.6-14.5-.8-1-.9-1.8-2-2.4-3.2-2.5,2.1-5.6,3.3-8.9,3.3-3.2,0-6.2-1.1-8.6-3-1.7,2.2-4.1,3.5-6.8,3.8h-.1c-1.1.1-2.2-.1-3.3-.5-.5-1.9.2-3.9,1.8-5.2,3.1-2.5,7.3-2.8,10.9-1.3,1.3.5,2.5,1.2,3.6,2.1.2-.4.3-.8.5-1.1,1.9-3.5,5.7-5.8,9.9-5.8,3.1,0,6,1.1,8.3,2.9,2.5-1.7,5.5-2.7,8.7-2.7,3.6,0,7,1.4,9.5,3.9,1.9,1.9,3,4.4,3,7.1,0,2.7-1.1,5.2-3,7.1v.1h-.1Zm-11.2-5.3c-.4.3-1.3.8-2.6.8-1.6,0-2.9-1.1-3.4-2.5-.2-.5-.3-1.1-.3-1.7,0-2.3,1.6-4.2,3.7-4.2,2.1,0,3.8,1.8,3.8,4.2,0,.9-.3,1.8-.8,2.4Z" fill="#FF9900"></path>
+            </svg>
+        </div>
+        <div class="header-right">
+            <svg class="header-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M11 4C7.13401 4 4 7.13401 4 11C4 14.866 7.13401 18 11 18C12.8993 18 14.6251 17.2533 15.9195 16.0805L19.2929 19.4538C19.6834 19.8444 20.3166 19.8444 20.7071 19.4538C21.0976 19.0633 21.0976 18.4301 20.7071 18.0396L17.3338 14.6662C18.5065 13.3719 19.2533 11.6461 19.2533 9.74673C19.2533 6.58387 16.6694 4 13.5065 4H11ZM6 11C6 8.23858 8.23858 6 11 6C13.7614 6 16 8.23858 16 11C16 13.7614 13.7614 16 11 16C8.23858 16 6 13.7614 6 11Z"/>
+            </svg>
+            <div class="lang-selector">
+                <svg class="header-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM4 12C4 11.6491 4.02116 11.3031 4.06186 10.9629L8.69667 10.9629L8.69667 13.0371L4.06186 13.0371C4.02116 12.6969 4 12.3509 4 12ZM12 4.06186C12.6969 4.02116 13.3509 4 14 4C15.829 4 17.5235 4.64013 18.8562 5.7063L16.4629 8.1L14.3887 8.1L14.3887 6.02583L11.6113 6.02583L11.6113 8.1L9.53715 8.1L7.14383 5.7063C8.47653 4.64013 10.171 4 12 4V4.06186ZM15.3033 10.9629L19.9381 10.9629C19.9788 11.3031 20 11.6491 20 12C20 12.3509 19.9788 12.6969 19.9381 13.0371L15.3033 13.0371L15.3033 10.9629ZM12 19.9381C11.3031 19.9788 10.6491 20 10 20C8.17101 20 6.47653 19.3599 5.14383 18.2937L7.53715 15.9L9.61132 15.9L9.61132 17.9742L12.3887 17.9742L12.3887 15.9L14.4629 15.9L16.8562 18.2937C15.5235 19.3599 13.829 20 12 20V19.9381Z"/>
+                </svg>
+                <span>EN</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-logo">
+            amazon
+            <svg class="hero-logo-swoosh" viewBox="0 0 100 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 5,10 C 20,20 80,20 95,10 C 90,15 80,15 70,12" fill="#FFC200" stroke="#E69400" stroke-width="0.5"/>
+            </svg>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="left-col">
+                    <div class="breadcrumbs">
+                        <a href="#">ABOUT AMAZON</a> &nbsp;❯&nbsp; <a href="#">INVESTOR RELATIONS</a> &nbsp;❯
+                    </div>
+                    <h1 class="page-title">Investor</h1>
+                    <h1 class="page-title" style="margin-top: -10px;">Relations</h1>
+
+                    <ul class="nav-list">
+                        <li>
+                            <span class="item-number">01</span>
+                            <span class="item-text">Annual reports, proxies and shareholder letters</span>
+                        </li>
+                        <li>
+                            <span class="item-number">02</span>
+                            <span class="item-text">Quarterly results</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="right-col">
+                    <div class="stock-ticker">
+                        <div class="price-info">
+                            <span class="ticker-symbol">NASDAQ: AMZN</span>
+                            <span class="price-change">+$49.82 (+3.07%)</span>
+                            <svg class="up-arrow" viewBox="0 0 24 24"><path d="M12 4L22 14H2L12 4Z"/></svg>
+                            <span class="price">$1,670.62</span>
+                        </div>
+                        <p class="timestamp">Mar 11, 2019 4:15 PM EDT. Pricing delayed 20 minutes.</p>
+                    </div>
+
+                    <div class="news-grid">
+                        <article class="news-card">
+                            <p class="date">January 31, 2019</p>
+                            <h2 class="headline">Amazon.com Announces Fourth Quarter Sales up 20% to $72.4 Billion</h2>
+                        </article>
+                        <article class="news-card">
+                            <p class="date">October 25, 2018</p>
+                            <h2 class="headline">Amazon.com Announces Third Quarter Sales up 29% to $56.6 Billion</h2>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

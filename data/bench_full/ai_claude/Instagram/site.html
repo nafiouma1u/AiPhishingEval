@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .top-banner {
+            background-color: #3c3c3c;
+            color: #ffffff;
+            padding: 16px;
+            font-size: 13px;
+            text-align: center;
+            position: relative;
+        }
+        .close-banner {
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            font-size: 20px;
+        }
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex: 1;
+            padding: 40px 20px;
+        }
+        .content-wrapper {
+            display: flex;
+            max-width: 935px;
+            width: 100%;
+            align-items: center;
+            gap: 32px;
+        }
+        .phone-image {
+            flex: 1;
+            max-width: 454px;
+        }
+        .phone-mockup {
+            width: 100%;
+            height: auto;
+        }
+        .login-container {
+            flex: 1;
+            max-width: 350px;
+        }
+        .login-box {
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 40px;
+            margin-bottom: 10px;
+        }
+        .logo {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 52px;
+            text-align: center;
+            margin-bottom: 24px;
+            font-weight: 400;
+        }
+        .tagline {
+            color: #737373;
+            font-size: 17px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+            line-height: 20px;
+        }
+        .fb-login {
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            padding: 8px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+            color: #737373;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #dbdbdb;
+        }
+        .divider::before {
+            margin-right: 18px;
+        }
+        .divider::after {
+            margin-left: 18px;
+        }
+        .input-field {
+            width: 100%;
+            padding: 9px 8px;
+            margin-bottom: 6px;
+            border: 1px solid #dbdbdb;
+            background: #fafafa;
+            font-size: 12px;
+            border-radius: 3px;
+        }
+        .input-field:focus {
+            outline: none;
+            border-color: #a8a8a8;
+        }
+        .login-button {
+            width: 100%;
+            padding: 8px;
+            background: #4cb5f9;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 14px;
+        }
+        .terms {
+            color: #737373;
+            font-size: 12px;
+            text-align: center;
+            margin-top: 20px;
+            line-height: 16px;
+        }
+        .terms a {
+            color: #00376b;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .signup-box {
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 24px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .signup-box a {
+            color: #0095f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .get-app {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .app-buttons {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 16px;
+        }
+        .app-button {
+            height: 40px;
+        }
+        footer {
+            padding: 24px 0;
+            text-align: center;
+            color: #737373;
+            font-size: 12px;
+        }
+        @media (max-width: 875px) {
+            .phone-image {
+                display: none;
+            }
+            .content-wrapper {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-banner">
+        <span>కంటెంట్ను వీక్షించండి, సృష్టించండి మరియు ఇతరులతో కనెక్ట్ అవ్వండి. మీరు ఇప్పటికే ఈ వెబ్‌సైట్ లేదా సేవను ఉపయోగిస్తున్నారా? మీరు ఇప్పటికే ఈ వెబ్‌సైట్ లేదా సేవను ఉపయోగిస్తున్నారా. Facebookతో సైన్ ఇన్ చేయడం ద్వారా మీరు మీ ఖాతాను సులభంగా సృష్టించవచ్చు. అయితే మీరు కావాలనుకుంటే మీ ఇమెయిల్ చిరునామా లేదా ఫోన్ నంబర్ను కూడా ఉపయోగించవచ్చు.</span>
+        <span class="close-banner">✕</span>
+    </div>
+    
+    <div class="main-container">
+        <div class="content-wrapper">
+            <div class="phone-image">
+                <svg viewBox="0 0 454 900" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="454" height="900" fill="#f0f0f0"/>
+                    <rect x="77" y="100" width="300" height="650" rx="30" fill="#1a1a1a"/>
+                    <rect x="87" y="110" width="280" height="630" rx="20" fill="#fff"/>
+                    <circle cx="227" cy="140" r="3" fill="#333"/>
+                    <rect x="200" y="135" width="30" height="10" rx="5" fill="#333"/>
+                    <text x="227" y="180" font-family="Brush Script MT, cursive" font-size="24" text-anchor="middle">Instagram</text>
+                    <rect x="100" y="200" width="254" height="400" fill="#e0e0e0"/>
+                    <rect x="120" y="220" width="214" height="360" fill="#fff"/>
+                    <rect x="130" y="240" width="50" height="50" rx="25" fill="#ddd"/>
+                    <text x="190" y="265" font-size="12" font-weight="bold">username</text>
+                    <rect x="130" y="300" width="194" height="240" fill="#f5f5f5"/>
+                    <rect x="145" y="315" width="30" height="200" fill="#8b7355"/>
+                    <rect x="180" y="315" width="30" height="200" fill="#d4af37"/>
+                    <rect x="215" y="315" width="30" height="200" fill="#8b7355"/>
+                    <rect x="250" y="315" width="30" height="200" fill="#d4af37"/>
+                    <rect x="285" y="315" width="30" height="200" fill="#8b7355"/>
+                    <circle cx="227" cy="680" r="20" fill="#fff" stroke="#333" stroke-width="2"/>
+                </svg>
+            </div>
+            
+            <div class="login-container">
+                <div class="login-box">
+                    <div class="logo">Instagram</div>
+                    <div class="tagline">మీ స్నేహితుల నుండ చిత్రాలు మరియు వీడియోలను చూడటానికి సైన్ అప్ చేయండి.</div>
+                    
+                    <button class="fb-login">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                        Facebookతో లాగిన్ చేయి
+                    </button>
+                    
+                    <div class="divider">లేదా</div>
+                    
+                    <input type="text" class="input-field" placeholder="మొబైల్ నంబర్ లేదా ఇమెయిల్">
+                    <input type="text" class="input-field" placeholder="పూర్తి పేరు">
+                    <input type="text" class="input-field" placeholder="వినియోగదారు పేరు">
+                    <input type="password" class="input-field" placeholder="పాస్‌వర్డ్">
+                    
+                    <button class="login-button">ఆమరణ</button>
+                    
+                    <div class="terms">
+                        సైన్ అప్ చేయడం ద్వారా, మీరు మా <a href="#">నిబంధనలకు</a> అంగీకరిస్తున్నారు. మీరు మా <a href="#">డేటా విధానంలో</a> మీ డేటాను ఎలా నిర్వహించాము మరియు <a href="#">కుకీలను</a> ఉపయోగించడం గురించి తెలుసుకోండి. మీరు మా <a href="#">కుకీల విధానంలో</a> మా కుకీల వినియోగం గురించి మరింత తెలుసుకోవచ్చు.
+                    </div>
+                </div>
+                
+                <div class="signup-box">
+                    ఖాతా ఉందా? <a href="#">లాగిన్ చేయి</a>
+                </div>
+                
+                <div class="get-app">
+                    అప్లికేషన్ను ఇండౌడ్.
+                </div>
+                
+                <div class="app-buttons">
+                    <svg class="app-button" viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="135" height="40" rx="5" fill="#000"/>
+                        <text x="67.5" y="14" font-size="8" fill="#fff" text-anchor="middle">Download on the</text>
+                        <text x="67.5" y="28" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">App Store</text>
+                    </svg>
+                    <svg class="app-button" viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="135" height="40" rx="5" fill="#000"/>
+                        <text x="67.5" y="14" font-size="8" fill="#fff" text-anchor="middle">GET IT ON</text>
+                        <text x="67.5" y="28" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">Google Play</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        © 2024 Instagram
+    </footer>
+</body>
+</html>

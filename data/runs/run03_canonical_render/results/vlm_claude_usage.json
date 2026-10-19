@@ -1,0 +1,12 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "n_samples": 204,
+  "requested_model_id": "anthropic/claude-sonnet-4.5",
+  "provider": "openrouter",
+  "calls": 204,
+  "failed_calls": 0,
+  "prompt_tokens": 352334,
+  "completion_tokens": 10671,
+  "prompt_tokens_per_site": 1727.1274509803923,
+  "completion_tokens_per_site": 52.30882352941177
+}

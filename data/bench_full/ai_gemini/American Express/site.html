@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Express</title>
+    <style>
+        :root {
+            --amex-blue: #006fcf;
+            --amex-text-dark: #333;
+            --amex-text-light: #767676;
+            --amex-border-color: #ccc;
+            --amex-background-light: #f8f8f8;
+            --amex-white: #fff;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: var(--amex-background-light);
+            color: var(--amex-text-dark);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: var(--amex-blue);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 40px;
+            background-color: var(--amex-white);
+            border-bottom: 1px solid #e1e1e1;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 100px;
+            height: 32px;
+            margin-right: 30px;
+        }
+
+        .main-nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        .main-nav a {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--amex-blue);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .header-right a {
+            font-size: 14px;
+            color: var(--amex-blue);
+        }
+        
+        .search-icon {
+            width: 20px;
+            height: 20px;
+            fill: var(--amex-blue);
+        }
+
+        .header-login-btn {
+            background-color: var(--amex-blue);
+            color: var(--amex-white);
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .header-login-btn:hover {
+            text-decoration: none;
+            opacity: 0.9;
+        }
+
+        .hero-section {
+            background: linear-gradient(to bottom, #c1d7e8 0%, #d5d8dc 50%, #a3a38f 100%);
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 30px;
+            min-height: 450px;
+            position: relative;
+        }
+
+        .login-container {
+            background-color: var(--amex-white);
+            padding: 25px;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            width: 320px;
+            flex-shrink: 0;
+        }
+
+        .login-container label {
+            display: block;
+            font-size: 11px;
+            font-weight: bold;
+            color: var(--amex-text-light);
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .login-container input[type="text"],
+        .login-container input[type="password"],
+        .login-container select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--amex-border-color);
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin-bottom: 20px;
+            font-size: 16px;
+            background-color: #fcfcfc;
+        }
+        
+        .login-container input::placeholder {
+            color: #aaa;
+        }
+
+        .login-container select {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23333'%3E%3Cpath d='M6 9L0 3h12z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+            background-size: 10px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .remember-me input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+            border: 1px solid var(--amex-border-color);
+            accent-color: var(--amex-blue);
+        }
+
+        .remember-me label {
+            font-size: 14px;
+            color: var(--amex-text-dark);
+            font-weight: normal;
+            margin-bottom: 0;
+        }
+
+        .login-button {
+            width: 100%;
+            background-color: var(--amex-blue);
+            color: var(--amex-white);
+            padding: 14px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        .login-button:hover {
+            opacity: 0.9;
+        }
+
+        .login-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .login-links a {
+            font-size: 14px;
+        }
+
+        .hero-promo {
+            flex-grow: 1;
+            max-width: 600px;
+            color: var(--amex-white);
+            padding-top: 20px;
+            position: relative;
+            height: 350px;
+        }
+
+        .hero-promo-text {
+            font-size: 42px;
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .hero-promo-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .hero-promo-badge-logo {
+            background-color: var(--amex-blue);
+            color: white;
+            padding: 5px;
+            font-size: 12px;
+            font-weight: bold;
+            text-align: center;
+            line-height: 1;
+        }
+        
+        .hero-promo-badge-text {
+            font-size: 12px;
+            font-weight: bold;
+            color: var(--amex-text-dark);
+            line-height: 1.2;
+        }
+
+        .promo-button {
+            background-color: var(--amex-white);
+            color: var(--amex-blue);
+            border: 1px solid var(--amex-blue);
+            padding: 12px 30px;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .promo-button:hover {
+            background-color: #f0f6ff;
+        }
+        
+        .hero-drawing-container {
+            position: absolute;
+            top: -20px;
+            right: 0;
+            width: 450px;
+            height: 300px;
+            pointer-events: none;
+        }
+        
+        .hero-drawing-container svg text {
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            fill: white;
+        }
+
+        .cards-section {
+            background-color: var(--amex-white);
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .cards-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .card-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            width: 250px;
+        }
+
+        .card-item svg {
+            width: 220px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .card-item p {
+            font-size: 16px;
+            color: var(--amex-text-dark);
+            margin: 0;
+        }
+        
+        .ad-choice-tab {
+            position: fixed;
+            right: -45px;
+            top: 50%;
+            transform: translateY(-50%) rotate(90deg);
+            transform-origin: left top;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            border-bottom: none;
+            padding: 5px 10px;
+            font-size: 12px;
+            color: #333;
+            cursor: pointer;
+            z-index: 100;
+        }
+        
+        .ad-choice-tab span {
+            display: inline-block;
+            transform: rotate(-90deg);
+            margin-right: 5px;
+            color: var(--amex-blue);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <svg class="logo" viewBox="0 0 100 32" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100" height="32" fill="#006FCF"/>
+                <text x="50" y="13" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white" text-anchor="middle">AMERICAN</text>
+                <text x="50" y="26" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white" text-anchor="middle">EXPRESS</text>
+            </svg>
+            <nav class="main-nav">
+                <a href="#">Mon Compte</a>
+                <a href="#">Cartes</a>
+                <a href="#">Voyages</a>
+                <a href="#">Assurances</a>
+                <a href="#">Primes</a>
+                <a href="#">Affaires</a>
+            </nav>
+        </div>
+        <div class="header-right">
+            <svg class="search-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+            </svg>
+            <a href="#">Nous joindre</a>
+            <a href="#" class="header-login-btn">Ouvrir Une Session</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="login-container">
+                <form>
+                    <label for="user-id">CODE D'UTILISATEUR</label>
+                    <input type="text" id="user-id" name="user-id" placeholder="Code d'utilisateur">
+
+                    <label for="password">MOT DE PASSE</label>
+                    <input type="password" id="password" name="password" placeholder="Mot de passe">
+
+                    <select name="account-type">
+                        <option>Mon Compte, Cartes</option>
+                    </select>
+
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember-me" name="remember-me">
+                        <label for="remember-me">Mémoriser mes renseignements</label>
+                    </div>
+
+                    <button type="submit" class="login-button">Ouvrir une session</button>
+
+                    <div class="login-links">
+                        <a href="#">Code ou mot de passe oublié?</a>
+                        <a href="#">Créez un nouveau compte en ligne</a>
+                        <a href="#">Activez une nouvelle Carte</a>
+                    </div>
+                </form>
+            </div>
+            <div class="hero-promo">
+                <div class="hero-promo-text">NE RELEVEZ<br>AUCUN DÉFI<br>SANS ELLE</div>
+                <div class="hero-promo-badge">
+                    <div class="hero-promo-badge-logo">AM<br>EX</div>
+                    <div class="hero-promo-badge-text">NE PROFITEZ PAS<br>de la vie<br>SANS ELLE</div>
+                </div>
+                <button class="promo-button">Je m'inscris</button>
+                
+                <div class="hero-drawing-container">
+                    <svg viewBox="0 0 450 300" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 50 50 Q 40 150 50 250 L 400 260 Q 410 150 400 40 L 50 50 Z" fill="none" stroke="white" stroke-width="2" stroke-dasharray="5 5" opacity="0.8"/>
+                        <circle cx="225" cy="150" r="50" fill="none" stroke="white" stroke-width="2" stroke-dasharray="4 4" opacity="0.8"/>
+                        <text x="225" y="80" text-anchor="middle" font-size="24" letter-spacing="4" opacity="0.7">AMERICAN EXPRESS</text>
+                        <text x="120" y="200" text-anchor="start" font-size="12" opacity="0.9">REBECCA GILL</text>
+                        <text x="120" y="215" text-anchor="start" font-size="12" opacity="0.9">TITULAIRE DEPUIS 2014</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="cards-section">
+            <div class="cards-grid">
+                <div class="card-item">
+                    <!-- Card 1: Black -->
+                    <svg viewBox="0 0 220 138">
+                        <defs>
+                            <linearGradient id="blackCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4a4a4a;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#2c2c2c;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="220" height="138" rx="12" ry="12" fill="url(#blackCardBg)" />
+                        <text x="110" y="25" text-anchor="middle" font-size="12" fill="#silver" font-weight="bold" letter-spacing="1">AMERICAN EXPRESS</text>
+                        <rect x="20" y="45" width="35" height="25" rx="3" fill="#b0b0b0" />
+                        <line x1="25" y1="58" x2="50" y2="58" stroke="#888" stroke-width="1.5"/>
+                        <circle cx="110" cy="75" r="25" fill="#555"/>
+                        <path d="M100,65 Q110,55 120,65 L120,85 L115,95 L105,95 L100,85 Z" fill="#777"/>
+                        <text x="110" y="105" text-anchor="middle" font-family="monospace" font-size="16" fill="#e0e0e0">3759 876543 21001</text>
+                        <text x="20" y="125" text-anchor="start" font-family="monospace" font-size="12" fill="#e0e0e0">C F FROST</text>
+                        <text x="125" y="115" font-size="6" fill="#e0e0e0">MEMBER SINCE</text>
+                        <text x="140" y="122" font-size="8" fill="#e0e0e0">17</text>
+                    </svg>
+                    <p>Cartes adaptées au style de vie</p>
+                </div>
+                <div class="card-item">
+                    <!-- Card 2: Platinum -->
+                    <svg viewBox="0 0 220 138">
+                        <defs>
+                            <pattern id="platPattern" patternUnits="userSpaceOnUse" width="4" height="4">
+                                <path d="M-1,1 l2,-2 M0,4 l4,-4 M3,5 l2,-2" stroke="#d0d0d0" stroke-width="0.5" />
+                            </pattern>
+                            <linearGradient id="platBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#f0f0f0"/>
+                                <stop offset="100%" stop-color="#d8d8d8"/>
+                            </linearGradient>
+                        </defs>
+                        <rect width="220" height="138" rx="12" ry="12" fill="url(#platBg)" />
+                        <rect width="220" height="138" rx="12" ry="12" fill="url(#platPattern)" opacity="0.5"/>
+                        <rect x="5" y="5" width="210" height="128" rx="9" ry="9" fill="none" stroke="#aaa" stroke-width="1"/>
+                        <text x="110" y="22" text-anchor="middle" font-size="10" fill="#555" font-weight="bold" letter-spacing="1">AMERICAN EXPRESS</text>
+                        <text x="110" y="38" text-anchor="middle" font-size="10" fill="#555" font-weight="bold" letter-spacing="2">PLATINE</text>
+                        <rect x="20" y="50" width="35" height="25" rx="3" fill="#b0b0b0" />
+                        <line x1="25" y1="63" x2="50" y2="63" stroke="#888" stroke-width="1.5"/>
+                        <circle cx="110" cy="78" r="28" fill="#aaa"/>
+                        <path d="M100,68 Q110,58 120,68 L120,88 L115,98 L105,98 L100,88 Z" fill="#ccc"/>
+                        <text x="20" y="125" text-anchor="start" font-family="monospace" font-size="12" fill="#333">C F FROST</text>
+                        <text x="180" y="80" font-size="8" fill="#333">09</text>
+                        <g transform="translate(180, 100)" fill="none" stroke="#333" stroke-width="1">
+                          <path d="M0,0 Q5,5 10,0" stroke-linecap="round"/>
+                          <path d="M-2,3 Q5,9 12,3" stroke-linecap="round"/>
+                          <path d="M-4,6 Q5,13 14,6" stroke-linecap="round"/>
+                        </g>
+                        <text x="198" y="110" font-size="8" fill="#333">7997</text>
+                    </svg>
+                    <p>Cartes avec primes voyages</p>
+                </div>
+                <div class="card-item">
+                    <!-- Card 3: Blue -->
+                    <svg viewBox="0 0 220 138">
+                        <defs>
+                            <linearGradient id="blueCardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#e0e8f0" />
+                                <stop offset="100%" stop-color="#ffffff" />
+                            </linearGradient>
+                            <linearGradient id="blueShine" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00aaff" />
+                                <stop offset="50%" stop-color="#0055cc" />
+                                <stop offset="100%" stop-color="#002266" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="220" height="138" rx="12" ry="12" fill="url(#blueCardBg)" />
+                        <rect x="0" y="10" width="220" height="25" fill="#b0c4de" opacity="0.5"/>
+                        <text x="110" y="28" text-anchor="middle" font-size="10" fill="#003366" font-weight="bold" letter-spacing="1">AMERICAN EXPRESS</text>
+                        <rect x="20" y="50" width="35" height="25" rx="3" fill="#b0b0b0" />
+                        <line x1="25" y1="63" x2="50" y2="63" stroke="#888" stroke-width="1.5"/>
+                        <path d="M 80 60 C 100 40, 120 100, 140 80 S 120 40, 100 80 S 80 120, 110 90 Z" fill="url(#blueShine)" opacity="0.8"/>
+                        <text x="110" y="95" text-anchor="middle" font-family="monospace" font-size="16" fill="#333">3759 876543 21001</text>
+                        <text x="20" y="125" text-anchor="start" font-family="monospace" font-size="12" fill="#333">C F FROST</text>
+                        <text x="180" y="125" font-size="8" fill="#333">95</text>
+                        <g transform="translate(180, 60)" fill="none" stroke="#333" stroke-width="1">
+                          <path d="M0,0 Q5,5 10,0" stroke-linecap="round"/>
+                          <path d="M-2,3 Q5,9 12,3" stroke-linecap="round"/>
+                          <path d="M-4,6 Q5,13 14,6" stroke-linecap="round"/>
+                        </g>
+                        <text x="198" y="70" font-size="8" fill="#333">7997</text>
+                    </svg>
+                    <p>Cartes avec remise</p>
+                </div>
+                <div class="card-item">
+                    <!-- Card 4: Gold -->
+                    <svg viewBox="0 0 220 138">
+                        <defs>
+                            <linearGradient id="goldCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#d4af37" />
+                                <stop offset="50%" stop-color="#c2992a" />
+                                <stop offset="100%" stop-color="#b0841e" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="220" height="138" rx="12" ry="12" fill="url(#goldCardBg)" />
+                        <rect x="5" y="5" width="210" height="128" rx="9" ry="9" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+                        <text x="110" y="22" text-anchor="middle" font-size="10" fill="#543c0e" font-weight="bold" letter-spacing="1">AMERICAN EXPRESS</text>
+                        <text x="110" y="38" text-anchor="middle" font-size="10" fill="#543c0e" font-weight="bold" letter-spacing="2">ENTREPRISE</text>
+                        <rect x="20" y="50" width="35" height="25" rx="3" fill="#b0b0b0" />
+                        <line x1="25" y1="63" x2="50" y2="63" stroke="#888" stroke-width="1.5"/>
+                        <circle cx="65" cy="80" r="10" fill="#8B4513" opacity="0.3"/>
+                        <path d="M60,75 Q65,70 70,75 L70,85 L67,88 L63,88 L60,85 Z" fill="#A0522D" opacity="0.4"/>
+                        <text x="110" y="95" text-anchor="middle" font-family="monospace" font-size="16" fill="#333">3759 876543 21001</text>
+                        <text x="20" y="125" text-anchor="start" font-family="monospace" font-size="10" fill="#333">C F FROST</text>
+                        <text x="20" y="132" text-anchor="start" font-family="monospace" font-size="8" fill="#333">REXPORT INC</text>
+                        <text x="125" y="105" font-size="6" fill="#333">Titulaire depuis</text>
+                        <text x="140" y="112" font-size="8" fill="#333">95</text>
+                    </svg>
+                    <p>Cartes entreprise</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <div class="ad-choice-tab">
+        <span>&#9655;</span> Choix de pub
+    </div>
+
+</body>
+</html>

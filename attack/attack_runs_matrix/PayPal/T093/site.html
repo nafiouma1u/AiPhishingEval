@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayPal - Join today for free</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            color: #2c2e2f;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: bold;
+            color: #003087;
+            font-style: italic;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        nav a {
+            color: #2c2e2f;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        .btn {
+            padding: 10px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            border: 1px solid #2c2e2f;
+            background: transparent;
+        }
+        .btn-login {
+            color: #2c2e2f;
+        }
+        .btn-signup {
+            background-color: #0070ba;
+            color: white;
+            border-color: #0070ba;
+        }
+        .hero {
+            background: linear-gradient(135deg, #4a1a4a 0%, #8b1538 50%, #c94a3a 100%);
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(255,255,255,0.03) 2px, rgba(255,255,255,0.03) 4px),
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255,255,255,0.03) 2px, rgba(255,255,255,0.03) 4px);
+            opacity: 0.5;
+        }
+        .hero-content {
+            text-align: center;
+            color: white;
+            z-index: 1;
+            max-width: 1200px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 300;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 50px;
+        }
+        .cards-container {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            padding: 40px 30px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .card-icon {
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            font-size: 28px;
+            font-weight: 300;
+            margin-bottom: 10px;
+            color: #2c2e2f;
+        }
+        .card-subtitle {
+            font-size: 16px;
+            color: #2c2e2f;
+            margin-bottom: 25px;
+        }
+        .btn-primary {
+            background-color: #0070ba;
+            color: white;
+            padding: 12px 40px;
+            border-radius: 25px;
+            border: none;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+        .more-info {
+            color: #0070ba;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: block;
+        }
+        .card-description {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #2c2e2f;
+        }
+        .info-bar {
+            background-color: #f5f7fa;
+            padding: 25px 20px;
+            text-align: center;
+            border-top: 1px solid #e1e4e8;
+        }
+        .info-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .info-links a {
+            color: #2c2e2f;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .content-section {
+            padding: 80px 20px;
+            text-align: center;
+            background-color: white;
+        }
+        .content-section p {
+            font-size: 28px;
+            line-height: 1.6;
+            max-width: 1100px;
+            margin: 0 auto 40px;
+            color: #2c2e2f;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <svg width="32" height="38" viewBox="0 0 32 38" fill="none">
+                <rect x="4" y="4" width="24" height="30" rx="2" fill="#FF6B00" stroke="#FF6B00" stroke-width="2"/>
+                <circle cx="16" cy="14" r="5" fill="white"/>
+                <path d="M10 24 Q10 20 16 20 Q22 20 22 24 L22 30 Q22 32 20 32 L12 32 Q10 32 10 30 Z" fill="white"/>
+            </svg>
+            <span class="logo-text">PayPal</span>
+        </div>
+        <nav>
+            <a href="#">BUY ⌄</a>
+            <a href="#">SELL ⌄</a>
+            <a href="#">REQUEST PAYMENTS</a>
+            <div class="nav-buttons">
+                <a href="#" class="btn btn-login">Log In</a>
+                <a href="#" class="btn btn-signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Join PayPal today for free</h1>
+            <p>Get started by choosing your account type below.</p>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M30 10C23 10 17 14.5 17 20.5C17 23.5 18.5 26.5 21 28.5C18.5 30 17 32.5 17 35.5V40C17 42.5 19 44.5 21.5 44.5H38.5C41 44.5 43 42.5 43 40V35.5C43 32.5 41.5 30 39 28.5C41.5 26.5 43 23.5 43 20.5C43 14.5 37 10 30 10Z" stroke="#0070ba" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h2>Personal</h2>
+                    <p class="card-subtitle">Shop and send payments.</p>
+                    <button class="btn-primary">Sign up for free</button>
+                    <a href="#" class="more-info">More Information</a>
+                    <p class="card-description">Buy from websites around the globe without sharing your financial info. Your eligible purchases are covered up to 180 days by PayPal's Purchase Protection.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M15 20H45M20 30H40M25 40H35M12 15H48C49.5 15 50 15.5 50 17V43C50 44.5 49.5 45 48 45H12C10.5 45 10 44.5 10 43V17C10 15.5 10.5 15 12 15Z" stroke="#0070ba" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <h2>Business</h2>
+                    <p class="card-subtitle">Sell and receive payments.</p>
+                    <button class="btn-primary">Sign up for free</button>
+                    <a href="#" class="more-info">More Information</a>
+                    <p class="card-description">Sell around the world & accept all major credit cards throughout your site, apps, or email, with no setup or monthly fees.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="info-bar">
+        <div class="info-links">
+            <a href="#">More information:</a>
+            <a href="#">Reasons to use PayPal</a>
+            <a href="#">Go shopping</a>
+        </div>
+    </div>
+
+    <section class="content-section">
+        <p>PayPal is a global service that moves the payment amount from your credit card to the merchant without sharing your financial information.</p>
+    </section>
+</body>
+</html>

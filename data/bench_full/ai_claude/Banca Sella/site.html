@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banca Sella</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            background: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #0033cc;
+        }
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .menu-icon {
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .header-nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            flex: 1;
+            justify-content: center;
+        }
+        .header-nav a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .header-nav a.active {
+            color: #0033cc;
+        }
+        .header-right {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .search-icon {
+            cursor: pointer;
+            font-size: 20px;
+        }
+        .accedi-btn {
+            background: #ffcc00;
+            color: #000;
+            border: none;
+            padding: 10px 30px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        nav.main-nav {
+            background: #f8f8f8;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: space-around;
+            padding: 15px 20px;
+        }
+        nav.main-nav a {
+            text-decoration: none;
+            color: #333;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+        .hero {
+            background: linear-gradient(135deg, #001a66 0%, #0033cc 100%);
+            color: white;
+            padding: 80px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 500px;
+        }
+        .hero-content {
+            max-width: 500px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .hero-btn {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 15px 40px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .phone-mockup {
+            width: 600px;
+            height: 400px;
+            position: relative;
+        }
+        .content-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .badge {
+            background: #0099ff;
+            color: white;
+            display: inline-block;
+            padding: 8px 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .content-section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .footer-cookie {
+            background: #0033cc;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .footer-cookie a {
+            color: white;
+            text-decoration: underline;
+        }
+        .close-cookie {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 24px;
+            cursor: pointer;
+            color: white;
+        }
+        .icon-user::before {
+            content: "👤";
+        }
+        .icon-building::before {
+            content: "🏢";
+        }
+        .icon-chart::before {
+            content: "📈";
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="menu-icon">☰</div>
+            <div class="logo">Sella</div>
+        </div>
+        <div class="header-nav">
+            <a href="#" class="active"><span class="icon-user"></span> PRIVATI</a>
+            <a href="#"><span class="icon-building"></span> AZIENDE</a>
+            <a href="#"><span class="icon-chart"></span> TRADER</a>
+        </div>
+        <div class="header-right">
+            <div class="search-icon">🔍</div>
+            <button class="accedi-btn">ACCEDI</button>
+        </div>
+    </header>
+    
+    <nav class="main-nav">
+        <a href="#">CONTI E CARTE</a>
+        <a href="#">INVESTIMENTO E RISPARMIO</a>
+        <a href="#">FINANZIAMENTI</a>
+        <a href="#">PROTEZIONE</a>
+        <a href="#">PREVIDENZA</a>
+        <a href="#">MULTICANALITÀ</a>
+        <a href="#">STORIE</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>NUOVA<br>APP SELLA</h1>
+            <p>Scopri la nuova app,<br>completamente rinnovata nel design,<br>ancora più semplice e immediata.</p>
+            <button class="hero-btn">SCOPRI DI PIÙ</button>
+        </div>
+        <div class="hero-image">
+            <svg class="phone-mockup" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Phone 1 -->
+                <g transform="translate(50, 50) rotate(-15)">
+                    <rect x="0" y="0" width="140" height="280" rx="15" fill="#000" stroke="#333" stroke-width="3"/>
+                    <rect x="5" y="5" width="130" height="270" rx="12" fill="#0033cc"/>
+                    <text x="20" y="40" fill="white" font-size="12" font-weight="bold">Home</text>
+                    <rect x="15" y="60" width="110" height="60" rx="8" fill="#0055ff"/>
+                    <text x="25" y="85" fill="white" font-size="10">Conto Sella</text>
+                    <text x="25" y="105" fill="white" font-size="16" font-weight="bold">20.000,00 €</text>
+                </g>
+                
+                <!-- Phone 2 -->
+                <g transform="translate(200, 20) rotate(5)">
+                    <rect x="0" y="0" width="150" height="300" rx="20" fill="#000" stroke="#333" stroke-width="3"/>
+                    <rect x="5" y="5" width="140" height="290" rx="17" fill="white"/>
+                    <rect x="15" y="20" width="120" height="40" rx="8" fill="#f0f0f0"/>
+                    <circle cx="35" cy="90" r="20" fill="#0099ff" opacity="0.3"/>
+                    <text x="60" y="95" font-size="11">Giroconto</text>
+                    <circle cx="35" cy="140" r="20" fill="#0099ff" opacity="0.3"/>
+                    <text x="60" y="145" font-size="11">Bonifico</text>
+                    <rect x="15" y="180" width="120" height="50" rx="8" fill="#00cccc"/>
+                    <text x="25" y="210" fill="white" font-size="10" font-weight="bold">RICARICA</text>
+                </g>
+                
+                <!-- Phone 3 -->
+                <g transform="translate(380, 40) rotate(10)">
+                    <rect x="0" y="0" width="145" height="290" rx="18" fill="#000" stroke="#333" stroke-width="3"/>
+                    <rect x="5" y="5" width="135" height="280" rx="15" fill="#0033cc"/>
+                    <rect x="15" y="20" width="115" height="80" rx="10" fill="#0055ff"/>
+                    <text x="25" y="45" fill="white" font-size="9">VISA</text>
+                    <text x="25" y="85" fill="white" font-size="8">•••• 1234</text>
+                    <rect x="15" y="120" width="115" height="60" rx="8" fill="white" opacity="0.9"/>
+                    <text x="25" y="145" font-size="10">Movimenti</text>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="badge">IN EVIDENZA</div>
+        <h2>NOVITÀ PER<br>PRIVATI</h2>
+    </section>
+
+    <div class="footer-cookie">
+        <span class="close-cookie">✕</span>
+        <p>Sella.it utilizza cookie di profilazione e di terze parti per offrirti una migliore esperienza di navigazione e proposte in linea con le tue preferenze. Continuando a navigare accetti l'utilizzo dei cookie. Per maggiori informazioni o bloccarne l'utilizzo <a href="#">vai alla sezione dedicata</a>.</p>
+    </div>
+</body>
+</html>

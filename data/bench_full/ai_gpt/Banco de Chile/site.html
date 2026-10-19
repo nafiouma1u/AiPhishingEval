@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Chile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3f3f3;
+        }
+        .header {
+            background-color: #003366;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header .logo {
+            font-family: 'Times New Roman', serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .header nav {
+            display: flex;
+            gap: 15px;
+        }
+        .header nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .tabs {
+            display: flex;
+            background-color: #e8e8e8;
+            padding: 10px 20px;
+            gap: 10px;
+        }
+        .tabs div {
+            padding: 10px 20px;
+            background-color: #f3f3f3;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .tabs .active {
+            background-color: white;
+            border: 1px solid #ccc;
+        }
+        .submenu {
+            background-color: #f9f9f9;
+            padding: 10px 20px;
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+        }
+        .submenu a {
+            color: #003366;
+            text-decoration: none;
+        }
+        .alert {
+            background-color: #fff8e1;
+            padding: 10px 20px;
+            font-size: 14px;
+            border-bottom: 1px solid #ccc;
+        }
+        .alert strong {
+            color: #ff6f00;
+        }
+        .main-banner {
+            background: linear-gradient(90deg, #003366 50%, #00509e 50%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .main-banner h2 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .main-banner p {
+            margin: 10px 0;
+            font-size: 20px;
+        }
+        .main-banner button {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .content {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        .content .left, .content .right {
+            flex: 1;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .content .left h3, .content .right h3 {
+            margin-top: 0;
+            font-size: 18px;
+        }
+        .content .left a, .content .right a {
+            display: block;
+            color: #003366;
+            text-decoration: none;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Banco de Chile</div>
+        <nav>
+            <a href="#">Otros sitios</a>
+            <a href="#">Trabaja en el Chile</a>
+            <a href="#">Seguridad</a>
+            <a href="#" style="color: #ff6f00;">Emergencias</a>
+            <a href="#">Contáctanos</a>
+            <a href="#">Sucursales</a>
+            <a href="#">(600) 637 3737</a>
+        </nav>
+    </header>
+    <div class="tabs">
+        <div class="active">Personas</div>
+        <div>Joven</div>
+        <div>Preferencial</div>
+        <div>Privada</div>
+        <div>Pyme</div>
+        <div>Empresas y Sociedades</div>
+        <div>Nuestro Banco</div>
+    </div>
+    <div class="submenu">
+        <a href="#">Inicio</a>
+        <a href="#">Productos y Servicios</a>
+        <a href="#">Seguros</a>
+        <a href="#">Simuladores</a>
+        <a href="#">Canales de Atención</a>
+        <a href="#">Programa Travel</a>
+        <a href="#">Destacados</a>
+    </div>
+    <div class="alert">
+        <strong>Estimado Cliente y Público General:</strong> Este lunes 28 de octubre, nuestra red de sucursales Banco de Chile, Banco Edwards y Banco Credichile se encontrará operando normalmente, con excepción de algunas sucursales severamente dañadas. <a href="#">Conoce aquí el detalle</a> de sucursales que no podrán atender público | Adicionalmente, infórmate sobre operación <a href="#">Canje de Documentos</a> (pago de cheques/vales vistas entre bancos). <a href="#">Conoce aquí el detalle</a>
+    </div>
+    <div class="main-banner">
+        <h2>Nuestra red de sucursales<br>operando normalmente</h2>
+        <p>28 de octubre</p>
+        <button>Ver sucursales que NO atenderán público</button>
+    </div>
+    <div class="content">
+        <div class="left">
+            <h3>Seguros Oncológicos</h3>
+            <a href="#">6 cuotas sin costo</a>
+            <a href="#">Por internet o App Mi Seguro</a>
+            <h3>Prefiere utilizar las nuevas tecnologías</h3>
+            <a href="#">de tu Tarjeta de Crédito y Débito</a>
+            <h3>Le Informamos sobre la nueva ley</h3>
+            <a href="#">que regula las formas de pago de las Líneas de Crédito de las Cuentas Corrientes Bancarias</a>
+        </div>
+        <div class="right">
+            <h3>Servicios en Línea</h3>
+            <a href="#">Solicitar Avance desde Tarjeta</a>
+            <a href="#">Aumentar Cupo en Línea/Tarjeta</a>
+            <a href="#">Solicitar Crédito de Consumo</a>
+            <a href="#">Solicitar Crédito Hipotecario</a>
+            <a href="#">Seguimiento Crédito Hipotecario</a>
+            <h3>Viajes</h3>
+            <a href="#">Tarjeta de Débito > Informar uso en el extranjero.</a>
+            <a href="#">Tarjeta de Crédito > Informar uso en el extranjero y configurar cupos.</a>
+            <h3>Otros</h3>
+            <a href="#">Recargar tu Celular</a>
+            <a href="#">Pagar en Línea</a>
+        </div>
+    </div>
+</body>
+</html>

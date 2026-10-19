@@ -1,0 +1,47 @@
+# === Secrets (never commit) ===
+attack/config.py
+
+# === Inherited detector weights (>100 MB per file: rejected by GitHub) ===
+# Obtain from the upstream projects (see README.md) and verify with file_hashes.csv.
+*.pth
+*.pth.tar
+*.pdparams
+*.h5
+*.tar
+
+# === Reference collection (11 GB, Zenodo 10.5281/zenodo.14804193) ===
+data/targetlist/
+
+# === Regenerable caches (rebuilt on first run) ===
+*.npy
+*.npz
+code/VisualPhishnet/results/
+code/Involution/involution_paddlepaddle/dataset/
+code/reproduce_phishpedia/_swap_tmp/
+
+# === Restricted or third-party captures (see ACCESS_NOTE.md) ===
+# APWG real-world phishing: data-use agreement, never redistributed.
+data/bench_full/real_phish/
+# Archived benign captures: third-party content, redistribution pending.
+# Delete the next line once redistribution is cleared.
+data/bench_full/benign/
+
+# === DynaPhish: not executed in this study; upstream code-philia/Dynaphish ===
+code/run_Dynaphish/
+
+# === Canonical renders (run03): regenerable, deterministic (25/25 repeatability) ===
+# Regenerate with: python benchmark/e02_rerender_all.py
+data/runs/run03_canonical_render/clone/
+data/runs/run03_canonical_render/control/
+data/runs/run03_canonical_render/variant/
+data/runs/run03_canonical_render/transmitted/
+
+# === Noise ===
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.bak
+~$*
+*.log
+.ipynb_checkpoints/

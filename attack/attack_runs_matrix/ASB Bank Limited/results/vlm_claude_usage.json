@@ -1,0 +1,10 @@
+{
+  "model": "anthropic/claude-sonnet-4.5",
+  "n_samples": 34,
+  "calls": 34,
+  "failed_calls": 0,
+  "prompt_tokens": 56566,
+  "completion_tokens": 1615,
+  "prompt_tokens_per_site": 1663.7058823529412,
+  "completion_tokens_per_site": 47.5
+}

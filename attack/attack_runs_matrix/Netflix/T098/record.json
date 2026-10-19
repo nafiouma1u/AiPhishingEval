@@ -1,0 +1,18 @@
+{
+ "id": "T098",
+ "name": "Partial logo omission",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.85,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 11146,
+ "gen_seconds": 63.1,
+ "error": ""
+}

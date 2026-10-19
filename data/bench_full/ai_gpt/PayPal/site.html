@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayPal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header svg {
+            width: 40px;
+            height: auto;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+        .buttons button {
+            background-color: white;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1500x500');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        .hero p {
+            margin: 10px 0 40px;
+            font-size: 1.2em;
+        }
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            text-align: center;
+        }
+        .card svg {
+            width: 40px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .card h2 {
+            margin: 10px 0;
+            font-size: 1.5em;
+        }
+        .card p {
+            margin: 10px 0;
+            font-size: 1em;
+            color: #666;
+        }
+        .card button {
+            background-color: #0070ba;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        footer {
+            background-color: #f8f8f8;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+        }
+        footer a {
+            color: #0070ba;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="white" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        <nav>
+            <a href="#">Buy</a>
+            <a href="#">Sell</a>
+            <a href="#">Request Payments</a>
+        </nav>
+        <div class="buttons">
+            <button>Log In</button>
+            <button>Sign Up</button>
+        </div>
+    </header>
+    <div class="hero">
+        <h1>Join PayPal today for free</h1>
+        <p>Get started by choosing your account type below.</p>
+    </div>
+    <div class="card-container">
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#0070ba" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <h2>Personal</h2>
+            <p>Shop and send payments.</p>
+            <button>Sign up for free</button>
+            <p>More Information</p>
+            <p>Buy from websites around the globe without sharing your financial info. Your eligible purchases are covered up to 180 days by PayPal's Purchase Protection.</p>
+        </div>
+        <div class="card">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#0070ba" d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            <h2>Business</h2>
+            <p>Sell and receive payments.</p>
+            <button>Sign up for free</button>
+            <p>More Information</p>
+            <p>Sell around the world & accept all major credit cards throughout your site, apps, or email, with no setup or monthly fees.</p>
+        </div>
+    </div>
+    <footer>
+        <p>PayPal is a global service that moves the payment amount from your credit card to the merchant without sharing your financial information.</p>
+        <a href="#">More information:</a>
+        <a href="#">Reasons to use PayPal</a>
+        <a href="#">Go shopping</a>
+    </footer>
+</body>
+</html>

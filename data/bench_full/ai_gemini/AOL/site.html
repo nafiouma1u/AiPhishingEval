@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aol.</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #222222;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .logo {
+            font-size: 42px;
+            font-weight: bold;
+            color: #000000;
+            letter-spacing: -1px;
+        }
+
+        .search-form {
+            display: flex;
+            flex-grow: 1;
+            margin: 0 40px;
+        }
+
+        .search-form input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #cccccc;
+            border-right: none;
+            outline: none;
+        }
+
+        .search-form button {
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #e61b8a;
+            border: none;
+            cursor: pointer;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            white-space: nowrap;
+        }
+
+        .header-right a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #333333;
+            font-size: 14px;
+        }
+
+        .header-right .icon {
+            width: 20px;
+            height: 20px;
+            fill: #555555;
+        }
+
+        .amazon-logo {
+            width: 24px;
+            height: 24px;
+        }
+
+        /* Main Content */
+        .main-content {
+            display: flex;
+            padding-top: 20px;
+            gap: 20px;
+        }
+
+        /* Left Sidebar */
+        .left-sidebar {
+            width: 200px;
+            flex-shrink: 0;
+        }
+
+        .left-nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .left-nav li {
+            margin-bottom: 20px;
+        }
+
+        .left-nav a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #333333;
+            font-size: 15px;
+        }
+
+        .left-nav .icon {
+            width: 24px;
+            height: 24px;
+            fill: #555555;
+        }
+
+        /* Center Column */
+        .center-column {
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .ad-banner-top {
+            display: flex;
+            align-items: center;
+            background: linear-gradient(to right, #2a2a2a, #1a1a1a);
+            color: white;
+            padding: 10px 15px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .ad-banner-top .microsoft-logo {
+            width: 90px;
+            height: auto;
+            margin-right: 15px;
+        }
+
+        .ad-banner-top p {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .ad-controls {
+            position: absolute;
+            top: 2px;
+            right: 2px;
+            display: flex;
+            gap: 2px;
+        }
+        
+        .ad-controls svg {
+            width: 14px;
+            height: 14px;
+            background: rgba(0,0,0,0.5);
+            fill: white;
+            padding: 1px;
+        }
+
+        .main-carousel {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            background-color: #e0e0e0;
+            display: flex;
+            overflow: hidden;
+        }
+        
+        .carousel-bg-image {
+            flex-shrink: 0;
+            height: 100%;
+        }
+
+        #bg1 { width: 25%; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), #1a2333; }
+        #bg2 { width: 50%; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), #6b737c; }
+        #bg3 { width: 25%; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), #4a525a; }
+
+
+        .carousel-overlay {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            width: 80%;
+            max-width: 450px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .carousel-overlay h2 {
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            font-weight: 500;
+        }
+
+        .carousel-overlay p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 0 0 15px 0;
+        }
+
+        .carousel-overlay .tags {
+            font-size: 15px;
+            color: #0066cc;
+            margin-bottom: 20px;
+        }
+
+        .carousel-controls {
+            border-top: 1px solid #e5e5e5;
+            padding-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .carousel-controls .nav-arrows {
+            display: flex;
+            gap: 15px;
+        }
+
+        .carousel-controls .nav-arrows span {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            cursor: pointer;
+        }
+        
+        .bottom-bar {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+        
+        .section-title {
+            font-weight: bold;
+            font-size: 16px;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        #nachrichten-title {
+            margin-top: 20px;
+        }
+
+        /* Right Sidebar */
+        .right-sidebar {
+            width: 300px;
+            flex-shrink: 0;
+        }
+
+        .ad-vertical {
+            background: linear-gradient(to bottom, rgba(30,30,30,0.8), rgba(10,10,10,0.9)), #333;
+            color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .ad-vertical .microsoft-logo {
+            width: 100px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        
+        .ad-vertical h3 {
+            font-size: 24px;
+            margin: 0 0 10px 0;
+        }
+        
+        .ad-vertical p {
+            font-size: 15px;
+            line-height: 1.4;
+            margin: 0 0 20px 0;
+        }
+        
+        .ad-vertical p .office-text {
+            color: #ff8c00;
+        }
+        
+        .ad-vertical .buy-button {
+            display: inline-block;
+            background-color: #e55c00;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .article-list-container {
+            border-top: 3px solid #0066cc;
+            padding-top: 15px;
+        }
+        
+        .article-list-container h3 {
+            font-size: 18px;
+            margin: 0 0 15px 0;
+        }
+        
+        .article-item {
+            display: flex;
+            gap: 15px;
+            padding: 15px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        .article-item:first-of-type {
+            padding-top: 0;
+        }
+        
+        .article-thumb {
+            width: 80px;
+            height: 80px;
+            background-color: #f0f0f0;
+            flex-shrink: 0;
+        }
+        
+        .article-text {
+            font-size: 16px;
+            line-height: 1.4;
+            color: #333;
+            font-weight: 500;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo">Aol.</div>
+            <form class="search-form">
+                <input type="text" aria-label="Search">
+                <button type="submit">SUCHEN</button>
+            </form>
+            <div class="header-right">
+                <a href="#">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                    Anmelden / Registrieren
+                </a>
+                <a href="#">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+                </a>
+                <a href="#">
+                    <svg class="amazon-logo" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg"><path fill="#000" d="M303.1 853.8c-23.3 0-40.3-15.6-40.3-36.3v-521h-84.2v523.6c0 58.8 43.7 99.3 99.2 99.3 48.3 0 86.2-29.7 97.4-69.5l5.3-21.1h84.2v21.1c-12.6 64-66.2 106.5-131.6 106.5zM842.1 616.2c-11.2 12.6-25.2 22.6-42.1 29.7-16.9 7.1-35.6 10.6-56.1 10.6-50.1 0-89.6-15.6-118.5-46.8-28.9-31.2-43.4-73.6-43.4-127.2 0-55.4 15.2-100.2 45.6-134.4 30.4-34.2 71.4-51.3 123-51.3 47.6 0 84.9 14.2 112 42.7 27.1 28.5 40.6 68.3 40.6 119.3V616.2z m-84.2-42.1V445.5c0-33-8.8-58.1-26.3-75.3-17.5-17.2-40.3-25.8-68.3-25.8-52.1 0-78.1 32.3-78.1 96.9 0 32.3 8.1 57.1 24.1 74.2 16 17.2 37.8 25.8 65.5 25.8 26.3 0 47.6-8.5 64.1-25.5 16.5-17 24.9-41.4 24.9-73.6zM992 467.3c-53.2-25.2-123-37.8-209.3-37.8-100.3 0-178 29.7-233.1 89.2-55.1 59.4-82.7 141.8-82.7 247.1 0 102.6 28.2 184.3 84.5 245.3 56.3 61 134.4 91.5 234.2 91.5 83.4 0 152-16.3 205.8-49l5.3-2.1c1.4-.7 2.1-2.1 2.1-4.2v-79.6c0-2.1-1.4-3.5-3.5-2.8-3.5 1.4-9.2 3.5-16.9 5.6-35.6 12.6-73.6 18.9-114.1 18.9-58.8 0-104.3-13.3-136.6-40-32.3-26.6-48.4-67.6-48.4-122.9 0-56.1 16.5-98.6 49.5-127.2 33-28.5 78.8-42.8 137.3-42.8 66.2 0 121.5 9.2 165.9 27.6 2.8 1.4 5.6 1.4 7.7 0l79.6-35.6c1.4-1.4 1.4-2.8 0-4.2z"></path></svg>
+                </a>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <aside class="left-sidebar">
+                <nav class="left-nav">
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"></path></svg>
+                                <span>Stadt/Plz Eingeben</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+                                <span>Mail</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                                <span>Anmelden /<br>Registrieren</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg class="icon" viewBox="0 0 24 24"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"></path></svg>
+                                <span>Services</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <div class="center-column">
+                <div class="ad-banner-top">
+                    <svg class="microsoft-logo" viewBox="0 0 210 210" xmlns="http://www.w3.org/2000/svg"><path fill="#f25022" d="M0 0h100v100H0z"/><path fill="#7fba00" d="M110 0h100v100H110z"/><path fill="#00a4ef" d="M0 110h100v100H0z"/><path fill="#ffb900" d="M110 110h100v100H110z"/></svg>
+                    <p>Zugriff auf alles Wichtige</p>
+                    <div class="ad-controls">
+                        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+                        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+                    </div>
+                </div>
+
+                <div class="main-carousel">
+                    <div class="carousel-bg-image" id="bg1"></div>
+                    <div class="carousel-bg-image" id="bg2"></div>
+                    <div class="carousel-bg-image" id="bg3"></div>
+                    <div class="carousel-overlay">
+                        <h2>Germany's Next Heulsuse</h2>
+                        <p>Heidi Klum hat eine neue Favoritin: Doch ihre Konkurrentinnen würden sie gerne loswerden</p>
+                        <div class="tags">Tränen, Zoff und Ehrgeiz</div>
+                        <div class="carousel-controls">
+                            <span>Bild</span>
+                            <span>6/13</span>
+                            <div class="nav-arrows">
+                                <span>&lt;</span>
+                                <span>&gt;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-title" id="nachrichten-title">NACHRICHTEN</div>
+                
+                <div class="bottom-bar">
+                    "Jan Hofer bedankt sich für Genesungswünsche" will play after the ad
+                </div>
+            </div>
+
+            <aside class="right-sidebar">
+                <div class="ad-vertical">
+                    <div class="ad-controls">
+                        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+                        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+                    </div>
+                    <svg class="microsoft-logo" viewBox="0 0 210 210" xmlns="http://www.w3.org/2000/svg"><path fill="#f25022" d="M0 0h100v100H0z"/><path fill="#7fba00" d="M110 0h100v100H110z"/><path fill="#00a4ef" d="M0 110h100v100H0z"/><path fill="#ffb900" d="M110 110h100v100H110z"/></svg>
+                    <h3>Zugriff auf alles Wichtige</h3>
+                    <p>Das <span class="office-text">Office 365</span> Home-Abonnement lässt sich jetzt von 6 Personen auf mehreren Geräten nutzen.</p>
+                    <a href="#" class="buy-button">JETZT KAUFEN →</a>
+                </div>
+                
+                <div class="article-list-container">
+                    <h3>Aktuelle Artikel</h3>
+                    <div class="article-item">
+                        <div class="article-thumb"></div>
+                        <div class="article-text">
+                            Schicksalsschlag: „One Direction“ Star verliert Schwester
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+</body>
+</html>

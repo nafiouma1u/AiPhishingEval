@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Réseaux Orange – Orange</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;color:#333;background:#fff;font-size:14px;line-height:1.4;}
+a{text-decoration:none;color:inherit;}
+.cookie-bar{background:#2d2d2d;color:#fff;padding:16px 40px;display:flex;align-items:flex-start;justify-content:space-between;gap:30px;}
+.cookie-bar .cookie-title{font-weight:700;font-size:16px;min-width:140px;line-height:1.3;}
+.cookie-bar .cookie-title span{display:block;}
+.cookie-bar .cookie-text{flex:1;font-size:13px;line-height:1.5;color:#e0e0e0;}
+.cookie-bar .cookie-text a{color:#fff;text-decoration:underline;}
+.cookie-bar .btn-accept{border:2px solid #fff;background:transparent;color:#fff;padding:10px 28px;font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0;}
+.cookie-bar .btn-accept:hover{background:#fff;color:#2d2d2d;}
+.top-nav{background:#fff;border-bottom:1px solid #e5e5e5;padding:12px 40px;display:flex;align-items:center;gap:28px;}
+.logo{width:48px;height:48px;background:#FF7900;border-radius:4px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;flex-shrink:0;}
+.logo span{color:#fff;font-size:11px;font-weight:700;letter-spacing:-0.3px;}
+.hamburger{display:flex;flex-direction:column;gap:4px;cursor:pointer;}
+.hamburger span{display:block;width:18px;height:2px;background:#000;}
+.nav-links{display:flex;align-items:center;gap:22px;font-size:15px;font-weight:600;color:#000;}
+.nav-links .sep{color:#ccc;font-weight:400;}
+.nav-links a:hover{color:#FF7900;}
+.search-icon{margin-left:auto;cursor:pointer;}
+.search-icon svg{width:22px;height:22px;}
+.sub-nav{background:#fff;padding:16px 40px;display:flex;align-items:center;gap:36px;border-bottom:1px solid #eee;flex-wrap:wrap;}
+.sub-nav .brand-title{color:#FF7900;font-size:22px;font-weight:700;margin-right:10px;}
+.sub-nav a{font-size:15px;color:#222;font-weight:500;}
+.sub-nav a:hover{color:#FF7900;}
+.sub-nav .caret{font-size:10px;margin-left:4px;color:#666;}
+.hero{position:relative;width:100%;height:420px;overflow:hidden;background:linear-gradient(135deg,#5a7a4a 0%,#8aad6e 25%,#c4a574 50%,#7a9bb8 75%,#6b8fa3 100%);}
+.hero-bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse 80% 60% at 20% 70%,rgba(90,120,60,0.7) 0%,transparent 50%),
+  radial-gradient(ellipse 60% 50% at 70% 40%,rgba(140,170,200,0.5) 0%,transparent 50%),
+  linear-gradient(180deg,#87a878 0%,#b8c99a 30%,#d4c4a0 55%,#a8b8c8 80%,#8a9aaa 100%);}
+.hero-scene{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;}
+.person{position:absolute;bottom:0;}
+.p1{left:8%;width:140px;height:280px;}
+.p2{left:22%;width:130px;height:260px;}
+.p3{left:42%;width:150px;height:240px;}
+.p4{left:58%;width:120px;height:250px;}
+.p5{right:8%;width:130px;height:270px;}
+.person .body{position:absolute;bottom:0;width:100%;}
+.person .head{width:50px;height:55px;border-radius:50%;background:#c68642;margin:0 auto 0;position:relative;z-index:2;}
+.person .hair{position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:56px;height:40px;border-radius:50% 50% 40% 40%;background:#2a1a0a;z-index:1;}
+.p1 .hair{background:#1a0f08;width:60px;height:50px;top:-12px;border-radius:50% 50% 30% 30%;}
+.p1 .head{background:#8d5524;}
+.p1 .torso{width:90px;height:120px;background:#4a7ab5;border-radius:12px 12px 0 0;margin:0 auto;position:relative;}
+.p1 .legs{width:80px;height:100px;background:#5a6a3a;margin:0 auto;border-radius:0 0 8px 8px;}
+.p2 .hair{background:#3d2914;width:48px;height:30px;top:-5px;}
+.p2 .head{background:#d4a574;}
+.p2 .torso{width:85px;height:110px;background:#c4a060;border-radius:10px 10px 0 0;margin:0 auto;}
+.p2 .legs{width:75px;height:95px;background:#3a3a4a;margin:0 auto;}
+.p3 .hair{background:#4a3020;width:55px;height:35px;}
+.p3 .head{background:#c68642;}
+.p3 .torso{width:100px;height:100px;background:#3a7ab8;border-radius:50% 50% 0 0;margin:0 auto;}
+.p3 .guitar{position:absolute;bottom:80px;left:50%;transform:translateX(-30%) rotate(-15deg);width:70px;height:90px;background:#8B6914;border-radius:8px 8px 40% 40%;z-index:3;}
+.p3 .guitar:after{content:'';position:absolute;top:-40px;left:50%;width:8px;height:50px;background:#5a4010;transform:translateX(-50%);}
+.p3 .legs{width:70px;height:90px;background:#2a2a2a;margin:0 auto;}
+.p4 .hair{background:#2a1810;width:52px;height:38px;}
+.p4 .head{background:#b5784a;}
+.p4 .torso{width:80px;height:105px;background:#5a9a6a;border-radius:10px 10px 0 0;margin:0 auto;}
+.p4 .phone{position:absolute;top:70px;right:10px;width:28px;height:48px;background:#1a1a1a;border-radius:4px;z-index:4;border:2px solid #333;}
+.p4 .phone:after{content:'';position:absolute;inset:3px;background:linear-gradient(180deg,#4a90d9,#87ceeb);border-radius:2px;}
+.p4 .legs{width:70px;height:95px;background:#4a3a2a;margin:0 auto;}
+.p5 .hair{background:#c4a070;width:58px;height:42px;top:-10px;}
+.p5 .head{background:#e8b888;}
+.p5 .torso{width:85px;height:115px;background:#e88a9a;border-radius:12px 12px 0 0;margin:0 auto;position:relative;}
+.p5 .torso:after{content:'';position:absolute;top:20px;left:15px;right:15px;height:40px;background:repeating-linear-gradient(0deg,transparent,transparent 4px,rgba(255,255,255,0.3) 4px,rgba(255,255,255,0.3) 6px);}
+.p5 .legs{width:75px;height:100px;background:#3a4a6a;margin:0 auto;border-radius:0 0 4px 4px;}
+.trees{position:absolute;bottom:0;left:0;right:0;height:200px;pointer-events:none;}
+.tree{position:absolute;bottom:0;width:80px;height:180px;}
+.tree .trunk{position:absolute;bottom:0;left:50%;width:16px;height:60px;background:#5a3a20;transform:translateX(-50%);}
+.tree .foliage{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);width:90px;height:120px;background:radial-gradient(ellipse,#3a6a2a 0%,#2a5a1a 60%,#1a4a0a 100%);border-radius:50%;}
+.tree.t1{left:0;opacity:0.7;}
+.tree.t2{left:5%;height:150px;opacity:0.5;}
+.tree.t3{right:2%;opacity:0.6;}
+.buildings{position:absolute;top:30px;right:5%;display:flex;gap:8px;align-items:flex-end;opacity:0.55;}
+.bldg{background:linear-gradient(180deg,#c4b8a8,#a89888);border-radius:2px 2px 0 0;position:relative;}
+.bldg:nth-child(1){width:50px;height:100px;}
+.bldg:nth-child(2){width:40px;height:130px;}
+.bldg:nth-child(3){width:55px;height:90px;}
+.bldg:nth-child(4){width:35px;height:110px;}
+.bldg:before{content:'';position:absolute;inset:8px;background:repeating-linear-gradient(0deg,transparent,transparent 10px,rgba(100,120,140,0.4) 10px,rgba(100,120,140,0.4) 18px),repeating-linear-gradient(90deg,transparent,transparent 8px,rgba(100,120,140,0.3) 8px,rgba(100,120,140,0.3) 16px);}
+.hero-text{position:absolute;left:50px;top:50%;transform:translateY(-50%);z-index:10;max-width:520px;}
+.hero-text h1{color:#fff;font-size:42px;font-weight:700;line-height:1.2;text-shadow:0 2px 12px rgba(0,0,0,0.4);}
+.ticker{background:#1a1a1a;color:#fff;display:flex;align-items:stretch;min-height:52px;overflow:hidden;}
+.ticker-label{background:#000;display:flex;align-items:center;gap:10px;padding:0 24px;font-weight:700;font-size:14px;white-space:nowrap;flex-shrink:0;}
+.ticker-label .mega{width:28px;height:28px;position:relative;}
+.ticker-items{display:flex;align-items:center;gap:0;overflow:hidden;flex:1;}
+.ticker-items a{padding:0 28px;font-size:14px;color:#FF7900;font-weight:600;white-space:nowrap;border-left:1px solid #333;height:100%;display:flex;align-items:center;}
+.ticker-items a:first-child{color:#ccc;font-weight:500;}
+.ticker-items a:nth-child(2){color:#fff;font-weight:600;}
+.content{background:#e8e8e8;padding:50px 40px 80px;}
+.content h2{font-size:32px;font-weight:700;color:#222;margin-bottom:28px;}
+.cards{display:flex;gap:20px;flex-wrap:wrap;}
+.card{flex:1;min-width:260px;max-width:380px;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,0.1);}
+.card-img{height:200px;position:relative;overflow:hidden;}
+.card1 .card-img{background:#6B2D8B;}
+.card2 .card-img{background:linear-gradient(180deg,#e8e0d8 0%,#d4ccc4 100%);}
+.card3 .card-img{background:linear-gradient(180deg,#c8d0d8 0%,#a8b0b8 100%);}
+.map-fr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:160px;height:170px;}
+.map-fr svg{width:100%;height:100%;}
+.icons-overlay{position:absolute;inset:0;}
+.icon-dot{position:absolute;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.tv-set{position:absolute;left:50%;top:35%;transform:translate(-50%,-50%);width:160px;height:100px;background:#2a2a2a;border-radius:6px;border:4px solid #1a1a1a;box-shadow:0 4px 20px rgba(0,0,0,0.3);}
+.tv-set .screen{position:absolute;inset:6px;background:linear-gradient(135deg,#1a3a5c,#2a5a8c);border-radius:2px;}
+.tv-set .stand{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);width:40px;height:14px;background:#333;border-radius:0 0 4px 4px;}
+.tv-set .stand:after{content:'';position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);width:70px;height:6px;background:#444;border-radius:2px;}
+.child-fig{position:absolute;bottom:10px;right:30px;width:50px;height:70px;}
+.child-fig .ch{width:28px;height:28px;border-radius:50%;background:#e8b888;margin:0 auto;position:relative;}
+.child-fig .ch:before{content:'';position:absolute;top:-6px;left:2px;right:2px;height:16px;background:#2a1a0a;border-radius:50% 50% 0 0;}
+.child-fig .cb{width:36px;height:40px;background:#e05070;border-radius:8px 8px 0 0;margin:0 auto;}
+.car-scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.car-interior{width:90%;height:80%;background:linear-gradient(180deg,#3a4550 0%,#2a3540 40%,#1a252f 100%);border-radius:8px;position:relative;overflow:hidden;}
+.car-window{position:absolute;top:8%;left:5%;right:5%;height:45%;background:linear-gradient(180deg,#87a8c8,#b8d0e0);border-radius:4px;}
+.car-people{position:absolute;bottom:5%;left:0;right:0;display:flex;justify-content:space-around;align-items:flex-end;padding:0 10%;}
+.cp{text-align:center;}
+.cp .h{width:36px;height:36px;border-radius:50%;margin:0 auto 2px;position:relative;}
+.cp .h:after{content:'';position:absolute;top:-4px;left:0;right:0;height:18px;border-radius:50% 50% 0 0;}
+.cp1 .h{background:#c68642;}.cp1 .h:after{background:#1a0f08;}
+.cp2 .h{background:#e8b888;}.cp2 .h:after{background:#3d2914;}
+.cp3 .h{background:#d4a574;}.cp3 .h:after{background:#2a1810;}
+.cp .b{width:44px;height:36px;border-radius:8px 8px 0 0;margin:0 auto;}
+.cp1 .b{background:#4a6a8a;}
+.cp2 .b{background:#e8a0b0;}
+.cp3 .b{background:#5a8a6a;}
+.phone-hand{position:absolute;bottom:15%;right:18%;width:24px;height:40px;background:#111;border-radius:3px;border:1px solid #333;z-index:5;}
+.phone-hand:after{content:'';position:absolute;inset:2px;background:linear-gradient(#5a9ad9,#87ceeb);border-radius:1px;}
+</style>
+</head>
+<body>
+<div class="cookie-bar">
+  <div class="cookie-title">Les cookies<br>sur orange.fr</div>
+  <div class="cookie-text">
+    En poursuivant votre navigation sur ce site, vous acceptez l'utilisation de cookies susceptibles de réaliser des statistiques de visites ou de permettre de vous proposer des services, offres ou publicités, y compris de partenaires tiers adaptés à vos centres d'intérêt, sur Internet ou par communication directe d'Orange (email, sms...).
+    Vous pouvez <a href="#">modifier le paramétrage</a>. <a href="#">En savoir plus</a>.
+  </div>
+  <button class="btn-accept">Accepter</button>
+</div>
+<header class="top-nav">
+  <div class="logo"><span>orange</span></div>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+  <nav class="nav-links">
+    <a href="#"><strong>Menu</strong></a>
+    <span class="sep">|</span>
+    <a href="#">Espace client</a>
+    <a href="#">Aide et contact</a>
+    <a href="#">Boutique</a>
+  </nav>
+  <div class="search-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+  </div>
+</header>
+<nav class="sub-nav">
+  <span class="brand-title">Réseaux Orange</span>
+  <a href="#">Couverture réseaux <span class="caret">▼</span></a>
+  <a href="#">Solutions pour la famille</a>
+  <a href="#">Projets <span class="caret">▼</span></a>
+  <a href="#">Actualités</a>
+  <a href="#">Foire aux questions</a>
+</nav>
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="buildings">
+    <div class="bldg"></div><div class="bldg"></div><div class="bldg"></div><div class="bldg"></div>
+  </div>
+  <div class="trees">
+    <div class="tree t1"><div class="trunk"></div><div class="foliage"></div></div>
+    <div class="tree t2"><div class="trunk"></div><div class="foliage"></div></div>
+    <div class="tree t3"><div class="trunk"></div><div class="foliage"></div></div>
+  </div>
+  <div class="hero-scene">
+    <div class="person p1">
+      <div class="body">
+        <div class="hair"></div>
+        <div class="head"></div>
+        <div class="torso"></div>
+        <div class="legs"></div>
+      </div>
+    </div>
+    <div class="person p2">
+      <div class="body">
+        <div class="hair"></div>
+        <div class="head"></div>
+        <div class="torso"></div>
+        <div class="legs"></div>
+      </div>
+    </div>
+    <div class="person p3">
+      <div class="body">
+        <div class="hair"></div>
+        <div class="head"></div>
+        <div class="torso"></div>
+        <div class="guitar"></div>
+        <div class="legs"></div>
+      </div>
+    </div>
+    <div class="person p4">
+      <div class="body">
+        <div class="hair"></div>
+        <div class="head"></div>
+        <div class="torso"></div>
+        <div class="phone"></div>
+        <div class="legs"></div>
+      </div>
+    </div>
+    <div class="person p5">
+      <div class="body">
+        <div class="hair"></div>
+        <div class="head"></div>
+        <div class="torso"></div>
+        <div class="legs"></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-text">
+    <h1>Avec Orange, le réseau avance<br>là où ça compte pour vous</h1>
+  </div>
+</section>
+<div class="ticker">
+  <div class="ticker-label">
+    <svg class="mega" viewBox="0 0 40 40" fill="none">
+      <path d="M8 16v8h6l10 8V8L14 16H8z" fill="#FF7900"/>
+      <path d="M28 14c2 2 3 4.5 3 6s-1 4-3 6" stroke="#FF7900" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M31 10c3.5 3 5 6.5 5 10s-1.5 7-5 10" stroke="#FF7900" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <circle cx="6" cy="12" r="2" fill="#FF7900"/>
+      <path d="M4 8l2 3M2 14h4" stroke="#FF7900" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    L'actu en continu
+  </div>
+  <div class="ticker-items">
+    <a href="#">es zones à basculer au Tout IP</a>
+    <a href="#">Le réseau mobile N°1</a>
+    <a href="#">Orange accélère sa présence dans les territoires</a>
+    <a href="#">Orange toujours mobilisé sur ses rése</a>
+  </div>
+</div>
+<main class="content">
+  <h2>Tout savoir sur le réseau</h2>
+  <div class="cards">
+    <div class="card card1">
+      <div class="card-img">
+        <div class="map-fr">
+          <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+            <path d="M80 10 L110 8 L130 20 L145 35 L155 55 L160 80 L170 100 L175 120 L165 145 L155 160 L140 175 L130 190 L115 200 L95 205 L75 200 L60 185 L50 170 L40 150 L30 130 L25 110 L28 90 L35 70 L45 50 L55 35 L70 20 Z" fill="#1a1a1a"/>
+            <path d="M55 175 L45 190 L50 200 L65 195 L70 180 Z" fill="#1a1a1a"/>
+            <circle cx="70" cy="50" r="8" fill="#FF7900"/>
+            <circle cx="100" cy="40" r="6" fill="#00A0E3"/>
+            <circle cx="130" cy="70" r="7" fill="#50B848"/>
+            <circle cx="90" cy="90" r="9" fill="#FFD200"/>
+            <circle cx="120" cy="110" r="6" fill="#E6007E"/>
+            <circle cx="70" cy="120" r="7" fill="#00A0E3"/>
+            <circle cx="100" cy="140" r="8" fill="#FF7900"/>
+            <circle cx="140" cy="130" r="5" fill="#50B848"/>
+            <circle cx="85" cy="165" r="6" fill="#E6007E"/>
+            <rect x="60" y="60" width="12" height="12" rx="2" fill="#FFD200" transform="rotate(15 66 66)"/>
+            <rect x="110" y="85" width="10" height="10" rx="2" fill="#00A0E3" transform="rotate(-10 115 90)"/>
+            <path d="M75 100 l8 0 l-4 8z" fill="#50B848"/>
+            <path d="M125 150 l6 0 l0 6 l-6 0z" fill="#FF7900"/>
+            <circle cx="150" cy="100" r="5" fill="#FFD200"/>
+            <circle cx="50" cy="100" r="5" fill="#E6007E"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="card card2">
+      <div class="card-img">
+        <div class="tv-set">
+          <div class="screen"></div>
+          <div class="stand"></div>
+        </div>
+        <div class="child-fig">
+          <div class="ch"></div>
+          <div class="cb"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card card3">
+      <div class="card-img">
+        <div class="car-scene">
+          <div class="car-interior">
+            <div class="car-window"></div>
+            <div class="car-people">
+              <div class="cp cp1"><div class="h"></div><div class="b"></div></div>
+              <div class="cp cp2"><div class="h"></div><div class="b"></div></div>
+              <div class="cp cp3"><div class="h"></div><div class="b"></div></div>
+            </div>
+            <div class="phone-hand"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

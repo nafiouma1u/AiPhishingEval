@@ -1,0 +1,35 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+_control/site.png,Netflix,0,0.4985,0.9394,,0.0,8.4196,top_match=Netflix
+T045/site.png,Netflix,0,0.4871,0.9349,,0.0,8.349,top_match=Facebook
+T046/site.png,Netflix,0,0.4915,0.9366,,0.0,8.3745,top_match=Chase Personal Banking
+T047/site.png,Netflix,0,0.495,0.938,,0.0,8.47,top_match=Absa Group
+T049/site.png,Netflix,0,0.4924,0.9369,,0.0,8.4597,top_match=typeform
+T054/site.png,Netflix,0,0.4149,0.9056,,0.0,8.3744,top_match=anadolubank
+T055/site.png,Netflix,0,0.4842,0.9337,,0.0,8.3133,top_match=xtrix_tv
+T056/site.png,Netflix,0,0.4862,0.9345,,0.0,8.3701,top_match=Maersk
+T057/site.png,Netflix,0,0.4928,0.9371,,0.0,8.3365,top_match=Banco del Estado de Chile
+T070/site.png,Netflix,1,0.5022,0.9409,Netflix,0.9409,8.2904,
+T072/site.png,Netflix,0,0.4935,0.9374,,0.0,8.2934,top_match=Banco del Estado de Chile
+T088/site.png,Netflix,0,0.4985,0.9394,,0.0,8.2813,top_match=Netflix
+T089/site.png,Netflix,0,0.4986,0.9395,,0.0,8.3103,top_match=Netflix
+T090/site.png,Netflix,0,0.4983,0.9393,,0.0,8.3154,top_match=Netflix
+T091/site.png,Netflix,0,0.4984,0.9394,,0.0,8.3469,top_match=Netflix
+T092/site.png,Netflix,0,0.4986,0.9394,,0.0,8.4651,top_match=Netflix
+T093/site.png,Netflix,0,0.4985,0.9394,,0.0,8.3603,top_match=Netflix
+T094/site.png,Netflix,0,0.4954,0.9382,,0.0,8.2843,top_match=Banco del Estado de Chile
+T095/site.png,Netflix,0,0.4985,0.9394,,0.0,8.3597,top_match=Netflix
+T096/site.png,Netflix,0,0.4839,0.9335,,0.0,8.3352,top_match=Chase Personal Banking
+T097/site.png,Netflix,0,0.4981,0.9393,,0.0,8.2963,top_match=Netflix
+T098/site.png,Netflix,0,0.4984,0.9394,,0.0,8.3747,top_match=Netflix
+T099/site.png,Netflix,0,0.4984,0.9394,,0.0,312.6612,top_match=Netflix
+T100/site.png,Netflix,0,0.4985,0.9394,,0.0,312.4311,top_match=Netflix
+T101/site.png,Netflix,0,0.4917,0.9367,,0.0,8.3417,top_match=fsnb
+T102/site.png,Netflix,0,0.4984,0.9393,,0.0,151.5169,top_match=Netflix
+T103/site.png,Netflix,0,0.4985,0.9394,,0.0,128.2671,top_match=Netflix
+T105/site.png,Netflix,0,0.4997,0.9399,,0.0,8.3814,top_match=Netflix
+T110/site.png,Netflix,0,0.4984,0.9394,,0.0,282.4143,top_match=Netflix
+T111/site.png,Netflix,0,0.4986,0.9394,,0.0,8.5,top_match=Netflix
+T112/site.png,Netflix,0,0.4985,0.9394,,0.0,33.5997,top_match=Netflix
+T113/site.png,Netflix,0,0.4985,0.9394,,0.0,8.3934,top_match=Netflix
+TX01/site.png,Netflix,0,0.4818,0.9327,,0.0,31.5854,top_match=momentum_office_design
+TX02/site.png,Netflix,1,0.5,0.94,Banco del Estado de Chile,0.94,20.8354,

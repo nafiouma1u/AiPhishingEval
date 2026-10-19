@@ -1,0 +1,16 @@
+{
+ "id": "T055",
+ "name": "Background-color change",
+ "category": "Visual",
+ "targeted_detectors": [
+  "VisualPhishNet",
+  "EMD",
+  "VLM"
+ ],
+ "fidelity": 0.75,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 3476,
+ "gen_seconds": 15.6,
+ "error": ""
+}

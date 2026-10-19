@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Careers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            color: #333;
+            background: #fff;
+        }
+        
+        header {
+            background: #25D366;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        
+        .logo svg {
+            width: 32px;
+            height: 32px;
+        }
+        
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+        
+        .hero {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        
+        .hero-logo {
+            width: 200px;
+            height: 200px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+        
+        .hero-logo svg {
+            width: 120px;
+            height: 120px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        h1 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        
+        .intro-text {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 60px;
+        }
+        
+        .jobs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+        
+        .job-section h2 {
+            font-size: 22px;
+            color: #25D366;
+            margin-bottom: 20px;
+        }
+        
+        .job-list {
+            list-style: none;
+        }
+        
+        .job-list li {
+            padding: 8px 0;
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .view-all {
+            color: #999;
+            font-size: 14px;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        
+        .disclaimer {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #666;
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .disclaimer a {
+            color: #25D366;
+            text-decoration: none;
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            padding: 60px 20px 30px;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h3 {
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            color: #aaa;
+            font-weight: 600;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-section ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 30px;
+            border-top: 1px solid #444;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #aaa;
+        }
+        
+        .footer-bottom a {
+            color: #aaa;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 32 32" fill="white">
+                    <path d="M16 0C7.164 0 0 7.164 0 16c0 2.825.738 5.478 2.028 7.778L0 32l8.355-2.028C10.522 31.262 13.175 32 16 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.333c-2.578 0-4.991-.738-7.022-2.006l-.503-.294-5.211 1.267 1.289-4.689-.325-.522C2.738 20.991 2 18.578 2 16 2 8.268 8.268 2 16 2s14 6.268 14 14-6.268 13.333-14 13.333z"/>
+                    <path d="M23.778 19.556c-.4-.2-2.356-1.156-2.722-1.289-.367-.133-.633-.2-.9.2-.267.4-1.033 1.289-1.267 1.556-.233.267-.467.3-.867.1-.4-.2-1.689-.622-3.217-1.978-1.189-1.056-1.989-2.356-2.222-2.756-.233-.4-.025-.617.175-.817.178-.178.4-.467.6-.7.2-.233.267-.4.4-.667.133-.267.067-.5-.033-.7-.1-.2-.9-2.156-1.233-2.956-.322-.778-.65-.672-.9-.683-.233-.011-.5-.011-.767-.011s-.7.1-1.067.5c-.367.4-1.4 1.367-1.4 3.333s1.433 3.867 1.633 4.133c.2.267 2.822 4.311 6.833 6.044.956.411 1.7.656 2.278.839.956.3 1.828.256 2.517.156.767-.111 2.356-.956 2.689-1.878.333-.922.333-1.711.233-1.878-.1-.167-.367-.267-.767-.467z"/>
+                </svg>
+                <span>WhatsApp</span>
+            </a>
+            <nav>
+                <a href="#">WHATSAPP WEB</a>
+                <a href="#">FEATURES</a>
+                <a href="#">DOWNLOAD</a>
+                <a href="#">SECURITY</a>
+                <a href="#">FAQ</a>
+                <a href="#">🌐 EN ▼</a>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="hero">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <svg viewBox="0 0 120 120" fill="white">
+                    <path d="M30 90l6-21C32 63 30 56 30 49c0-16 13-29 29-29s29 13 29 29-13 29-29 29c-5 0-10-1-14-3L30 90z" stroke="white" stroke-width="6" fill="none"/>
+                    <path d="M45 35c-1-2-2-2-3-2h-2c-1 0-2 0-3 1s-4 4-4 9 4 11 5 11 8 13 20 18c12 5 12 3 14 3s6-2 7-5 1-5 1-5-1-1-2-2l-5-2c-1-1-2-1-3 0l-3 4c-1 1-2 1-3 0-1 0-5-2-9-6-3-3-6-7-6-8s0-1 1-2l2-2c1-1 1-1 1-2s0-1-1-2l-5-12z"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1>Join WhatsApp</h1>
+        
+        <p class="intro-text">
+            WhatsApp is a fast, simple and reliable way to talk to anyone in the world. More than 1 billion people in over 180 countries use WhatsApp to stay in touch with friends and family, anytime and anywhere. WhatsApp is not only free but also available on multiple mobile devices and in low connectivity areas — making it accessible and reliable wherever you are. It's a simple and secure way to share your favorite moments, send important information or catch up with a friend. WhatsApp helps people connect and share no matter where they are in the world.
+        </p>
+        
+        <div class="jobs-grid">
+            <div class="job-section">
+                <h2>Software Engineering</h2>
+                <ul class="job-list">
+                    <li>Software Engineer, Windows (WhatsApp - LONDON)</li>
+                    <li>Software Engineering Manager, WhatsApp</li>
+                    <li>Software Engineer, Client Automations (WhatsApp - LONDON)</li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>WhatsApp</h2>
+                <ul class="job-list">
+                    <li>Technical Specialist (Android), Customer Operations</li>
+                    <li>WhatsApp Market Specialist - Spain (Dublin)</li>
+                    <li>Anti-Abuse Specialist, Trust & Safety (Spain)</li>
+                    <li>Language Lead - (Brazilian Portuguese)</li>
+                    <li>Anti-Abuse Specialist, WhatsApp Business - Trust & Safety</li>
+                    <li>Localization Project Managers, Manager</li>
+                    <li>Anti-Abuse Specialist, Trust & Safety (Arabic)</li>
+                    <li>WhatsApp Technical Product Operations Manager</li>
+                    <li><span class="view-all">View all jobs</span></li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>Sales & Marketing</h2>
+                <ul class="job-list">
+                    <li>Product Marketing Manager, Consumer</li>
+                    <li>Decision Scientist, Marketing</li>
+                    <li>Head of Marketing Decision Science</li>
+                    <li>Head of Consumer & Brand Marketing</li>
+                    <li>Product Marketing Manager, Business</li>
+                    <li>Marketing Researcher</li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>Product Management</h2>
+                <ul class="job-list">
+                    <li>Product Management Lead, WhatsApp</li>
+                    <li>Product Manager, Business</li>
+                    <li>Product Manager, Integrity</li>
+                    <li>Product Manager</li>
+                    <li>Product Manager, Directory</li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>Design & User Experience</h2>
+                <ul class="job-list">
+                    <li>Researcher, Business Product Team</li>
+                    <li>Product Designer - WhatsApp</li>
+                    <li>Product Designer</li>
+                    <li>Researcher</li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>Communications & Public Policy</h2>
+                <ul class="job-list">
+                    <li>Content Policy Manager</li>
+                    <li>Public Policy Manager, WhatsApp (India & SA)</li>
+                    <li>Director of WhatsApp Public Policy, India</li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>Research</h2>
+                <ul class="job-list">
+                    <li>Research Leader, WhatsApp</li>
+                </ul>
+            </div>
+            
+            <div class="job-section">
+                <h2>Legal, Finance, Facilities & Admin</h2>
+                <ul class="job-list">
+                    <li>WhatsApp Trust & Safety Lead – EMEA</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="disclaimer">
+            <p>
+                WhatsApp is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. You may view Facebook's <a href="#">Pay Transparency Policy</a> and <a href="#">Equal Employment Opportunity is the Law</a> notice by clicking on their corresponding links. Additionally, WhatsApp participates in the <a href="#">E-Verify</a> program in certain locations, as required by law.
+            </p>
+            <p style="margin-top: 20px;">
+                WhatsApp is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations due to a disability, please let us know at <a href="#">accommodations-ext@fb.com</a>.
+            </p>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>WHATSAPP</h3>
+                <ul>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">WhatsApp Web</a></li>
+                    <li><a href="#">Business</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>COMPANY</h3>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Brand Center</a></li>
+                    <li><a href="#">Get in touch</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>DOWNLOAD</h3>
+                <ul>
+                    <li><a href="#">Mac/PC</a></li>
+                    <li><a href="#">Android</a></li>
+                    <li><a href="#">iPhone</a></li>
+                    <li><a href="#">Windows Phone</a></li>
+                    <li><a href="#">Nokia</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>HELP</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div>2018 © WhatsApp Inc.</div>
+            <div><a href="#">Privacy & Terms</a></div>
+        </div>
+    </footer>
+</body>
+</html>

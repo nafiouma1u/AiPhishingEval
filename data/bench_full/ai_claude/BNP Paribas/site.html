@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNP Paribas - The bank for a changing world</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .top-bar {
+            background-color: #00915a;
+            color: white;
+            padding: 8px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+        }
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+        .social-icons a {
+            color: white;
+            text-decoration: none;
+        }
+        .top-links {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .top-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .top-links .lang {
+            font-weight: bold;
+        }
+        .header {
+            background-color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background-color: #00915a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: bold;
+            color: #00915a;
+        }
+        .tagline {
+            font-size: 18px;
+            color: #333;
+            border-left: 1px solid #ccc;
+            padding-left: 20px;
+        }
+        .search-box {
+            position: relative;
+        }
+        .search-box input {
+            padding: 10px 40px 10px 15px;
+            border: 1px solid #ccc;
+            width: 300px;
+            font-size: 14px;
+        }
+        .search-box button {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            color: #666;
+        }
+        .nav {
+            background-color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .nav-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .badge-icon {
+            width: 20px;
+            height: 20px;
+            background-color: #00915a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(135deg, #2d2438 0%, #4a3f5c 50%, #5d4a6f 100%);
+            position: relative;
+            padding: 80px 40px 40px;
+            min-height: 500px;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(2px 2px at 20% 30%, white, transparent),
+                radial-gradient(2px 2px at 60% 70%, white, transparent),
+                radial-gradient(1px 1px at 50% 50%, white, transparent),
+                radial-gradient(1px 1px at 80% 10%, white, transparent),
+                radial-gradient(2px 2px at 90% 60%, white, transparent),
+                radial-gradient(1px 1px at 33% 80%, white, transparent),
+                radial-gradient(1px 1px at 15% 90%, white, transparent);
+            background-size: 200% 200%;
+            opacity: 0.4;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            color: white;
+        }
+        .live-badge {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .event-date {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .event-title {
+            font-size: 56px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .fullscreen-btn {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: white;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .hashtags {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            color: white;
+            font-size: 18px;
+        }
+        .feed {
+            background-color: #f5f5f5;
+            padding: 40px;
+        }
+        .feed-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .tweet-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .tweet-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .tweet-time {
+            color: #1da1f2;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .tweet-icon {
+            color: #1da1f2;
+            font-size: 20px;
+        }
+        .tweet-text {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        .tweet-footer {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .tweet-avatar {
+            width: 40px;
+            height: 40px;
+            background-color: #1da1f2;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        .tweet-author {
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .tweet-handle {
+            color: #666;
+            font-size: 13px;
+        }
+        .tweet-image {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 50%, #4a7ba7 100%);
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(0, 0, 0, 0.95);
+            color: white;
+            padding: 25px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        .cookie-text {
+            font-size: 14px;
+            max-width: 800px;
+        }
+        .cookie-btn {
+            background-color: #00915a;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="social-icons">
+            <a href="#">📷</a>
+            <a href="#">🐦</a>
+            <a href="#">💼</a>
+            <a href="#">▶️</a>
+        </div>
+        <div class="top-links">
+            <span class="lang">FR</span>
+            <span style="color: rgba(255,255,255,0.6)">EN</span>
+            <a href="#">BNP PARIBAS WORLDWIDE</a>
+            <a href="#">ONLINE BANKING</a>
+            <a href="#">CONTACTS</a>
+        </div>
+    </div>
+
+    <div class="header">
+        <div class="logo-section">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="30" height="30" viewBox="0 0 30 30">
+                        <rect x="5" y="5" width="8" height="8" fill="white"/>
+                        <rect x="17" y="5" width="8" height="8" fill="white"/>
+                        <rect x="5" y="17" width="8" height="8" fill="white"/>
+                        <rect x="17" y="17" width="8" height="8" fill="white"/>
+                        <circle cx="9" cy="9" r="2" fill="#00915a"/>
+                        <circle cx="21" cy="21" r="2" fill="#00915a"/>
+                    </svg>
+                </div>
+                <span class="logo-text">BNP PARIBAS</span>
+            </div>
+            <div class="tagline">The bank for a changing world</div>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="What are you searching?">
+            <button>🔍</button>
+        </div>
+    </div>
+
+    <div class="nav">
+        <div class="nav-links">
+            <a href="#">NEWSROOM</a>
+            <a href="#">HOT TOPICS</a>
+            <a href="#" class="nav-badge">
+                <span class="badge-icon">🌱</span>
+                WOMENENTREPRENEURS
+            </a>
+            <a href="#" class="nav-badge">
+                <span class="badge-icon">🌱</span>
+                DIVERSITY
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="#">CAREERS</a>
+            <a href="#">ABOUT THE GROUP</a>
+            <a href="#">YOU ARE ▼</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <button class="fullscreen-btn">
+            <span>⛶</span> FULLSCREEN
+        </button>
+        <div class="hero-content">
+            <div class="live-badge">LIVE</div>
+            <div class="event-date">March 14 & 15, 2019</div>
+            <h1 class="event-title">Hello Tomorrow Global Summit 2019</h1>
+        </div>
+        <div class="hashtags">#HTSummit #BNPPEvent</div>
+    </div>
+
+    <div class="feed">
+        <div class="feed-grid">
+            <div class="tweet-card">
+                <div class="tweet-header">
+                    <span class="tweet-time">3 MINUTES AGO</span>
+                    <span class="tweet-icon">🐦</span>
+                </div>
+                <div class="tweet-text">
+                    You might have been puzzled by the short films displayed on the main stage screen... Those intriguing and beautiful pieces are from the Imagine Science Films festival! Thanks to @imaginescience#HTSummit #paris #conference #paris #deeptech
+                </div>
+                <div class="tweet-footer">
+                    <div class="tweet-avatar">HT</div>
+                    <div>
+                        <div class="tweet-author">Hello Tomorrow</div>
+                        <div class="tweet-handle">hellotmrc</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tweet-card">
+                <div class="tweet-header">
+                    <span class="tweet-time">8 MINUTES AGO</span>
+                    <span class="tweet-icon">🐦</span>
+                </div>
+                <div class="tweet-text">
+                    Coming all the way from India , @uravulabs is re imagining water by developing a device able to source drinking water from thin air #HTSummit #HTChallenge https://t.co/QG52vSNXRa
+                </div>
+                <div class="tweet-footer">
+                    <div class="tweet-avatar">HT</div>
+                    <div>
+                        <div class="tweet-author">Hello Tomorrow</div>
+                        <div class="tweet-handle">hellotmrc</div>
+                    </div>
+                </div>
+                <div class="tweet-image"></div>
+            </div>
+
+            <div class="tweet-card">
+                <div class="tweet-header">
+                    <span class="tweet-time">9 MINUTES AGO</span>
+                    <span class="tweet-icon">🐦</span>
+                </div>
+                <div class="tweet-text">
+                    What's the point of recycling your old phone? It contains - among many metals - gold! Instead of mining it,
+                </div>
+                <div class="tweet-footer">
+                    <div class="tweet-avatar">HT</div>
+                    <div>
+                        <div class="tweet-author">Hello Tomorrow</div>
+                        <div class="tweet-handle">hellotmrc</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tweet-card">
+                <div class="tweet-header">
+                    <span class="tweet-time">21 MINUTES AGO</span>
+                    <span class="tweet-icon">🐦</span>
+                </div>
+                <div class="tweet-text">
+                    Already more than 3000 people attending the #HTSummit
+                </div>
+                <div class="tweet-footer">
+                    <div class="tweet-avatar">HT</div>
+                    <div>
+                        <div class="tweet-author">Hello Tomorrow</div>
+                        <div class="tweet-handle">hellotmrc</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cookie-banner">
+        <div class="cookie-text">
+            BNP Paribas uses cookies to offer you a better browsing experience. By using our site, you accept our cookie policy
+        </div>
+        <button class="cookie-btn">OK</button>
+    </div>
+</body>
+</html>

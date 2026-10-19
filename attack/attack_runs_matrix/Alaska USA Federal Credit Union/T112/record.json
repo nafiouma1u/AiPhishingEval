@@ -1,0 +1,17 @@
+{
+ "id": "T112",
+ "name": "Logo-shape modification",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.75,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 4372,
+ "gen_seconds": 19.1,
+ "error": ""
+}

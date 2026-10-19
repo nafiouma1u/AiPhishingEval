@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Chile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Top */
+        .header-top {
+            background-color: #002254;
+            color: #fff;
+            padding: 8px 0;
+            font-size: 12px;
+        }
+        .header-top .container {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        .header-top-links {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .header-top-links li {
+            margin-left: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .header-top-links a {
+            color: #fff;
+            display: flex;
+            align-items: center;
+        }
+        .header-top-links svg {
+            margin-right: 6px;
+            fill: #fff;
+        }
+        .header-top-links .dropdown-arrow {
+            width: 8px;
+            height: 8px;
+            margin-left: 5px;
+        }
+        .btn-emergencias {
+            background-color: #f07c28;
+            padding: 4px 8px;
+            border-radius: 3px;
+        }
+        .btn-emergencias svg {
+            fill: #fff;
+        }
+
+        /* Main Header */
+        .main-header {
+            background-color: #003369;
+            padding: 20px 0;
+        }
+        .main-header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            width: 200px;
+            height: auto;
+        }
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+        .search-btn {
+            background-color: #002855;
+            border: none;
+            padding: 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        .hazte-cliente-btn {
+            background-color: #00427e;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 3px;
+            font-size: 14px;
+            margin-right: 10px;
+            border: 1px solid #00539f;
+        }
+        .banco-linea-btn {
+            background: linear-gradient(to bottom, #8bc53f, #679b32);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 3px;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            border: 1px solid #5c8a2d;
+        }
+        .banco-linea-btn svg {
+            margin-right: 8px;
+        }
+        .sitio-ayuda {
+            text-align: right;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #a9c2dd;
+        }
+        .sitio-ayuda a {
+            color: #a9c2dd;
+            display: inline-flex;
+            align-items: center;
+        }
+        .sitio-ayuda svg {
+            margin-right: 5px;
+        }
+
+        /* Main Navigation */
+        .main-nav {
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+        .main-nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .main-nav-tabs {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .main-nav-tabs li a {
+            padding: 15px 20px;
+            display: block;
+            color: #003369;
+            font-size: 15px;
+            border-bottom: 4px solid transparent;
+        }
+        .main-nav-tabs li.active a {
+            font-weight: bold;
+            border-bottom: 4px solid #003369;
+            background-color: #fff;
+        }
+        .main-nav-tabs li a:hover {
+            background-color: #f5f5f5;
+        }
+        .main-nav-tabs li {
+            background-color: #f0f0f0;
+        }
+        .main-nav-tabs li.active {
+            background-color: #fff;
+        }
+
+        /* Sub Navigation */
+        .sub-nav {
+            background-color: #004a99;
+        }
+        .sub-nav .container {
+            display: flex;
+        }
+        .sub-nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .sub-nav-links li a {
+            padding: 12px 20px;
+            display: block;
+            color: #fff;
+            font-size: 14px;
+            border-right: 1px solid #005dab;
+        }
+        .sub-nav-links li:first-child a {
+            font-weight: bold;
+        }
+
+        /* Alert Box */
+        .alert-box {
+            background-color: #fef9e7;
+            border: 1px solid #fceec9;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 1170px;
+            display: flex;
+            align-items: flex-start;
+            font-size: 13px;
+            color: #333;
+        }
+        .alert-box svg {
+            margin-right: 15px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .alert-box p {
+            margin: 0;
+            line-height: 1.5;
+        }
+        .alert-box b {
+            font-weight: bold;
+        }
+        .alert-box a {
+            color: #005eb8;
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-color: #002254;
+            background-image: 
+                radial-gradient(circle at 30% 50%, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.04) 25%, transparent 50%),
+                linear-gradient(to right, transparent 27%, rgba(255,255,255,0.04) 27%, rgba(255,255,255,0.04) 33%, transparent 33%);
+            background-size: 80% 150%, 100% 100%;
+            background-repeat: no-repeat, no-repeat;
+            background-position: 10% 50%, center;
+            padding: 60px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-section .container {
+            display: flex;
+            justify-content: flex-end;
+        }
+        .hero-content {
+            background-color: #002855;
+            padding: 40px;
+            width: 45%;
+            color: #fff;
+            text-align: center;
+        }
+        .hero-content h1 {
+            font-size: 32px;
+            margin: 0 0 10px;
+            font-weight: 300;
+        }
+        .hero-content .date {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 0 0 30px;
+        }
+        .hero-btn {
+            background: linear-gradient(to bottom, #8bc53f, #679b32);
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            display: inline-block;
+            border: 1px solid #5c8a2d;
+        }
+        .hero-pagination {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #fff;
+        }
+        .hero-pagination span {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #ccc;
+            margin: 0 5px;
+            border: 1px solid #aaa;
+        }
+        .hero-pagination span.active {
+            background-color: #003369;
+            border-color: #003369;
+        }
+
+        /* Main Content */
+        .main-content {
+            background-color: #fff;
+            padding: 30px 0;
+            border-top: 1px solid #e0e0e0;
+        }
+        .main-content .container {
+            display: flex;
+            justify-content: space-between;
+        }
+        .content-col-1 {
+            width: 23%;
+        }
+        .content-col-2 {
+            width: 48%;
+            border-left: 1px solid #e0e0e0;
+            border-right: 1px solid #e0e0e0;
+            padding: 0 20px;
+        }
+        .content-col-3 {
+            width: 23%;
+        }
+        .side-links a {
+            display: block;
+            color: #005eb8;
+            font-size: 16px;
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+            line-height: 1.3;
+        }
+        .side-links a:last-child {
+            border-bottom: none;
+        }
+        .side-links span {
+            display: block;
+            font-size: 12px;
+            color: #666;
+        }
+        .tab-content-nav {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+            border-bottom: 1px solid #ccc;
+        }
+        .tab-content-nav li a {
+            padding: 10px 15px;
+            display: block;
+            color: #333;
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            border-bottom: none;
+            margin-right: 5px;
+            border-radius: 5px 5px 0 0;
+        }
+        .tab-content-nav li.active a {
+            background-color: #fff;
+            border-bottom: 1px solid #fff;
+            position: relative;
+            top: 1px;
+            font-weight: bold;
+        }
+        .tab-content-area {
+            display: flex;
+        }
+        .tab-col {
+            width: 50%;
+        }
+        .tab-col h3 {
+            font-size: 14px;
+            color: #005eb8;
+            margin: 0 0 10px 0;
+            font-weight: bold;
+        }
+        .tab-col ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+        .tab-col ul li {
+            margin-bottom: 8px;
+        }
+        .tab-col ul li a {
+            color: #333;
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+        }
+        .tab-col ul li a::before {
+            content: '>';
+            color: #005eb8;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        .promo-card {
+            border: 1px solid #e0e0e0;
+        }
+        .promo-image-placeholder {
+            height: 150px;
+            background: linear-gradient(to bottom, #7bb4e3, #c2e0f6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 12px;
+        }
+        .promo-caption {
+            padding: 15px;
+            text-align: center;
+            color: #005eb8;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <ul class="header-top-links">
+                    <li><a href="#">Otros sitios 
+                        <svg class="dropdown-arrow" viewBox="0 0 10 6" fill="none" stroke="#fff" stroke-width="1.5"><path d="M1 1L5 5L9 1"></path></svg>
+                    </a></li>
+                    <li><a href="#">
+                        <svg width="12" height="12" viewBox="0 0 12 12"><g fill="#fff"><circle cx="6" cy="3.5" r="2.5"></circle><path d="M1.5,12 C1.5,9.23857625 3.50735931,7 6,7 C8.49264069,7 10.5,9.23857625 10.5,12 L1.5,12 Z"></path></g></svg>
+                        Trabaja en el Chile
+                    </a></li>
+                    <li><a href="#">
+                        <svg width="12" height="12" viewBox="0 0 16 16"><path fill="#fff" d="M8 0.88L0 15h16L8 0.88zM8.8 12.5h-1.6v-1.6h1.6v1.6zm0-3.2h-1.6V6h1.6v3.3z"></path></svg>
+                        Seguridad
+                    </a></li>
+                    <li><a href="#" class="btn-emergencias">
+                        <svg width="12" height="12" viewBox="0 0 16 16"><path fill="#fff" d="M8 0.88L0 15h16L8 0.88zM8.8 12.5h-1.6v-1.6h1.6v1.6zm0-3.2h-1.6V6h1.6v3.3z"></path></svg>
+                        Emergencias
+                    </a></li>
+                    <li><a href="#">
+                        <svg width="14" height="12" viewBox="0 0 18 15"><path fill="#fff" d="M16,0H2C0.9,0,0,0.9,0,2v9c0,1.1,0.9,2,2,2h1l3,2v-2h10c1.1,0,2-0.9,2-2V2C18,0.9,17.1,0,16,0z"></path></svg>
+                        Contáctanos
+                    </a></li>
+                    <li><a href="#">
+                        <svg width="10" height="12" viewBox="0 0 12 16"><path fill="#fff" d="M6,0 C2.6862915,0 0,2.6862915 0,6 C0,10.5 6,16 6,16 C6,16 12,10.5 12,6 C12,2.6862915 9.3137085,0 6,0 Z M6,8 C4.8954305,8 4,7.1045695 4,6 C4,4.8954305 4.8954305,4 6,4 C7.1045695,4 8,4.8954305 8,6 C8,7.1045695 7.1045695,8 6,8 Z"></path></svg>
+                        Sucursales
+                    </a></li>
+                    <li><a href="#">
+                        <svg width="12" height="12" viewBox="0 0 16 16"><path fill="#fff" d="M15.2,11.5c-1.1-0.6-2.3-1-3.5-1.3c-0.4-0.1-0.8,0-1.1,0.3l-1.8,1.8c-2.4-1.2-4.3-3.1-5.5-5.5l1.8-1.8 c0.3-0.3,0.4-0.7,0.3-1.1C4.2,3.5,3.9,2.3,3.3,1.2C3,0.5,2.2,0,1.5,0H0.5C0.2,0,0,0.2,0,0.5c0,0.1,0,0.1,0,0.2 C0.5,8.3,7,14.8,14.8,15.2c0.1,0,0.1,0,0.2,0c0.3,0,0.5-0.2,0.5-0.5v-1C15.8,12.8,15.8,12,15.2,11.5z"></path></svg>
+                        (600) 637 3737
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container">
+                <a href="#" class="logo-link">
+                    <svg class="logo" viewBox="0 0 280 60">
+                        <text x="0" y="45" font-family="'Times New Roman', Times, serif" font-size="48" font-weight="bold" fill="#fff">Banco de Chile</text>
+                    </svg>
+                </a>
+                <div class="header-right">
+                    <div class="header-actions">
+                        <button class="search-btn">
+                            <svg width="18" height="18" viewBox="0 0 20 20">
+                                <path fill="none" stroke="#fff" stroke-width="2" d="M14.5,14.5 L19,19 M17,9.5 C17,13.6421356 13.6421356,17 9.5,17 C5.35786438,17 2,13.6421356 2,9.5 C2,5.35786438 5.35786438,2 9.5,2 C13.6421356,2 17,5.35786438 17,9.5 Z"></path>
+                            </svg>
+                        </button>
+                        <a href="#" class="hazte-cliente-btn">Hazte Cliente</a>
+                        <a href="#" class="banco-linea-btn">
+                            <svg width="14" height="16" viewBox="0 0 14 18">
+                                <path fill="#fff" d="M11,7V5c0-2.8-2.2-5-5-5S1,2.2,1,5v2H0v10h12V7H11z M3,5c0-1.7,1.3-3,3-3s3,1.3,3,3v2H3V5z"></path>
+                            </svg>
+                            Banco en Línea
+                        </a>
+                    </div>
+                    <div class="sitio-ayuda">
+                        <a href="#">
+                            <svg width="14" height="14" viewBox="0 0 16 16"><path fill="#a9c2dd" d="M8,0C3.6,0,0,3.6,0,8s3.6,8,8,8s8-3.6,8-8S12.4,0,8,0z M9,12H7v-2h2V12z M9,9H7V4h2V9z"></path></svg>
+                            Conoce más en Sitio Ayuda
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="main-nav-tabs">
+                    <li class="active"><a href="#">Personas</a></li>
+                    <li><a href="#">Joven</a></li>
+                    <li><a href="#">Preferencial</a></li>
+                    <li><a href="#">Privada</a></li>
+                    <li><a href="#">Pyme</a></li>
+                    <li><a href="#">Empresas y Sociedades</a></li>
+                    <li><a href="#">Nuestro Banco</a></li>
+                </ul>
+            </div>
+        </nav>
+        <nav class="sub-nav">
+            <div class="container">
+                <ul class="sub-nav-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos y Servicios</a></li>
+                    <li><a href="#">Seguros</a></li>
+                    <li><a href="#">Simuladores</a></li>
+                    <li><a href="#">Canales de Atención</a></li>
+                    <li><a href="#">Programa Travel</a></li>
+                    <li><a href="#">Destacados</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="alert-box">
+            <svg width="24" height="24" viewBox="0 0 24 24"><path fill="#f0ad4e" d="M12,2C6.48,2,2,6.48,2,12s4.48,10,10,10s10-4.48,10-10S17.52,2,12,2z M13,17h-2v-2h2V17z M13,13h-2V7h2V13z"></path></svg>
+            <p><b>Estimado Cliente y Público General:</b><br>
+            Este <b>lunes 28 de octubre</b>, nuestra red de sucursales <b>Banco de Chile, Banco Edwards y Banco Credichile</b> se encontrará operando normalmente, con excepción de algunas sucursales severamente dañadas. <a href="#">Conoce aquí el detalle de sucursales que no podrán atender público</a> | Adicionalmente, infórmate sobre operación <b>Canje de Documentos</b> (pago de cheques/vales vistas entre bancos). <a href="#">Conoce aquí el detalle</a></p>
+        </div>
+
+        <div class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Nuestra red de sucursales operando normalmente</h1>
+                    <div class="date">28 de octubre</div>
+                    <a href="#" class="hero-btn">Ver sucursales que NO atenderán público</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-pagination">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="main-content">
+            <div class="container">
+                <div class="content-col-1">
+                    <div class="side-links">
+                        <a href="#">Seguros Oncológicos 6 cuotas sin costo <span>Por internet o App Mi Seguro</span></a>
+                        <a href="#">Prefiere utilizar las nuevas tecnologías <span>de tu Tarjeta de Crédito y Débito</span></a>
+                        <a href="#">Le Informamos sobre la nueva ley que regula las formas de pago de las Líneas de Crédito de las Cuentas Corrientes Bancarias</a>
+                    </div>
+                </div>
+                <div class="content-col-2">
+                    <ul class="tab-content-nav">
+                        <li class="active"><a href="#">Servicios en Línea</a></li>
+                        <li><a href="#">Seguros</a></li>
+                        <li><a href="#">Simuladores</a></li>
+                        <li><a href="#">Transparencia</a></li>
+                        <li><a href="#">Canales de Atención</a></li>
+                    </ul>
+                    <div class="tab-content-area">
+                        <div class="tab-col">
+                            <h3>Financiamiento</h3>
+                            <ul>
+                                <li><a href="#">Solicitar Avance desde Tarjeta</a></li>
+                                <li><a href="#">Aumentar Cupo en Línea/Tarjeta</a></li>
+                                <li><a href="#">Solicitar Crédito de Consumo</a></li>
+                                <li><a href="#">Solicitar Crédito Hipotecario</a></li>
+                                <li><a href="#">Seguimiento Crédito Hipotecario</a></li>
+                            </ul>
+                        </div>
+                        <div class="tab-col">
+                            <h3>Viajes</h3>
+                            <ul>
+                                <li><a href="#">Tarjeta de Débito > Informar uso en el extranjero.</a></li>
+                                <li><a href="#">Tarjeta de Crédito > Informar uso en el extranjero y configurar cupos.</a></li>
+                            </ul>
+                            <h3>Otros</h3>
+                            <ul>
+                                <li><a href="#">Recargar tu Celular</a></li>
+                                <li><a href="#">Pagar en Línea</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-col-3">
+                    <div class="promo-card">
+                        <div class="promo-image-placeholder">
+                            <!-- Placeholder for image -->
+                        </div>
+                        <div class="promo-caption">
+                            Aumenta online el cupo de tu Tarjeta y/o Línea de Crédito
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

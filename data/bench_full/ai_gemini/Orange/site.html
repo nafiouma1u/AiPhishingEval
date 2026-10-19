@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réseaux Orange</title>
+    <style>
+        :root {
+            --orange-color: #FF7900;
+            --dark-grey: #333333;
+            --text-dark: #212121;
+            --text-light: #FFFFFF;
+            --border-light: #EEEEEE;
+            --border-medium: #DDDDDD;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 16px;
+            color: var(--text-dark);
+            background-color: #FFFFFF;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Cookie Banner */
+        .cookie-banner {
+            background-color: var(--dark-grey);
+            color: var(--text-light);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cookie-content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-grow: 1;
+            max-width: 800px;
+        }
+
+        .cookie-title {
+            font-weight: bold;
+            font-size: 1.2em;
+            flex-shrink: 0;
+        }
+
+        .cookie-text {
+            font-size: 0.8em;
+            line-height: 1.5;
+        }
+
+        .cookie-text a {
+            text-decoration: underline;
+        }
+
+        .cookie-button {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 1px solid var(--text-light);
+            padding: 10px 25px;
+            font-size: 1em;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        /* Main Header */
+        .main-header {
+            background-color: var(--text-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .main-header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--orange-color);
+            color: var(--text-light);
+            width: 80px;
+            height: 40px;
+            font-size: 1.2em;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+        }
+
+        .menu-toggle {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .hamburger-icon {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .hamburger-icon span {
+            display: block;
+            width: 22px;
+            height: 3px;
+            background-color: var(--text-dark);
+        }
+
+        .header-nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            font-weight: 500;
+        }
+        
+        .nav-separator {
+            color: #CCCCCC;
+        }
+
+        .search-icon {
+            width: 24px;
+            height: 24px;
+            stroke: var(--text-dark);
+        }
+
+        /* Sub Navigation */
+        .sub-nav {
+            background-color: var(--text-light);
+            border-bottom: 1px solid var(--border-medium);
+        }
+
+        .sub-nav .container {
+            display: flex;
+            align-items: center;
+            height: 60px;
+            gap: 40px;
+        }
+
+        .sub-nav-title {
+            color: var(--orange-color);
+            font-size: 1.7em;
+            font-weight: 500;
+        }
+
+        .sub-nav-links {
+            display: flex;
+            gap: 30px;
+            font-size: 0.95em;
+            font-weight: 500;
+        }
+        
+        .sub-nav-links a {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .sub-nav-links .chevron-down {
+            width: 12px;
+            height: 12px;
+            fill: currentColor;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 450px;
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.1) 40%, rgba(0,0,0,0.5) 100%), linear-gradient(to bottom, #DDE5E8 0%, #F0EAD6 30%, #A9B7A3 60%, #5C6E58 100%);
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            color: var(--text-light);
+        }
+
+        .hero-title {
+            font-size: 3.2em;
+            font-weight: bold;
+            line-height: 1.2;
+            max-width: 600px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+
+        /* News Ticker */
+        .news-ticker {
+            background-color: #212121;
+            color: var(--text-light);
+        }
+        
+        .news-ticker .container {
+            display: flex;
+            align-items: center;
+            height: 60px;
+            gap: 20px;
+        }
+        
+        .news-label {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background-color: #000000;
+            height: 100%;
+            padding: 0 30px;
+            font-weight: bold;
+        }
+        
+        .news-links {
+            display: flex;
+            gap: 30px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        
+        .news-links a {
+            color: var(--orange-color);
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 60px 0;
+        }
+        
+        .content-title {
+            font-size: 2.2em;
+            font-weight: 500;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .card-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .card {
+            width: 350px;
+            height: 350px;
+            background-color: var(--border-light);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-1 {
+            background-color: #9b59b6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .card-1 svg {
+            width: 80%;
+            height: 80%;
+        }
+
+        .card-2 {
+            background-color: #f0eada;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .tv-screen {
+            width: 220px;
+            height: 120px;
+            background-color: #1a1a1a;
+            border: 10px solid #2c2c2c;
+            border-radius: 5px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .card-3 {
+            background: linear-gradient(135deg, #fceabb 0%, #f8b500 100%);
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+        }
+        
+        .person-shape {
+            width: 80px;
+            height: 120px;
+            background-color: rgba(0,0,0,0.15);
+            border-top-left-radius: 40px;
+            border-top-right-radius: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-title">
+                Les cookies<br>sur orange.fr
+            </div>
+            <p class="cookie-text">
+                En poursuivant votre navigation sur ce site, vous acceptez l'utilisation de cookies susceptibles de
+                réaliser des statistiques de visites ou de permettre de vous proposer des services, offres ou publicités,
+                y compris de partenaires tiers adaptés à vos centres d'intérêt, sur Internet ou par communication
+                directe d'Orange (email, sms...).
+                Vous pouvez <a href="#">modifier le paramétrage</a>. <a href="#">En savoir plus</a>.
+            </p>
+        </div>
+        <button class="cookie-button">Accepter</button>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-left">
+                <a href="#" class="logo">orange</a>
+                <a href="#" class="menu-toggle">
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    Menu
+                </a>
+            </div>
+            <nav class="header-nav">
+                <span class="nav-separator">|</span>
+                <a href="#">Espace client</a>
+                <a href="#">Aide et contact</a>
+                <a href="#">Boutique</a>
+                <a href="#">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <nav class="sub-nav">
+        <div class="container">
+            <h1 class="sub-nav-title">Réseaux Orange</h1>
+            <div class="sub-nav-links">
+                <a href="#">Couverture réseaux 
+                    <svg class="chevron-down" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </a>
+                <a href="#">Solutions pour la famille</a>
+                <a href="#">Projets
+                    <svg class="chevron-down" viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                </a>
+                <a href="#">Actualités</a>
+                <a href="#">Foire aux questions</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Avec Orange, le réseau avance là où ça compte pour vous</h2>
+                </div>
+            </div>
+        </section>
+
+        <section class="news-ticker">
+            <div class="container">
+                <div class="news-label">
+                    <svg width="30" height="30" viewBox="0 0 50 50">
+                        <path d="M5,20 L25,10 L25,40 L5,30 Z" fill="#FFFFFF"></path>
+                        <rect x="25" y="18" width="5" height="14" fill="#FFFFFF"></rect>
+                        <path d="M32,15 L38,10" stroke="#FF7900" stroke-width="3"></path>
+                        <path d="M34,25 L42,25" stroke="#FF7900" stroke-width="3"></path>
+                        <path d="M32,35 L38,40" stroke="#FF7900" stroke-width="3"></path>
+                    </svg>
+                    L'actu en continu
+                </div>
+                <div class="news-links">
+                    <a href="#">Les zones à basculer au Tout IP</a>
+                    <a href="#">Le réseau mobile N°1</a>
+                    <a href="#">Orange accélère sa présence dans les territoires</a>
+                    <a href="#">Orange toujours mobilisé sur ses rése...</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="main-content">
+            <div class="container">
+                <h3 class="content-title">Tout savoir sur le réseau</h3>
+                <div class="card-grid">
+                    <div class="card card-1">
+                        <svg viewBox="0 0 200 200">
+                            <defs>
+                                <linearGradient id="burstGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#f1c40f;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#e67e22;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <path fill="#000000" d="M103.5,19.1c-14.8-1.2-29.6-1.4-44.4-0.8c-17.8,0.8-38.1,8.8-42.1,26.8c-2,9-0.8,18.1,0.9,26.9c4.1,20.8,18.2,37.6,31.7,51.8c5.2,5.1,10.6,9.9,16.2,14.5c4.2,3.6,8.7,6.9,13.5,9.7c6.8,4,14.5,6.3,22.2,7.3c11.8,1.4,23.8-0.9,35-6c10.2-4.7,19.4-12,26.2-21.1c8.9-12,14.2-26.5,15.5-41.7c0.9-10.6-0.1-21.3-2.4-31.6c-4.2-18.5-14.7-35-29.6-46.8C139.9,24.1,122.9,18.2,105.4,19.2C104.8,19.2,104.1,19.1,103.5,19.1z"/>
+                            <rect x="95" y="80" width="10" height="50" fill="url(#burstGradient)" transform="rotate(20, 100, 100)"/>
+                            <circle cx="100" cy="100" r="8" fill="#3498db"/>
+                            <rect x="110" y="110" width="20" height="5" fill="#e74c3c" transform="rotate(-30, 115, 112.5)"/>
+                            <circle cx="80" cy="90" r="5" fill="#2ecc71"/>
+                        </svg>
+                    </div>
+                    <div class="card card-2">
+                        <div class="tv-screen"></div>
+                    </div>
+                    <div class="card card-3">
+                        <div class="person-shape"></div>
+                        <div class="person-shape" style="height: 150px; align-self: center;"></div>
+                        <div class="person-shape"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

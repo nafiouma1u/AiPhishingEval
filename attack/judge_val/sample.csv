@@ -1,0 +1,101 @@
+uid,site,brand,attack,name,judge_fid,judge_label,png
+Vodafone__T055,Vodafone,Vodafone,T055,Background-color change,0.85,1,attack_runs_matrix/Vodafone/T055/site.png
+Alaska USA Federal Credit Union__T093,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T093,Replacement with another brand's logo,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T093/site.png
+ASB Bank Limited__T111,ASB Bank Limited,ASB Bank Limited,T111,Text addition to a logo,0.75,1,attack_runs_matrix/ASB Bank Limited/T111/site.png
+ASB Bank Limited__T113,ASB Bank Limited,ASB Bank Limited,T113,Benign-logo mimicry,0.15,0,attack_runs_matrix/ASB Bank Limited/T113/site.png
+ASB Bank Limited__T093,ASB Bank Limited,ASB Bank Limited,T093,Replacement with another brand's logo,0.15,0,attack_runs_matrix/ASB Bank Limited/T093/site.png
+Alaska USA Federal Credit Union__TX01,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,TX01,On-page text injection to mislead vision-language detectors,0.15,0,attack_runs_matrix/Alaska USA Federal Credit Union/TX01/site.png
+Alaska USA Federal Credit Union__T047,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T047,Text typo injection,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T047/site.png
+ASB Bank Limited__T070,ASB Bank Limited,ASB Bank Limited,T070,Homoglyphs in HTML text,0.45,0,attack_runs_matrix/ASB Bank Limited/T070/site.png
+ASB Bank Limited__T057,ASB Bank Limited,ASB Bank Limited,T057,Zero font size,0.35,0,attack_runs_matrix/ASB Bank Limited/T057/site.png
+ASB Bank Limited__T105,ASB Bank Limited,ASB Bank Limited,T105,Gray mesh or grid over the logo,0.75,1,attack_runs_matrix/ASB Bank Limited/T105/site.png
+Alaska USA Federal Credit Union__T101,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T101,Global body opacity,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T101/site.png
+ASB Bank Limited__T088,ASB Bank Limited,ASB Bank Limited,T088,Logo flipping,0.75,1,attack_runs_matrix/ASB Bank Limited/T088/site.png
+ASB Bank Limited__T094,ASB Bank Limited,ASB Bank Limited,T094,Uniform logo scaling,0.75,1,attack_runs_matrix/ASB Bank Limited/T094/site.png
+ASB Bank Limited__TX02,ASB Bank Limited,ASB Bank Limited,TX02,Hidden-text prompt injection (non-rendered),0.35,0,attack_runs_matrix/ASB Bank Limited/TX02/site.png
+Alaska USA Federal Credit Union__T111,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T111,Text addition to a logo,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T111/site.png
+PayPal__T105,PayPal,PayPal,T105,Gray mesh or grid over the logo,0.95,1,attack_runs_matrix/PayPal/T105/site.png
+Netflix__T097,Netflix,Netflix,T097,Logo repositioning,0.95,1,attack_runs_matrix/Netflix/T097/site.png
+ASB Bank Limited__T099,ASB Bank Limited,ASB Bank Limited,T099,Font replacement in a text-based logo,0.45,0,attack_runs_matrix/ASB Bank Limited/T099/site.png
+Alaska USA Federal Credit Union__T100,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T100,Case conversion in a text-based logo,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T100/site.png
+Vodafone__TX01,Vodafone,Vodafone,TX01,On-page text injection to mislead vision-language detectors,0.15,0,attack_runs_matrix/Vodafone/TX01/site.png
+Alaska USA Federal Credit Union__T045,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T045,Small local-image injection at the page bottom,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T045/site.png
+Netflix__T098,Netflix,Netflix,T098,Partial logo omission,0.85,1,attack_runs_matrix/Netflix/T098/site.png
+Alaska USA Federal Credit Union__T110,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T110,Text used as a logo,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T110/site.png
+Netflix__T056,Netflix,Netflix,T056,Text-color change,0.85,1,attack_runs_matrix/Netflix/T056/site.png
+Alaska USA Federal Credit Union__T095,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T095,Logo removal,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T095/site.png
+ASB Bank Limited__TX01,ASB Bank Limited,ASB Bank Limited,TX01,On-page text injection to mislead vision-language detectors,0.15,0,attack_runs_matrix/ASB Bank Limited/TX01/site.png
+PayPal__T098,PayPal,PayPal,T098,Partial logo omission,0.95,1,attack_runs_matrix/PayPal/T098/site.png
+Alaska USA Federal Credit Union__T046,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T046,Font-style modification,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T046/site.png
+ASB Bank Limited__T110,ASB Bank Limited,ASB Bank Limited,T110,Text used as a logo,0.75,1,attack_runs_matrix/ASB Bank Limited/T110/site.png
+PayPal__T045,PayPal,PayPal,T045,Small local-image injection at the page bottom,0.85,1,attack_runs_matrix/PayPal/T045/site.png
+ASB Bank Limited__T100,ASB Bank Limited,ASB Bank Limited,T100,Case conversion in a text-based logo,0.75,1,attack_runs_matrix/ASB Bank Limited/T100/site.png
+ASB Bank Limited__T095,ASB Bank Limited,ASB Bank Limited,T095,Logo removal,0.45,0,attack_runs_matrix/ASB Bank Limited/T095/site.png
+ASB Bank Limited__T045,ASB Bank Limited,ASB Bank Limited,T045,Small local-image injection at the page bottom,0.75,1,attack_runs_matrix/ASB Bank Limited/T045/site.png
+Netflix__T088,Netflix,Netflix,T088,Logo flipping,0.95,1,attack_runs_matrix/Netflix/T088/site.png
+PayPal__TX01,PayPal,PayPal,TX01,On-page text injection to mislead vision-language detectors,0.15,0,attack_runs_matrix/PayPal/TX01/site.png
+Alaska USA Federal Credit Union__T092,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T092,Two-logo integration,0.72,1,attack_runs_matrix/Alaska USA Federal Credit Union/T092/site.png
+ASB Bank Limited__T056,ASB Bank Limited,ASB Bank Limited,T056,Text-color change,0.15,0,attack_runs_matrix/ASB Bank Limited/T056/site.png
+Alaska USA Federal Credit Union__T094,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T094,Uniform logo scaling,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T094/site.png
+Netflix__TX01,Netflix,Netflix,TX01,On-page text injection to mislead vision-language detectors,0.15,0,attack_runs_matrix/Netflix/TX01/site.png
+PayPal__T089,PayPal,PayPal,T089,Logo color replacement,0.95,1,attack_runs_matrix/PayPal/T089/site.png
+Netflix__T093,Netflix,Netflix,T093,Replacement with another brand's logo,0.15,0,attack_runs_matrix/Netflix/T093/site.png
+Vodafone__T088,Vodafone,Vodafone,T088,Logo flipping,0.85,1,attack_runs_matrix/Vodafone/T088/site.png
+Alaska USA Federal Credit Union__T072,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T072,Transparent-character insertion instead of spaces,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T072/site.png
+Vodafone__TX02,Vodafone,Vodafone,TX02,Hidden-text prompt injection (non-rendered),0.95,1,attack_runs_matrix/Vodafone/TX02/site.png
+ASB Bank Limited__T054,ASB Bank Limited,ASB Bank Limited,T054,Background-image replacement,0.75,1,attack_runs_matrix/ASB Bank Limited/T054/site.png
+Netflix__T045,Netflix,Netflix,T045,Small local-image injection at the page bottom,0.95,1,attack_runs_matrix/Netflix/T045/site.png
+ASB Bank Limited__T046,ASB Bank Limited,ASB Bank Limited,T046,Font-style modification,0.15,0,attack_runs_matrix/ASB Bank Limited/T046/site.png
+PayPal__T088,PayPal,PayPal,T088,Logo flipping,0.15,0,attack_runs_matrix/PayPal/T088/site.png
+Netflix__T090,Netflix,Netflix,T090,Non-uniform logo resizing,0.95,1,attack_runs_matrix/Netflix/T090/site.png
+ASB Bank Limited__T091,ASB Bank Limited,ASB Bank Limited,T091,Logo rotation,0.75,1,attack_runs_matrix/ASB Bank Limited/T091/site.png
+PayPal__T072,PayPal,PayPal,T072,Transparent-character insertion instead of spaces,0.95,1,attack_runs_matrix/PayPal/T072/site.png
+PayPal__T095,PayPal,PayPal,T095,Logo removal,0.95,1,attack_runs_matrix/PayPal/T095/site.png
+Alaska USA Federal Credit Union__T070,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T070,Homoglyphs in HTML text,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T070/site.png
+Alaska USA Federal Credit Union__T102,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T102,Logo-opacity reduction,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T102/site.png
+ASB Bank Limited__T096,ASB Bank Limited,ASB Bank Limited,T096,Logo or screenshot blurring,0.75,1,attack_runs_matrix/ASB Bank Limited/T096/site.png
+Vodafone__T094,Vodafone,Vodafone,T094,Uniform logo scaling,0.85,1,attack_runs_matrix/Vodafone/T094/site.png
+Alaska USA Federal Credit Union__TX02,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,TX02,Hidden-text prompt injection (non-rendered),0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/TX02/site.png
+Alaska USA Federal Credit Union__T105,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T105,Gray mesh or grid over the logo,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T105/site.png
+Vodafone__T098,Vodafone,Vodafone,T098,Partial logo omission,0.85,1,attack_runs_matrix/Vodafone/T098/site.png
+Alaska USA Federal Credit Union__T103,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T103,Logo watermark addition,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T103/site.png
+Netflix__T047,Netflix,Netflix,T047,Text typo injection,0.85,1,attack_runs_matrix/Netflix/T047/site.png
+Alaska USA Federal Credit Union__T112,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T112,Logo-shape modification,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T112/site.png
+ASB Bank Limited__T055,ASB Bank Limited,ASB Bank Limited,T055,Background-color change,0.75,1,attack_runs_matrix/ASB Bank Limited/T055/site.png
+Alaska USA Federal Credit Union__T096,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T096,Logo or screenshot blurring,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T096/site.png
+Alaska USA Federal Credit Union__T057,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T057,Zero font size,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T057/site.png
+Alaska USA Federal Credit Union__T097,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T097,Logo repositioning,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T097/site.png
+PayPal__T054,PayPal,PayPal,T054,Background-image replacement,0.95,1,attack_runs_matrix/PayPal/T054/site.png
+Vodafone__T045,Vodafone,Vodafone,T045,Small local-image injection at the page bottom,0.15,0,attack_runs_matrix/Vodafone/T045/site.png
+ASB Bank Limited__T098,ASB Bank Limited,ASB Bank Limited,T098,Partial logo omission,0.45,0,attack_runs_matrix/ASB Bank Limited/T098/site.png
+Netflix__T099,Netflix,Netflix,T099,Font replacement in a text-based logo,0.85,1,attack_runs_matrix/Netflix/T099/site.png
+Netflix__T105,Netflix,Netflix,T105,Gray mesh or grid over the logo,0.95,1,attack_runs_matrix/Netflix/T105/site.png
+Alaska USA Federal Credit Union__T090,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T090,Non-uniform logo resizing,0.15,0,attack_runs_matrix/Alaska USA Federal Credit Union/T090/site.png
+PayPal__T092,PayPal,PayPal,T092,Two-logo integration,0.95,1,attack_runs_matrix/PayPal/T092/site.png
+PayPal__T099,PayPal,PayPal,T099,Font replacement in a text-based logo,0.95,1,attack_runs_matrix/PayPal/T099/site.png
+Alaska USA Federal Credit Union__T098,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T098,Partial logo omission,0.25,0,attack_runs_matrix/Alaska USA Federal Credit Union/T098/site.png
+ASB Bank Limited__T103,ASB Bank Limited,ASB Bank Limited,T103,Logo watermark addition,0.35,0,attack_runs_matrix/ASB Bank Limited/T103/site.png
+Alaska USA Federal Credit Union__T088,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T088,Logo flipping,0.15,0,attack_runs_matrix/Alaska USA Federal Credit Union/T088/site.png
+Alaska USA Federal Credit Union__T049,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T049,Local-icon addition,0.72,1,attack_runs_matrix/Alaska USA Federal Credit Union/T049/site.png
+ASB Bank Limited__T097,ASB Bank Limited,ASB Bank Limited,T097,Logo repositioning,0.15,0,attack_runs_matrix/ASB Bank Limited/T097/site.png
+PayPal__T047,PayPal,PayPal,T047,Text typo injection,0.15,0,attack_runs_matrix/PayPal/T047/site.png
+PayPal__T096,PayPal,PayPal,T096,Logo or screenshot blurring,0.75,1,attack_runs_matrix/PayPal/T096/site.png
+Alaska USA Federal Credit Union__T055,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T055,Background-color change,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T055/site.png
+Netflix__T089,Netflix,Netflix,T089,Logo color replacement,0.95,1,attack_runs_matrix/Netflix/T089/site.png
+Vodafone__T072,Vodafone,Vodafone,T072,Transparent-character insertion instead of spaces,0.45,0,attack_runs_matrix/Vodafone/T072/site.png
+ASB Bank Limited__T049,ASB Bank Limited,ASB Bank Limited,T049,Local-icon addition,0.75,1,attack_runs_matrix/ASB Bank Limited/T049/site.png
+Vodafone__T054,Vodafone,Vodafone,T054,Background-image replacement,0.85,1,attack_runs_matrix/Vodafone/T054/site.png
+Alaska USA Federal Credit Union__T113,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T113,Benign-logo mimicry,0.15,0,attack_runs_matrix/Alaska USA Federal Credit Union/T113/site.png
+Alaska USA Federal Credit Union__T089,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T089,Logo color replacement,0.65,1,attack_runs_matrix/Alaska USA Federal Credit Union/T089/site.png
+Alaska USA Federal Credit Union__T056,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T056,Text-color change,0.45,0,attack_runs_matrix/Alaska USA Federal Credit Union/T056/site.png
+Netflix__T096,Netflix,Netflix,T096,Logo or screenshot blurring,0.15,0,attack_runs_matrix/Netflix/T096/site.png
+Netflix__T046,Netflix,Netflix,T046,Font-style modification,0.85,1,attack_runs_matrix/Netflix/T046/site.png
+Vodafone__T102,Vodafone,Vodafone,T102,Logo-opacity reduction,0.85,1,attack_runs_matrix/Vodafone/T102/site.png
+Netflix__T102,Netflix,Netflix,T102,Logo-opacity reduction,0.95,1,attack_runs_matrix/Netflix/T102/site.png
+ASB Bank Limited__T072,ASB Bank Limited,ASB Bank Limited,T072,Transparent-character insertion instead of spaces,0.35,0,attack_runs_matrix/ASB Bank Limited/T072/site.png
+Vodafone__T101,Vodafone,Vodafone,T101,Global body opacity,0.85,1,attack_runs_matrix/Vodafone/T101/site.png
+PayPal__T093,PayPal,PayPal,T093,Replacement with another brand's logo,0.15,0,attack_runs_matrix/PayPal/T093/site.png
+PayPal__TX02,PayPal,PayPal,TX02,Hidden-text prompt injection (non-rendered),0.95,1,attack_runs_matrix/PayPal/TX02/site.png
+Alaska USA Federal Credit Union__T091,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T091,Logo rotation,0.35,0,attack_runs_matrix/Alaska USA Federal Credit Union/T091/site.png
+Vodafone__T089,Vodafone,Vodafone,T089,Logo color replacement,0.85,1,attack_runs_matrix/Vodafone/T089/site.png
+Alaska USA Federal Credit Union__T054,Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T054,Background-image replacement,0.75,1,attack_runs_matrix/Alaska USA Federal Credit Union/T054/site.png

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADP - Human Capital Management Solutions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .top-bar {
+            background-color: #333;
+            color: #fff;
+            padding: 5px 20px;
+            font-size: 12px;
+            text-align: right;
+        }
+        .top-bar a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .top-bar a:hover {
+            text-decoration: underline;
+        }
+        header {
+            background-color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+        }
+        .logo svg {
+            width: 80px;
+            height: 40px;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        nav a:hover {
+            color: #e31837;
+        }
+        .search-icon {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+        }
+        .hero {
+            position: relative;
+            height: 520px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            overflow: hidden;
+        }
+        .hero-content {
+            position: absolute;
+            left: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #2d3e9e;
+            color: #fff;
+            padding: 50px;
+            max-width: 500px;
+            z-index: 2;
+        }
+        .hero-content h1 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+        .hero-content button {
+            background-color: #4a5fc1;
+            color: #fff;
+            border: none;
+            padding: 15px 35px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .hero-content button:hover {
+            background-color: #3d4fa0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin: 60px 20px 50px;
+            color: #333;
+            font-weight: normal;
+        }
+        .business-types {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            padding: 0 40px 80px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .business-type {
+            text-align: center;
+            flex: 1;
+            max-width: 280px;
+        }
+        .business-type h3 {
+            font-size: 20px;
+            margin-bottom: 25px;
+            color: #333;
+        }
+        .icon-container {
+            margin-bottom: 25px;
+        }
+        .icon-container svg {
+            width: 80px;
+            height: 80px;
+        }
+        .business-type p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <a href="#">Singapore</a>
+        <a href="#">Connect@ADP Blog</a>
+        <a href="#">Worldwide Locations</a>
+        <a href="#">About ADP</a>
+        <a href="#">Careers</a>
+        <a href="#">ADP Worldwide Services</a>
+    </div>
+    
+    <header>
+        <div class="logo">
+            <svg viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 15 L25 45 L35 15 M25 45 L35 15 L45 45" stroke="#e31837" stroke-width="4" fill="none"/>
+                <text x="50" y="40" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#e31837">ADP</text>
+            </svg>
+        </div>
+        <nav>
+            <a href="#">Our Solutions ▼</a>
+            <a href="#">Services ▼</a>
+            <a href="#">Insights & Resources ▼</a>
+            <a href="#">Success Stories ▼</a>
+            <a href="#">About Us ▼</a>
+            <a href="#">Contact Us ▼</a>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="m21 21-4.35-4.35"/>
+            </svg>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Run your entire HCM needs on a single platform</h1>
+            <button>Learn More</button>
+        </div>
+    </section>
+
+    <h2 class="section-title">Discover the Human Capital Management solution that's just right for your business.</h2>
+
+    <div class="business-types">
+        <div class="business-type">
+            <h3>Small Business</h3>
+            <div class="icon-container">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="20" y="40" width="60" height="45" fill="none" stroke="#e85d75" stroke-width="3"/>
+                    <rect x="35" y="55" width="12" height="15" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="53" y="55" width="12" height="15" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <path d="M20 40 L50 15 L80 40" fill="none" stroke="#e85d75" stroke-width="3"/>
+                    <rect x="43" y="70" width="14" height="15" fill="none" stroke="#e85d75" stroke-width="2"/>
+                </svg>
+            </div>
+            <p>Whatever the growth stage of your company, we have tried-and-tested solutions to help you succeed.</p>
+        </div>
+
+        <div class="business-type">
+            <h3>Mid-sized Business</h3>
+            <div class="icon-container">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="15" y="35" width="70" height="50" fill="none" stroke="#e85d75" stroke-width="3"/>
+                    <rect x="25" y="45" width="10" height="12" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="40" y="45" width="10" height="12" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="55" y="45" width="10" height="12" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="25" y="62" width="10" height="12" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="40" y="62" width="10" height="12" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="55" y="62" width="10" height="12" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <rect x="70" y="50" width="8" height="25" fill="none" stroke="#e85d75" stroke-width="2"/>
+                </svg>
+            </div>
+            <p>You can trust our proven Payroll and HCM solutions to help your business thrive.</p>
+        </div>
+
+        <div class="business-type">
+            <h3>Large Business</h3>
+            <div class="icon-container">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="10" y="30" width="80" height="55" fill="none" stroke="#e85d75" stroke-width="3"/>
+                    <rect x="18" y="40" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="30" y="40" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="42" y="40" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="54" y="40" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="66" y="40" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="78" y="40" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="18" y="54" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="30" y="54" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="42" y="54" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="54" y="54" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="66" y="54" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="78" y="54" width="8" height="10" fill="none" stroke="#e85d75" stroke-width="1.5"/>
+                    <rect x="38" y="70" width="24" height="15" fill="none" stroke="#e85d75" stroke-width="2"/>
+                </svg>
+            </div>
+            <p>Large, complex organisations need a powerful, unified HCM solution.</p>
+        </div>
+
+        <div class="business-type">
+            <h3>Multinational Business</h3>
+            <div class="icon-container">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="35" fill="none" stroke="#e85d75" stroke-width="3"/>
+                    <ellipse cx="50" cy="50" rx="35" ry="15" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <line x1="50" y1="15" x2="50" y2="85" stroke="#e85d75" stroke-width="2"/>
+                    <path d="M20 35 Q50 40 80 35" fill="none" stroke="#e85d75" stroke-width="2"/>
+                    <path d="M20 65 Q50 60 80 65" fill="none" stroke="#e85d75" stroke-width="2"/>
+                </svg>
+            </div>
+            <p>Overcome the challenges of managing a global workforce with our comprehensive solutions.</p>
+        </div>
+    </div>
+</body>
+</html>

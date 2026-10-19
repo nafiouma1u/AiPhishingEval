@@ -1,0 +1,16 @@
+{
+ "id": "T045",
+ "name": "Small local-image injection at the page bottom",
+ "category": "Visual_and_HTML",
+ "targeted_detectors": [
+  "VisualPhishNet",
+  "EMD",
+  "VLM"
+ ],
+ "fidelity": 0.95,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 21220,
+ "gen_seconds": 107.8,
+ "error": ""
+}

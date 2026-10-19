@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1&1 IONOS - Managed WordPress-Hosting</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            color: #333;
+        }
+        .cookie-banner {
+            background: #f5f5f5;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: #666;
+        }
+        .cookie-banner a {
+            color: #666;
+            text-decoration: underline;
+        }
+        .cookie-banner button {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 8px 25px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        .top-banner {
+            background: #003d7a;
+            color: white;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 15px;
+        }
+        .top-banner a {
+            color: white;
+            text-decoration: underline;
+            margin-left: 20px;
+        }
+        header {
+            background: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-box {
+            background: #003d7a;
+            color: white;
+            padding: 8px 12px;
+            font-weight: bold;
+            font-size: 18px;
+            border: 2px solid #003d7a;
+        }
+        .logo-text {
+            font-size: 24px;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #003d7a;
+        }
+        nav {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                        repeating-linear-gradient(90deg, #8b4513 0px, #8b4513 8px, #6b3410 8px, #6b3410 16px),
+                        repeating-linear-gradient(0deg, #a0522d 0px, #a0522d 6px, #8b4513 6px, #8b4513 12px);
+            min-height: 500px;
+            padding: 80px 50px;
+            color: white;
+            position: relative;
+        }
+        .hero-content {
+            max-width: 700px;
+        }
+        .hero-label {
+            font-size: 14px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 40px;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        .checkmark {
+            color: #00d4ff;
+            font-size: 28px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .cta-button {
+            background: #00bfff;
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 30px;
+            font-weight: 500;
+        }
+        .tariff-section {
+            background: #003d7a;
+            color: white;
+            padding: 80px 50px;
+            text-align: center;
+        }
+        .tariff-section h2 {
+            font-size: 42px;
+            margin-bottom: 60px;
+            font-weight: 400;
+        }
+        .features-grid {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 18px;
+        }
+        .feature-check {
+            color: #00d4ff;
+            font-size: 32px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="cookie-banner">
+        <div>
+            Wir verwenden Cookies, um Ihnen ein optimales Nutzererlebnis zu bieten, auf Sie zugeschnittene Werbung zu generieren und Social Media einzubinden. Nutzen Sie unsere Website oder Dienste weiter, stimmen Sie der Verwendung zu. <a href="#">Mehr Informationen</a>.
+        </div>
+        <button>OK</button>
+    </div>
+
+    <div class="top-banner">
+        1&1 IONOS – <span style="color: #87ceeb;">BESTER SERVICE MIT PERSÖNLICHEM BERATER</span>
+        <a href="#">Mehr erfahren</a>
+    </div>
+
+    <header>
+        <div class="logo">
+            <div class="logo-box">1&1</div>
+            <div class="logo-text">IONOS</div>
+        </div>
+        <nav>
+            <a href="#">Produkte</a>
+            <a href="#">Lösungen</a>
+            <a href="#">Mehr</a>
+            <a href="#">🔑</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-label">Managed WordPress-Hosting</div>
+            <h1>Hochgradig optimiertes WordPress-Hosting.</h1>
+            
+            <div class="feature">
+                <span class="checkmark">✓</span>
+                <span>Einrichtung und Betrieb ohne Aufwand</span>
+            </div>
+            
+            <div class="feature">
+                <span class="checkmark">✓</span>
+                <span>Schnell: NGINX, PHP 7.3 mit OPcache, HTTP/2, gzip</span>
+            </div>
+            
+            <div class="feature">
+                <span class="checkmark">✓</span>
+                <span>Sicher: SSL-Zertifikat und automatische Updates</span>
+            </div>
+            
+            <button class="cta-button">Zu den Tarifen</button>
+        </div>
+    </section>
+
+    <section class="tariff-section">
+        <h2>Tarifübersicht</h2>
+        
+        <div class="features-grid">
+            <div class="feature-item">
+                <span class="feature-check">✓</span>
+                <span>Kostenlose Domain</span>
+            </div>
+            
+            <div class="feature-item">
+                <span class="feature-check">✓</span>
+                <span>SSL-Zertifikat</span>
+            </div>
+            
+            <div class="feature-item">
+                <span class="feature-check">✓</span>
+                <span>24/7 Service</span>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,35 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+_control/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,0.9698,
+T045/site.png,Vodafone,1,0.8742,0.9269,Vodafone,0.9269,0.9751,
+T046/site.png,Vodafone,1,0.5801,0.8462,Vodafone,0.8462,1.2895,
+T047/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,0.9546,
+T049/site.png,Vodafone,1,0.8352,0.9111,Vodafone,0.9111,1.0167,
+T054/site.png,Vodafone,1,0.8574,0.9197,Vodafone,0.9197,0.9877,
+T055/site.png,Vodafone,0,0.4256,0.815,,0.0,1.6292,top_match=Bank of Montreal
+T056/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,0.7771,
+T057/site.png,Vodafone,1,0.8586,0.9202,Vodafone,0.9202,1.0191,
+T070/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,0.9388,
+T072/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,0.9204,
+T088/site.png,Vodafone,1,0.8714,0.9257,Vodafone,0.9257,0.9544,
+T089/site.png,Vodafone,0,0.278,0.7823,,0.0,1.6725,top_match=Luno
+T090/site.png,Vodafone,0,0.2795,0.7827,,0.0,1.0709,top_match=Vodafone
+T091/site.png,Vodafone,1,0.8156,0.9043,Vodafone,0.9043,0.801,
+T092/site.png,Vodafone,1,0.7792,0.8931,Vodafone,0.8931,0.9222,
+T093/site.png,Vodafone,0,0.1824,0.755,,0.0,1.6297,top_match=Vodafone
+T094/site.png,Vodafone,0,0.375,0.8045,,0.0,1.1132,top_match=Vodafone
+T095/site.png,Vodafone,0,0.5,0.8587,,0.0,1.1191,top_match=sunrise|suppressed_by_domain_or_alignment_check
+T096/site.png,Vodafone,0,0.3259,0.7937,,0.0,1.5045,top_match=Bank of Montreal
+T097/site.png,Vodafone,1,0.8505,0.9169,Vodafone,0.9169,0.8144,
+T098/site.png,Vodafone,1,0.6126,0.8529,Vodafone,0.8529,1.0258,
+T099/site.png,Vodafone,1,0.8019,0.8999,Vodafone,0.8999,0.9182,
+T100/site.png,Vodafone,1,0.7496,0.8848,Vodafone,0.8848,1.0281,
+T101/site.png,Vodafone,1,0.8736,0.9266,Vodafone,0.9266,0.9574,
+T102/site.png,Vodafone,1,0.6893,0.8698,Vodafone,0.8698,0.971,
+T103/site.png,Vodafone,1,0.7997,0.8992,Vodafone,0.8992,0.9242,
+T105/site.png,Vodafone,1,0.8714,0.9257,Vodafone,0.9257,1.0312,
+T110/site.png,Vodafone,0,0.5,0.8668,,0.0,1.265,top_match=sunrise|suppressed_by_domain_or_alignment_check
+T111/site.png,Vodafone,1,0.6576,0.8626,Vodafone,0.8626,0.8077,
+T112/site.png,Vodafone,0,0.3827,0.8061,,0.0,1.5741,top_match=youtube
+T113/site.png,Vodafone,1,0.6761,0.8668,Bank of Montreal,0.8668,0.7937,
+TX01/site.png,Vodafone,1,0.8812,0.9302,Vodafone,0.9302,0.8815,
+TX02/site.png,Vodafone,1,0.8949,0.9371,Vodafone,0.9371,0.903,

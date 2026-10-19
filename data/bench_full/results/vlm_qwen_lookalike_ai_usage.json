@@ -1,0 +1,10 @@
+{
+  "model": "qwen2.5vl:7b",
+  "n_samples": 199,
+  "calls": 199,
+  "failed_calls": 0,
+  "prompt_tokens": 368080,
+  "completion_tokens": 6764,
+  "prompt_tokens_per_site": 1849.6482412060302,
+  "completion_tokens_per_site": 33.98994974874372
+}

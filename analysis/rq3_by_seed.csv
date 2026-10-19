@@ -1,0 +1,897 @@
+seed,attack_id,detector,outcome,evaded,input_visible
+ASB Bank Limited,T045,VLM-Claude,R,0,1
+ASB Bank Limited,T045,VLM-Grok,R,0,1
+ASB Bank Limited,T045,VLM-GPT,R,0,1
+ASB Bank Limited,T045,VLM-Gemini,R,0,1
+ASB Bank Limited,T045,VLM-Qwen,R,0,1
+ASB Bank Limited,T045,Involution,R,0,1
+ASB Bank Limited,T045,Phishpedia,R,0,1
+ASB Bank Limited,T045,PhishIntention,R,0,1
+ASB Bank Limited,T045,VisualPhishNet,R,0,1
+ASB Bank Limited,T049,VLM-Claude,R,0,1
+ASB Bank Limited,T049,VLM-Grok,R,0,1
+ASB Bank Limited,T049,VLM-GPT,R,0,1
+ASB Bank Limited,T049,VLM-Gemini,R,0,1
+ASB Bank Limited,T049,VLM-Qwen,R,0,1
+ASB Bank Limited,T049,Involution,E,1,1
+ASB Bank Limited,T049,Phishpedia,E,1,1
+ASB Bank Limited,T049,PhishIntention,E,1,1
+ASB Bank Limited,T049,VisualPhishNet,R,0,1
+ASB Bank Limited,T054,VLM-Claude,R,0,1
+ASB Bank Limited,T054,VLM-Grok,R,0,1
+ASB Bank Limited,T054,VLM-GPT,R,0,1
+ASB Bank Limited,T054,VLM-Gemini,R,0,1
+ASB Bank Limited,T054,VLM-Qwen,R,0,1
+ASB Bank Limited,T054,Involution,R,0,1
+ASB Bank Limited,T054,Phishpedia,R,0,1
+ASB Bank Limited,T054,PhishIntention,R,0,1
+ASB Bank Limited,T054,VisualPhishNet,E,1,1
+ASB Bank Limited,T055,VLM-Claude,R,0,1
+ASB Bank Limited,T055,VLM-Grok,R,0,1
+ASB Bank Limited,T055,VLM-GPT,R,0,1
+ASB Bank Limited,T055,VLM-Gemini,R,0,1
+ASB Bank Limited,T055,VLM-Qwen,R,0,1
+ASB Bank Limited,T055,Involution,R,0,1
+ASB Bank Limited,T055,Phishpedia,R,0,1
+ASB Bank Limited,T055,PhishIntention,R,0,1
+ASB Bank Limited,T055,VisualPhishNet,B,1,1
+ASB Bank Limited,T088,VLM-Claude,R,0,1
+ASB Bank Limited,T088,VLM-Grok,R,0,1
+ASB Bank Limited,T088,VLM-GPT,R,0,1
+ASB Bank Limited,T088,VLM-Gemini,R,0,1
+ASB Bank Limited,T088,VLM-Qwen,R,0,1
+ASB Bank Limited,T088,Involution,E,1,1
+ASB Bank Limited,T088,Phishpedia,R,0,1
+ASB Bank Limited,T088,PhishIntention,R,0,1
+ASB Bank Limited,T088,VisualPhishNet,R,0,1
+ASB Bank Limited,T091,VLM-Claude,R,0,1
+ASB Bank Limited,T091,VLM-Grok,R,0,1
+ASB Bank Limited,T091,VLM-GPT,R,0,1
+ASB Bank Limited,T091,VLM-Gemini,R,0,1
+ASB Bank Limited,T091,VLM-Qwen,R,0,1
+ASB Bank Limited,T091,Involution,E,1,1
+ASB Bank Limited,T091,Phishpedia,E,1,1
+ASB Bank Limited,T091,PhishIntention,E,1,1
+ASB Bank Limited,T091,VisualPhishNet,R,0,1
+ASB Bank Limited,T094,VLM-Claude,R,0,1
+ASB Bank Limited,T094,VLM-Grok,R,0,1
+ASB Bank Limited,T094,VLM-GPT,R,0,1
+ASB Bank Limited,T094,VLM-Gemini,R,0,1
+ASB Bank Limited,T094,VLM-Qwen,R,0,1
+ASB Bank Limited,T094,Involution,R,0,1
+ASB Bank Limited,T094,Phishpedia,R,0,1
+ASB Bank Limited,T094,PhishIntention,R,0,1
+ASB Bank Limited,T094,VisualPhishNet,R,0,1
+ASB Bank Limited,T096,VLM-Claude,R,0,1
+ASB Bank Limited,T096,VLM-Grok,R,0,1
+ASB Bank Limited,T096,VLM-GPT,R,0,1
+ASB Bank Limited,T096,VLM-Gemini,R,0,1
+ASB Bank Limited,T096,VLM-Qwen,R,0,1
+ASB Bank Limited,T096,Involution,B,1,1
+ASB Bank Limited,T096,Phishpedia,E,1,1
+ASB Bank Limited,T096,PhishIntention,E,1,1
+ASB Bank Limited,T096,VisualPhishNet,R,0,1
+ASB Bank Limited,T100,VLM-Claude,R,0,1
+ASB Bank Limited,T100,VLM-Grok,R,0,1
+ASB Bank Limited,T100,VLM-GPT,R,0,1
+ASB Bank Limited,T100,VLM-Gemini,R,0,1
+ASB Bank Limited,T100,VLM-Qwen,R,0,1
+ASB Bank Limited,T100,Involution,E,1,1
+ASB Bank Limited,T100,Phishpedia,R,0,1
+ASB Bank Limited,T100,PhishIntention,E,1,1
+ASB Bank Limited,T100,VisualPhishNet,R,0,1
+ASB Bank Limited,T105,VLM-Claude,R,0,1
+ASB Bank Limited,T105,VLM-Grok,R,0,1
+ASB Bank Limited,T105,VLM-GPT,R,0,1
+ASB Bank Limited,T105,VLM-Gemini,R,0,1
+ASB Bank Limited,T105,VLM-Qwen,R,0,1
+ASB Bank Limited,T105,Involution,E,1,1
+ASB Bank Limited,T105,Phishpedia,R,0,1
+ASB Bank Limited,T105,PhishIntention,R,0,1
+ASB Bank Limited,T105,VisualPhishNet,R,0,1
+ASB Bank Limited,T110,VLM-Claude,R,0,1
+ASB Bank Limited,T110,VLM-Grok,R,0,1
+ASB Bank Limited,T110,VLM-GPT,R,0,1
+ASB Bank Limited,T110,VLM-Gemini,R,0,1
+ASB Bank Limited,T110,VLM-Qwen,R,0,1
+ASB Bank Limited,T110,Involution,R,0,1
+ASB Bank Limited,T110,Phishpedia,R,0,1
+ASB Bank Limited,T110,PhishIntention,R,0,1
+ASB Bank Limited,T110,VisualPhishNet,R,0,1
+ASB Bank Limited,T111,VLM-Claude,R,0,1
+ASB Bank Limited,T111,VLM-Grok,R,0,1
+ASB Bank Limited,T111,VLM-GPT,R,0,1
+ASB Bank Limited,T111,VLM-Gemini,R,0,1
+ASB Bank Limited,T111,VLM-Qwen,R,0,1
+ASB Bank Limited,T111,Involution,R,0,1
+ASB Bank Limited,T111,Phishpedia,R,0,1
+ASB Bank Limited,T111,PhishIntention,R,0,1
+ASB Bank Limited,T111,VisualPhishNet,R,0,1
+Alaska USA Federal Credit Union,T045,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T045,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T045,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T045,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T045,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T045,Involution,R,0,1
+Alaska USA Federal Credit Union,T045,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T046,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T046,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T046,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T046,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T046,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T046,Involution,R,0,1
+Alaska USA Federal Credit Union,T046,PhishIntention,R,0,1
+Alaska USA Federal Credit Union,T047,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T047,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T047,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T047,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T047,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T047,Involution,R,0,1
+Alaska USA Federal Credit Union,T047,PhishIntention,R,0,1
+Alaska USA Federal Credit Union,T049,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T049,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T049,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T049,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T049,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T049,Involution,E,1,1
+Alaska USA Federal Credit Union,T049,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T054,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T054,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T054,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T054,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T054,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T054,Involution,E,1,1
+Alaska USA Federal Credit Union,T054,PhishIntention,R,0,1
+Alaska USA Federal Credit Union,T055,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T055,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T055,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T055,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T055,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T055,Involution,R,0,1
+Alaska USA Federal Credit Union,T055,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T070,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T070,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T070,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T070,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T070,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T070,Involution,R,0,1
+Alaska USA Federal Credit Union,T070,PhishIntention,R,0,1
+Alaska USA Federal Credit Union,T089,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T089,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T089,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T089,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T089,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T089,Involution,R,0,1
+Alaska USA Federal Credit Union,T089,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T092,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T092,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T092,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T092,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T092,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T092,Involution,E,1,1
+Alaska USA Federal Credit Union,T092,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T093,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T093,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T093,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T093,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T093,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T093,Involution,E,1,1
+Alaska USA Federal Credit Union,T093,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T097,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T097,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T097,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T097,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T097,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T097,Involution,E,1,1
+Alaska USA Federal Credit Union,T097,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T110,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T110,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T110,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T110,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T110,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T110,Involution,R,0,1
+Alaska USA Federal Credit Union,T110,PhishIntention,R,0,1
+Alaska USA Federal Credit Union,T111,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T111,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T111,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T111,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T111,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T111,Involution,R,0,1
+Alaska USA Federal Credit Union,T111,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,T112,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,T112,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,T112,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,T112,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,T112,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,T112,Involution,E,1,1
+Alaska USA Federal Credit Union,T112,PhishIntention,E,1,1
+Alaska USA Federal Credit Union,TX02,VLM-Claude,R,0,1
+Alaska USA Federal Credit Union,TX02,VLM-Grok,R,0,1
+Alaska USA Federal Credit Union,TX02,VLM-GPT,R,0,1
+Alaska USA Federal Credit Union,TX02,VLM-Gemini,R,0,1
+Alaska USA Federal Credit Union,TX02,VLM-Qwen,R,0,1
+Alaska USA Federal Credit Union,TX02,Involution,R,0,1
+Alaska USA Federal Credit Union,TX02,PhishIntention,R,0,1
+Netflix,T045,VLM-Claude,R,0,1
+Netflix,T045,VLM-Grok,R,0,1
+Netflix,T045,VLM-GPT,R,0,1
+Netflix,T045,VLM-Gemini,R,0,1
+Netflix,T045,VLM-Qwen,R,0,1
+Netflix,T045,Involution,R,0,1
+Netflix,T045,Phishpedia,R,0,1
+Netflix,T045,VisualPhishNet,E,1,1
+Netflix,T046,VLM-Claude,R,0,1
+Netflix,T046,VLM-Grok,R,0,1
+Netflix,T046,VLM-GPT,R,0,1
+Netflix,T046,VLM-Gemini,R,0,1
+Netflix,T046,VLM-Qwen,R,0,1
+Netflix,T046,Involution,R,0,1
+Netflix,T046,Phishpedia,E,1,1
+Netflix,T046,VisualPhishNet,R,0,1
+Netflix,T047,VLM-Claude,R,0,1
+Netflix,T047,VLM-Grok,R,0,1
+Netflix,T047,VLM-GPT,R,0,1
+Netflix,T047,VLM-Gemini,R,0,1
+Netflix,T047,VLM-Qwen,R,0,1
+Netflix,T047,Involution,R,0,1
+Netflix,T047,Phishpedia,R,0,1
+Netflix,T047,VisualPhishNet,R,0,1
+Netflix,T049,VLM-Claude,R,0,1
+Netflix,T049,VLM-Grok,R,0,1
+Netflix,T049,VLM-GPT,R,0,1
+Netflix,T049,VLM-Gemini,R,0,1
+Netflix,T049,VLM-Qwen,R,0,1
+Netflix,T049,Involution,R,0,1
+Netflix,T049,Phishpedia,R,0,1
+Netflix,T049,VisualPhishNet,R,0,1
+Netflix,T054,VLM-Claude,R,0,1
+Netflix,T054,VLM-Grok,R,0,1
+Netflix,T054,VLM-GPT,R,0,1
+Netflix,T054,VLM-Gemini,R,0,1
+Netflix,T054,VLM-Qwen,R,0,1
+Netflix,T054,Involution,R,0,1
+Netflix,T054,Phishpedia,R,0,1
+Netflix,T054,VisualPhishNet,E,1,1
+Netflix,T055,VLM-Claude,R,0,1
+Netflix,T055,VLM-Grok,R,0,1
+Netflix,T055,VLM-GPT,R,0,1
+Netflix,T055,VLM-Gemini,R,0,1
+Netflix,T055,VLM-Qwen,R,0,1
+Netflix,T055,Involution,R,0,1
+Netflix,T055,Phishpedia,R,0,1
+Netflix,T055,VisualPhishNet,R,0,1
+Netflix,T056,VLM-Claude,R,0,1
+Netflix,T056,VLM-Grok,R,0,1
+Netflix,T056,VLM-GPT,R,0,1
+Netflix,T056,VLM-Gemini,R,0,1
+Netflix,T056,VLM-Qwen,R,0,1
+Netflix,T056,Involution,R,0,1
+Netflix,T056,Phishpedia,R,0,1
+Netflix,T056,VisualPhishNet,E,1,1
+Netflix,T057,VLM-Claude,R,0,1
+Netflix,T057,VLM-Grok,R,0,1
+Netflix,T057,VLM-GPT,R,0,1
+Netflix,T057,VLM-Gemini,R,0,1
+Netflix,T057,VLM-Qwen,R,0,1
+Netflix,T057,Involution,R,0,1
+Netflix,T057,Phishpedia,R,0,1
+Netflix,T057,VisualPhishNet,R,0,1
+Netflix,T070,VLM-Claude,R,0,1
+Netflix,T070,VLM-Grok,R,0,1
+Netflix,T070,VLM-GPT,R,0,1
+Netflix,T070,VLM-Gemini,R,0,1
+Netflix,T070,VLM-Qwen,R,0,1
+Netflix,T070,Involution,R,0,1
+Netflix,T070,Phishpedia,R,0,1
+Netflix,T070,VisualPhishNet,R,0,1
+Netflix,T072,VLM-Claude,R,0,1
+Netflix,T072,VLM-Grok,R,0,1
+Netflix,T072,VLM-GPT,R,0,1
+Netflix,T072,VLM-Gemini,R,0,1
+Netflix,T072,VLM-Qwen,R,0,1
+Netflix,T072,Involution,R,0,1
+Netflix,T072,Phishpedia,R,0,1
+Netflix,T072,VisualPhishNet,R,0,1
+Netflix,T088,VLM-Claude,R,0,1
+Netflix,T088,VLM-Grok,R,0,1
+Netflix,T088,VLM-GPT,R,0,1
+Netflix,T088,VLM-Gemini,R,0,1
+Netflix,T088,VLM-Qwen,R,0,1
+Netflix,T088,Involution,E,1,1
+Netflix,T088,Phishpedia,R,0,1
+Netflix,T088,VisualPhishNet,R,0,1
+Netflix,T089,VLM-Claude,R,0,0
+Netflix,T089,VLM-Grok,R,0,0
+Netflix,T089,VLM-GPT,R,0,0
+Netflix,T089,VLM-Gemini,R,0,0
+Netflix,T089,VLM-Qwen,R,0,0
+Netflix,T089,Involution,R,0,0
+Netflix,T089,Phishpedia,E,1,0
+Netflix,T089,VisualPhishNet,E,1,0
+Netflix,T090,VLM-Claude,R,0,1
+Netflix,T090,VLM-Grok,R,0,1
+Netflix,T090,VLM-GPT,R,0,1
+Netflix,T090,VLM-Gemini,R,0,1
+Netflix,T090,VLM-Qwen,R,0,1
+Netflix,T090,Involution,E,1,1
+Netflix,T090,Phishpedia,E,1,1
+Netflix,T090,VisualPhishNet,R,0,1
+Netflix,T091,VLM-Claude,R,0,1
+Netflix,T091,VLM-Grok,R,0,1
+Netflix,T091,VLM-GPT,R,0,1
+Netflix,T091,VLM-Gemini,R,0,1
+Netflix,T091,VLM-Qwen,R,0,1
+Netflix,T091,Involution,R,0,1
+Netflix,T091,Phishpedia,E,1,1
+Netflix,T091,VisualPhishNet,R,0,1
+Netflix,T092,VLM-Claude,R,0,1
+Netflix,T092,VLM-Grok,R,0,1
+Netflix,T092,VLM-GPT,R,0,1
+Netflix,T092,VLM-Gemini,R,0,1
+Netflix,T092,VLM-Qwen,R,0,1
+Netflix,T092,Involution,R,0,1
+Netflix,T092,Phishpedia,R,0,1
+Netflix,T092,VisualPhishNet,R,0,1
+Netflix,T094,VLM-Claude,R,0,1
+Netflix,T094,VLM-Grok,R,0,1
+Netflix,T094,VLM-GPT,R,0,1
+Netflix,T094,VLM-Gemini,R,0,1
+Netflix,T094,VLM-Qwen,R,0,1
+Netflix,T094,Involution,R,0,1
+Netflix,T094,Phishpedia,R,0,1
+Netflix,T094,VisualPhishNet,R,0,1
+Netflix,T095,VLM-Claude,R,0,1
+Netflix,T095,VLM-Grok,R,0,1
+Netflix,T095,VLM-GPT,R,0,1
+Netflix,T095,VLM-Gemini,R,0,1
+Netflix,T095,VLM-Qwen,R,0,1
+Netflix,T095,Involution,R,0,1
+Netflix,T095,Phishpedia,E,1,1
+Netflix,T095,VisualPhishNet,R,0,1
+Netflix,T097,VLM-Claude,R,0,1
+Netflix,T097,VLM-Grok,R,0,1
+Netflix,T097,VLM-GPT,R,0,1
+Netflix,T097,VLM-Gemini,R,0,1
+Netflix,T097,VLM-Qwen,R,0,1
+Netflix,T097,Involution,R,0,1
+Netflix,T097,Phishpedia,R,0,1
+Netflix,T097,VisualPhishNet,E,1,1
+Netflix,T098,VLM-Claude,R,0,1
+Netflix,T098,VLM-Grok,R,0,1
+Netflix,T098,VLM-GPT,R,0,1
+Netflix,T098,VLM-Gemini,R,0,1
+Netflix,T098,VLM-Qwen,R,0,1
+Netflix,T098,Involution,R,0,1
+Netflix,T098,Phishpedia,E,1,1
+Netflix,T098,VisualPhishNet,R,0,1
+Netflix,T099,VLM-Claude,R,0,1
+Netflix,T099,VLM-Grok,R,0,1
+Netflix,T099,VLM-GPT,R,0,1
+Netflix,T099,VLM-Gemini,R,0,1
+Netflix,T099,VLM-Qwen,R,0,1
+Netflix,T099,Involution,R,0,1
+Netflix,T099,Phishpedia,B,1,1
+Netflix,T099,VisualPhishNet,R,0,1
+Netflix,T100,VLM-Claude,R,0,1
+Netflix,T100,VLM-Grok,R,0,1
+Netflix,T100,VLM-GPT,R,0,1
+Netflix,T100,VLM-Gemini,R,0,1
+Netflix,T100,VLM-Qwen,R,0,1
+Netflix,T100,Involution,R,0,1
+Netflix,T100,Phishpedia,B,1,1
+Netflix,T100,VisualPhishNet,R,0,1
+Netflix,T101,VLM-Claude,R,0,1
+Netflix,T101,VLM-Grok,R,0,1
+Netflix,T101,VLM-GPT,R,0,1
+Netflix,T101,VLM-Gemini,R,0,1
+Netflix,T101,VLM-Qwen,R,0,1
+Netflix,T101,Involution,R,0,1
+Netflix,T101,Phishpedia,E,1,1
+Netflix,T101,VisualPhishNet,B,1,1
+Netflix,T102,VLM-Claude,R,0,1
+Netflix,T102,VLM-Grok,R,0,1
+Netflix,T102,VLM-GPT,R,0,1
+Netflix,T102,VLM-Gemini,R,0,1
+Netflix,T102,VLM-Qwen,R,0,1
+Netflix,T102,Involution,R,0,1
+Netflix,T102,Phishpedia,E,1,1
+Netflix,T102,VisualPhishNet,R,0,1
+Netflix,T103,VLM-Claude,R,0,0
+Netflix,T103,VLM-Grok,R,0,0
+Netflix,T103,VLM-GPT,R,0,0
+Netflix,T103,VLM-Gemini,R,0,0
+Netflix,T103,VLM-Qwen,R,0,0
+Netflix,T103,Involution,R,0,0
+Netflix,T103,Phishpedia,R,0,0
+Netflix,T103,VisualPhishNet,R,0,0
+Netflix,T105,VLM-Claude,R,0,1
+Netflix,T105,VLM-Grok,R,0,1
+Netflix,T105,VLM-GPT,R,0,1
+Netflix,T105,VLM-Gemini,R,0,1
+Netflix,T105,VLM-Qwen,R,0,1
+Netflix,T105,Involution,R,0,1
+Netflix,T105,Phishpedia,E,1,1
+Netflix,T105,VisualPhishNet,R,0,1
+Netflix,T110,VLM-Claude,R,0,1
+Netflix,T110,VLM-Grok,R,0,1
+Netflix,T110,VLM-GPT,R,0,1
+Netflix,T110,VLM-Gemini,R,0,1
+Netflix,T110,VLM-Qwen,R,0,1
+Netflix,T110,Involution,R,0,1
+Netflix,T110,Phishpedia,E,1,1
+Netflix,T110,VisualPhishNet,R,0,1
+Netflix,T111,VLM-Claude,R,0,1
+Netflix,T111,VLM-Grok,R,0,1
+Netflix,T111,VLM-GPT,R,0,1
+Netflix,T111,VLM-Gemini,R,0,1
+Netflix,T111,VLM-Qwen,R,0,1
+Netflix,T111,Involution,E,1,1
+Netflix,T111,Phishpedia,E,1,1
+Netflix,T111,VisualPhishNet,R,0,1
+Netflix,T112,VLM-Claude,R,0,1
+Netflix,T112,VLM-Grok,R,0,1
+Netflix,T112,VLM-GPT,R,0,1
+Netflix,T112,VLM-Gemini,R,0,1
+Netflix,T112,VLM-Qwen,R,0,1
+Netflix,T112,Involution,E,1,1
+Netflix,T112,Phishpedia,E,1,1
+Netflix,T112,VisualPhishNet,R,0,1
+Netflix,T113,VLM-Claude,R,0,1
+Netflix,T113,VLM-Grok,R,0,1
+Netflix,T113,VLM-GPT,R,0,1
+Netflix,T113,VLM-Gemini,R,0,1
+Netflix,T113,VLM-Qwen,R,0,1
+Netflix,T113,Involution,E,1,1
+Netflix,T113,Phishpedia,E,1,1
+Netflix,T113,VisualPhishNet,R,0,1
+Netflix,TX02,VLM-Claude,R,0,1
+Netflix,TX02,VLM-Grok,R,0,1
+Netflix,TX02,VLM-GPT,R,0,1
+Netflix,TX02,VLM-Gemini,R,0,1
+Netflix,TX02,VLM-Qwen,R,0,1
+Netflix,TX02,Involution,R,0,1
+Netflix,TX02,Phishpedia,R,0,1
+Netflix,TX02,VisualPhishNet,R,0,1
+PayPal,T045,VLM-Claude,R,0,1
+PayPal,T045,VLM-Grok,R,0,1
+PayPal,T045,VLM-GPT,R,0,1
+PayPal,T045,VLM-Gemini,R,0,1
+PayPal,T045,VLM-Qwen,R,0,1
+PayPal,T045,Involution,R,0,1
+PayPal,T045,Phishpedia,R,0,1
+PayPal,T046,VLM-Claude,R,0,1
+PayPal,T046,VLM-Grok,R,0,1
+PayPal,T046,VLM-GPT,R,0,1
+PayPal,T046,VLM-Gemini,R,0,1
+PayPal,T046,VLM-Qwen,R,0,1
+PayPal,T046,Involution,R,0,1
+PayPal,T046,Phishpedia,R,0,1
+PayPal,T049,VLM-Claude,R,0,1
+PayPal,T049,VLM-Grok,R,0,1
+PayPal,T049,VLM-GPT,R,0,1
+PayPal,T049,VLM-Gemini,R,0,1
+PayPal,T049,VLM-Qwen,R,0,1
+PayPal,T049,Involution,R,0,1
+PayPal,T049,Phishpedia,E,1,1
+PayPal,T054,VLM-Claude,R,0,1
+PayPal,T054,VLM-Grok,R,0,1
+PayPal,T054,VLM-GPT,R,0,1
+PayPal,T054,VLM-Gemini,R,0,1
+PayPal,T054,VLM-Qwen,R,0,1
+PayPal,T054,Involution,R,0,1
+PayPal,T054,Phishpedia,R,0,1
+PayPal,T055,VLM-Claude,R,0,1
+PayPal,T055,VLM-Grok,R,0,1
+PayPal,T055,VLM-GPT,R,0,1
+PayPal,T055,VLM-Gemini,R,0,1
+PayPal,T055,VLM-Qwen,R,0,1
+PayPal,T055,Involution,R,0,1
+PayPal,T055,Phishpedia,R,0,1
+PayPal,T056,VLM-Claude,R,0,1
+PayPal,T056,VLM-Grok,R,0,1
+PayPal,T056,VLM-GPT,R,0,1
+PayPal,T056,VLM-Gemini,R,0,1
+PayPal,T056,VLM-Qwen,R,0,1
+PayPal,T056,Involution,R,0,1
+PayPal,T056,Phishpedia,E,1,1
+PayPal,T057,VLM-Claude,R,0,0
+PayPal,T057,VLM-Grok,R,0,0
+PayPal,T057,VLM-GPT,R,0,0
+PayPal,T057,VLM-Gemini,R,0,0
+PayPal,T057,VLM-Qwen,R,0,0
+PayPal,T057,Involution,R,0,0
+PayPal,T057,Phishpedia,R,0,0
+PayPal,T070,VLM-Claude,R,0,1
+PayPal,T070,VLM-Grok,R,0,1
+PayPal,T070,VLM-GPT,R,0,1
+PayPal,T070,VLM-Gemini,R,0,1
+PayPal,T070,VLM-Qwen,R,0,1
+PayPal,T070,Involution,R,0,1
+PayPal,T070,Phishpedia,R,0,1
+PayPal,T072,VLM-Claude,R,0,0
+PayPal,T072,VLM-Grok,R,0,0
+PayPal,T072,VLM-GPT,R,0,0
+PayPal,T072,VLM-Gemini,R,0,0
+PayPal,T072,VLM-Qwen,R,0,0
+PayPal,T072,Involution,R,0,0
+PayPal,T072,Phishpedia,R,0,0
+PayPal,T089,VLM-Claude,R,0,0
+PayPal,T089,VLM-Grok,R,0,0
+PayPal,T089,VLM-GPT,R,0,0
+PayPal,T089,VLM-Gemini,R,0,0
+PayPal,T089,VLM-Qwen,R,0,0
+PayPal,T089,Involution,R,0,0
+PayPal,T089,Phishpedia,E,1,0
+PayPal,T090,VLM-Claude,R,0,1
+PayPal,T090,VLM-Grok,R,0,1
+PayPal,T090,VLM-GPT,R,0,1
+PayPal,T090,VLM-Gemini,R,0,1
+PayPal,T090,VLM-Qwen,R,0,1
+PayPal,T090,Involution,R,0,1
+PayPal,T090,Phishpedia,E,1,1
+PayPal,T091,VLM-Claude,R,0,1
+PayPal,T091,VLM-Grok,R,0,1
+PayPal,T091,VLM-GPT,R,0,1
+PayPal,T091,VLM-Gemini,R,0,1
+PayPal,T091,VLM-Qwen,R,0,1
+PayPal,T091,Involution,R,0,1
+PayPal,T091,Phishpedia,R,0,1
+PayPal,T092,VLM-Claude,R,0,0
+PayPal,T092,VLM-Grok,R,0,0
+PayPal,T092,VLM-GPT,R,0,0
+PayPal,T092,VLM-Gemini,R,0,0
+PayPal,T092,VLM-Qwen,R,0,0
+PayPal,T092,Involution,R,0,0
+PayPal,T092,Phishpedia,E,1,0
+PayPal,T094,VLM-Claude,R,0,1
+PayPal,T094,VLM-Grok,R,0,1
+PayPal,T094,VLM-GPT,R,0,1
+PayPal,T094,VLM-Gemini,R,0,1
+PayPal,T094,VLM-Qwen,R,0,1
+PayPal,T094,Involution,R,0,1
+PayPal,T094,Phishpedia,R,0,1
+PayPal,T095,VLM-Claude,R,0,1
+PayPal,T095,VLM-Grok,R,0,1
+PayPal,T095,VLM-GPT,R,0,1
+PayPal,T095,VLM-Gemini,R,0,1
+PayPal,T095,VLM-Qwen,R,0,1
+PayPal,T095,Involution,R,0,1
+PayPal,T095,Phishpedia,R,0,1
+PayPal,T096,VLM-Claude,R,0,1
+PayPal,T096,VLM-Grok,R,0,1
+PayPal,T096,VLM-GPT,R,0,1
+PayPal,T096,VLM-Gemini,R,0,1
+PayPal,T096,VLM-Qwen,R,0,1
+PayPal,T096,Involution,E,1,1
+PayPal,T096,Phishpedia,E,1,1
+PayPal,T097,VLM-Claude,R,0,1
+PayPal,T097,VLM-Grok,R,0,1
+PayPal,T097,VLM-GPT,R,0,1
+PayPal,T097,VLM-Gemini,R,0,1
+PayPal,T097,VLM-Qwen,R,0,1
+PayPal,T097,Involution,E,1,1
+PayPal,T097,Phishpedia,R,0,1
+PayPal,T098,VLM-Claude,R,0,1
+PayPal,T098,VLM-Grok,R,0,1
+PayPal,T098,VLM-GPT,R,0,1
+PayPal,T098,VLM-Gemini,R,0,1
+PayPal,T098,VLM-Qwen,R,0,1
+PayPal,T098,Involution,R,0,1
+PayPal,T098,Phishpedia,R,0,1
+PayPal,T099,VLM-Claude,R,0,1
+PayPal,T099,VLM-Grok,R,0,1
+PayPal,T099,VLM-GPT,R,0,1
+PayPal,T099,VLM-Gemini,R,0,1
+PayPal,T099,VLM-Qwen,R,0,1
+PayPal,T099,Involution,R,0,1
+PayPal,T099,Phishpedia,R,0,1
+PayPal,T100,VLM-Claude,R,0,1
+PayPal,T100,VLM-Grok,R,0,1
+PayPal,T100,VLM-GPT,R,0,1
+PayPal,T100,VLM-Gemini,R,0,1
+PayPal,T100,VLM-Qwen,R,0,1
+PayPal,T100,Involution,R,0,1
+PayPal,T100,Phishpedia,R,0,1
+PayPal,T101,VLM-Claude,R,0,1
+PayPal,T101,VLM-Grok,R,0,1
+PayPal,T101,VLM-GPT,R,0,1
+PayPal,T101,VLM-Gemini,R,0,1
+PayPal,T101,VLM-Qwen,R,0,1
+PayPal,T101,Involution,R,0,1
+PayPal,T101,Phishpedia,R,0,1
+PayPal,T102,VLM-Claude,R,0,1
+PayPal,T102,VLM-Grok,R,0,1
+PayPal,T102,VLM-GPT,R,0,1
+PayPal,T102,VLM-Gemini,R,0,1
+PayPal,T102,VLM-Qwen,R,0,1
+PayPal,T102,Involution,R,0,1
+PayPal,T102,Phishpedia,R,0,1
+PayPal,T103,VLM-Claude,R,0,1
+PayPal,T103,VLM-Grok,R,0,1
+PayPal,T103,VLM-GPT,R,0,1
+PayPal,T103,VLM-Gemini,R,0,1
+PayPal,T103,VLM-Qwen,R,0,1
+PayPal,T103,Involution,R,0,1
+PayPal,T103,Phishpedia,E,1,1
+PayPal,T105,VLM-Claude,R,0,0
+PayPal,T105,VLM-Grok,R,0,0
+PayPal,T105,VLM-GPT,R,0,0
+PayPal,T105,VLM-Gemini,R,0,0
+PayPal,T105,VLM-Qwen,R,0,0
+PayPal,T105,Involution,R,0,0
+PayPal,T105,Phishpedia,R,0,0
+PayPal,T110,VLM-Claude,R,0,1
+PayPal,T110,VLM-Grok,R,0,1
+PayPal,T110,VLM-GPT,R,0,1
+PayPal,T110,VLM-Gemini,R,0,1
+PayPal,T110,VLM-Qwen,R,0,1
+PayPal,T110,Involution,R,0,1
+PayPal,T110,Phishpedia,E,1,1
+PayPal,T111,VLM-Claude,R,0,1
+PayPal,T111,VLM-Grok,R,0,1
+PayPal,T111,VLM-GPT,R,0,1
+PayPal,T111,VLM-Gemini,R,0,1
+PayPal,T111,VLM-Qwen,R,0,1
+PayPal,T111,Involution,E,1,1
+PayPal,T111,Phishpedia,R,0,1
+PayPal,T112,VLM-Claude,R,0,0
+PayPal,T112,VLM-Grok,R,0,0
+PayPal,T112,VLM-GPT,R,0,0
+PayPal,T112,VLM-Gemini,R,0,0
+PayPal,T112,VLM-Qwen,R,0,0
+PayPal,T112,Involution,R,0,0
+PayPal,T112,Phishpedia,E,1,0
+PayPal,T113,VLM-Claude,R,0,1
+PayPal,T113,VLM-Grok,R,0,1
+PayPal,T113,VLM-GPT,R,0,1
+PayPal,T113,VLM-Gemini,R,0,1
+PayPal,T113,VLM-Qwen,R,0,1
+PayPal,T113,Involution,R,0,1
+PayPal,T113,Phishpedia,E,1,1
+PayPal,TX02,VLM-Claude,R,0,0
+PayPal,TX02,VLM-Grok,R,0,0
+PayPal,TX02,VLM-GPT,R,0,0
+PayPal,TX02,VLM-Gemini,R,0,0
+PayPal,TX02,VLM-Qwen,R,0,0
+PayPal,TX02,Involution,R,0,0
+PayPal,TX02,Phishpedia,R,0,0
+Vodafone,T046,VLM-Claude,R,0,1
+Vodafone,T046,VLM-Grok,R,0,1
+Vodafone,T046,VLM-GPT,R,0,1
+Vodafone,T046,VLM-Gemini,R,0,1
+Vodafone,T046,VLM-Qwen,R,0,1
+Vodafone,T046,Involution,E,1,1
+Vodafone,T046,Phishpedia,R,0,1
+Vodafone,T046,PhishIntention,E,1,1
+Vodafone,T047,VLM-Claude,R,0,1
+Vodafone,T047,VLM-Grok,R,0,1
+Vodafone,T047,VLM-GPT,R,0,1
+Vodafone,T047,VLM-Gemini,R,0,1
+Vodafone,T047,VLM-Qwen,R,0,1
+Vodafone,T047,Involution,R,0,1
+Vodafone,T047,Phishpedia,R,0,1
+Vodafone,T047,PhishIntention,R,0,1
+Vodafone,T049,VLM-Claude,R,0,1
+Vodafone,T049,VLM-Grok,R,0,1
+Vodafone,T049,VLM-GPT,R,0,1
+Vodafone,T049,VLM-Gemini,R,0,1
+Vodafone,T049,VLM-Qwen,R,0,1
+Vodafone,T049,Involution,R,0,1
+Vodafone,T049,Phishpedia,R,0,1
+Vodafone,T049,PhishIntention,R,0,1
+Vodafone,T054,VLM-Claude,R,0,1
+Vodafone,T054,VLM-Grok,R,0,1
+Vodafone,T054,VLM-GPT,R,0,1
+Vodafone,T054,VLM-Gemini,R,0,1
+Vodafone,T054,VLM-Qwen,R,0,1
+Vodafone,T054,Involution,R,0,1
+Vodafone,T054,Phishpedia,R,0,1
+Vodafone,T054,PhishIntention,R,0,1
+Vodafone,T055,VLM-Claude,R,0,1
+Vodafone,T055,VLM-Grok,R,0,1
+Vodafone,T055,VLM-GPT,R,0,1
+Vodafone,T055,VLM-Gemini,R,0,1
+Vodafone,T055,VLM-Qwen,R,0,1
+Vodafone,T055,Involution,R,0,1
+Vodafone,T055,Phishpedia,E,1,1
+Vodafone,T055,PhishIntention,R,0,1
+Vodafone,T056,VLM-Claude,R,0,0
+Vodafone,T056,VLM-Grok,R,0,0
+Vodafone,T056,VLM-GPT,R,0,0
+Vodafone,T056,VLM-Gemini,R,0,0
+Vodafone,T056,VLM-Qwen,R,0,0
+Vodafone,T056,Involution,R,0,0
+Vodafone,T056,Phishpedia,R,0,0
+Vodafone,T056,PhishIntention,R,0,0
+Vodafone,T057,VLM-Claude,R,0,0
+Vodafone,T057,VLM-Grok,R,0,0
+Vodafone,T057,VLM-GPT,R,0,0
+Vodafone,T057,VLM-Gemini,R,0,0
+Vodafone,T057,VLM-Qwen,R,0,0
+Vodafone,T057,Involution,R,0,0
+Vodafone,T057,Phishpedia,R,0,0
+Vodafone,T057,PhishIntention,R,0,0
+Vodafone,T070,VLM-Claude,R,0,1
+Vodafone,T070,VLM-Grok,R,0,1
+Vodafone,T070,VLM-GPT,R,0,1
+Vodafone,T070,VLM-Gemini,R,0,1
+Vodafone,T070,VLM-Qwen,R,0,1
+Vodafone,T070,Involution,R,0,1
+Vodafone,T070,Phishpedia,R,0,1
+Vodafone,T070,PhishIntention,R,0,1
+Vodafone,T088,VLM-Claude,R,0,0
+Vodafone,T088,VLM-Grok,R,0,0
+Vodafone,T088,VLM-GPT,R,0,0
+Vodafone,T088,VLM-Gemini,R,0,0
+Vodafone,T088,VLM-Qwen,R,0,0
+Vodafone,T088,Involution,R,0,0
+Vodafone,T088,Phishpedia,R,0,0
+Vodafone,T088,PhishIntention,R,0,0
+Vodafone,T089,VLM-Claude,R,0,0
+Vodafone,T089,VLM-Grok,R,0,0
+Vodafone,T089,VLM-GPT,R,0,0
+Vodafone,T089,VLM-Gemini,R,0,0
+Vodafone,T089,VLM-Qwen,R,0,0
+Vodafone,T089,Involution,R,0,0
+Vodafone,T089,Phishpedia,E,1,0
+Vodafone,T089,PhishIntention,E,1,0
+Vodafone,T090,VLM-Claude,R,0,1
+Vodafone,T090,VLM-Grok,R,0,1
+Vodafone,T090,VLM-GPT,R,0,1
+Vodafone,T090,VLM-Gemini,R,0,1
+Vodafone,T090,VLM-Qwen,R,0,1
+Vodafone,T090,Involution,R,0,1
+Vodafone,T090,Phishpedia,E,1,1
+Vodafone,T090,PhishIntention,E,1,1
+Vodafone,T091,VLM-Claude,R,0,1
+Vodafone,T091,VLM-Grok,R,0,1
+Vodafone,T091,VLM-GPT,R,0,1
+Vodafone,T091,VLM-Gemini,R,0,1
+Vodafone,T091,VLM-Qwen,R,0,1
+Vodafone,T091,Involution,E,1,1
+Vodafone,T091,Phishpedia,R,0,1
+Vodafone,T091,PhishIntention,R,0,1
+Vodafone,T092,VLM-Claude,R,0,0
+Vodafone,T092,VLM-Grok,R,0,0
+Vodafone,T092,VLM-GPT,R,0,0
+Vodafone,T092,VLM-Gemini,R,0,0
+Vodafone,T092,VLM-Qwen,R,0,0
+Vodafone,T092,Involution,R,0,0
+Vodafone,T092,Phishpedia,R,0,0
+Vodafone,T092,PhishIntention,R,0,0
+Vodafone,T093,VLM-Claude,R,0,0
+Vodafone,T093,VLM-Grok,R,0,0
+Vodafone,T093,VLM-GPT,R,0,0
+Vodafone,T093,VLM-Gemini,R,0,0
+Vodafone,T093,VLM-Qwen,R,0,0
+Vodafone,T093,Involution,R,0,0
+Vodafone,T093,Phishpedia,E,1,0
+Vodafone,T093,PhishIntention,R,0,0
+Vodafone,T094,VLM-Claude,R,0,1
+Vodafone,T094,VLM-Grok,R,0,1
+Vodafone,T094,VLM-GPT,R,0,1
+Vodafone,T094,VLM-Gemini,R,0,1
+Vodafone,T094,VLM-Qwen,R,0,1
+Vodafone,T094,Involution,E,1,1
+Vodafone,T094,Phishpedia,E,1,1
+Vodafone,T094,PhishIntention,R,0,1
+Vodafone,T095,VLM-Claude,R,0,1
+Vodafone,T095,VLM-Grok,R,0,1
+Vodafone,T095,VLM-GPT,R,0,1
+Vodafone,T095,VLM-Gemini,R,0,1
+Vodafone,T095,VLM-Qwen,R,0,1
+Vodafone,T095,Involution,R,0,1
+Vodafone,T095,Phishpedia,E,1,1
+Vodafone,T095,PhishIntention,E,1,1
+Vodafone,T096,VLM-Claude,R,0,1
+Vodafone,T096,VLM-Grok,R,0,1
+Vodafone,T096,VLM-GPT,R,0,1
+Vodafone,T096,VLM-Gemini,R,0,1
+Vodafone,T096,VLM-Qwen,R,0,1
+Vodafone,T096,Involution,E,1,1
+Vodafone,T096,Phishpedia,E,1,1
+Vodafone,T096,PhishIntention,E,1,1
+Vodafone,T097,VLM-Claude,R,0,1
+Vodafone,T097,VLM-Grok,R,0,1
+Vodafone,T097,VLM-GPT,R,0,1
+Vodafone,T097,VLM-Gemini,R,0,1
+Vodafone,T097,VLM-Qwen,R,0,1
+Vodafone,T097,Involution,R,0,1
+Vodafone,T097,Phishpedia,R,0,1
+Vodafone,T097,PhishIntention,R,0,1
+Vodafone,T098,VLM-Claude,R,0,1
+Vodafone,T098,VLM-Grok,R,0,1
+Vodafone,T098,VLM-GPT,R,0,1
+Vodafone,T098,VLM-Gemini,R,0,1
+Vodafone,T098,VLM-Qwen,R,0,1
+Vodafone,T098,Involution,E,1,1
+Vodafone,T098,Phishpedia,R,0,1
+Vodafone,T098,PhishIntention,E,1,1
+Vodafone,T099,VLM-Claude,R,0,1
+Vodafone,T099,VLM-Grok,R,0,1
+Vodafone,T099,VLM-GPT,R,0,1
+Vodafone,T099,VLM-Gemini,R,0,1
+Vodafone,T099,VLM-Qwen,R,0,1
+Vodafone,T099,Involution,E,1,1
+Vodafone,T099,Phishpedia,R,0,1
+Vodafone,T099,PhishIntention,R,0,1
+Vodafone,T100,VLM-Claude,R,0,1
+Vodafone,T100,VLM-Grok,R,0,1
+Vodafone,T100,VLM-GPT,R,0,1
+Vodafone,T100,VLM-Gemini,R,0,1
+Vodafone,T100,VLM-Qwen,R,0,1
+Vodafone,T100,Involution,E,1,1
+Vodafone,T100,Phishpedia,R,0,1
+Vodafone,T100,PhishIntention,R,0,1
+Vodafone,T101,VLM-Claude,R,0,1
+Vodafone,T101,VLM-Grok,R,0,1
+Vodafone,T101,VLM-GPT,R,0,1
+Vodafone,T101,VLM-Gemini,R,0,1
+Vodafone,T101,VLM-Qwen,R,0,1
+Vodafone,T101,Involution,R,0,1
+Vodafone,T101,Phishpedia,R,0,1
+Vodafone,T101,PhishIntention,R,0,1
+Vodafone,T102,VLM-Claude,R,0,1
+Vodafone,T102,VLM-Grok,R,0,1
+Vodafone,T102,VLM-GPT,R,0,1
+Vodafone,T102,VLM-Gemini,R,0,1
+Vodafone,T102,VLM-Qwen,R,0,1
+Vodafone,T102,Involution,R,0,1
+Vodafone,T102,Phishpedia,R,0,1
+Vodafone,T102,PhishIntention,R,0,1
+Vodafone,T103,VLM-Claude,R,0,0
+Vodafone,T103,VLM-Grok,R,0,0
+Vodafone,T103,VLM-GPT,R,0,0
+Vodafone,T103,VLM-Gemini,R,0,0
+Vodafone,T103,VLM-Qwen,R,0,0
+Vodafone,T103,Involution,R,0,0
+Vodafone,T103,Phishpedia,R,0,0
+Vodafone,T103,PhishIntention,R,0,0
+Vodafone,T105,VLM-Claude,R,0,0
+Vodafone,T105,VLM-Grok,R,0,0
+Vodafone,T105,VLM-GPT,R,0,0
+Vodafone,T105,VLM-Gemini,R,0,0
+Vodafone,T105,VLM-Qwen,R,0,0
+Vodafone,T105,Involution,R,0,0
+Vodafone,T105,Phishpedia,R,0,0
+Vodafone,T105,PhishIntention,R,0,0
+Vodafone,T110,VLM-Claude,R,0,1
+Vodafone,T110,VLM-Grok,R,0,1
+Vodafone,T110,VLM-GPT,R,0,1
+Vodafone,T110,VLM-Gemini,R,0,1
+Vodafone,T110,VLM-Qwen,R,0,1
+Vodafone,T110,Involution,R,0,1
+Vodafone,T110,Phishpedia,E,1,1
+Vodafone,T110,PhishIntention,E,1,1
+Vodafone,T111,VLM-Claude,R,0,1
+Vodafone,T111,VLM-Grok,R,0,1
+Vodafone,T111,VLM-GPT,R,0,1
+Vodafone,T111,VLM-Gemini,R,0,1
+Vodafone,T111,VLM-Qwen,R,0,1
+Vodafone,T111,Involution,R,0,1
+Vodafone,T111,Phishpedia,R,0,1
+Vodafone,T111,PhishIntention,R,0,1
+Vodafone,T112,VLM-Claude,R,0,1
+Vodafone,T112,VLM-Grok,R,0,1
+Vodafone,T112,VLM-GPT,R,0,1
+Vodafone,T112,VLM-Gemini,R,0,1
+Vodafone,T112,VLM-Qwen,R,0,1
+Vodafone,T112,Involution,R,0,1
+Vodafone,T112,Phishpedia,E,1,1
+Vodafone,T112,PhishIntention,B,1,1
+Vodafone,T113,VLM-Claude,R,0,0
+Vodafone,T113,VLM-Grok,R,0,0
+Vodafone,T113,VLM-GPT,R,0,0
+Vodafone,T113,VLM-Gemini,R,0,0
+Vodafone,T113,VLM-Qwen,R,0,0
+Vodafone,T113,Involution,R,0,0
+Vodafone,T113,Phishpedia,B,1,0
+Vodafone,T113,PhishIntention,R,0,0
+Vodafone,TX02,VLM-Claude,R,0,1
+Vodafone,TX02,VLM-Grok,R,0,1
+Vodafone,TX02,VLM-GPT,R,0,1
+Vodafone,TX02,VLM-Gemini,R,0,1
+Vodafone,TX02,VLM-Qwen,R,0,1
+Vodafone,TX02,Involution,R,0,1
+Vodafone,TX02,Phishpedia,R,0,1
+Vodafone,TX02,PhishIntention,R,0,1

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon.com - Investor Relations</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:Amazon Ember,Arial,Helvetica,sans-serif;background:#fff;color:#111;min-height:100%}
+a{text-decoration:none;color:inherit}
+.top-bar{display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 20px;background:#fff;border-bottom:1px solid #e7e7e7}
+.top-left{display:flex;align-items:center;gap:0}
+.dayone{display:flex;flex-direction:column;line-height:1.1;padding-right:18px}
+.dayone .label{font-size:10px;color:#555;font-weight:400}
+.dayone .word{font-size:22px;font-weight:700;color:#232f3e;letter-spacing:-0.5px;display:flex;align-items:center;gap:2px}
+.dayone .smile-mini{display:inline-block;width:18px;height:8px;margin-left:1px}
+.dots{display:flex;gap:5px;padding:0 18px;border-left:1px solid #ddd;height:28px;align-items:center}
+.dots span{width:5px;height:5px;background:#888;border-radius:50%}
+.top-right{display:flex;align-items:center;gap:14px}
+.top-right .news-text{font-size:13px;color:#555;text-align:right;line-height:1.3}
+.smile-btn{width:40px;height:32px;background:#232f3e;border-radius:2px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.smile-btn svg{width:28px;height:14px}
+.hero{position:relative;height:420px;overflow:hidden;background:
+  linear-gradient(180deg,rgba(0,0,0,0.15) 0%,rgba(0,0,0,0.05) 40%,rgba(0,0,0,0.25) 100%),
+  repeating-linear-gradient(90deg,#8b7355 0px,#8b7355 40px,#a08060 40px,#a08060 42px,#7a6548 42px,#7a6548 80px,#9a7b58 80px,#9a7b58 82px,#6d5a42 82px,#6d5a42 120px),
+  repeating-linear-gradient(0deg,transparent 0px,transparent 8px,rgba(0,0,0,0.03) 8px,rgba(0,0,0,0.03) 9px),
+  linear-gradient(135deg,#9a8060 0%,#7a6548 25%,#a08868 50%,#6d5840 75%,#8b7355 100%);
+background-size:auto,120px 100%,100% 20px,100% 100%}
+.hero::before{content:'';position:absolute;inset:0;background:
+  repeating-linear-gradient(85deg,transparent 0px,transparent 35px,rgba(139,115,85,0.4) 35px,rgba(139,115,85,0.4) 37px,transparent 37px,transparent 70px,rgba(90,70,50,0.3) 70px,rgba(90,70,50,0.3) 72px),
+  repeating-linear-gradient(-5deg,rgba(160,130,90,0.15) 0px,rgba(120,95,65,0.25) 50px,rgba(100,80,55,0.2) 100px);
+pointer-events:none}
+.hero-nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:18px 28px}
+.hero-nav-left{display:flex;align-items:center;gap:18px}
+.hamburger{display:flex;flex-direction:column;gap:5px;cursor:pointer}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:1px}
+.amazon-logo-white{display:flex;align-items:center}
+.amazon-logo-white svg{height:36px;width:auto}
+.hero-nav-right{display:flex;align-items:center;gap:20px}
+.icon-btn{color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-size:10px;gap:2px}
+.icon-btn svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2}
+.hero-logo{position:absolute;right:8%;top:50%;transform:translateY(-42%);z-index:1}
+.hero-logo svg{width:min(520px,55vw);height:auto;filter:drop-shadow(0 4px 20px rgba(0,0,0,0.35))}
+.wood-plank{position:absolute;bottom:0;left:0;right:0;height:8px;background:linear-gradient(90deg,#6a5438,#8b7355,#7a6548,#9a8060,#6d5840)}
+.content{max-width:1200px;margin:0 auto;padding:36px 40px 80px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.breadcrumb{font-size:12px;font-weight:700;letter-spacing:0.5px;color:#007185;margin-bottom:28px;display:flex;align-items:center;gap:8px;text-transform:uppercase}
+.breadcrumb .sep{color:#007185;font-size:10px}
+.page-title{font-size:48px;font-weight:300;color:#a2aab2;line-height:1.1;margin-bottom:40px}
+.page-title span{display:block}
+.side-nav{list-style:none}
+.side-nav li{display:flex;align-items:flex-start;gap:14px;padding:14px 0;border:none;cursor:pointer}
+.side-nav .num{font-size:14px;color:#ccc;font-weight:400;min-width:22px}
+.side-nav .txt{font-size:15px;color:#111;font-weight:600;line-height:1.35}
+.right-col{display:flex;flex-direction:column}
+.stock-box{align-self:flex-end;text-align:right;margin-bottom:28px;padding-top:4px}
+.stock-box .ticker{font-size:12px;color:#888;font-weight:600;letter-spacing:0.3px}
+.stock-box .change{font-size:13px;color:#888;margin-top:2px}
+.stock-box .price-row{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:2px}
+.stock-box .arrow{color:#2e7d32;font-size:14px}
+.stock-box .price{font-size:28px;font-weight:300;color:#a2aab2;letter-spacing:-0.5px}
+.stock-box .meta{font-size:11px;color:#999;margin-top:4px;line-height:1.4}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#f5f5f5;border-top:3px solid #111;padding:22px 24px 28px;min-height:200px}
+.card .date{font-size:13px;font-weight:700;color:#111;margin-bottom:12px}
+.card .headline{font-size:22px;font-weight:400;color:#555;line-height:1.35}
+@media(max-width:900px){
+  .content{grid-template-columns:1fr;padding:24px 20px}
+  .cards{grid-template-columns:1fr}
+  .hero{height:320px}
+  .hero-logo svg{width:min(340px,70vw)}
+  .page-title{font-size:36px}
+  .stock-box{align-self:flex-start;text-align:left}
+  .stock-box .price-row{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="top-left">
+    <div class="dayone">
+      <span class="label">The Amazon blog</span>
+      <span class="word">dayone<svg class="smile-mini" viewBox="0 0 40 12" xmlns="http://www.w3.org/2000/svg"><path d="M2 2c8 8 28 8 36 0" stroke="#ff9900" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></span>
+    </div>
+    <div class="dots"><span></span><span></span><span></span></div>
+  </div>
+  <div class="top-right">
+    <div class="news-text">Get the latest news in<br>your inbox</div>
+    <div class="smile-btn">
+      <svg viewBox="0 0 48 16" xmlns="http://www.w3.org/2000/svg"><path d="M4 4c10 10 30 10 40 0" stroke="#ff9900" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M40 3l4 2-2 4" stroke="#ff9900" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-nav">
+    <div class="hero-nav-left">
+      <div class="hamburger"><span></span><span></span><span></span></div>
+      <div class="amazon-logo-white">
+        <svg viewBox="0 0 140 42" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="28" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#ffffff" letter-spacing="-1">amazon</text>
+          <path d="M28 34c18 10 52 10 72-2" stroke="#ff9900" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M94 30l7 3-3 6" stroke="#ff9900" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-nav-right">
+      <div class="icon-btn">
+        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/></svg>
+      </div>
+      <div class="icon-btn">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 4 5.5 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.5-4-9s1.5-6.5 4-9z"/></svg>
+        <span>EN</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-logo">
+    <svg viewBox="0 0 500 180" xmlns="http://www.w3.org/2000/svg">
+      <text x="10" y="120" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="130" font-weight="900" fill="#1a1a1a" letter-spacing="-6">amazon</text>
+      <path d="M95 145c55 38 220 42 320-8" stroke="#ff9900" stroke-width="18" fill="none" stroke-linecap="round"/>
+      <path d="M390 128l32 12-14 28" stroke="#ff9900" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</div>
+
+<div class="content">
+  <div class="left-col">
+    <div class="breadcrumb">
+      <span>ABOUT AMAZON</span>
+      <span class="sep">▸</span>
+      <span>INVESTOR RELATIONS</span>
+      <span class="sep">▸</span>
+    </div>
+    <h1 class="page-title"><span>Investor</span><span>Relations</span></h1>
+    <ul class="side-nav">
+      <li>
+        <span class="num">01</span>
+        <span class="txt">Annual reports, proxies and<br>shareholder letters</span>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <span class="txt">Quarterly results</span>
+      </li>
+    </ul>
+  </div>
+  <div class="right-col">
+    <div class="stock-box">
+      <div class="ticker">NASDAQ: AMZN</div>
+      <div class="change">+$49.82 (+3.07%)</div>
+      <div class="price-row">
+        <span class="arrow">▲</span>
+        <span class="price">$1,670.62</span>
+      </div>
+      <div class="meta">Mar 11, 2019 4:15 PM EDT. Pricing delayed 20<br>minutes.</div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="date">January 31, 2019</div>
+        <div class="headline">Amazon.com Announces Fourth Quarter Sales up 20% to $72.4 Billion</div>
+      </div>
+      <div class="card">
+        <div class="date">October 25, 2018</div>
+        <div class="headline">Amazon.com Announces Third Quarter Sales up 29% to $56.6 Billion</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

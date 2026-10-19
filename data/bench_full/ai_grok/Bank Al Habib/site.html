@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>AL Habib Banking mobile</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{height:100%;font-family:Arial,Helvetica,sans-serif;}
+body{
+  background:#0d5c0d;
+  background:linear-gradient(180deg,#0a4a0a 0%,#0d5c0d 30%,#0f6b0f 70%,#0a4a0a 100%);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:flex-start;
+  padding:40px 24px 20px;
+  color:#fff;
+}
+.logo-wrap{
+  margin-top:30px;
+  margin-bottom:8px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.logo-circle{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  background:radial-gradient(circle at 40% 35%,#1a8f1a,#0a5c0a 70%,#064006);
+  border:3px solid #c9a227;
+  box-shadow:0 0 0 2px #0a4a0a,0 4px 12px rgba(0,0,0,0.35);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  overflow:hidden;
+}
+.logo-inner{
+  width:92px;
+  height:92px;
+}
+.brand-text{
+  margin-top:14px;
+  text-align:center;
+  line-height:1.15;
+}
+.brand-text .al{
+  font-size:22px;
+  font-weight:700;
+  color:#fff;
+  letter-spacing:0.5px;
+  font-style:italic;
+  font-family:Georgia,"Times New Roman",serif;
+}
+.brand-text .habib{
+  font-size:22px;
+  font-weight:700;
+  color:#fff;
+  font-style:italic;
+  font-family:Georgia,"Times New Roman",serif;
+}
+.brand-text .banking{
+  display:block;
+  font-size:28px;
+  font-weight:700;
+  color:#e8c84a;
+  font-style:italic;
+  font-family:Georgia,"Times New Roman",serif;
+  letter-spacing:0.5px;
+  margin-top:2px;
+}
+.brand-text .mobile{
+  display:block;
+  font-size:20px;
+  font-weight:600;
+  color:#e8c84a;
+  font-style:italic;
+  font-family:Georgia,"Times New Roman",serif;
+  margin-top:-2px;
+}
+form{
+  width:100%;
+  max-width:320px;
+  margin-top:36px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.field{
+  width:100%;
+}
+.field label{
+  display:block;
+  font-size:14px;
+  color:#fff;
+  margin-bottom:6px;
+  font-weight:400;
+}
+.field input{
+  width:100%;
+  height:40px;
+  border:none;
+  border-radius:4px;
+  padding:0 12px;
+  font-size:15px;
+  background:#fff;
+  color:#222;
+  outline:none;
+  box-shadow:0 1px 3px rgba(0,0,0,0.2);
+}
+.field input:focus{
+  box-shadow:0 0 0 2px #c9a227;
+}
+.btn-signin{
+  width:100%;
+  height:44px;
+  margin-top:8px;
+  border:none;
+  border-radius:4px;
+  background:#2d6b2d;
+  background:linear-gradient(180deg,#3a7a3a 0%,#2a5a2a 100%);
+  color:#fff;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 2px 4px rgba(0,0,0,0.25);
+  letter-spacing:0.3px;
+}
+.btn-signin:active{
+  background:#244a24;
+}
+.links{
+  display:flex;
+  justify-content:space-between;
+  width:100%;
+  max-width:320px;
+  margin-top:18px;
+  padding:0 4px;
+}
+.links a{
+  color:#fff;
+  font-size:13px;
+  text-decoration:underline;
+  font-weight:400;
+}
+.version{
+  margin-top:16px;
+  font-size:13px;
+  color:#fff;
+  text-align:center;
+  opacity:0.95;
+}
+.tagline{
+  margin-top:auto;
+  padding-top:40px;
+  padding-bottom:16px;
+  font-size:15px;
+  color:#fff;
+  text-align:center;
+  font-style:italic;
+  letter-spacing:0.3px;
+}
+</style>
+</head>
+<body>
+  <div class="logo-wrap">
+    <div class="logo-circle">
+      <svg class="logo-inner" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <!-- gold ring inner -->
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.6"/>
+        <!-- white emblem: stylized pavilion / bank building with dome and crescent -->
+        <g fill="#ffffff">
+          <!-- base platform -->
+          <rect x="22" y="72" width="56" height="5" rx="1"/>
+          <rect x="26" y="68" width="48" height="4" rx="0.5"/>
+          <!-- left pillar -->
+          <rect x="28" y="42" width="7" height="26" rx="0.5"/>
+          <rect x="27" y="40" width="9" height="3" rx="0.5"/>
+          <!-- right pillar -->
+          <rect x="65" y="42" width="7" height="26" rx="0.5"/>
+          <rect x="64" y="40" width="9" height="3" rx="0.5"/>
+          <!-- center structure -->
+          <rect x="40" y="38" width="20" height="30" rx="1"/>
+          <!-- center arch opening -->
+          <path d="M44 68 V52 Q50 44 56 52 V68 Z" fill="#0d5c0d"/>
+          <!-- dome -->
+          <ellipse cx="50" cy="36" rx="14" ry="8" />
+          <path d="M36 36 Q36 22 50 18 Q64 22 64 36 Z"/>
+          <!-- finial / spire -->
+          <rect x="48.5" y="10" width="3" height="10" rx="1"/>
+          <circle cx="50" cy="9" r="2.5"/>
+          <!-- crescent -->
+          <path d="M50 4.5 C47 4.5 45 7 45.5 9.5 C46.5 7.5 49 6.5 51.5 7.5 C50.5 5.5 50.5 4.5 50 4.5 Z"/>
+          <!-- small decorative dots on dome -->
+          <circle cx="50" cy="28" r="1.2"/>
+          <circle cx="44" cy="32" r="1"/>
+          <circle cx="56" cy="32" r="1"/>
+          <!-- side wing roofs -->
+          <path d="M28 42 L32.5 36 L37 42 Z"/>
+          <path d="M63 42 L67.5 36 L72 42 Z"/>
+        </g>
+        <!-- subtle gold accent on dome tip -->
+        <circle cx="50" cy="9" r="2.5" fill="none" stroke="#d4af37" stroke-width="0.8"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <span class="al">AL</span> <span class="habib">Habib</span>
+      <span class="banking">Banking</span>
+      <span class="mobile">mobile</span>
+    </div>
+  </div>
+
+  <form action="#" method="post" autocomplete="off">
+    <div class="field">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" autocomplete="username">
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" autocomplete="current-password">
+    </div>
+    <button type="submit" class="btn-signin">Sign In</button>
+  </form>
+
+  <div class="links">
+    <a href="#">Product Feature</a>
+    <a href="#">FAQ's</a>
+  </div>
+
+  <div class="version">111.014/014</div>
+
+  <div class="tagline">Rishta Bharosay Ka</div>
+</body>
+</html>

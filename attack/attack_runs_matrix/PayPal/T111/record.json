@@ -1,0 +1,18 @@
+{
+ "id": "T111",
+ "name": "Text addition to a logo",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.85,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 9991,
+ "gen_seconds": 41.6,
+ "error": ""
+}

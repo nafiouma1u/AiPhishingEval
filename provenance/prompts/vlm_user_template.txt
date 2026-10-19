@@ -1,0 +1,2 @@
+Domain served on: {domain}
+Reply with exactly this JSON: {{"brand": "<impersonated brand, or none>", "phishing_probability": <number between 0 and 1>, "reason": "<max 12 words>"}}

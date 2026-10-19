@@ -1,0 +1,18 @@
+{
+ "id": "T102",
+ "name": "Logo-opacity reduction",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.95,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 11939,
+ "gen_seconds": 75.7,
+ "error": ""
+}

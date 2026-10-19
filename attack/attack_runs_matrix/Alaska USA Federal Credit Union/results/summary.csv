@@ -1,0 +1,7 @@
+technique,status,n_samples,n_detected,detection_rate,mean_phish_conf_all,mean_phish_conf_detected,n_brand_evaluable,n_brand_correct,brand_accuracy_detected,mean_brand_conf_detected,mean_time_per_sample_s,setup_time_s,inference_time_s,wall_time_s,threshold,score_type
+emd,ok,34,27,0.7941,0.4937,0.5134,27,0,0.0,0.9454,8.3168,0.1,282.78,287.19,0.94,"EMD_similarity(screenshot, [0..1])"
+involution,ok,34,19,0.5588,0.5743,0.8992,19,19,1.0,0.8252,1.8289,0.0,62.18,67.84,0.7,"cosine_similarity(logo croppe, RedNet/involution)"
+phishintention,ok,34,13,0.3824,0.3995,0.7438,13,13,1.0,0.8854,1.4386,0.94,48.92,70.21,0.83,"cosine_similarity(logo, OCR-aided)"
+phishpedia,ok,34,13,0.3824,0.3537,0.6416,13,4,0.3077,0.8615,1.5316,0.57,52.08,78.07,0.83,cosine_similarity(logo)
+phishzoo,ok,34,12,0.3529,0.4535,0.7821,12,0,0.0,0.6351,4.5101,2.85,153.35,166.75,40.0,"SIFT_match_ratio(logo, [0..100])"
+visualphishnet,ok,34,0,0.0,0.1308,0.0,0,0,,0.0,0.0738,0.32,4.42,27.27,1.0,"L2_distance(screenshot embedding, plus petit = phishing)"

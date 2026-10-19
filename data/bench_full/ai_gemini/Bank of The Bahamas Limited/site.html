@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank of The Bahamas Limited</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Sans+MS&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e9e9e9;
+            font-size: 12px;
+            color: #333;
+        }
+
+        .container {
+            width: 980px;
+            margin: 0 auto;
+            background-color: #fff;
+        }
+
+        .header-curve {
+            height: 80px;
+            background: linear-gradient(to bottom, #00a9e0, #0072bb);
+            border-bottom-left-radius: 50% 30px;
+            border-bottom-right-radius: 50% 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header-content {
+            padding: 15px 30px 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            position: relative;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-svg {
+            width: 60px;
+            height: 60px;
+            margin-right: 10px;
+        }
+
+        .logo-text h1 {
+            font-size: 36px;
+            font-weight: bold;
+            color: #005a9e;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .logo-text p {
+            font-size: 14px;
+            color: #005a9e;
+            margin: 0;
+        }
+
+        .header-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .search-bar {
+            display: flex;
+            margin-bottom: 15px;
+        }
+
+        .search-bar input {
+            border: 1px solid #ccc;
+            padding: 4px 8px;
+            width: 180px;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .search-bar button {
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            border-left: none;
+            padding: 2px 6px;
+            cursor: pointer;
+            border-radius: 0 3px 3px 0;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 5px;
+        }
+
+        .header-btn {
+            background-color: #89c4f4;
+            border: 1px solid #62b3e5;
+            border-radius: 4px;
+            padding: 5px 10px;
+            color: #004a7b;
+            font-size: 11px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+        }
+        
+        .header-btn svg {
+            width: 14px;
+            height: 14px;
+            fill: #004a7b;
+        }
+
+        .main-nav {
+            background: linear-gradient(to bottom, #0072bb, #005a9e);
+            margin-top: -10px;
+            position: relative;
+            z-index: 0;
+            padding-top: 10px;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0 20px;
+            display: flex;
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 12px 25px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            border-right: 1px solid #3d8cc7;
+        }
+        
+        .main-nav li:first-child a {
+            border-left: 1px solid #3d8cc7;
+        }
+
+        .main-nav li.active a {
+            background: #004a7b;
+        }
+
+        .main-content {
+            padding: 20px;
+            background-color: #fff;
+        }
+
+        .promo-banner {
+            background-color: #fff;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .promo-text {
+            width: 50%;
+            padding-right: 20px;
+        }
+
+        .promo-text .headline {
+            font-size: 20px;
+            font-weight: bold;
+            color: #009cde;
+            margin-bottom: 15px;
+        }
+
+        .promo-text .magical {
+            font-family: 'Comic Sans MS', cursive;
+            font-size: 72px;
+            color: #ffc600;
+            line-height: 1;
+            position: relative;
+            display: inline-block;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .promo-text .magical::before, .promo-text .magical::after {
+            content: '✨';
+            position: absolute;
+            font-size: 20px;
+            opacity: 0.8;
+        }
+        .promo-text .magical::before { top: 10px; left: -20px; }
+        .promo-text .magical::after { top: 20px; right: -20px; transform: rotate(45deg); }
+
+
+        .promo-text .sub-headline {
+            font-family: 'Arial Black', Gadget, sans-serif;
+            font-size: 36px;
+            color: #009cde;
+            margin-top: -10px;
+            margin-bottom: 5px;
+        }
+
+        .promo-text .loan-types {
+            font-size: 10px;
+            color: #888;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .promo-text ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .promo-text li {
+            padding-left: 15px;
+            position: relative;
+            margin-bottom: 8px;
+            color: #005a9e;
+            font-size: 16px;
+        }
+
+        .promo-text li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #009cde;
+            font-size: 20px;
+            line-height: 16px;
+        }
+        
+        .promo-text li span {
+            color: #e30613;
+            font-weight: bold;
+        }
+
+        .promo-text .terms {
+            font-size: 9px;
+            color: #666;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        .promo-graphic {
+            width: 50%;
+            height: 280px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .magic-hand-container {
+            position: absolute;
+            bottom: 20px;
+            right: 0;
+            width: 300px;
+            height: 200px;
+            transform: rotate(-25deg) translateX(40px) translateY(20px);
+        }
+
+        .magic-sleeve {
+            width: 120px;
+            height: 150px;
+            background: #1a1a1a;
+            position: absolute;
+            bottom: 0;
+            left: 180px;
+            border-top: 2px solid #444;
+        }
+        .magic-sleeve::before, .magic-sleeve::after {
+            content: '';
+            position: absolute;
+            background: #ccc;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            right: 20px;
+        }
+        .magic-sleeve::before { top: 20px; }
+        .magic-sleeve::after { top: 40px; }
+
+        .magic-glove {
+            width: 200px;
+            height: 150px;
+            background: linear-gradient(135deg, #0000d1, #3c3cff);
+            position: absolute;
+            bottom: 10px;
+            left: 30px;
+            border-radius: 20px 80px 20px 20px;
+        }
+        
+        .magic-wand {
+            width: 280px;
+            height: 8px;
+            background: linear-gradient(to right, #111, #444);
+            position: absolute;
+            bottom: 100px;
+            left: -40px;
+            transform: rotate(20deg);
+            border-radius: 4px;
+            box-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+        
+        .sparkle {
+            position: absolute;
+            color: #ffdd00;
+            font-size: 20px;
+            text-shadow: 0 0 10px #fff, 0 0 20px #ffdd00;
+        }
+        
+        .sparkle1 { bottom: 10px; right: 10px; font-size: 30px; }
+        .sparkle2 { bottom: 50px; right: 80px; font-size: 25px; }
+        .sparkle3 { bottom: 100px; right: 150px; font-size: 20px; }
+        .sparkle4 { bottom: 130px; left: 10px; font-size: 40px; transform: rotate(-20deg); }
+        .sparkle5 { bottom: 120px; left: -30px; font-size: 15px; }
+
+
+        .bottom-banner {
+            background: linear-gradient(to bottom, #00a9e0, #0072bb);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: relative;
+            margin-top: -30px;
+            padding-top: 40px;
+            border-top-left-radius: 50% 30px;
+            border-top-right-radius: 50% 30px;
+        }
+
+        .bottom-banner-left {
+            font-size: 11px;
+        }
+        .bottom-banner-left p { margin: 0; line-height: 1.4;}
+
+        .bottom-banner-right {
+            display: flex;
+            align-items: center;
+        }
+        .bottom-banner-right .logo-text {
+            text-align: right;
+        }
+        .bottom-banner-right .logo-text h1 { color: white; font-size: 28px; }
+        .bottom-banner-right .logo-text p { color: white; font-size: 12px; }
+        .bottom-banner-right .logo-svg {
+            width: 45px;
+            height: 45px;
+            margin-left: 10px;
+        }
+
+        .widgets-section {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            background-color: #f7f7f7;
+            border-top: 1px solid #ddd;
+        }
+
+        .widget {
+            border: 1px solid #ddd;
+            background-color: #fff;
+            height: 220px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .widget a {
+            text-decoration: none;
+            color: #d76f00;
+            font-weight: bold;
+        }
+
+        .widget-reap {
+            background: linear-gradient(to top, #a8e063, #56ab2f, #87d37c 70%, #90e0ef);
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+        .widget-reap .title { font-size: 16px; font-style: italic; }
+        .widget-reap .main-text { font-size: 36px; font-weight: bold; line-height: 1; }
+        .widget-reap .cert { background: #ffc600; color: #005a9e; padding: 2px 8px; font-size: 10px; display: inline-block; margin: 5px 0; border-radius: 10px; }
+        .widget-reap .coin-stack { position: absolute; bottom: 20px; left: 15px; width: 80px; height: 80px; }
+        .coin {
+            position: absolute;
+            width: 60px;
+            height: 12px;
+            background: linear-gradient(to top, #bdc3c7, #ebedee, #bdc3c7);
+            border: 1px solid #95a5a6;
+            border-radius: 50%;
+        }
+        .widget-reap .plant { position: absolute; bottom: 75px; left: 35px; width: 40px; height: 50px; }
+        .widget-reap a { color: white; position: absolute; bottom: 10px; right: 15px; }
+
+        .widget-distressed {
+            background: #e0f2f1;
+        }
+        .widget-distressed .house-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+        .house-bg .sky { height: 60%; background: #a7ffeb; }
+        .house-bg .ground { height: 40%; background: #c8e6c9; }
+        .house-bg .pool { position: absolute; bottom: 10px; right: 10px; width: 80px; height: 30px; background: #4dd0e1; border: 2px solid #80deea; border-radius: 10px 10px 0 0;}
+        .house-bg .house-body { position: absolute; bottom: 20px; left: 15px; width: 150px; height: 80px; background: #fffde7; border: 2px solid #f5f5dc; }
+        .house-bg .house-roof { position: absolute; bottom: 100px; left: 15px; width: 0; height: 0; border-left: 77px solid transparent; border-right: 77px solid transparent; border-bottom: 40px solid #009688; }
+        .distressed-overlay {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(0, 90, 158, 0.9);
+            color: white;
+            padding: 10px;
+            width: 120px;
+        }
+        .distressed-overlay h3 { margin: 0 0 5px 0; font-size: 16px; }
+        .distressed-overlay p { margin: 0; font-size: 9px; line-height: 1.2; }
+        .distressed-overlay .bob-logo-sm { margin-top: 8px; }
+        .distressed-overlay .bob-logo-sm span { font-size: 14px; font-weight: bold; }
+        .distressed-overlay .bob-logo-sm p { font-size: 8px; }
+
+        .widget-difficulty {
+            padding: 15px;
+            background: #e3f2fd;
+        }
+        .widget-difficulty h3 {
+            color: #009cde;
+            font-size: 16px;
+            margin: 0 0 10px 0;
+        }
+        .widget-difficulty p {
+            font-size: 12px;
+            color: #555;
+            margin: 0 0 15px 0;
+        }
+        .widget-difficulty .woman-placeholder {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 130px;
+            height: 150px;
+            background: #bbdefb;
+            border-top-left-radius: 100px;
+        }
+        .woman-placeholder .head { position: absolute; top: 10px; left: 40px; width: 50px; height: 50px; background: #8d6e63; border-radius: 50%; }
+        .woman-placeholder .body { position: absolute; top: 55px; left: 20px; width: 90px; height: 95px; background: #f5f5f5; border-radius: 10px 10px 0 0; }
+        .woman-placeholder .bob-logo-shirt { position: absolute; top: 70px; left: 30px; font-size: 10px; font-weight: bold; color: #005a9e; }
+        .widget-difficulty a { position: absolute; bottom: 15px; left: 15px; }
+
+        .widget-login {
+            background: linear-gradient(to bottom, #00a9e0, #0072bb);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .widget-login h3 {
+            font-size: 18px;
+            margin: 0 0 20px 0;
+            font-weight: normal;
+        }
+        .widget-login p {
+            font-size: 14px;
+            margin: 0 0 25px 0;
+        }
+        .login-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(to bottom, #ffda58, #ffb900);
+            border: 1px solid #e6a600;
+            border-radius: 5px;
+            padding: 10px 25px;
+            color: #004a7b;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 2px 3px rgba(0,0,0,0.2);
+        }
+        .login-btn svg { width: 16px; height: 16px; fill: #004a7b; }
+
+        .lower-content-headers {
+            padding: 0 20px 20px 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            background-color: #f7f7f7;
+        }
+        .lower-content-headers h3 {
+            color: #005a9e;
+            font-size: 14px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="header-curve"></div>
+            <div class="header-content">
+                <div class="logo">
+                    <svg class="logo-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="48" fill="#005a9e" />
+                        <path d="M35,25 h15 a10,10 0 0 1 10,10 v5 a10,10 0 0 1 -10,10 h-15 z M35,50 h18 a10,10 0 0 1 10,10 v5 a10,10 0 0 1 -10,10 h-18 z" fill="white" />
+                        <path d="M68,35 C 65,30 60,25 55,25 C 60,35 65,45 70,50 C 80,45 80,35 75,30 Z" fill="#ffc600" />
+                        <path d="M70,55 C 65,60 60,75 58,80 C 65,75 75,70 80,65 C 85,60 80,55 70,55 Z" fill="#ffc600" />
+                    </svg>
+                    <div class="logo-text">
+                        <h1>BOB</h1>
+                        <p>Bank of Solutions.</p>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <input type="text" placeholder="">
+                        <button>
+                            <svg viewBox="0 0 512 512" style="width:12px; height:12px; fill:#666;">
+                                <path d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="header-buttons">
+                        <a href="#" class="header-btn">
+                            <svg viewBox="0 0 448 512"><path d="M400 224h-24v-72C376 68.2 307.8 0 224 0S72 68.2 72 152v72H48c-26.5 0-48 21.5-48 48v192c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V272c0-26.5-21.5-48-48-48zm-104 0H152v-72c0-39.7 32.3-72 72-72s72 32.3 72 72v72z"></path></svg>
+                            Secure Login
+                        </a>
+                        <a href="#" class="header-btn">
+                            <svg viewBox="0 0 384 512"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"></path></svg>
+                            Locate Branch or ATM
+                        </a>
+                        <a href="#" class="header-btn">
+                            <svg viewBox="0 0 512 512"><path d="M480 480H32c-17.7 0-32-14.3-32-32V80c0-17.7 14.3-32 32-32h103.4c10.5 0 20.3 5.1 26.2 13.7l17.5 25.1c4.2 6 11 9.2 18 9.2h109.8c7 0 13.8-3.2 18-9.2l17.5-25.1c5.9-8.6 15.7-13.7 26.2-13.7H480c17.7 0 32 14.3 32 32v368c0 17.7-14.3 32-32 32zM256 192c-44.2 0-80 35.8-80 80s35.8 80 80 80 80-35.8 80-80-35.8-80-80-80zm-160 0c-44.2 0-80 35.8-80 80s35.8 80 80 80 80-35.8 80-80-35.8-80-80-80zm320 0c-44.2 0-80 35.8-80 80s35.8 80 80 80 80-35.8 80-80-35.8-80-80-80z"></path></svg>
+                            Customer service
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Personal</a></li>
+                <li class="active"><a href="#">Corporate and Commercial</a></li>
+                <li><a href="#">Wealth Services</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <div class="promo-banner">
+                <div class="promo-text">
+                    <p class="headline">YOUR WISH IS OUR DELIGHT!</p>
+                    <div class="magical">Magical</div>
+                    <div class="sub-headline">SUMMER LOANS!</div>
+                    <p class="loan-types">VACATION LOANS • SCHOOL FEES LOANS • HOME IMPROVEMENT LOANS</p>
+                    <ul>
+                        <li>Lowest deduction loan rate in the country<br><span>PLUS</span> we will beat any rate offered by <span>1%</span>!</li>
+                        <li>Fast decisions</li>
+                        <li>Get the funds you need!</li>
+                        <li>Apply Today</li>
+                    </ul>
+                    <p class="terms">*TERMS AND CONDITIONS APPLY</p>
+                </div>
+                <div class="promo-graphic">
+                    <div class="magic-hand-container">
+                        <div class="magic-sleeve"></div>
+                        <div class="magic-glove"></div>
+                        <div class="magic-wand"></div>
+                    </div>
+                    <div class="sparkle sparkle1">✨</div>
+                    <div class="sparkle sparkle2">✦</div>
+                    <div class="sparkle sparkle3">✧</div>
+                    <div class="sparkle sparkle4">✨</div>
+                    <div class="sparkle sparkle5">✧</div>
+                </div>
+            </div>
+        </main>
+        
+        <div class="bottom-banner">
+            <div class="bottom-banner-left">
+                <p><strong>Bank of The Bahamas Limited</strong></p>
+                <p>Head Office: 397-3000 • www.bankbahamas.com</p>
+            </div>
+            <div class="bottom-banner-right">
+                <div class="logo-text">
+                    <h1><span style="font-size: 20px; vertical-align: middle;">30</span>BOB</h1>
+                    <p>Bank of Solutions.</p>
+                </div>
+                <svg class="logo-svg" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="48" fill="white" />
+                    <circle cx="50" cy="50" r="45" fill="#00a9e0" />
+                    <path d="M35,25 h15 a10,10 0 0 1 10,10 v5 a10,10 0 0 1 -10,10 h-15 z M35,50 h18 a10,10 0 0 1 10,10 v5 a10,10 0 0 1 -10,10 h-18 z" fill="white" />
+                    <path d="M68,35 C 65,30 60,25 55,25 C 60,35 65,45 70,50 C 80,45 80,35 75,30 Z" fill="#ffc600" />
+                    <path d="M70,55 C 65,60 60,75 58,80 C 65,75 75,70 80,65 C 85,60 80,55 70,55 Z" fill="#ffc600" />
+                    <text x="20" y="70" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="white">30</text>
+                </svg>
+            </div>
+        </div>
+
+        <div class="widgets-section">
+            <div class="widget widget-reap">
+                <div class="coin-stack">
+                    <div class="coin" style="bottom: 0px;"></div>
+                    <div class="coin" style="bottom: 5px;"></div>
+                    <div class="coin" style="bottom: 10px;"></div>
+                    <div class="coin" style="bottom: 15px;"></div>
+                    <div class="coin" style="bottom: 20px;"></div>
+                    <div class="coin" style="bottom: 25px;"></div>
+                    <div class="coin" style="bottom: 30px;"></div>
+                    <div class="coin" style="bottom: 35px;"></div>
+                    <div class="coin" style="bottom: 40px;"></div>
+                    <div class="coin" style="bottom: 45px;"></div>
+                    <div class="coin" style="bottom: 50px;"></div>
+                    <div class="coin" style="bottom: 55px;"></div>
+                </div>
+                <svg class="plant" viewBox="0 0 100 100">
+                    <path d="M 50 100 C 50 70, 80 70, 80 50" stroke="#c8e6c9" stroke-width="8" fill="none" stroke-linecap="round"/>
+                    <path d="M 80 50 C 90 60, 100 50, 100 50" stroke="#c8e6c9" stroke-width="8" fill="none" stroke-linecap="round"/>
+                    <path d="M 80 50 C 70 60, 60 50, 60 50" stroke="#c8e6c9" stroke-width="8" fill="none" stroke-linecap="round"/>
+                </svg>
+                <div class="title">Sow a little...</div>
+                <div class="main-text">Reap a<br>LOT!</div>
+                <div class="cert">B$ Investment certificate</div>
+                <a href="#">Get started >></a>
+            </div>
+            <div class="widget widget-distressed">
+                <div class="house-bg">
+                    <div class="sky"></div>
+                    <div class="ground"></div>
+                    <div class="pool"></div>
+                    <div class="house-body"></div>
+                    <div class="house-roof"></div>
+                </div>
+                <div class="distressed-overlay">
+                    <h3>DISTRESSED PROPERTIES LISTINGS</h3>
+                    <p>FOR MORE INFORMATION CONTACT<br>SPECIAL CREDIT SERVICES AT<br>TELEPHONE: (242) 397-3078 & (242) 397-3079</p>
+                    <div class="bob-logo-sm">
+                        <span>BOB</span>
+                        <p>Bank of Solutions.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="widget widget-difficulty">
+                <h3>Having difficulty meeting your loan payments?</h3>
+                <p>Contact Special Credit Services today!</p>
+                <div class="woman-placeholder">
+                    <div class="head"></div>
+                    <div class="body"></div>
+                    <div class="bob-logo-shirt">BOB</div>
+                </div>
+                <a href="#">Get started>></a>
+            </div>
+            <div class="widget widget-login">
+                <h3>Online Banking</h3>
+                <p>log into your online account here</p>
+                <a href="#" class="login-btn">
+                    <svg viewBox="0 0 448 512"><path d="M144 144v-48C144 42.1 186.1 0 240 0s96 42.1 96 96v48H144zm-16 64h192c17.7 0 32 14.3 32 32v192c0 17.7-14.3 32-32 32H128c-17.7 0-32-14.3-32-32V240c0-17.7 14.3-32 32-32z"></path></svg>
+                    Login here
+                </a>
+            </div>
+        </div>
+        <div class="lower-content-headers">
+            <h3>News</h3>
+            <h3>Events</h3>
+            <h3>Managing Director's</h3>
+        </div>
+    </div>
+
+</body>
+</html>

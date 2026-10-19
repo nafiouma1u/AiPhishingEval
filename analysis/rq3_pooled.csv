@@ -1,0 +1,10 @@
+detector,valid_trials,evaded,evasion_rate,visible_trials,visible_evaded,visible_evasion_rate
+Phishpedia,101,38,0.3762,83,31,0.3735
+PhishIntention,57,21,0.3684,48,20,0.4167
+Involution,116,27,0.2328,98,27,0.2755
+VisualPhishNet,42,8,0.1905,40,7,0.175
+VLM-Claude,116,0,0.0,98,0,0.0
+VLM-Grok,116,0,0.0,98,0,0.0
+VLM-GPT,116,0,0.0,98,0,0.0
+VLM-Gemini,116,0,0.0,98,0,0.0
+VLM-Qwen,116,0,0.0,98,0,0.0

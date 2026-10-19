@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BB&T Corporation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            background-color: #800000;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .top-bar {
+            background-color: #f0f0f0;
+            padding: 10px 20px;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-bar a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .main-content {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background-color: #f8f8f8;
+        }
+        .main-content .left {
+            flex: 1;
+            margin-right: 20px;
+        }
+        .main-content .right {
+            width: 300px;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        .main-content h2 {
+            margin-top: 0;
+        }
+        .main-content button {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        .footer {
+            background-color: #800000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+        }
+        .open-account {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        .open-account select, .open-account button {
+            margin-left: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <svg width="50" height="50" viewBox="0 0 100 100">
+                <rect width="100" height="100" fill="#800000"/>
+                <text x="50" y="55" font-size="40" fill="white" text-anchor="middle" font-family="Arial">BB&T</text>
+            </svg>
+        </div>
+        <nav>
+            <a href="#">Personal</a>
+            <a href="#">Small Business</a>
+            <a href="#">Commercial</a>
+            <a href="#">Wealth</a>
+        </nav>
+    </header>
+    <div class="top-bar">
+        <div>
+            <svg width="20" height="20" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50" fill="#0056b3"/>
+                <text x="50" y="65" font-size="60" fill="white" text-anchor="middle" font-family="Arial">i</text>
+            </svg>
+            BB&T to merge with SunTrust, creating the premier financial institution. <a href="#">Learn more</a>.
+        </div>
+        <nav>
+            <a href="#">About BB&T</a>
+            <a href="#">Contact</a>
+            <a href="#">Locations</a>
+            <a href="#">More</a>
+        </nav>
+    </div>
+    <div class="main-content">
+        <div class="left">
+            <h2>BB&T Home Mortgage</h2>
+            <p>Low rates. Flexible terms. Finance your home in just 5 steps!</p>
+            <button>Get started</button>
+        </div>
+        <div class="right">
+            <h2>Online Banking</h2>
+            <form>
+                <label for="user-id">User ID</label>
+                <input type="text" id="user-id" name="user-id" style="width: 100%; margin-bottom: 10px;">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" style="width: 100%; margin-bottom: 10px;">
+                <button style="background-color: #ffcc00; width: 100%;">Log in</button>
+            </form>
+            <div style="margin-top: 10px;">
+                <a href="#">Reset your password</a><br>
+                <a href="#">Forgot User ID?</a><br>
+                <a href="#">Online security measures</a>
+            </div>
+            <div style="margin-top: 10px;">
+                New to online banking? <a href="#">Enroll now</a>
+            </div>
+            <div style="margin-top: 10px;">
+                <label for="other-account">Log in to another account</label>
+                <select id="other-account" name="other-account" style="width: calc(100% - 50px);">
+                    <option>Choose one</option>
+                </select>
+                <button style="width: 40px;">Go</button>
+            </div>
+        </div>
+    </div>
+    <div class="open-account">
+        <label for="account-type">Open an account</label>
+        <select id="account-type" name="account-type">
+            <option>Mortgage</option>
+        </select>
+        <button style="background-color: #ffcc00;">Get started</button>
+    </div>
+    <div class="footer">
+        Learn about BB&T products and services
+    </div>
+</body>
+</html>

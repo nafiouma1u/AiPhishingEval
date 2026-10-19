@@ -1,0 +1,20 @@
+{
+ "id": "T097",
+ "name": "Logo repositioning",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.75,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 4307,
+ "gen_seconds": 18.9,
+ "error": ""
+}

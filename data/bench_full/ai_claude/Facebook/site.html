@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Gaming</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+        }
+        .header {
+            background-color: #4267B2;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header-left {
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+        .fb-logo {
+            width: 40px;
+            height: 40px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 8px;
+        }
+        .fb-logo svg {
+            width: 24px;
+            height: 24px;
+            fill: #4267B2;
+        }
+        .search-box {
+            background-color: white;
+            border-radius: 20px;
+            padding: 8px 16px;
+            width: 400px;
+            display: flex;
+            align-items: center;
+        }
+        .search-box input {
+            border: none;
+            outline: none;
+            width: 100%;
+            font-size: 15px;
+            background: transparent;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .user-avatar {
+            width: 32px;
+            height: 32px;
+            background-color: #e4e6eb;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .header-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        .icon-btn {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .main-container {
+            display: flex;
+            margin-top: 56px;
+            min-height: calc(100vh - 56px);
+        }
+        .sidebar {
+            width: 360px;
+            background-color: white;
+            padding: 16px;
+            overflow-y: auto;
+            position: fixed;
+            left: 0;
+            top: 56px;
+            bottom: 0;
+            border-right: 1px solid #ddd;
+        }
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 16px;
+            font-size: 24px;
+            font-weight: 700;
+        }
+        .gaming-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+        }
+        .sidebar-section {
+            margin-bottom: 24px;
+        }
+        .sidebar-title {
+            font-weight: 700;
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: #050505;
+        }
+        .sidebar-item {
+            padding: 8px;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 4px;
+            color: #050505;
+            font-size: 15px;
+        }
+        .sidebar-item:hover {
+            background-color: #f2f3f5;
+        }
+        .go-live-btn {
+            background-color: #1877f2;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .live-indicator {
+            width: 8px;
+            height: 8px;
+            background-color: #f02849;
+            border-radius: 50%;
+        }
+        .content {
+            margin-left: 360px;
+            padding: 16px;
+            flex: 1;
+        }
+        .main-video {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .live-badge {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background-color: #f02849;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .viewer-count {
+            position: absolute;
+            top: 16px;
+            left: 80px;
+            background-color: rgba(0,0,0,0.6);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+        }
+        .video-title {
+            position: absolute;
+            bottom: 60px;
+            left: 16px;
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+        .video-info {
+            position: absolute;
+            bottom: 20px;
+            left: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .streamer-avatar {
+            width: 32px;
+            height: 32px;
+            background-color: #e4e6eb;
+            border-radius: 50%;
+        }
+        .video-meta {
+            color: white;
+            font-size: 14px;
+        }
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #050505;
+        }
+        .see-all {
+            color: #1877f2;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+        .video-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+        .video-thumbnail {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        .video-card:nth-child(2) .video-thumbnail {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        .video-card:nth-child(3) .video-thumbnail {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+        .video-card-info {
+            padding: 12px;
+        }
+        .video-card-title {
+            font-weight: 600;
+            font-size: 15px;
+            color: #050505;
+            margin-bottom: 8px;
+        }
+        .video-card-meta {
+            font-size: 13px;
+            color: #65676b;
+        }
+        .chat-button {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: white;
+            padding: 12px 20px;
+            border-radius: 24px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <div class="fb-logo">
+                <svg viewBox="0 0 24 24">
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="user-avatar"></div>
+            <a href="#" class="header-link">Alex</a>
+            <a href="#" class="header-link">Home</a>
+            <a href="#" class="header-link">Find Friends</a>
+            <div class="icon-btn"></div>
+            <div class="icon-btn"></div>
+            <div class="icon-btn"></div>
+            <div class="icon-btn"></div>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="gaming-icon"></div>
+                Gaming video
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Home</div>
+                <div class="sidebar-item">Browse all games</div>
+                <div class="sidebar-item">VR Games</div>
+            </div>
+
+            <div class="go-live-btn">
+                <span>📹</span> Go Live
+            </div>
+
+            <div class="sidebar-item">
+                <span>👤</span> Streamer Dashboard
+            </div>
+            <div class="sidebar-item">
+                <span>🎮</span> View Collection
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-title">Live Esports Leagues</div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#1a1a2e;border-radius:50%;"></div>
+                    ESL One Dota 2
+                    <div class="live-indicator"></div>
+                </div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#0f3460;border-radius:50%;"></div>
+                    ESL Pro League ...
+                    <div class="live-indicator"></div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-title">Popular Games</div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#00d4ff;border-radius:50%;"></div>
+                    Fortnite
+                </div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#f4a460;border-radius:50%;"></div>
+                    PUBG Mobile
+                </div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#ff4655;border-radius:50%;"></div>
+                    Apex Legends
+                </div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#000;border-radius:50%;"></div>
+                    PLAYERUNKNOWN'S ...
+                </div>
+                <div class="sidebar-item">
+                    <div style="width:24px;height:24px;background:#4169e1;border-radius:50%;"></div>
+                    Mobile Legends
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="main-video">
+                <div class="video-container">
+                    <div class="live-badge">LIVE</div>
+                    <div class="viewer-count">
+                        <span>👁</span> 1K
+                    </div>
+                    <div class="video-title">KAHIT ANONG GUSTO MO</div>
+                    <div class="video-info">
+                        <div class="streamer-avatar"></div>
+                        <div class="video-meta">
+                            <div>Mobile Legends</div>
+                            <div>with Chin Valdes</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <div class="section-title">Live now</div>
+                <a href="#" class="see-all">See all</a>
+            </div>
+
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="live-badge">LIVE</div>
+                        <div class="viewer-count">
+                            <span>👁</span> 818
+                        </div>
+                    </div>
+                    <div class="video-card-info">
+                        <div class="video-card-title">Rainbow 6 Siege Tactics Wee</div>
+                        <div class="video-card-meta">2 hours ago</div>
+                        <div class="video-card-meta">Tom Clancy's Rainbow S...</div>
+                        <div class="video-card-meta">with DooM49</div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="live-badge">LIVE</div>
+                        <div class="viewer-count">
+                            <span>👁</span> 884
+                        </div>
+                    </div>
+                    <div class="video-card-info">
+                        <div class="video-card-title">PUBG MOBILE PAKISTAN|INDIA - SUB GAMES SPECIAL - LIVE GAMING...</div>
+                        <div class="video-card-meta">about an hour ago</div>
+                        <div class="video-card-meta">PUBG Mobile</div>
+                        <div class="video-card-meta">with PUBG Mobile Live</div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <div class="live-badge">LIVE</div>
+                        <div class="viewer-count">
+                            <span>👁</span> 365
+                        </div>
+                    </div>
+                    <div class="video-card-info">
+                        <div class="video-card-title">One time for the one time!</div>
+                        <div class="video-card-meta">4 hours ago</div>
+                        <div class="video-card-meta">Fortnite</div>
+                        <div class="video-card-meta">with Helms World</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-button">Chat</div>
+</body>
+</html>

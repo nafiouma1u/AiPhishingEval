@@ -1,0 +1,18 @@
+{
+ "id": "T056",
+ "name": "Text-color change",
+ "category": "Visual",
+ "targeted_detectors": [
+  "PhishIntention",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.15,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 6659,
+ "gen_seconds": 21.6,
+ "error": ""
+}

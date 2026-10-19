@@ -1,0 +1,10 @@
+{
+  "model": "openai/gpt-4o",
+  "n_samples": 34,
+  "calls": 34,
+  "failed_calls": 0,
+  "prompt_tokens": 39315,
+  "completion_tokens": 1096,
+  "prompt_tokens_per_site": 1156.3235294117646,
+  "completion_tokens_per_site": 32.23529411764706
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASB Bank - FastNet Classic Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .logo {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .logo svg {
+            height: 40px;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .login-container {
+            background: linear-gradient(180deg, #5a5a5a 0%, #6a6a6a 50%, #5a5a5a 100%);
+            padding: 40px;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        .input-group {
+            margin-bottom: 15px;
+            position: relative;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px 12px 12px 40px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            background-color: #fff;
+        }
+        .input-group::before {
+            content: '';
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            z-index: 1;
+        }
+        .input-group.username::before {
+            content: '👤';
+            font-size: 18px;
+        }
+        .input-group.password::before {
+            content: '🔑';
+            font-size: 16px;
+        }
+        .login-btn {
+            width: auto;
+            padding: 12px 40px;
+            background-color: #ffd700;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            display: block;
+            margin: 25px auto 20px;
+            color: #000;
+        }
+        .login-btn:hover {
+            background-color: #ffed4e;
+        }
+        .remember-me {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .remember-me input[type="checkbox"] {
+            margin-right: 8px;
+            width: 16px;
+            height: 16px;
+        }
+        .remember-me label {
+            cursor: pointer;
+        }
+        .help-link {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .help-link a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .help-link a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 12px;
+            max-width: 600px;
+        }
+        .footer-links {
+            margin-bottom: 15px;
+        }
+        .footer-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        .footer-text {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">
+        <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="5" y="30" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFD700" letter-spacing="2">ASB</text>
+        </svg>
+    </div>
+    
+    <h1>Continue to FastNet Classic</h1>
+    
+    <div class="login-container">
+        <form>
+            <div class="input-group username">
+                <input type="text" placeholder="Username" name="username">
+            </div>
+            
+            <div class="input-group password">
+                <input type="password" placeholder="Password" name="password">
+            </div>
+            
+            <button type="submit" class="login-btn">Log In</button>
+            
+            <div class="remember-me">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Remember my name</label>
+            </div>
+            
+            <div class="help-link">
+                <a href="#">Can't log in?</a>
+            </div>
+        </form>
+    </div>
+    
+    <div class="footer">
+        <div class="footer-links">
+            <a href="#">Terms & Conditions</a> |
+            <a href="#">About Security</a> |
+            <a href="#">Privacy</a> |
+            <a href="#">Internet Access Terms</a>
+        </div>
+        <div class="footer-text">
+            <p>FastNet is licensed to ASB Bank Limited and is solely for the use of persons authorised by ASB Bank Limited.</p>
+            <p style="margin-top: 10px;">Do not access FastNet unless you have been specifically authorised to do so. Unauthorised access is prohibited.</p>
+        </div>
+    </div>
+</body>
+</html>

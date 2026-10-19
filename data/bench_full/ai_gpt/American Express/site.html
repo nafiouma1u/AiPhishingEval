@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Express</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 50px;
+            height: 30px;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #0073e6;
+            font-weight: bold;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+        }
+        .actions button {
+            background-color: #0073e6;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .main {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1500x500') no-repeat center center;
+            background-size: cover;
+            color: #ffffff;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .login-form {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+        .login-form input, .login-form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+        }
+        .login-form button {
+            width: 100%;
+            background-color: #0073e6;
+            color: #ffffff;
+            border: none;
+            padding: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .login-form a {
+            text-decoration: none;
+            color: #0073e6;
+            display: block;
+            margin-top: 10px;
+        }
+        .cta {
+            text-align: center;
+        }
+        .cta button {
+            background-color: #0073e6;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .cards {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .card {
+            text-align: center;
+        }
+        .card img {
+            width: 150px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 30"><rect width="50" height="30" fill="#0073e6"/><text x="5" y="20" fill="#ffffff" font-size="12" font-weight="bold">AMERICAN EXPRESS</text></svg>
+        </div>
+        <nav>
+            <a href="#">Mon Compte</a>
+            <a href="#">Cartes</a>
+            <a href="#">Voyages</a>
+            <a href="#">Assurances</a>
+            <a href="#">Primes</a>
+            <a href="#">Affaires</a>
+        </nav>
+        <div class="actions">
+            <button>Nous joindre</button>
+            <button>Ouvrir Une Session</button>
+        </div>
+    </header>
+    <div class="main">
+        <div class="login-form">
+            <label for="username">CODE D'UTILISATEUR</label>
+            <input type="text" id="username" placeholder="Code d'utilisateur">
+            <label for="password">MOT DE PASSE</label>
+            <input type="password" id="password" placeholder="Mot de passe">
+            <select>
+                <option>Mon Compte, Cartes</option>
+            </select>
+            <div>
+                <input type="checkbox" id="remember">
+                <label for="remember">Mémoriser mes renseignements</label>
+            </div>
+            <button>Ouvrir une session</button>
+            <a href="#">Code ou mot de passe oublié?</a>
+            <a href="#">Créez un nouveau compte en ligne</a>
+            <a href="#">Activez une nouvelle Carte</a>
+        </div>
+        <div class="cta">
+            <h2>NE RELEVEZ<br>AUCUN DÉFI<br>SANS ELLE</h2>
+            <button>Je m'inscris</button>
+        </div>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Carte adaptée au style de vie">
+            <p>Cartes adaptées au style de vie</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Cartes avec primes voyages">
+            <p>Cartes avec primes voyages</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Cartes avec remise">
+            <p>Cartes avec remise</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Cartes entreprise">
+            <p>Cartes entreprise</p>
+        </div>
+    </div>
+</body>
+</html>

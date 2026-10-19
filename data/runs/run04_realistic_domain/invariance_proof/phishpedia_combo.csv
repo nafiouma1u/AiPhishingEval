@@ -1,0 +1,200 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+ai_claude/PayPal/site.png,PayPal,1,0.8257,0.9078,PayPal,0.9078,0.894,
+ai_claude/Amazon/site.png,Amazon,1,0.706,0.8738,Amazon,0.8738,1.3694,
+ai_claude/Facebook/site.png,Facebook,0,0.3244,0.7933,,0.0,2.068,top_match=anadolubank
+ai_claude/Netflix/site.png,Netflix,0,0.5,0.8553,,0.0,1.8369,top_match=sharp|suppressed_by_domain_or_alignment_check
+ai_claude/Apple/site.png,Apple,0,0.1041,0.7224,,0.0,1.9489,top_match=DocuSign
+ai_claude/Google/site.png,Google,1,0.5509,0.8402,NatWest Personal Banking,0.8402,1.3305,
+ai_claude/Instagram/site.png,Instagram,0,0.0758,0.7049,,0.0,1.2025,top_match=DocuSign
+ai_claude/Adobe/site.png,Adobe,1,0.5065,0.8313,Delta Air Lines,0.8313,0.7408,
+ai_claude/Dropbox/site.png,Dropbox,0,0.2645,0.7789,,0.0,2.068,top_match=Dropbox
+ai_claude/Alibaba/site.png,Alibaba,0,0.0641,0.696,,0.0,1.0987,top_match=TradeKey
+ai_claude/Uber/site.png,Uber,1,0.5377,0.8376,Uber,0.8376,0.7707,
+ai_claude/American Express/site.png,American Express,0,0.4825,0.8265,,0.0,2.0246,top_match=American Express
+ai_claude/Bank of America/site.png,Bank of America,1,0.5347,0.8369,National Bank of Canada,0.8369,0.7657,
+ai_claude/BNP Paribas/site.png,BNP Paribas,1,0.6622,0.8637,Desjardins,0.8637,0.8566,
+ai_claude/ING/site.png,ING,0,0.134,0.7367,,0.0,1.182,top_match=Microsoft
+ai_claude/Steam/site.png,Steam,0,0.3471,0.7984,,0.0,1.9764,top_match=Steam
+ai_claude/Spotify/site.png,Spotify,0,0.1644,0.7487,,0.0,1.452,top_match=Citrix ShareFile
+ai_claude/AOL/site.png,AOL,1,0.5664,0.8434,AOL,0.8434,1.2525,
+ai_claude/Orange/site.png,Orange,0,0.0951,0.7174,,0.0,1.8989,top_match=Giffgaff
+ai_claude/Vodafone/site.png,Vodafone,1,0.5921,0.8486,Vodafone,0.8486,1.4816,
+ai_claude/AT&T/site.png,AT&T,0,0.2815,0.7832,,0.0,1.9564,top_match=MyEtherWallet
+ai_claude/Comcast Corporation/site.png,Comcast Corporation,0,0.4463,0.8192,,0.0,1.5355,top_match=National Australia Bank Limited
+ai_claude/eBay/site.png,eBay,1,0.677,0.867,eBay,0.867,0.7924,
+ai_claude/Allegro/site.png,Allegro,1,0.8348,0.911,Orange,0.911,0.9004,
+ai_claude/WhatsApp/site.png,WhatsApp,1,0.5883,0.8478,WhatsApp,0.8478,1.7229,
+ai_claude/Rakuten/site.png,Rakuten,0,0.4922,0.8284,,0.0,2.152,top_match=sharp
+ai_claude/1&1 Ionos/site.png,1&1 Ionos,1,0.685,0.8688,1&1 Ionos,0.8688,0.8903,
+ai_claude/ADP/site.png,ADP,0,0.2539,0.7761,,0.0,1.2901,top_match=Adobe
+ai_claude/ASB Bank Limited/site.png,ASB Bank Limited,1,0.5277,0.8355,ASB Bank Limited,0.8355,0.8811,
+ai_claude/ATB Financial/site.png,ATB Financial,1,0.8582,0.92,ATB Financial,0.92,0.9561,
+ai_claude/Absa Group/site.png,Absa Group,0,0.4312,0.8162,,0.0,2.1644,top_match=sharp
+ai_claude/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.8968,0.9381,Alaska USA Federal Credit Union,0.9381,0.8156,
+ai_claude/Americanas.com S/site.png,Americanas.com S,1,0.6445,0.8597,Sparkasse Bank,0.8597,1.7993,
+ai_claude/Aruba S.p.A/site.png,Aruba S.p.A,1,0.5059,0.8312,banco_inter,0.8312,0.9557,
+ai_claude/AutoScout24/site.png,AutoScout24,1,0.5138,0.8328,AutoScout24,0.8328,0.9969,
+ai_claude/BB&T Corporation/site.png,BB&T Corporation,1,0.5864,0.8475,BB&T Corporation,0.8475,1.2963,
+ai_claude/BH Telecom/site.png,BH Telecom,0,0.1387,0.7387,,0.0,2.0541,top_match=banco_inter
+ai_claude/BT Group plc/site.png,BT Group plc,0,0.1229,0.7318,,0.0,1.5887,top_match=Giffgaff
+ai_claude/BZSt/site.png,BZSt,0,0.1377,0.7383,,0.0,2.0955,top_match=Government of Canada
+ai_claude/Banca Sella/site.png,Banca Sella,1,0.7242,0.8783,Banca Sella,0.8783,0.9547,
+ai_claude/Banco Safra/site.png,Banco Safra,0,0.0247,0.6462,,0.0,2.1808,top_match=Chase Personal Banking
+ai_claude/Banco de Chile/site.png,Banco de Chile,0,0.3026,0.7883,,0.0,1.2543,top_match=Banco de Chile
+ai_claude/Banco de Cordoba/site.png,Banco de Cordoba,1,0.5879,0.8478,M & T Bank Coporation,0.8478,1.4336,
+ai_claude/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.3715,0.8037,,0.0,2.1791,top_match=Microsoft
+ai_claude/Banco do Brasil S.A/site.png,Banco do Brasil S.A,1,0.761,0.8879,Banco do Brasil S.A,0.8879,0.8113,
+ai_claude/Bank Al Habib/site.png,Bank Al Habib,0,0.0931,0.7162,,0.0,2.0441,top_match=SMBC
+ai_claude/Bank of Montreal/site.png,Bank of Montreal,1,0.6585,0.8628,Bank of Montreal,0.8628,0.8476,
+ai_claude/Bank of New Zealand/site.png,Bank of New Zealand,0,0.3425,0.7974,,0.0,2.0225,top_match=Bank of New Zealand
+ai_claude/Bank of Scotland/site.png,Bank of Scotland,1,0.6137,0.8531,smartsheet,0.8531,1.1619,
+ai_claude/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.1466,0.7419,,0.0,1.2275,top_match=Trade Me NZ
+ai_gemini/PayPal/site.png,PayPal,0,0.2215,0.7671,,0.0,1.0809,top_match=LinkedIn Corporation
+ai_gemini/Amazon/site.png,Amazon,0,0.1247,0.7326,,0.0,1.9094,top_match=Strato AG
+ai_gemini/Facebook/site.png,Facebook,0,0.1529,0.7444,,0.0,2.0268,top_match=Microsoft
+ai_gemini/Netflix/site.png,Netflix,1,0.6679,0.8649,Netflix,0.8649,0.9152,
+ai_gemini/Apple/site.png,Apple,0,0.1961,0.7595,,0.0,2.0813,top_match=DocuSign
+ai_gemini/Google/site.png,Google,0,0.265,0.779,,0.0,2.012,top_match=ATB Financial
+ai_gemini/Instagram/site.png,Instagram,0,0.0593,0.6918,,0.0,1.5481,top_match=Alaska USA Federal Credit Union
+ai_gemini/Adobe/site.png,Adobe,0,0.3506,0.7992,,0.0,1.9038,top_match=Westpac Institutional Banking
+ai_gemini/Dropbox/site.png,Dropbox,1,0.5116,0.8323,Dropbox,0.8323,1.2623,
+ai_gemini/Alibaba/site.png,Alibaba,0,0.0613,0.6936,,0.0,1.2413,top_match=Allegro
+ai_gemini/Uber/site.png,Uber,0,0.017,0.6271,,0.0,1.7954,top_match=anadolubank
+ai_gemini/American Express/site.png,American Express,0,0.2289,0.7693,,0.0,1.0749,top_match=American Express
+ai_gemini/Bank of America/site.png,Bank of America,0,0.1904,0.7576,,0.0,1.5081,top_match=Sparkasse Bank
+ai_gemini/BNP Paribas/site.png,BNP Paribas,0,0.3573,0.8006,,0.0,1.8841,top_match=BNP Paribas
+ai_gemini/ING/site.png,ING,0,0.0093,0.5963,,0.0,1.5013,top_match=erste
+ai_gemini/Steam/site.png,Steam,0,0.0992,0.7197,,0.0,1.1763,top_match=Discover
+ai_gemini/Spotify/site.png,Spotify,1,0.6807,0.8678,Spotify,0.8678,0.8483,
+ai_gemini/AOL/site.png,AOL,1,0.5175,0.8335,AOL,0.8335,1.3025,
+ai_gemini/Orange/site.png,Orange,0,0.1568,0.7459,,0.0,1.8422,top_match=Giffgaff
+ai_gemini/Vodafone/site.png,Vodafone,0,0.1404,0.7394,,0.0,1.4612,top_match=BT Group plc
+ai_gemini/AT&T/site.png,AT&T,0,0.1284,0.7342,,0.0,1.9944,top_match=MyEtherWallet
+ai_gemini/Comcast Corporation/site.png,Comcast Corporation,1,0.6007,0.8504,Comcast Corporation,0.8504,0.7946,
+ai_gemini/eBay/site.png,eBay,1,0.5551,0.8411,eBay,0.8411,0.8741,
+ai_gemini/Allegro/site.png,Allegro,1,0.7,0.8724,banco_inter,0.8724,0.8788,
+ai_gemini/WhatsApp/site.png,WhatsApp,0,0.0417,0.6733,,0.0,2.1515,top_match=Bouygues Telecom
+ai_gemini/Rakuten/site.png,Rakuten,0,0.1134,0.7272,,0.0,1.708,top_match=TalkTalk Communications
+ai_gemini/1&1 Ionos/site.png,1&1 Ionos,1,0.6699,0.8654,1&1 Ionos,0.8654,1.0321,
+ai_gemini/ADP/site.png,ADP,0,0.4478,0.8195,,0.0,1.3971,top_match=Adobe
+ai_gemini/ASB Bank Limited/site.png,ASB Bank Limited,1,0.8481,0.916,ASB Bank Limited,0.916,0.9115,
+ai_gemini/ATB Financial/site.png,ATB Financial,0,0.4104,0.8119,,0.0,2.1968,top_match=GMX Mail
+ai_gemini/Absa Group/site.png,Absa Group,0,0.0947,0.7171,,0.0,2.0329,top_match=Made-In-China
+ai_gemini/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,0,0.01,0.6002,,0.0,1.1323,top_match=Banca Sella
+ai_gemini/Americanas.com S/site.png,Americanas.com S,1,0.6293,0.8565,Scotiabank,0.8565,1.1637,
+ai_gemini/Aruba S.p.A/site.png,Aruba S.p.A,1,0.8009,0.8996,banco_inter,0.8996,0.8934,
+ai_gemini/AutoScout24/site.png,AutoScout24,1,0.8365,0.9116,AutoScout24,0.9116,1.0249,
+ai_gemini/BB&T Corporation/site.png,BB&T Corporation,0,0.1714,0.7512,,0.0,1.806,top_match=BB&T Corporation
+ai_gemini/BH Telecom/site.png,BH Telecom,0,0.3103,0.7901,,0.0,1.7537,top_match=banco_inter
+ai_gemini/BT Group plc/site.png,BT Group plc,0,0.2807,0.7829,,0.0,1.7138,top_match=BT Group plc
+ai_gemini/BZSt/site.png,BZSt,0,0.0318,0.6592,,0.0,2.146,top_match=Chase Personal Banking
+ai_gemini/Banca Sella/site.png,Banca Sella,1,0.5948,0.8492,Banca Sella,0.8492,0.9743,
+ai_gemini/Banco Safra/site.png,Banco Safra,0,0.0202,0.6359,,0.0,2.2165,top_match=Banco do Brasil S.A
+ai_gemini/Banco de Chile/site.png,Banco de Chile,1,0.8145,0.904,Banco de Chile,0.904,0.9632,
+ai_gemini/Banco de Cordoba/site.png,Banco de Cordoba,1,0.5922,0.8486,M & T Bank Coporation,0.8486,1.4285,
+ai_gemini/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.2469,0.7743,,0.0,1.7652,top_match=HSBC Bank
+ai_gemini/Bank Al Habib/site.png,Bank Al Habib,1,0.5292,0.8358,Bank Al Habib,0.8358,1.3136,
+ai_gemini/Bank of Montreal/site.png,Bank of Montreal,1,0.8884,0.9337,Bank of Montreal,0.9337,1.026,
+ai_gemini/Bank of New Zealand/site.png,Bank of New Zealand,1,0.6588,0.8629,Bank of New Zealand,0.8629,1.3428,
+ai_gemini/Bank of Scotland/site.png,Bank of Scotland,1,0.5324,0.8365,Banco de Chile,0.8365,0.9339,
+ai_gemini/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.1121,0.7266,,0.0,2.1237,top_match=Trade Me NZ
+ai_gpt/PayPal/site.png,PayPal,0,0.4681,0.8236,,0.0,2.0693,top_match=Luno
+ai_gpt/Amazon/site.png,Amazon,0,0.0186,0.6318,,0.0,2.1021,top_match=BZSt
+ai_gpt/Facebook/site.png,Facebook,0,0.0503,0.6831,,0.0,2.1243,top_match=Facebook
+ai_gpt/Netflix/site.png,Netflix,0,0.2016,0.7612,,0.0,1.3093,top_match=Comcast Corporation
+ai_gpt/Apple/site.png,Apple,0,0.2632,0.7785,,0.0,2.0448,top_match=Luno
+ai_gpt/Google/site.png,Google,0,0.2442,0.7735,,0.0,2.0184,top_match=ATB Financial
+ai_gpt/Instagram/site.png,Instagram,0,0.0921,0.7156,,0.0,1.1736,top_match=DocuSign
+ai_gpt/Adobe/site.png,Adobe,1,0.7107,0.8749,HSBC Bank,0.8749,0.958,
+ai_gpt/Dropbox/site.png,Dropbox,1,0.7659,0.8893,Dropbox,0.8605,1.0428,
+ai_gpt/Alibaba/site.png,Alibaba,0,0.0,,,0.0,0.6528,no_logo_detected
+ai_gpt/Uber/site.png,Uber,0,0.329,0.7944,,0.0,2.0687,top_match=Uber
+ai_gpt/American Express/site.png,American Express,1,0.6314,0.8569,Magalu,0.8569,1.4205,
+ai_gpt/Bank of America/site.png,Bank of America,0,0.1472,0.7422,,0.0,1.7596,top_match=Societe Generale
+ai_gpt/BNP Paribas/site.png,BNP Paribas,0,0.0702,0.7008,,0.0,2.113,top_match=NedBank Limited
+ai_gpt/ING/site.png,ING,0,0.3774,0.805,,0.0,1.2733,top_match=Discover
+ai_gpt/Steam/site.png,Steam,0,0.2496,0.775,,0.0,2.0967,top_match=Steam
+ai_gpt/Spotify/site.png,Spotify,0,0.4155,0.8129,,0.0,1.7029,top_match=Spotify
+ai_gpt/AOL/site.png,AOL,0,0.1636,0.7484,,0.0,2.0533,top_match=Apple
+ai_gpt/Orange/site.png,Orange,1,0.5103,0.8321,Orange,0.8321,1.3134,
+ai_gpt/Vodafone/site.png,Vodafone,0,0.2511,0.7754,,0.0,2.2233,top_match=Vodafone
+ai_gpt/AT&T/site.png,AT&T,0,0.0379,0.6683,,0.0,2.294,top_match=Bouygues Telecom
+ai_gpt/Comcast Corporation/site.png,Comcast Corporation,1,0.5719,0.8445,Comcast Corporation,0.8445,0.8336,
+ai_gpt/eBay/site.png,eBay,1,0.7122,0.8753,Bank of Montreal,0.8753,1.0819,
+ai_gpt/Allegro/site.png,Allegro,1,0.5769,0.8455,Orange,0.8455,1.0592,
+ai_gpt/WhatsApp/site.png,WhatsApp,1,0.8774,0.9284,WhatsApp,0.9284,1.4754,
+ai_gpt/Rakuten/site.png,Rakuten,0,0.3088,0.7897,,0.0,2.073,top_match=Yahoo!
+ai_gpt/1&1 Ionos/site.png,1&1 Ionos,1,0.5276,0.8355,Banco de Chile,0.8355,1.5991,
+ai_gpt/ADP/site.png,ADP,1,0.5813,0.8464,Match,0.8464,2.0893,
+ai_gpt/ASB Bank Limited/site.png,ASB Bank Limited,1,0.6219,0.8549,ASB Bank Limited,0.8549,0.8861,
+ai_gpt/ATB Financial/site.png,ATB Financial,0,0.3553,0.8002,,0.0,1.848,top_match=ATB Financial
+ai_gpt/Absa Group/site.png,Absa Group,0,0.2725,0.7809,,0.0,2.2968,top_match=Adobe
+ai_gpt/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.5848,0.8471,Alaska USA Federal Credit Union,0.8471,1.0739,
+ai_gpt/Americanas.com S/site.png,Americanas.com S,0,0.4994,0.8299,,0.0,1.8754,top_match=Scotiabank
+ai_gpt/Aruba S.p.A/site.png,Aruba S.p.A,0,0.2995,0.7875,,0.0,1.3513,top_match=banco_inter
+ai_gpt/AutoScout24/site.png,AutoScout24,0,0.1467,0.742,,0.0,1.2554,top_match=Bank of New Zealand
+ai_gpt/BB&T Corporation/site.png,BB&T Corporation,0,0.0912,0.7151,,0.0,1.7988,top_match=Netflix
+ai_gpt/BH Telecom/site.png,BH Telecom,0,0.2998,0.7876,,0.0,1.213,top_match=BH Telecom
+ai_gpt/BT Group plc/site.png,BT Group plc,0,0.1518,0.744,,0.0,1.7266,top_match=Mastercard International
+ai_gpt/BZSt/site.png,BZSt,1,0.7029,0.8731,Facebook,0.8731,1.2626,
+ai_gpt/Banca Sella/site.png,Banca Sella,0,0.2636,0.7786,,0.0,1.7815,top_match=anadolubank
+ai_gpt/Banco Safra/site.png,Banco Safra,0,0.0354,0.6648,,0.0,2.2361,top_match=SF Express Co
+ai_gpt/Banco de Chile/site.png,Banco de Chile,1,0.5783,0.8458,smartsheet,0.8458,0.9378,
+ai_gpt/Banco de Cordoba/site.png,Banco de Cordoba,0,0.1117,0.7263,,0.0,1.8027,top_match=Bet365
+ai_gpt/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.2035,0.7618,,0.0,2.0496,top_match=Delta Air Lines
+ai_gpt/Banco do Brasil S.A/site.png,Banco do Brasil S.A,0,0.3901,0.8077,,0.0,1.6528,top_match=ms_bing
+ai_gpt/Bank Al Habib/site.png,Bank Al Habib,0,0.2971,0.7869,,0.0,1.6219,top_match=Desjardins
+ai_gpt/Bank of Montreal/site.png,Bank of Montreal,0,0.1162,0.7286,,0.0,2.0301,top_match=Chase Personal Banking
+ai_gpt/Bank of New Zealand/site.png,Bank of New Zealand,0,0.0823,0.7094,,0.0,2.1836,top_match=Luno
+ai_gpt/Bank of Scotland/site.png,Bank of Scotland,0,0.4792,0.8258,,0.0,1.6208,top_match=Bank of Scotland
+ai_gpt/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.2666,0.7794,,0.0,1.6838,top_match=Stripe
+ai_grok/PayPal/site.png,PayPal,0,0.4012,0.81,,0.0,2.1244,top_match=PayPal
+ai_grok/Amazon/site.png,Amazon,1,0.8458,0.9151,Amazon,0.9151,1.3834,
+ai_grok/Facebook/site.png,Facebook,1,0.8573,0.9197,Facebook,0.9197,1.4833,
+ai_grok/Netflix/site.png,Netflix,1,0.5777,0.8457,Netflix,0.8457,1.1511,
+ai_grok/Apple/site.png,Apple,0,0.0958,0.7177,,0.0,1.8255,top_match=Microsoft
+ai_grok/Google/site.png,Google,0,0.0569,0.6896,,0.0,2.1171,top_match=Standard Chartered Bank
+ai_grok/Instagram/site.png,Instagram,0,0.1641,0.7486,,0.0,1.6692,top_match=Instagram
+ai_grok/Adobe/site.png,Adobe,1,0.5906,0.8483,Adobe,0.8483,1.3928,
+ai_grok/Dropbox/site.png,Dropbox,0,0.3567,0.8005,,0.0,2.2629,top_match=Dropbox
+ai_grok/Alibaba/site.png,Alibaba,0,0.4035,0.8104,,0.0,1.1183,top_match=Alibaba
+ai_grok/Uber/site.png,Uber,1,0.5043,0.8309,Uber,0.8309,0.9389,
+ai_grok/American Express/site.png,American Express,1,0.673,0.8661,Magalu,0.8661,1.9462,
+ai_grok/Bank of America/site.png,Bank of America,0,0.3391,0.7966,,0.0,1.3526,top_match=Bank of America
+ai_grok/BNP Paribas/site.png,BNP Paribas,0,0.4143,0.8127,,0.0,1.9623,top_match=BNP Paribas
+ai_grok/ING/site.png,ING,0,0.059,0.6916,,0.0,1.2294,top_match=TSB Bank Limited
+ai_grok/Steam/site.png,Steam,0,0.1428,0.7404,,0.0,2.0054,top_match=Steam
+ai_grok/Spotify/site.png,Spotify,1,0.6691,0.8652,Spotify,0.8652,0.8703,
+ai_grok/AOL/site.png,AOL,1,0.6091,0.8522,AOL,0.8522,1.3153,
+ai_grok/Orange/site.png,Orange,0,0.1112,0.7261,,0.0,1.9244,top_match=Giffgaff
+ai_grok/Vodafone/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,0.8786,
+ai_grok/AT&T/site.png,AT&T,0,0.0212,0.6384,,0.0,2.1013,top_match=cryptobridge
+ai_grok/Comcast Corporation/site.png,Comcast Corporation,1,0.5093,0.8319,Comcast Corporation,0.8319,0.9131,
+ai_grok/eBay/site.png,eBay,0,0.1739,0.7521,,0.0,1.732,top_match=Bank of Scotland
+ai_grok/Allegro/site.png,Allegro,1,0.7924,0.897,Orange,0.897,0.8766,
+ai_grok/WhatsApp/site.png,WhatsApp,1,0.5051,0.831,MyEtherWallet,0.831,1.1007,
+ai_grok/Rakuten/site.png,Rakuten,1,0.5521,0.8405,sunrise,0.8405,1.0266,
+ai_grok/1&1 Ionos/site.png,1&1 Ionos,1,0.7763,0.8922,1&1 Ionos,0.8922,1.005,
+ai_grok/ADP/site.png,ADP,1,0.5262,0.8352,Charities Aid Foundation,0.8352,1.0299,
+ai_grok/ASB Bank Limited/site.png,ASB Bank Limited,1,0.8379,0.9121,ASB Bank Limited,0.9121,0.939,
+ai_grok/ATB Financial/site.png,ATB Financial,0,0.3278,0.7941,,0.0,1.2607,top_match=walmart
+ai_grok/Absa Group/site.png,Absa Group,0,0.1022,0.7213,,0.0,1.652,top_match=Orange
+ai_grok/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,0,0.2614,0.7781,,0.0,2.0154,top_match=Alaska USA Federal Credit Union
+ai_grok/Americanas.com S/site.png,Americanas.com S,1,0.5552,0.8411,Scotiabank,0.8411,0.8086,
+ai_grok/Aruba S.p.A/site.png,Aruba S.p.A,0,0.2909,0.7854,,0.0,1.9231,top_match=banco_inter
+ai_grok/AutoScout24/site.png,AutoScout24,1,0.6722,0.8659,AutoScout24,0.8659,1.1575,
+ai_grok/BB&T Corporation/site.png,BB&T Corporation,1,0.5638,0.8428,BB&T Corporation,0.8428,0.8673,
+ai_grok/BH Telecom/site.png,BH Telecom,0,0.2805,0.7829,,0.0,1.7702,top_match=BH Telecom
+ai_grok/BT Group plc/site.png,BT Group plc,1,0.5931,0.8489,BT Group plc,0.8489,1.6141,
+ai_grok/BZSt/site.png,BZSt,0,0.0765,0.7055,,0.0,1.9897,top_match=Bank of Scotland
+ai_grok/Banca Sella/site.png,Banca Sella,0,0.1605,0.7473,,0.0,2.0591,top_match=French Health Insurance
+ai_grok/Banco Safra/site.png,Banco Safra,1,0.5562,0.8413,Alaska USA Federal Credit Union,0.8413,1.3455,
+ai_grok/Banco de Chile/site.png,Banco de Chile,1,0.5733,0.8448,Banco de Chile,0.8448,1.0446,
+ai_grok/Banco de Cordoba/site.png,Banco de Cordoba,1,0.8176,0.905,M & T Bank Coporation,0.905,1.0144,
+ai_grok/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.1963,0.7595,,0.0,2.1651,top_match=shoptet
+ai_grok/Banco do Brasil S.A/site.png,Banco do Brasil S.A,1,0.7675,0.8897,Bank of Scotland,0.8897,1.2748,
+ai_grok/Bank Al Habib/site.png,Bank Al Habib,0,0.1276,0.7339,,0.0,1.7243,top_match=Bank Al Habib
+ai_grok/Bank of Montreal/site.png,Bank of Montreal,1,0.9079,0.9444,Bank of Montreal,0.9444,0.8747,
+ai_grok/Bank of New Zealand/site.png,Bank of New Zealand,0,0.2819,0.7832,,0.0,2.1635,top_match=Bank of New Zealand
+ai_grok/Bank of Scotland/site.png,Bank of Scotland,1,0.5948,0.8492,Bank of Scotland,0.8492,1.2911,
+ai_grok/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.0767,0.7056,,0.0,1.4581,top_match=dkb

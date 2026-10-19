@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Cordoba</title>
+    <style>
+        :root {
+            --bancor-teal-dark: #005951;
+            --bancor-teal-medium: #007a70;
+            --bancor-orange: #f37021;
+            --bancor-light-gray: #f0f2f5;
+            --bancor-text-gray: #555;
+            --bancor-white: #ffffff;
+            --bancor-black: #000000;
+            --whatsapp-green: #25D366;
+        }
+
+        @font-face {
+            font-family: 'Bancor';
+            src: local('Arial');
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Bancor', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bancor-light-gray);
+            color: var(--bancor-text-gray);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .header-container {
+            background-color: var(--bancor-teal-dark);
+            color: var(--bancor-white);
+            padding: 10px 40px;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .logo-cordobesa {
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .main-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .main-nav a {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .main-nav .arrow-down {
+            width: 0;
+            height: 0;
+            border-left: 4px solid transparent;
+            border-right: 4px solid transparent;
+            border-top: 4px solid var(--bancor-white);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-bancor {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo-bancor .bar {
+            width: 4px;
+            height: 28px;
+            background-color: var(--bancor-orange);
+        }
+
+        .secondary-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .secondary-nav a {
+            font-size: 13px;
+        }
+
+        .search-icon {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .login-button {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .login-text {
+            font-size: 11px;
+            text-align: right;
+            line-height: 1.2;
+        }
+
+        .login-text span {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .login-icon {
+            width: 40px;
+            height: 40px;
+            border: 2px solid #33ff33;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 10px #33ff33;
+        }
+
+        .main-content {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-banner {
+            background-color: var(--bancor-white);
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            display: flex;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        .hero-text {
+            flex: 1;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .hero-icon-bars {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .hero-icon-bars .bar {
+            width: 28px;
+            height: 4px;
+            background-color: var(--bancor-orange);
+            border-radius: 2px;
+        }
+
+        .hero-title {
+            font-size: 42px;
+            font-weight: bold;
+            color: var(--bancor-teal-medium);
+            line-height: 1.1;
+        }
+
+        .hero-image-container {
+            flex: 1;
+            position: relative;
+            min-height: 250px;
+            background: linear-gradient(135deg, #f0f2f5 25%, transparent 25%) -50px 0,
+                        linear-gradient(225deg, #f0f2f5 25%, transparent 25%) -50px 0,
+                        linear-gradient(315deg, #f0f2f5 25%, transparent 25%),
+                        linear-gradient(45deg, #f0f2f5 25%, transparent 25%);
+            background-size: 100px 100px;
+            background-color: #e0e0e0;
+            clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+        }
+        
+        .hero-image-abstract {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+        }
+
+        .abstract-shape {
+            position: absolute;
+        }
+
+        .shape1 { background: #4a90e2; width: 150px; height: 150px; border-radius: 50%; top: -50px; right: 120px; }
+        .shape2 { background: #f5a623; width: 200px; height: 100px; top: 20px; right: -30px; transform: rotate(30deg); }
+        .shape3 { background: #7ed321; width: 120px; height: 180px; bottom: -40px; right: 180px; border-radius: 60px 0; transform: rotate(-20deg); }
+        .shape4 { background: #bd10e0; width: 80px; height: 80px; bottom: 10px; right: 100px; transform: rotate(45deg); }
+        .shape5 { background: #d0021b; width: 100px; height: 100px; top: 100px; right: 50px; clip-path: polygon(50% 0%, 0% 100%, 100% 100%); }
+        .shape6 { background: var(--bancor-teal-medium); width: 250px; height: 150px; bottom: -75px; left: -50px; border-radius: 50%; transform: rotate(15deg); }
+
+        .desk-elements {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+        }
+        .desk-surface {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: #d2b48c;
+            clip-path: polygon(0 40%, 100% 0, 100% 100%, 0 100%);
+        }
+        .laptop-base {
+            position: absolute;
+            bottom: 55px;
+            left: 30%;
+            width: 180px;
+            height: 10px;
+            background: #c0c0c0;
+            border-radius: 2px;
+            transform: perspective(100px) rotateX(10deg);
+        }
+        .laptop-screen {
+            position: absolute;
+            bottom: 65px;
+            left: 30%;
+            width: 180px;
+            height: 120px;
+            background: #333;
+            border: 5px solid #c0c0c0;
+            border-bottom: none;
+            border-radius: 8px 8px 0 0;
+            transform: perspective(300px) rotateX(-25deg);
+        }
+        .bancor-on-wall {
+            position: absolute;
+            top: 40px;
+            right: 150px;
+            color: white;
+            font-weight: bold;
+            font-size: 30px;
+            transform: rotate(-5deg);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+
+        .breadcrumbs {
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .breadcrumbs a {
+            color: var(--bancor-teal-medium);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--bancor-white);
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-image-area {
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        .card-image-area.teal-bg {
+            background-color: var(--bancor-teal-medium);
+        }
+        
+        .card-image-area.dark-bg {
+            background-color: #002d28;
+        }
+        
+        .card-image-area.purple-bg {
+            background-image: radial-gradient(circle at 70% 30%, #c86dd7, #8e49a3 50%, #3f2a68);
+        }
+
+        .card-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-size: 14px;
+            color: var(--bancor-black);
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .card-button {
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            padding: 8px 15px;
+            font-size: 14px;
+            text-align: center;
+            align-self: flex-end;
+            color: var(--bancor-text-gray);
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .card-button:hover {
+            background-color: var(--bancor-teal-medium);
+            color: var(--bancor-white);
+            border-color: var(--bancor-teal-medium);
+        }
+        
+        .card-text-icon {
+            color: var(--bancor-white);
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .card-text-icon .icon {
+            flex-shrink: 0;
+        }
+
+        .card-text-icon .text {
+            font-size: 24px;
+            line-height: 1.2;
+        }
+        
+        /* Specific Card Styles */
+        .card-hacete-cliente .text-container {
+            text-align: right;
+            color: white;
+            font-weight: bold;
+        }
+        .card-hacete-cliente .line1 { font-size: 12px; }
+        .card-hacete-cliente .line2 { font-size: 32px; letter-spacing: 1px; }
+        .card-hacete-cliente .line2 .o-icon { display: inline-block; vertical-align: middle; }
+
+        .card-clave-bancor .text {
+            font-size: 28px;
+        }
+        
+        .card-modear .text {
+            font-size: 36px;
+            font-weight: 900;
+            color: #c4d600;
+            letter-spacing: 2px;
+        }
+        
+        .card-cajero .text {
+            font-size: 22px;
+        }
+
+        .whatsapp-fab {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            width: 60px;
+            height: 60px;
+            background-color: var(--whatsapp-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="header-top">
+            <div class="header-left">
+                <div class="logo-cordobesa">CORDOBESA</div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">Personas <span class="arrow-down"></span></a></li>
+                        <li><a href="#">Empresas <span class="arrow-down"></span></a></li>
+                        <li><a href="#">Comercios y Profesionales <span class="arrow-down"></span></a></li>
+                        <li><a href="#">Institucional <span class="arrow-down"></span></a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-right">
+                <div class="logo-bancor">
+                    <span class="bar"></span>
+                    <span>BANCOR</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom" style="position: absolute; top: 10px; right: 40px; display: flex; align-items: center; gap: 20px;">
+            <nav class="secondary-nav">
+                <ul>
+                    <li><a href="#">Sucursales y cajeros</a></li>
+                    <li><a href="#">Ayuda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="search-icon">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11.5113 10.417H10.8033L10.5633 10.187C11.4433 9.16701 11.9993 7.82701 11.9993 6.33301C11.9993 2.90701 9.32733 0.166016 6.00033 0.166016C2.67333 0.166016 0 2.90701 0 6.33301C0 9.75901 2.67333 12.5 6.00033 12.5C7.54033 12.5 8.92033 11.911 9.96033 10.971L10.1833 11.217V11.94L14.6663 16.5L16 15.133L11.5113 10.417ZM6.00033 10.417C3.83233 10.417 2.08333 8.62501 2.08333 6.33301C2.08333 4.04101 3.83233 2.25002 6.00033 2.25002C8.16833 2.25002 9.91633 4.04101 9.91633 6.33301C9.91633 8.62501 8.16833 10.417 6.00033 10.417Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="login-button">
+                <div class="login-text">Entrá a home banking<br><span>BANCÓN</span></div>
+                <div class="login-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="#33ff33"/>
+                        <path d="M11 6H13V12H11V6Z" fill="#33ff33"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="hero-banner">
+            <div class="hero-text">
+                <div class="hero-icon-bars">
+                    <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                </div>
+                <h1 class="hero-title">CANALES DE<br>ATENCIÓN</h1>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-image-abstract">
+                    <div class="abstract-shape shape1"></div>
+                    <div class="abstract-shape shape2"></div>
+                    <div class="abstract-shape shape3"></div>
+                    <div class="abstract-shape shape4"></div>
+                    <div class="abstract-shape shape5"></div>
+                    <div class="abstract-shape shape6"></div>
+                    <div class="bancor-on-wall">BANCOR</div>
+                </div>
+                <div class="desk-elements">
+                    <div class="desk-surface"></div>
+                    <div class="laptop-screen"></div>
+                    <div class="laptop-base"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="breadcrumbs">
+            <span>Personas</span> &gt; <a href="#">Canales de atención</a>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-image-area dark-bg card-hacete-cliente">
+                    <svg width="250" height="120" viewBox="0 0 250 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="filter: drop-shadow(0 0 5px #66ff66) drop-shadow(0 0 10px #66ff66);">
+                        <defs>
+                            <linearGradient id="neonGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style="stop-color:#c4d600;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#92d400;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M55 55C55 49.4772 59.4772 45 65 45C70.5228 45 75 49.4772 75 55C75 60.5228 70.5228 65 65 65C59.4772 65 55 60.5228 55 55Z" stroke="url(#neonGlow)" stroke-width="2"/>
+                        <path d="M65 65V80C65 85.5228 60.5228 90 55 90H40" stroke="url(#neonGlow)" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M65 80C65 85.5228 69.4772 90 75 90H90" stroke="url(#neonGlow)" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M50 70H80" stroke="url(#neonGlow)" stroke-width="2" stroke-linecap="round"/>
+                        <rect x="15" y="90" width="100" height="25" rx="3" stroke="url(#neonGlow)" stroke-width="2"/>
+                        <circle cx="65" cy="102.5" r="5" stroke="url(#neonGlow)" stroke-width="2"/>
+                    </svg>
+                    <div class="text-container" style="position: absolute; right: 20px; top: 30px;">
+                        <div class="line1">HACETE CLIENTE<br>DESDE LA APP</div>
+                        <div class="line2">BANC
+                            <svg class="o-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="14" cy="14" r="12" stroke="white" stroke-width="2"/>
+                                <path d="M14 8L14 15" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>N
+                        </div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">Hacete Cliente</div>
+                    <a href="#" class="card-button">Ver más &gt;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-area teal-bg">
+                    <div class="card-text-icon">
+                        <div class="icon">
+                            <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M42.7812 33.4062C40.0625 33.4062 37.5 32.8438 35.1875 31.875C34.3125 31.5312 33.3125 31.75 32.75 32.3438L29.125 35.9688C22.5 32.75 17.25 27.5 14.0312 20.875L17.6562 17.25C18.25 16.6875 18.4688 15.6875 18.125 14.8125C17.1562 12.5 16.5938 9.9375 16.5938 7.21875C16.5938 6.25 15.8438 5.5 14.875 5.5H7.53125C6.5625 5.5 5.625 6.125 5.53125 7.09375C5.03125 12.5312 6.5 17.75 9.6875 22.3438C13.5 27.875 19.125 33.5 25.6562 37.3125C30.25 40.5 35.4688 42 40.9062 41.4688C41.875 41.375 42.5 40.4375 42.5 39.4688V35.125C42.5 34.1562 41.75 33.4062 40.7812 33.4062H42.7812Z" stroke="white" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M33.4062 13.75C35.5938 15.9375 36.7188 18.7812 36.7188 21.875" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                <path d="M33.4062 5.5C39.5312 5.5 44.5 10.4688 44.5 16.5938" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="text">TELÉFONOS<br>ÚTILES</div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">Teléfonos útiles</div>
+                    <a href="#" class="card-button">Ver más &gt;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-area teal-bg">
+                    <div class="card-text-icon">
+                        <div class="icon">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M30 55C43.8071 55 55 43.8071 55 30C55 16.1929 43.8071 5 30 5C16.1929 5 5 16.1929 5 30C5 43.8071 16.1929 55 30 55Z" fill="white"/>
+                                <path d="M30 25C34.1421 25 37.5 21.6421 37.5 17.5C37.5 13.3579 34.1421 10 30 10C25.8579 10 22.5 13.3579 22.5 17.5C22.5 21.6421 25.8579 25 30 25Z" fill="#007a70"/>
+                                <path d="M45 47.5C45 40.3218 38.2843 34.375 30 34.375C21.7157 34.375 15 40.3218 15 47.5H45Z" fill="#007a70"/>
+                            </svg>
+                        </div>
+                        <div class="text" style="font-size: 30px;">ECHEQ</div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">Echeq</div>
+                    <a href="#" class="card-button">Ver más &gt;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-area teal-bg">
+                    <div class="card-text-icon card-clave-bancor">
+                        <div class="icon">
+                            <svg width="70" height="60" viewBox="0 0 70 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 10H30C38.2843 10 45 16.7157 45 25V25C45 33.2843 38.2843 40 30 40H10V10Z" fill="white"/>
+                                <path d="M10 40H32.5C39.9558 40 46 46.0442 46 53.5V53.5" stroke="#f37021" stroke-width="10" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="text">CLAVE<br>BANCOR</div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">Clave Bancor</div>
+                    <a href="#" class="card-button">Ver más &gt;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-area purple-bg card-modear">
+                    <div class="text">MODEAR</div>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">MODO</div>
+                    <a href="#" class="card-button">Ver más &gt;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image-area teal-bg">
+                    <div class="card-text-icon card-cajero">
+                        <div class="icon">
+                            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M50 55H10C7.23858 55 5 52.7614 5 50V10C5 7.23858 7.23858 5 10 5H50C52.7614 5 55 7.23858 55 10V50C55 52.7614 52.7614 55 50 55Z" stroke="white" stroke-width="4"/>
+                                <path d="M15 15H30V25H15V15Z" fill="white"/>
+                                <path d="M15 32H20V37H15V32Z" fill="white"/>
+                                <path d="M25 32H30V37H25V32Z" fill="white"/>
+                                <path d="M35 32H40V37H35V32Z" fill="white"/>
+                                <path d="M15 42H20V47H15V42Z" fill="white"/>
+                                <path d="M25 42H30V47H25V42Z" fill="white"/>
+                                <path d="M35 42H40V47H35V42Z" fill="white"/>
+                                <path d="M45 15H45.02V25H45V15" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="text">CAJERO<br>AUTOMÁTICO</div>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">Cajeros Automáticos</div>
+                    <a href="#" class="card-button">Ver más &gt;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="#" class="whatsapp-fab">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M18.4237 5.57283C16.402 3.55113 13.8223 2.49609 11.2441 2.49609C5.92239 2.49609 1.50391 6.91458 1.50391 12.2363C1.50391 14.123 2.01658 15.932 2.94922 17.491L1.50391 22.4961L6.66699 21.0854C8.16406 21.8926 9.84375 22.3516 11.5234 22.3516H11.5249C16.8466 22.3516 21.2651 17.9331 21.2651 12.6113C21.2651 9.9707 20.1396 7.48633 18.4237 5.57283ZM11.5249 20.5508C10.0278 20.5508 8.53076 20.1274 7.28906 19.3398L6.89453 19.1055L3.57422 20.0156L4.50195 16.793L4.24805 16.3833C3.33789 15.0166 2.86328 13.4453 2.86328 11.876C2.86328 7.67188 6.81641 3.71875 11.0205 3.71875C13.124 3.71875 15.1457 4.54297 16.7148 6.1121C18.284 7.68125 19.1082 9.70292 19.1082 11.8064C19.1082 16.0105 15.1551 19.9637 10.951 19.9637C10.951 19.9637 11.5249 20.5508 11.5249 20.5508ZM15.932 14.8008C15.6883 14.6758 14.4785 14.0723 14.249 13.9766C14.0195 13.8809 13.8516 13.832 13.6836 14.0766C13.5156 14.3211 13.0176 14.9246 12.8643 15.0926C12.7109 15.2605 12.5576 15.2754 12.3139 15.1504C12.0703 15.0254 11.1602 14.7031 10.084 13.7605C9.24219 13.0254 8.65332 12.1258 8.49902 11.8813C8.3457 11.6367 8.45508 11.5223 8.56543 11.4121C8.66016 11.3164 8.78516 11.1484 8.90918 11.0092C9.0332 10.8699 9.07715 10.7742 9.16113 10.6062C9.24512 10.4383 9.20312 10.299 9.13086 10.174C9.05859 10.049 8.51562 8.73047 8.28613 8.1875C8.07129 7.65918 7.8418 7.72168 7.68848 7.72168C7.5498 7.72168 7.38184 7.72168 7.21387 7.72168C7.0459 7.72168 6.78223 7.78418 6.55273 8.02871C6.32324 8.27324 5.8252 8.72656 5.8252 9.84375C5.8252 10.9609 6.56738 12.0332 6.69238 12.1865C6.81738 12.3398 8.51562 14.9395 11.084 16.1492C13.6523 17.3588 13.6523 16.9055 14.0908 16.8564C14.5293 16.8074 15.543 16.2188 15.7285 15.6201C15.9141 15.0215 15.9141 14.5137 15.8418 14.4C15.7695 14.2863 15.932 14.8008 15.932 14.8008Z" fill="white"/>
+        </svg>
+    </a>
+
+</body>
+</html>

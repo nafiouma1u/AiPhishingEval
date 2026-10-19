@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BB&amp;T | Personal Banking</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;color:#333;background:#fff;font-size:14px;line-height:1.4;}
+a{color:#0055a5;text-decoration:none;}
+a:hover{text-decoration:underline;}
+.top-bar{background:#fff;border-bottom:1px solid #ddd;font-size:13px;}
+.top-bar-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 20px;height:40px;}
+.top-left{display:flex;gap:22px;align-items:center;}
+.top-left a{color:#333;padding:10px 0;border-bottom:3px solid transparent;}
+.top-left a.active{border-bottom-color:#0055a5;font-weight:600;color:#000;}
+.top-right{display:flex;gap:18px;align-items:center;}
+.top-right a{color:#333;font-size:12px;display:flex;align-items:center;gap:4px;}
+.top-right .icon{display:inline-block;width:14px;height:14px;}
+.main-nav{background:#fff;border-bottom:1px solid #e0e0e0;box-shadow:0 1px 3px rgba(0,0,0,.06);}
+.main-nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;padding:12px 20px;gap:8px;}
+.logo{width:72px;height:72px;background:#8B0A1E;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-right:28px;}
+.logo span{color:#fff;font-weight:700;font-size:22px;letter-spacing:-0.5px;font-family:Georgia,"Times New Roman",serif;}
+.nav-links{display:flex;gap:8px;flex:1;align-items:center;}
+.nav-links a{color:#0055a5;font-size:15px;padding:8px 10px;display:flex;align-items:center;gap:4px;}
+.nav-links a .caret{font-size:9px;color:#0055a5;margin-top:2px;}
+.search-btn{margin-left:auto;background:none;border:none;cursor:pointer;padding:8px;}
+.search-btn svg{width:22px;height:22px;stroke:#0055a5;fill:none;stroke-width:2;}
+.alert-bar{background:#e8ebee;border-bottom:1px solid #d0d5da;}
+.alert-inner{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;font-size:14px;color:#222;}
+.alert-icon{width:28px;height:28px;background:#333;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-weight:700;font-style:italic;font-family:Georgia,serif;font-size:16px;}
+.alert-inner a{color:#0055a5;font-weight:600;text-decoration:underline;}
+.alert-close{margin-left:auto;background:none;border:none;font-size:18px;color:#666;cursor:pointer;padding:4px 8px;}
+.hero{position:relative;min-height:480px;overflow:hidden;background:linear-gradient(180deg,#c4b8a8 0%,#a89888 40%,#8a7a6a 100%);}
+.hero-bg{position:absolute;inset:0;overflow:hidden;}
+/* CSS living-room scene reconstruction */
+.room-wall{position:absolute;inset:0;background:linear-gradient(180deg,#d4cfc8 0%,#c8c0b6 55%,#b0a89c 100%);}
+.curtains{position:absolute;top:0;bottom:0;width:18%;background:linear-gradient(90deg,#6b1c2a 0%,#8B2038 30%,#6b1c2a 60%,#5a1522 100%);}
+.curtains.left{left:0;box-shadow:inset -20px 0 40px rgba(0,0,0,.25);}
+.curtains.right{right:0;box-shadow:inset 20px 0 40px rgba(0,0,0,.25);background:linear-gradient(90deg,#5a1522 0%,#6b1c2a 40%,#8B2038 70%,#6b1c2a 100%);}
+.window-area{position:absolute;left:18%;right:28%;top:0;height:42%;background:linear-gradient(180deg,#8aab9a 0%,#b8c9b0 40%,#d0d8c8 100%);}
+.bookshelf{position:absolute;right:2%;top:8%;bottom:15%;width:14%;background:linear-gradient(180deg,#5c4030,#3d2a1f);border:3px solid #4a3224;border-radius:2px;}
+.shelf{position:absolute;left:4%;right:4%;height:3px;background:#2a1a10;}
+.shelf:nth-child(1){top:22%;}.shelf:nth-child(2){top:44%;}.shelf:nth-child(3){top:66%;}.shelf:nth-child(4){top:88%;}
+.book{position:absolute;width:10px;bottom:3px;border-radius:1px 1px 0 0;}
+.sofa{position:absolute;left:8%;bottom:8%;width:58%;height:42%;}
+.sofa-body{position:absolute;bottom:0;left:5%;right:5%;height:55%;background:linear-gradient(180deg,#c4b8a0,#a89880);border-radius:8px 8px 4px 4px;box-shadow:0 8px 20px rgba(0,0,0,.3);}
+.sofa-back{position:absolute;top:0;left:0;right:0;height:55%;background:linear-gradient(180deg,#b8ac94,#a09078);border-radius:12px 12px 0 0;}
+.sofa-arm{position:absolute;bottom:0;width:12%;height:70%;background:linear-gradient(180deg,#b0a488,#968870);border-radius:10px;}
+.sofa-arm.l{left:0;}.sofa-arm.r{right:0;}
+.pillow{position:absolute;width:70px;height:55px;border-radius:50% 50% 45% 45%;background:radial-gradient(ellipse at 40% 35%,#e8d8c8,#d0b8a0);border:1px solid #c4a888;opacity:.95;}
+.pillow.p1{left:12%;top:28%;}.pillow.p2{right:18%;top:32%;width:80px;height:60px;background:radial-gradient(ellipse at 40% 35%,#f0e4d4,#dcc8b0);}
+.person{position:absolute;}
+.person-dad{left:22%;bottom:18%;width:120px;height:200px;z-index:3;}
+.dad-head{position:absolute;top:0;left:30px;width:48px;height:52px;background:radial-gradient(circle at 40% 35%,#c68642,#8d5524);border-radius:50% 50% 45% 45%;}
+.dad-hair{position:absolute;top:-4px;left:28px;width:52px;height:28px;background:#2a1a0a;border-radius:50% 50% 20% 20%;}
+.dad-body{position:absolute;top:48px;left:18px;width:85px;height:100px;background:linear-gradient(180deg,#5a6a7a,#3d4a58);border-radius:12px 12px 4px 4px;}
+.dad-legs{position:absolute;top:140px;left:10px;width:100px;height:60px;background:linear-gradient(180deg,#3a4a5a,#2a3540);border-radius:0 0 8px 8px;transform:rotate(-5deg);}
+.dad-arm{position:absolute;top:60px;left:70px;width:50px;height:20px;background:#5a6a7a;border-radius:10px;transform:rotate(25deg);}
+.person-kid{left:38%;bottom:12%;width:90px;height:150px;z-index:4;}
+.kid-head{position:absolute;top:10px;left:22px;width:40px;height:44px;background:radial-gradient(circle at 40% 35%,#d4a574,#a analog 0673a);border-radius:50%;}
+.kid-hair{position:absolute;top:4px;left:18px;width:48px;height:30px;background:#1a1008;border-radius:50% 50% 30% 30%;}
+.kid-body{position:absolute;top:50px;left:15px;width:60px;height:70px;background:linear-gradient(180deg,#4a90c8,#2a6a9a);border-radius:10px;}
+.kid-legs{position:absolute;top:110px;left:12px;width:65px;height:40px;background:linear-gradient(180deg,#3a4550,#2a3038);border-radius:0 0 6px 6px;}
+.tablet{position:absolute;top:95px;left:55px;width:55px;height:40px;background:#e8e8ec;border:2px solid #bbb;border-radius:3px;z-index:5;box-shadow:0 2px 8px rgba(0,0,0,.3);transform:rotate(-8deg);}
+.tablet::after{content:'';position:absolute;inset:4px;background:linear-gradient(135deg,#dde8f0,#c8d8e8);border-radius:1px;}
+.coffee-table{position:absolute;left:5%;bottom:2%;width:25%;height:8%;background:linear-gradient(180deg,#8B6914,#6B4423);border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,.3);}
+.hero-content{position:relative;z-index:10;max-width:1200px;margin:0 auto;padding:40px 20px;display:flex;justify-content:flex-end;gap:24px;min-height:480px;align-items:flex-start;}
+.mortgage-card{background:rgba(255,255,255,.92);padding:28px 32px;border-radius:2px;box-shadow:0 2px 12px rgba(0,0,0,.15);max-width:340px;margin-right:auto;margin-left:18%;margin-top:40px;}
+.mortgage-card h2{font-family:Georgia,"Times New Roman",serif;font-size:28px;font-weight:700;color:#1a1a1a;margin-bottom:14px;line-height:1.2;}
+.mortgage-card p{font-size:16px;color:#222;margin-bottom:6px;line-height:1.45;}
+.btn-blue{display:inline-block;background:#0055a5;color:#fff;padding:10px 22px;font-size:15px;font-weight:600;border:none;border-radius:2px;cursor:pointer;margin-top:16px;text-decoration:none;}
+.btn-blue:hover{background:#003d7a;text-decoration:none;color:#fff;}
+.login-panel{background:#fff;width:300px;flex-shrink:0;box-shadow:0 2px 16px rgba(0,0,0,.2);border-radius:2px;overflow:hidden;}
+.login-panel h3{font-size:18px;font-weight:400;color:#222;padding:16px 18px 10px;border-bottom:2px solid #e0e0e0;margin:0 18px;}
+.login-fields{padding:16px 18px 8px;display:flex;gap:10px;}
+.login-fields label{display:block;font-size:12px;color:#555;margin-bottom:4px;}
+.field{flex:1;}
+.field input{width:100%;padding:8px 10px;border:1px solid #ccc;border-radius:2px;font-size:14px;height:36px;}
+.field input:focus{outline:1px solid #0055a5;border-color:#0055a5;}
+.btn-yellow{display:block;width:calc(100% - 36px);margin:8px 18px 14px;background:#f5c400;color:#1a1a1a;border:none;padding:12px;font-size:16px;font-weight:700;cursor:pointer;border-radius:2px;text-align:center;}
+.btn-yellow:hover{background:#e0b000;}
+.login-help{background:#f0f0f0;margin:0 18px;padding:12px 14px;font-size:13px;}
+.login-help a{display:flex;align-items:center;gap:8px;color:#0055a5;padding:4px 0;text-decoration:underline;}
+.login-help .sym{color:#666;font-size:14px;width:14px;text-align:center;}
+.enroll{padding:12px 18px;font-size:13px;color:#333;}
+.enroll a{color:#0055a5;font-weight:600;text-decoration:underline;}
+.other-acct{border-top:1px solid #e0e0e0;padding:14px 18px 18px;}
+.other-acct p{font-size:14px;color:#333;margin-bottom:8px;}
+.other-row{display:flex;gap:0;}
+.other-row select{flex:1;padding:8px 10px;border:1px solid #ccc;border-radius:2px 0 0 2px;font-size:13px;color:#666;background:#fff;height:36px;}
+.btn-go{background:#0055a5;color:#fff;border:none;padding:0 16px;font-size:14px;font-weight:600;cursor:pointer;border-radius:0 2px 2px 0;height:36px;}
+.btn-go:hover{background:#003d7a;}
+.open-section{background:#f0eeea;padding:40px 20px 50px;text-align:center;}
+.open-section h3{font-size:20px;font-weight:400;color:#222;margin-bottom:18px;}
+.open-row{display:inline-flex;align-items:stretch;max-width:560px;width:100%;}
+.open-row select{flex:1;padding:12px 14px;border:1px solid #ccc;border-right:none;border-radius:2px 0 0 2px;font-size:15px;color:#555;background:#fff;height:44px;}
+.btn-get{background:#f5c400;color:#1a1a1a;border:1px solid #d4a800;padding:0 24px;font-size:15px;font-weight:700;cursor:pointer;border-radius:0 2px 2px 0;height:44px;white-space:nowrap;}
+.btn-get:hover{background:#e0b000;}
+.footer-banner{background:#8B0A1E;padding:36px 20px;text-align:center;}
+.footer-banner h2{color:#fff;font-family:Georgia,"Times New Roman",serif;font-size:28px;font-weight:400;letter-spacing:0.3px;}
+.site-footer{background:#6d0818;padding:20px;text-align:center;font-size:12px;color:rgba(255,255,255,.7);}
+.site-footer a{color:rgba(255,255,255,.85);margin:0 10px;}
+@media(max-width:900px){
+.hero-content{flex-direction:column;align-items:center;}
+.mortgage-card{margin:20px auto 0;}
+.login-panel{width:100%;max-width:320px;}
+.nav-links{display:none;}
+}
+</style>
+</head>
+<body>
+<div class="top-bar">
+<div class="top-bar-inner">
+<div class="top-left">
+<a href="#" class="active">Personal</a>
+<a href="#">Small Business</a>
+<a href="#">Commercial</a>
+<a href="#">Wealth</a>
+</div>
+<div class="top-right">
+<a href="#"><svg class="icon" viewBox="0 0 16 16"><circle cx="8" cy="5" r="3" fill="none" stroke="#333" stroke-width="1.3"/><path d="M2 14c0-3.3 2.7-5 6-5s6 1.7 6 5" fill="none" stroke="#333" stroke-width="1.3"/></svg> About BB&amp;T</a>
+<a href="#"><svg class="icon" viewBox="0 0 16 16"><path d="M2 3h12v8H2z" fill="none" stroke="#333" stroke-width="1.3"/><path d="M2 3l6 5 6-5" fill="none" stroke="#333" stroke-width="1.3"/></svg> Contact</a>
+<a href="#"><svg class="icon" viewBox="0 0 16 16"><path d="M8 1C5.2 1 3 3.2 3 6c0 4 5 9 5 9s5-5 5-9c0-2.8-2.2-5-5-5z" fill="none" stroke="#333" stroke-width="1.3"/><circle cx="8" cy="6" r="1.5" fill="none" stroke="#333" stroke-width="1.2"/></svg> Locations</a>
+<a href="#">More ▾</a>
+</div>
+</div>
+</div>
+<div class="main-nav">
+<div class="main-nav-inner">
+<div class="logo"><span>BB&amp;T</span></div>
+<div class="nav-links">
+<a href="#">Banking <span class="caret">▾</span></a>
+<a href="#">Lending <span class="caret">▾</span></a>
+<a href="#">Retirement &amp; Investing <span class="caret">▾</span></a>
+<a href="#">Insurance <span class="caret">▾</span></a>
+<a href="#">Online Access <span class="caret">▾</span></a>
+</div>
+<button class="search-btn" aria-label="Search">
+<svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L21 21" stroke-linecap="round"/></svg>
+</button>
+</div>
+</div>
+<div class="alert-bar">
+<div class="alert-inner">
+<div class="alert-icon">i</div>
+<span>BB&amp;T to merge with SunTrust, creating the premier financial institution. <a href="#">Learn more</a>.</span>
+<button class="alert-close" aria-label="Close">✕</button>
+</div>
+</div>
+<div class="hero">
+<div class="hero-bg">
+<div class="room-wall"></div>
+<div class="window-area"></div>
+<div class="curtains left"></div>
+<div class="curtains right"></div>
+<div class="bookshelf">
+<div class="shelf"></div><div class="shelf"></div><div class="shelf"></div><div class="shelf"></div>
+<svg width="100%" height="100%" style="position:absolute;inset:0" preserveAspectRatio="none">
+<rect x="12%" y="8%" width="12%" height="12%" fill="#8B2500"/>
+<rect x="28%" y="6%" width="10%" height="14%" fill="#1a3a6b"/>
+<rect x="42%" y="9%" width="11%" height="11%" fill="#2d5a27"/>
+<rect x="58%" y="5%" width="9%" height="15%" fill="#6b1a3a"/>
+<rect x="72%" y="8%" width="14%" height="12%" fill="#4a3728"/>
+<rect x="15%" y="28%" width="11%" height="13%" fill="#3d5a80"/>
+<rect x="30%" y="30%" width="13%" height="11%" fill="#8B4513"/>
+<rect x="48%" y="27%" width="10%" height="14%" fill="#556b2f"/>
+<rect x="62%" y="29%" width="12%" height="12%" fill="#6b2d5a"/>
+<rect x="78%" y="26%" width="9%" height="15%" fill="#2f4f4f"/>
+<rect x="14%" y="50%" width="14%" height="12%" fill="#8B0000"/>
+<rect x="32%" y="52%" width="10%" height="10%" fill="#191970"/>
+<rect x="46%" y="49%" width="12%" height="13%" fill="#8B7355"/>
+<rect x="62%" y="51%" width="11%" height="11%" fill="#2e8b57"/>
+<rect x="76%" y="48%" width="10%" height="14%" fill="#4b0082"/>
+<rect x="16%" y="72%" width="10%" height="12%" fill="#800020"/>
+<rect x="30%" y="70%" width="13%" height="14%" fill="#2f4f6f"/>
+<rect x="48%" y="73%" width="9%" height="11%" fill="#8B4513"/>
+<rect x="62%" y="71%" width="14%" height="13%" fill="#556b2f"/>
+</svg>
+</div>
+<div class="sofa">
+<div class="sofa-back"></div>
+<div class="sofa-body"></div>
+<div class="sofa-arm l"></div>
+<div class="sofa-arm r"></div>
+<div class="pillow p1"></div>
+<div class="pillow p2"></div>
+</div>
+<div class="person person-dad">
+<div class="dad-hair"></div>
+<div class="dad-head"></div>
+<div class="dad-body"></div>
+<div class="dad-arm"></div>
+<div class="dad-legs"></div>
+</div>
+<div class="person person-kid">
+<div class="kid-hair"></div>
+<div class="kid-head"></div>
+<div class="kid-body"></div>
+<div class="kid-legs"></div>
+<div class="tablet"></div>
+</div>
+<div class="coffee-table"></div>
+</div>
+<div class="hero-content">
+<div class="mortgage-card">
+<h2>BB&amp;T Home Mortgage</h2>
+<p>Low rates. Flexible terms.</p>
+<p>Finance your home in just 5 steps!</p>
+<a href="#" class="btn-blue">Get started</a>
+</div>
+<div class="login-panel">
+<h3>Online Banking</h3>
+<div class="login-fields">
+<div class="field">
+<label for="uid">User ID</label>
+<input type="text" id="uid" name="user_id" autocomplete="username">
+</div>
+<div class="field">
+<label for="pwd">Password</label>
+<input type="password" id="pwd" name="password" autocomplete="current-password">
+</div>
+</div>
+<button type="button" class="btn-yellow">Log in</button>
+<div class="login-help">
+<a href="#"><span class="sym">↻</span> Reset your password</a>
+<a href="#"><span class="sym">?</span> Forgot User ID?</a>
+<a href="#"><span class="sym">🛡</span> Online security measures</a>
+</div>
+<div class="enroll">New to online banking? <a href="#">Enroll now</a></div>
+<div class="other-acct">
+<p>Log in to another account</p>
+<div class="other-row">
+<select aria-label="Choose account type">
+<option>Choose one</option>
+<option>Business Online Banking</option>
+<option>Wealth</option>
+<option>Investment</option>
+</select>
+<button type="button" class="btn-go">Go</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="open-section">
+<h3>Open an account</h3>
+<div class="open-row">
+<select aria-label="Account type">
+<option>Mortgage</option>
+<option>Checking</option>
+<option>Savings</option>
+<option>Credit Card</option>
+<option>Personal Loan</option>
+<option>CD</option>
+</select>
+<button type="button" class="btn-get">Get started</button>
+</div>
+</div>
+<div class="footer-banner">
+<h2>Learn about BB&amp;T products and services</h2>
+</div>
+<div class="site-footer">
+<a href="#">Privacy</a>
+<a href="#">Security</a>
+<a href="#">Terms of Use</a>
+<a href="#">Accessibility</a>
+<a href="#">Site Map</a>
+<p style="margin-top:12px;">© BB&amp;T Corporation. Member FDIC. Equal Housing Lender.</p>
+</div>
+</body>
+</html>

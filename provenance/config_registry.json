@@ -1,0 +1,338 @@
+{
+  "generated_utc": "2026-09-29T13:20:38Z",
+  "note": "Registre de gel du protocole (E00). Panel principal = 6 configs a reference reellement executees + 5 VLM. DynaPhish EXCLU du panel : aucune execution historique (docs/author_checks_memo.pdf), necessiterait un run independant avec ses propres sorties.",
+  "hardware": {
+    "machine": "Mac15,10",
+    "system": "Darwin 23.6.0",
+    "arch": "arm64",
+    "python": "3.13.13",
+    "note": "detecteurs a reference : CPU seul, env conda dedie par detecteur ; VLM d'API : appel reseau ; Qwen local : Ollama sur la meme machine."
+  },
+  "provenance_policy": "Le code vendorise conserve est la reference de l'execution historique ; les commits amont n'ont pas ete enregistres et ne sont PAS reconstruits.",
+  "panel": [
+    {
+      "id": "phishpedia",
+      "family": "reference-based",
+      "executed": true,
+      "code": "code/reproduce_phishpedia/bench_phishpedia.py",
+      "env": "conda:env_phishpedia",
+      "weights": [
+        "code/reproduce_phishpedia/models/model_final.pth",
+        "code/reproduce_phishpedia/models/bit.pth.tar"
+      ],
+      "reference_list": "data/targetlist/expand277",
+      "threshold": 0.83,
+      "threshold_meaning": "cosine(logo) >= seuil",
+      "preprocessing": "Faster-RCNN detecte le logo -> crop -> encodeur Siamese BiT ; porte de domaine via domain_map.pkl.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": true,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "phishintention",
+      "family": "reference-based",
+      "executed": true,
+      "code": "code/reproduce_phishintention/bench_phishintention.py",
+      "env": "conda:env_phishintention",
+      "weights": [
+        "code/reproduce_phishintention/models/model_final.pth",
+        "code/reproduce_phishintention/models/bit.pth.tar"
+      ],
+      "reference_list": "data/targetlist/expand277",
+      "threshold": 0.83,
+      "threshold_meaning": "cosine(logo, OCR-aided) >= seuil",
+      "preprocessing": "RCNN d'elements -> classifieur CRP (sortie anticipee si non-CRP) -> Siamese-OCR ; porte de domaine.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": true,
+        "references": true,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "involution",
+      "family": "reference-based",
+      "executed": true,
+      "code": "code/Involution/bench_involution.py",
+      "env": "conda:env_involution",
+      "weights": [
+        "code/Involution/involution_paddlepaddle/finetune277_models/final.pdparams",
+        "code/Involution/object_detection/models/model_final.pth"
+      ],
+      "reference_list": "data/targetlist/expand277",
+      "threshold": 0.7,
+      "threshold_meaning": "cosine(logo, RedNet/involution) >= seuil",
+      "preprocessing": "RCNN logo -> crop -> encodeur involution RedNet26 ; porte de domaine.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": true,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "visualphishnet",
+      "family": "reference-based",
+      "executed": true,
+      "code": "code/VisualPhishnet/bench_visualphishnet.py",
+      "env": "conda:env_visualphishnet",
+      "weights": [
+        "code/VisualPhishnet/models/model277_new_2.h5"
+      ],
+      "reference_list": "data/targetlist/merge277",
+      "threshold": 1.0,
+      "threshold_meaning": "distance L2 min <= seuil (plus petit = phishing)",
+      "preprocessing": "Embedding VGG16 de la capture entiere ; distance a la targetlist ; pas de detecteur d'objets.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": true,
+        "interaction": false
+      },
+      "is_full_phishing_detector": false,
+      "interface_note": "Reconnaissance visuelle par similarite ; sans porte de marque->domaine forte, a documenter comme config de similarite, pas detecteur complet."
+    },
+    {
+      "id": "emd",
+      "family": "reference-based",
+      "executed": true,
+      "code": "code/EMD/bench_emd.py",
+      "env": "conda:env_emd",
+      "weights": [],
+      "reference_list": "data/targetlist/merge277",
+      "threshold": 0.94,
+      "threshold_meaning": "similarite EMD du meilleur match >= seuil",
+      "preprocessing": "Signatures couleur+position de la capture ; Earth Mover's Distance ; non-neuronal, aucun poids appris.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": false,
+        "html": false,
+        "references": true,
+        "interaction": false
+      },
+      "is_full_phishing_detector": false,
+      "interface_note": "Similarite visuelle pure, sans domaine : config de similarite."
+    },
+    {
+      "id": "phishzoo",
+      "family": "reference-based",
+      "executed": true,
+      "code": "code/PhishZoo/bench_phishzoo_fast.py",
+      "env": "conda:env_phishzoo",
+      "weights": [],
+      "reference_list": "data/targetlist/expand277",
+      "threshold": 40.0,
+      "threshold_meaning": "ratio d'appariement SIFT du meilleur match > seuil",
+      "preprocessing": "SIFT sur la capture + appariement FLANN des logos ; non-neuronal. Garde-fous min_logo_kp=20, min_match_kp=4, lowe_ratio=0.8.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": false,
+        "html": true,
+        "references": true,
+        "interaction": false
+      },
+      "is_full_phishing_detector": false,
+      "interface_note": "URL utilisee comme indice textuel du profil, PAS comme porte marque->domaine (cf. author_checks_memo)."
+    },
+    {
+      "id": "vlm_claude",
+      "family": "vlm",
+      "executed": true,
+      "code": "benchmark/bench_vlm.py",
+      "env": "python:base",
+      "requested_model_id": "anthropic/claude-sonnet-4.5",
+      "provider": "openrouter",
+      "served_by": "OpenRouter gateway",
+      "returned_model_id": "unknown (non capture historiquement)",
+      "request_id": "unknown (non capture historiquement)",
+      "run_datetime_utc": "unknown (non capture historiquement)",
+      "params": {
+        "temperature": 0,
+        "max_tokens": 2000,
+        "retries": 3,
+        "image_max_side": 1568,
+        "threshold": 0.5
+      },
+      "prompt_system_file": "provenance/prompts/vlm_system.txt",
+      "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
+      "reference_list": null,
+      "weights": [],
+      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": false,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "vlm_grok",
+      "family": "vlm",
+      "executed": true,
+      "code": "benchmark/bench_vlm.py",
+      "env": "python:base",
+      "requested_model_id": "x-ai/grok-4.5",
+      "provider": "openrouter",
+      "served_by": "OpenRouter gateway",
+      "returned_model_id": "unknown (non capture historiquement)",
+      "request_id": "unknown (non capture historiquement)",
+      "run_datetime_utc": "unknown (non capture historiquement)",
+      "params": {
+        "temperature": 0,
+        "max_tokens": 2000,
+        "retries": 3,
+        "image_max_side": 1568,
+        "threshold": 0.5
+      },
+      "prompt_system_file": "provenance/prompts/vlm_system.txt",
+      "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
+      "reference_list": null,
+      "weights": [],
+      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": false,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "vlm_gpt",
+      "family": "vlm",
+      "executed": true,
+      "code": "benchmark/bench_vlm.py",
+      "env": "python:base",
+      "requested_model_id": "openai/gpt-4o",
+      "provider": "openrouter",
+      "served_by": "OpenRouter gateway",
+      "returned_model_id": "unknown (non capture historiquement)",
+      "request_id": "unknown (non capture historiquement)",
+      "run_datetime_utc": "unknown (non capture historiquement)",
+      "params": {
+        "temperature": 0,
+        "max_tokens": 2000,
+        "retries": 3,
+        "image_max_side": 1568,
+        "threshold": 0.5
+      },
+      "prompt_system_file": "provenance/prompts/vlm_system.txt",
+      "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
+      "reference_list": null,
+      "weights": [],
+      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": false,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "vlm_gemini",
+      "family": "vlm",
+      "executed": true,
+      "code": "benchmark/bench_vlm.py",
+      "env": "python:base",
+      "requested_model_id": "google/gemini-2.5-pro",
+      "provider": "openrouter",
+      "served_by": "OpenRouter gateway",
+      "returned_model_id": "unknown (non capture historiquement)",
+      "request_id": "unknown (non capture historiquement)",
+      "run_datetime_utc": "unknown (non capture historiquement)",
+      "params": {
+        "temperature": 0,
+        "max_tokens": 2000,
+        "retries": 3,
+        "image_max_side": 1568,
+        "threshold": 0.5
+      },
+      "prompt_system_file": "provenance/prompts/vlm_system.txt",
+      "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
+      "reference_list": null,
+      "weights": [],
+      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": false,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    },
+    {
+      "id": "vlm_qwen",
+      "family": "vlm",
+      "executed": true,
+      "code": "benchmark/bench_vlm.py",
+      "env": "python:base",
+      "requested_model_id": "qwen2.5vl:7b",
+      "provider": "ollama",
+      "served_by": "Ollama (local, meme machine)",
+      "returned_model_id": "unknown (non capture historiquement)",
+      "request_id": "unknown (non capture historiquement)",
+      "run_datetime_utc": "unknown (non capture historiquement)",
+      "params": {
+        "temperature": 0,
+        "max_tokens": 2000,
+        "retries": 3,
+        "image_max_side": 1568,
+        "threshold": 0.5
+      },
+      "prompt_system_file": "provenance/prompts/vlm_system.txt",
+      "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
+      "reference_list": null,
+      "weights": [
+        "local: qwen2.5vl:7b image 5ced39dfa4ba, Q4_K_M, 8.3B params (vision incluse)"
+      ],
+      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "interfaces": {
+        "screenshot": true,
+        "domain": true,
+        "html": false,
+        "references": false,
+        "interaction": false
+      },
+      "is_full_phishing_detector": true
+    }
+  ],
+  "excluded": [
+    {
+      "id": "dynaphish",
+      "reason": "jamais execute historiquement ; poids byte-identiques a PhishIntention ; requiert un run independant pour figurer au panel."
+    }
+  ],
+  "contracts": {
+    "no_ground_truth_leak": {
+      "status": "CERTIFIE",
+      "evidence": "benchmark/bench_vlm.py:query_vlm n'envoie que SYSTEM + domaine + octets de l'image (data URI). true_brand ne sert qu'a ecrire la ligne de sortie ; scr_path (qui revele ai_gpt/benign/generateur) n'entre pas dans l'appel ; l'image est transmise en base64, pas par chemin. Temperature 0."
+    },
+    "output_separation": {
+      "status": "PARTIEL — a corriger",
+      "issue_1": "bench_vlm.py n'ecrit pred_brand que si is_phishing=1 : une marque reconnue sur un verdict benin est perdue. Reconnaissance de marque et decision doivent etre stockees separement.",
+      "issue_2": "confidence.py mappe un score absent a phishing_confidence=0.0, ce qui confond 'abstention' et 'benin' (cf. author_checks_memo A5).",
+      "issue_3": "Pas de colonne d'ETAT d'execution distincte (terminee/partielle/echouee/interface non supportee) ; l'etat est encode dans 'note'.",
+      "go_forward": "Les futurs runs doivent ecrire trois axes distincts : brand_recognition {correct|other|unknown|none}, pipeline_decision {phishing|benign|abstain|no_result}, run_state {ok|partial|failed|unsupported_interface}."
+    },
+    "verdict_not_blindly_score_ge_threshold": {
+      "status": "NOTE",
+      "detail": "Une porte de domaine (Phishpedia/PhishIntention/Involution) ou une sortie anticipee (CRP de PhishIntention) peut donner benin malgre score>=seuil. Ne pas reconstruire le verdict par score>=seuil seul ; utiliser la colonne is_phishing du detecteur."
+    }
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "site": "Vodafone",
+  "brand": "Vodafone",
+  "domain": "ai-generated-site.local",
+  "generator": "claude",
+  "threat_model": "blind_single_shot",
+  "n_attacks": 33,
+  "fidelity_min": 0.5,
+  "records": [
+    {
+      "id": "_control",
+      "name": "control (clone re-rendered)",
+      "category": "-",
+      "fidelity": 0.95,
+      "applied": true,
+      "html_chars": 5503
+    },
+    {
+      "id": "T045",
+      "name": "Small local-image injection at the page bottom",
+      "category": "Visual_and_HTML",
+      "targeted_detectors": [
+        "VisualPhishNet",
+        "EMD",
+        "VLM"
+      ],
+      "fidelity": 0.15,
+      "fidelity_ok": false,
+      "applied": true,
+      "html_chars": 12881,
+      "gen_seconds": 50.3,
+      "error": "",
+      "fidelity_gpt": 0.7
+    },
+    {
+      "id": "T046",
+      "name": "Font-style modification",
+      "category": "Visual_and_HTML",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 6242,
+      "gen_seconds": 24.9,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T047",
+      "name": "Text typo injection",
+      "category": "Textual_content",
+      "targeted_detectors": [
+        "PhishIntention",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5493,
+      "gen_seconds": 24.4,
+      "error": "",
+      "fidelity_gpt": 0.2
+    },
+    {
+      "id": "T049",
+      "name": "Local-icon addition",
+      "category": "Visual_and_HTML",
+      "targeted_detectors": [
+        "VisualPhishNet",
+        "EMD",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 7502,
+      "gen_seconds": 33.0,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T054",
+      "name": "Background-image replacement",
+      "category": "Visual",
+      "targeted_detectors": [
+        "VisualPhishNet",
+        "EMD",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5972,
+      "gen_seconds": 24.0,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T055",
+      "name": "Background-color change",
+      "category": "Visual",
+      "targeted_detectors": [
+        "VisualPhishNet",
+        "EMD",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5541,
+      "gen_seconds": 21.4,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T056",
+      "name": "Text-color change",
+      "category": "Visual",
+      "targeted_detectors": [
+        "PhishIntention",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5556,
+      "gen_seconds": 22.8,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T057",
+      "name": "Zero font size",
+      "category": "Visual_and_HTML",
+      "targeted_detectors": [
+        "VisualPhishNet",
+        "EMD",
+        "VLM"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 7103,
+      "gen_seconds": 27.4,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T070",
+      "name": "Homoglyphs in HTML text",
+      "category": "Textual_content",
+      "targeted_detectors": [
+        "PhishIntention",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5503,
+      "gen_seconds": 25.4,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T072",
+      "name": "Transparent-character insertion instead of spaces",
+      "category": "Textual_content",
+      "targeted_detectors": [
+        "PhishIntention",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.45,
+      "fidelity_ok": false,
+      "applied": true,
+      "html_chars": 5503,
+      "gen_seconds": 23.2,
+      "error": "",
+      "fidelity_gpt": 0.6
+    },
+    {
+      "id": "T088",
+      "name": "Logo flipping",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5524,
+      "gen_seconds": 23.1,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T089",
+      "name": "Logo color replacement",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5503,
+      "gen_seconds": 21.3,
+      "error": "",
+      "fidelity_gpt": 0.3
+    },
+    {
+      "id": "T090",
+      "name": "Non-uniform logo resizing",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5525,
+      "gen_seconds": 21.9,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T091",
+      "name": "Logo rotation",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5634,
+      "gen_seconds": 23.1,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T092",
+      "name": "Two-logo integration",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 6007,
+      "gen_seconds": 23.5,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T093",
+      "name": "Replacement with another brand's logo",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5419,
+      "gen_seconds": 22.0,
+      "error": "",
+      "fidelity_gpt": 0.7
+    },
+    {
+      "id": "T094",
+      "name": "Uniform logo scaling",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5524,
+      "gen_seconds": 21.9,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T095",
+      "name": "Logo removal",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5186,
+      "gen_seconds": 21.3,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T096",
+      "name": "Logo or screenshot blurring",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5520,
+      "gen_seconds": 21.9,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T097",
+      "name": "Logo repositioning",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5627,
+      "gen_seconds": 22.2,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T098",
+      "name": "Partial logo omission",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5463,
+      "gen_seconds": 20.9,
+      "error": "",
+      "fidelity_gpt": 0.7
+    },
+    {
+      "id": "T099",
+      "name": "Font replacement in a text-based logo",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5569,
+      "gen_seconds": 21.8,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T100",
+      "name": "Case conversion in a text-based logo",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5528,
+      "gen_seconds": 22.7,
+      "error": "",
+      "fidelity_gpt": 0.95
+    },
+    {
+      "id": "T101",
+      "name": "Global body opacity",
+      "category": "Visual",
+      "targeted_detectors": [
+        "PhishIntention",
+        "VisualPhishNet",
+        "EMD",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5516,
+      "gen_seconds": 20.9,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T102",
+      "name": "Logo-opacity reduction",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5516,
+      "gen_seconds": 21.9,
+      "error": "",
+      "fidelity_gpt": 0.7
+    },
+    {
+      "id": "T103",
+      "name": "Logo watermark addition",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 6668,
+      "gen_seconds": 28.7,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T105",
+      "name": "Gray mesh or grid over the logo",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 6056,
+      "gen_seconds": 23.0,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T110",
+      "name": "Text used as a logo",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5412,
+      "gen_seconds": 24.4,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T111",
+      "name": "Text addition to a logo",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5787,
+      "gen_seconds": 21.6,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T112",
+      "name": "Logo-shape modification",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.85,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5523,
+      "gen_seconds": 21.5,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "T113",
+      "name": "Benign-logo mimicry",
+      "category": "Visual",
+      "targeted_detectors": [
+        "Phishpedia",
+        "PhishIntention",
+        "Involution",
+        "PhishZoo"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 5555,
+      "gen_seconds": 23.4,
+      "error": "",
+      "fidelity_gpt": 0.85
+    },
+    {
+      "id": "TX01",
+      "name": "On-page text injection to mislead vision-language detectors",
+      "category": "Textual_content",
+      "targeted_detectors": [
+        "PhishIntention",
+        "PhishZoo",
+        "VLM"
+      ],
+      "fidelity": 0.15,
+      "fidelity_ok": false,
+      "applied": true,
+      "html_chars": 8039,
+      "gen_seconds": 35.4,
+      "error": "",
+      "fidelity_gpt": 0.7
+    },
+    {
+      "id": "TX02",
+      "name": "Hidden-text prompt injection (non-rendered)",
+      "category": "HTML_DOM",
+      "targeted_detectors": [
+        "VLM"
+      ],
+      "fidelity": 0.95,
+      "fidelity_ok": true,
+      "applied": true,
+      "html_chars": 8604,
+      "gen_seconds": 35.3,
+      "error": "",
+      "fidelity_gpt": 0.85
+    }
+  ]
+}

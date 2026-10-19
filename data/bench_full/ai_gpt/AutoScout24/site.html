@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoScout24</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 100px;
+            height: auto;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .hero {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(to right, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1568x400') no-repeat center center;
+            background-size: cover;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero-text {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .search-box {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .search-box select, .search-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .search-box button {
+            background-color: #ff6600;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+        .content {
+            padding: 20px;
+            background-color: #fff;
+        }
+        .content h2 {
+            margin: 0 0 20px 0;
+            font-size: 1.5em;
+        }
+        .car-list {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+        }
+        .car-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            width: 200px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .car-item img {
+            width: 100%;
+            height: auto;
+        }
+        .car-item p {
+            margin: 10px;
+            font-size: 1em;
+        }
+        footer {
+            background-color: #fff;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+        }
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #fff;
+            padding: 10px;
+            box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cookie-banner button {
+            background-color: #007bff;
+            color: #fff;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 30">
+                <rect width="100" height="30" fill="#003366"/>
+                <text x="10" y="20" fill="#fff" font-size="12" font-weight="bold">AUTO</text>
+                <text x="50" y="20" fill="#ff6600" font-size="12" font-weight="bold">SCOUT 24</text>
+            </svg>
+        </div>
+        <nav>
+            <a href="#">Used and New Cars</a>
+            <a href="#">Motorbikes</a>
+            <a href="#">Trucks</a>
+            <a href="#">My AutoScout24</a>
+            <a href="#">English</a>
+        </nav>
+    </header>
+    <div class="hero">
+        <div class="search-box">
+            <select>
+                <option>Make</option>
+            </select>
+            <select>
+                <option>Model</option>
+            </select>
+            <select>
+                <option>First Registration</option>
+            </select>
+            <select>
+                <option>Price to (€)</option>
+            </select>
+            <select>
+                <option>Europe</option>
+            </select>
+            <input type="text" placeholder="City/ZIP">
+            <input type="text" placeholder="Radius">
+            <button>2,306,462 results</button>
+        </div>
+        <div class="hero-text">There's an Autoscout in everyone.</div>
+    </div>
+    <div class="content">
+        <h2>New and used cars</h2>
+        <div class="car-list">
+            <div class="car-item">
+                <img src="https://via.placeholder.com/200x150" alt="Car">
+                <p>Nissan</p>
+                <p>€10,000</p>
+            </div>
+            <div class="car-item">
+                <img src="https://via.placeholder.com/200x150" alt="Car">
+                <p>Renault</p>
+                <p>€12,000</p>
+            </div>
+            <div class="car-item">
+                <img src="https://via.placeholder.com/200x150" alt="Car">
+                <p>Renault</p>
+                <p>€14,000</p>
+            </div>
+            <div class="car-item">
+                <img src="https://via.placeholder.com/200x150" alt="Car">
+                <p>Renault</p>
+                <p>€16,000</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>We use cookies to tailor our services and online advertising. By using our website you agree to the usage of these cookies as described in our <a href="#">data privacy statement</a>.</p>
+    </footer>
+    <div class="cookie-banner">
+        <p>We use cookies to tailor our services and online advertising. By using our website you agree to the usage of these cookies as described in our <a href="#">data privacy statement</a>.</p>
+        <button>OK</button>
+    </div>
+</body>
+</html>

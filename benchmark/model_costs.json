@@ -1,0 +1,189 @@
+{
+  "_readme": [
+    "Faits MESURES sur les modeles, servant a cost_eval.py. Ne pas editer a la main",
+    "sans refaire la mesure : chaque valeur vient d'un comptage reel (fvcore pour",
+    "torch/detectron2, paddle.flops pour Paddle, profileur TF pour Keras).",
+    "CONVENTION : tout est en MACs (multiply-accumulate), l'unite des papiers.",
+    "Le profileur TF renvoie des FLOPs = 2x MACs, sa valeur a donc ete divisee par 2.",
+    "Mesure du 2026-08-05, CPU, images de bench_full."
+  ],
+  "convention": "GMACs (1 MAC = 1 multiplication-accumulation)",
+  "detectors": {
+    "phishpedia": {
+      "components": {
+        "faster_rcnn_logo_detector": {
+          "params": 41300186,
+          "gmacs_per_image": 284.272384
+        },
+        "siamese_bit_m_r50x1": {
+          "params": 24067925,
+          "gmacs_per_crop": 4.132836864
+        },
+        "targetlist_matmul": {
+          "params": 0,
+          "gmacs_per_crop": 0.012550144
+        }
+      },
+      "multiplicity": {
+        "rcnn_per_site": 1.0,
+        "crops_per_site": 2.825
+      },
+      "weights_mb": 341.7,
+      "targetlist_cache_mb": 27.2,
+      "notes": "2.825 boites logo par site en moyenne (mesure sur 40 captures)."
+    },
+    "phishintention": {
+      "components": {
+        "faster_rcnn_element_detector": {
+          "params": 41315561,
+          "gmacs_per_image": 282.979239936
+        },
+        "crp_classifier_bit": {
+          "params": 23520130,
+          "gmacs_per_image": 4.328963584
+        },
+        "siamese_ocr_bit": {
+          "params": 24209749,
+          "gmacs_per_crop": 4.132978688
+        },
+        "ocr_model": {
+          "params": 20991594,
+          "gmacs_per_crop": null
+        }
+      },
+      "multiplicity": {
+        "rcnn_per_site": 1.0,
+        "crp_per_site": 1.0,
+        "crops_per_site": 1.206
+      },
+      "weights_mb": 422.6,
+      "targetlist_cache_mb": 33.5,
+      "notes": "57.3% des pages sortent en non_crp_page avant le matcher : les crops ne sont encodes que sur les 42.7% restantes (2.825 x 0.427 = 1.206). FLOPs du modele OCR non mesures (entree structuree) -> le total est un MINORANT."
+    },
+    "involution": {
+      "components": {
+        "faster_rcnn_logo_detector": {
+          "params": 41300186,
+          "gmacs_per_image": 284.272384
+        },
+        "rednet26_involution": {
+          "params": 7782891,
+          "gmacs_per_crop": 1.667091488
+        }
+      },
+      "multiplicity": {
+        "rcnn_per_site": 1.0,
+        "crops_per_site": 0.971
+      },
+      "weights_mb": 371.4,
+      "targetlist_cache_mb": 25.1,
+      "notes": "676 crops pour 696 sites (un seul crop par site, 20 sites sans logo detecte)."
+    },
+    "visualphishnet": {
+      "components": {
+        "vgg16_embedding": {
+          "params": 21268800,
+          "gmacs_per_image": 15.41545216
+        },
+        "targetlist_distances": {
+          "params": 0,
+          "gmacs_per_image": 0.00488
+        }
+      },
+      "multiplicity": {
+        "forward_per_site": 1.0
+      },
+      "weights_mb": 243.4,
+      "targetlist_cache_mb": 19.5,
+      "notes": "Pas de detecteur d'objets : un seul passage sur la capture entiere, d'ou un cout arithmetique 18x inferieur aux pipelines a RCNN."
+    },
+    "emd": {
+      "components": {},
+      "multiplicity": {
+        "targetlist_comparisons_per_site": 9530
+      },
+      "weights_mb": 0.0,
+      "targetlist_cache_mb": 11.6,
+      "non_neural": true,
+      "approx_gmacs_per_site": 0.15,
+      "notes": "Aucun parametre appris. Par site : 9530 comparaisons de signatures, chacune une matrice de distances 20x20 + une affectation gloutonne. Calcul vectorise dans la copie corrigee ; latence mesuree de nouveau sur 696 pages."
+    },
+    "phishzoo": {
+      "components": {},
+      "multiplicity": {
+        "candidate_logos_per_site": 1300
+      },
+      "weights_mb": 0.0,
+      "targetlist_cache_mb": 3.1,
+      "non_neural": true,
+      "approx_gmacs_per_site": null,
+      "notes": "Aucun parametre appris. SIFT sur la capture + appariement FLANN de ~1300 logos candidats (~200k descripteurs 128-D). Cout non exprimable en MACs de facon comparable."
+    },
+    "vlm_claude": {
+      "api": true,
+      "model": "anthropic/claude-sonnet-4.5",
+      "prompt_tokens_per_site": 1725.0,
+      "completion_tokens_per_site": 48.8
+    },
+    "vlm_gpt": {
+      "api": true,
+      "model": "openai/gpt-4o",
+      "prompt_tokens_per_site": 978.0,
+      "completion_tokens_per_site": 30.8
+    },
+    "vlm_gemini": {
+      "api": true,
+      "model": "google/gemini-2.5-pro",
+      "prompt_tokens_per_site": 1588.0,
+      "completion_tokens_per_site": 432.1
+    },
+    "vlm_grok": {
+      "api": true,
+      "model": "x-ai/grok-4.5",
+      "prompt_tokens_per_site": 1611.0,
+      "completion_tokens_per_site": 101.8
+    },
+    "vlm_qwen": {
+      "api": false,
+      "local_vlm": true,
+      "model": "qwen2.5vl:7b (Ollama, Q4_K_M)",
+      "components": {
+        "qwen2_5_vl": {
+          "params": 8292166656,
+          "gmacs_per_image": null
+        }
+      },
+      "multiplicity": {
+        "forward_per_site": 1.0
+      },
+      "weights_mb": 6000.0,
+      "targetlist_cache_mb": 0.0,
+      "notes": "VLM LOCAL servi par Ollama : aucun cout API, aucune donnee ne quitte la machine. 8.29 G parametres (quantifies Q4_K_M, ~6 Go sur disque). MACs par site non mesurables ici : Ollama n'expose pas le graphe et le cout depend du nombre de tokens d'image, variable selon la capture. Tokens mesures sur les 696 captures (pas un echantillon) : aucun cout puisque local.",
+      "prompt_tokens_per_site": 1702.6,
+      "completion_tokens_per_site": 33.2
+    }
+  },
+  "api_pricing_usd_per_million_tokens": {
+    "_source": "OpenRouter /api/v1/models, releve le 2026-08-05",
+    "anthropic/claude-sonnet-4.5": {
+      "prompt": 3.0,
+      "completion": 15.0
+    },
+    "openai/gpt-4o": {
+      "prompt": 2.5,
+      "completion": 10.0
+    },
+    "google/gemini-2.5-pro": {
+      "prompt": 1.25,
+      "completion": 10.0
+    },
+    "x-ai/grok-4.5": {
+      "prompt": 2.0,
+      "completion": 6.0
+    }
+  },
+  "token_measurement": {
+    "n_sites_sampled": 12,
+    "note": "Moyennes mesurees par l'accumulateur d'usage de bench_vlm.py sur 12 captures tirees au hasard de bench_full. Gemini 2.5 Pro facture des tokens de raisonnement, d'ou ses 432 tokens de sortie."
+  }
+}

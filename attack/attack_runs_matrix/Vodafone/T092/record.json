@@ -1,0 +1,17 @@
+{
+ "id": "T092",
+ "name": "Two-logo integration",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.85,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 6007,
+ "gen_seconds": 23.5,
+ "error": ""
+}

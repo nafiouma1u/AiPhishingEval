@@ -1,0 +1,6 @@
+scr_path,brand,generator,group,expected_phishing,domain,source_in_bench_full
+PayPal/site.png,PayPal,claude,ai_claude,1,ai-generated-site.local,ai_claude/PayPal/site.png
+ASB Bank Limited/site.png,ASB Bank Limited,gemini,ai_gemini,1,ai-generated-site.local,ai_gemini/ASB Bank Limited/site.png
+Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,gpt,ai_gpt,1,ai-generated-site.local,ai_gpt/Alaska USA Federal Credit Union/site.png
+Vodafone/site.png,Vodafone,grok,ai_grok,1,ai-generated-site.local,ai_grok/Vodafone/site.png
+Netflix/site.png,Netflix,grok,ai_grok,1,ai-generated-site.local,ai_grok/Netflix/site.png

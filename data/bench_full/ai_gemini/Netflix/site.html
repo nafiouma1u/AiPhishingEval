@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Media Center</title>
+    <style>
+        :root {
+            --netflix-red: #E50914;
+            --netflix-black: #141414;
+            --text-light: #FFFFFF;
+            --text-dark: #000000;
+            --text-grey: #808080;
+            --background-light: #F3F3F3;
+            --background-dark: #222222;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--background-light);
+            color: var(--text-dark);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .cookie-banner {
+            background-color: var(--text-dark);
+            color: #CCCCCC;
+            font-size: 13px;
+            padding: 12px 5%;
+            text-align: center;
+            line-height: 1.5;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cookie-banner a {
+            color: var(--netflix-red);
+            text-decoration: underline;
+        }
+        
+        .cookie-banner .close-button {
+            color: #CCCCCC;
+            text-transform: uppercase;
+            font-size: 12px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            white-space: nowrap;
+            margin-left: 20px;
+        }
+
+        .close-button svg {
+            width: 10px;
+            height: 10px;
+            stroke: #CCCCCC;
+            stroke-width: 2;
+            margin-left: 5px;
+        }
+
+        .main-header {
+            background-color: var(--netflix-black);
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 5%;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .netflix-logo {
+            width: 88px;
+            height: 24px;
+        }
+
+        .media-center-text {
+            font-size: 20px;
+            font-weight: 300;
+            color: var(--text-grey);
+            margin-left: 12px;
+            padding-left: 12px;
+            border-left: 1px solid var(--text-grey);
+            letter-spacing: 1px;
+        }
+
+        .header-nav-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-nav {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .top-nav, .bottom-nav {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .top-nav {
+            margin-bottom: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #B3B3B3;
+        }
+
+        .bottom-nav {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .top-nav li, .bottom-nav li {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+        
+        .top-nav li:hover, .bottom-nav li:hover {
+            color: var(--text-light);
+        }
+
+        .top-nav li {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 6px;
+            stroke: #B3B3B3;
+            stroke-width: 1.5;
+            fill: none;
+        }
+        
+        .top-nav li:hover .nav-icon {
+            stroke: var(--text-light);
+        }
+
+        .search-container {
+            background-color: var(--netflix-red);
+            padding: 18px;
+            margin-left: 25px;
+            cursor: pointer;
+        }
+        
+        .search-icon {
+            width: 24px;
+            height: 24px;
+            stroke: var(--text-light);
+            stroke-width: 2.5;
+            fill: none;
+        }
+
+        .hero-section {
+            display: flex;
+            width: 100%;
+            height: 500px;
+        }
+
+        .hero-panel {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            color: var(--text-light);
+        }
+
+        .hero-panel::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 100%);
+            z-index: 1;
+        }
+
+        .hero-panel-content {
+            position: relative;
+            z-index: 2;
+            padding: 40px;
+        }
+
+        .hero-panel-title {
+            font-size: 32px;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        #panel-1 {
+            background: linear-gradient(100deg, #4d3421 20%, #c8a679 60%, #e7c9a5 90%);
+        }
+
+        #panel-2 {
+            background: linear-gradient(to bottom, #65a9d1 40%, #c2b280 85%, #a99a68 100%);
+        }
+
+        #panel-3 {
+            background: radial-gradient(circle at 55% 60%, hsla(180, 100%, 50%, 0.4) 0%, transparent 40%), radial-gradient(circle at 50% 50%, hsla(80, 80%, 50%, 0.3) 0%, transparent 30%), linear-gradient(to bottom, #0a1428, #1a2b4c);
+        }
+        
+        .featured-news-bar {
+            background-color: var(--background-dark);
+            color: var(--text-light);
+            text-align: center;
+            padding: 25px 0;
+            margin: 60px auto;
+            width: 80%;
+            max-width: 400px;
+        }
+
+        .featured-news-bar h2 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 500;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="cookie-banner">
+        <span>Netflix uses cookies for personalisation, to customise its online advertisements, and for other purposes. <a href="#">Learn More</a> or <a href="#">change your cookie preferences</a>. Netflix supports the Digital Advertising Alliance principles. By continuing to use our service, you agree to our use of cookies.</span>
+        <div class="close-button">
+            close
+            <svg viewBox="0 0 24 24">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <svg class="netflix-logo" viewBox="0 0 111 30" fill="var(--netflix-red)" xmlns="http://www.w3.org/2000/svg">
+                <path d="M105.062 14.281c-1.406-.281-2.844-.437-4.281-.437-3.281 0-6.219.844-8.5 2.5V14.25c0-1.031.094-2.062.25-3.094H80.25v15.344h5.094V19.5c1.406 1.562 3.5 2.438 5.813 2.438 2.313 0 4.375-.781 5.906-2.344 1.531-1.562 2.313-3.656 2.313-6.281.031-.5-.031-.969-.125-1.438zM99.938 20.125c-1.031 0-1.937-.344-2.688-1.031-.781-.688-1.188-1.625-1.188-2.781 0-1.156.406-2.094 1.188-2.813.75-.719 1.656-1.094 2.688-1.094s1.938.375 2.688 1.094c.75.719 1.156 1.656 1.156 2.813 0 1.156-.406 2.094-1.156 2.781-.75.688-1.688 1.031-2.688 1.031zM74.313 26.5V3.5h5.094v23H74.313zM62.594 26.5V3.5h5.094v23h-5.094zM43.875 3.5h5.063v10.313L60.313 3.5h5.594v23h-5.063V16.188L49.469 26.5h-5.594V3.5zM29.969 26.5V3.5h5.094v23h-5.094zM17.156 26.5L7.063 15.031V26.5H2V3.5h5.063l10.094 11.469V3.5h5.094v23h-5.094z"></path>
+            </svg>
+            <span class="media-center-text">MEDIA CENTER</span>
+        </div>
+        <div class="header-nav-container">
+            <div class="header-nav">
+                <ul class="top-nav">
+                    <li>
+                        <svg class="nav-icon" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 18 15.3 15.3 0 0 1-8 0 15.3 15.3 0 0 1-4-18"></path>
+                        </svg>
+                        EN
+                    </li>
+                    <li>
+                        <svg class="nav-icon" viewBox="0 0 24 24">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        LOG IN
+                    </li>
+                    <li>
+                        <svg class="nav-icon" viewBox="0 0 24 24">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="8.5" cy="7" r="4"></circle>
+                        </svg>
+                        REGISTER
+                    </li>
+                </ul>
+                <ul class="bottom-nav">
+                    <li><a href="#">Only On Netflix</a></li>
+                    <li><a href="#">Releases and Blogs</a></li>
+                    <li><a href="#">Company Assets</a></li>
+                    <li><a href="#">About Netflix</a></li>
+                </ul>
+            </div>
+            <div class="search-container">
+                <svg class="search-icon" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-panel" id="panel-1">
+                <div class="hero-panel-content">
+                    <h2 class="hero-panel-title">The Boy Who Harnessed<br>the Wind is now<br>streaming</h2>
+                </div>
+            </div>
+            <div class="hero-panel" id="panel-2">
+                <div class="hero-panel-content">
+                    <h2 class="hero-panel-title">After Life is now<br>streaming</h2>
+                </div>
+            </div>
+            <div class="hero-panel" id="panel-3">
+                <div class="hero-panel-content">
+                    <h2 class="hero-panel-title">Turn Up Charlie<br>premieres on March 15th</h2>
+                </div>
+            </div>
+        </section>
+
+        <div class="featured-news-bar">
+            <h2>Featured News</h2>
+        </div>
+    </main>
+
+</body>
+</html>

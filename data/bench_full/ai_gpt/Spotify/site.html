@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        .cookie-banner {
+            background-color: #1DB954;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .header {
+            background-color: #000;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 24px;
+            height: 24px;
+            margin-right: 10px;
+        }
+        .nav {
+            display: flex;
+            gap: 20px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background: linear-gradient(135deg, #ff8a00, #e52e71);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 18px;
+            margin: 10px 0 20px;
+        }
+        .cta-button {
+            background-color: #1DB954;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="cookie-banner">
+        We and our partners use cookies to personalize your experience, to show you ads based on your interests, and for measurement and analytics purposes. By using our website and our services, you agree to our use of cookies as described in our Cookie Policy.
+    </div>
+    <div class="header">
+        <div class="logo">
+            <svg viewBox="0 0 168 168" xmlns="http://www.w3.org/2000/svg"><path fill="#1DB954" d="M168 84a84 84 0 1 1-168 0 84 84 0 0 1 168 0z"/><path fill="#FFF" d="M121 121c-2 3-5 3-8 2-22-13-50-16-83-9-3 1-6-1-7-4-1-3 1-6 4-7 36-8 68-5 93 11 3 1 3 5 1 7zm11-22c-3 4-7 5-11 3-25-15-63-19-92-10-4 1-9-1-10-5-2-4 1-9 5-10 34-10 76-6 104 12 4 2 5 7 4 10zm1-24c-29-17-77-19-106-11-5 2-11-1-13-6-2-5 1-11 6-12 34-9 88-7 122 13 5 3 6 9 3 13-3 5-9 6-12 3z"/></svg>
+            <span>Spotify</span>
+        </div>
+        <div class="nav">
+            <a href="#">Premium</a>
+            <a href="#">Help</a>
+            <a href="#">Download</a>
+            <a href="#">Sign up</a>
+            <a href="#">Log In</a>
+        </div>
+    </div>
+    <div class="hero">
+        <h1>Music for everyone.</h1>
+        <p>Millions of songs. No credit card needed.</p>
+        <a href="#" class="cta-button">GET SPOTIFY FREE</a>
+    </div>
+</body>
+</html>

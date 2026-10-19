@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in | Uber</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #FFFFFF;
+            color: #000000;
+        }
+
+        .header {
+            background-color: #000000;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 48px;
+            height: 64px;
+            box-sizing: border-box;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+            margin-right: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 12px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-link svg {
+            margin-left: 6px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .icon-link {
+            display: flex;
+            align-items: center;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 12px;
+        }
+        
+        .icon-link svg {
+            margin-right: 8px;
+        }
+
+        .signup-btn {
+            background-color: #FFFFFF;
+            color: #000000;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-left: 12px;
+            text-decoration: none;
+        }
+        
+        .main-content {
+            background-color: #f6f6f6;
+        }
+
+        .hero-section {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 48px;
+            box-sizing: border-box;
+        }
+
+        .hero-text {
+            max-width: 450px;
+        }
+
+        .hero-text h1 {
+            font-size: 52px;
+            font-weight: 500;
+            line-height: 64px;
+            margin: 0;
+            padding: 0;
+            letter-spacing: -1px;
+        }
+        
+        .hero-illustration {
+            width: 480px;
+            height: 240px;
+        }
+
+        .selection-section {
+            background-color: #FFFFFF;
+            padding: 64px 48px;
+            max-width: 1280px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+        
+        .selection-container {
+            display: flex;
+            gap: 48px;
+        }
+
+        .selection-box {
+            flex: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-decoration: none;
+            color: #000000;
+            padding-bottom: 24px;
+            border-bottom: 2px solid #e2e2e2;
+        }
+
+        .selection-box h2 {
+            font-size: 36px;
+            font-weight: 500;
+            margin: 0;
+        }
+        
+        .selection-box:hover {
+            border-bottom-color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <a href="#" class="logo nav-link">Uber</a>
+            <nav class="nav-links">
+                <a href="#" class="nav-link">
+                    <span>Company</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 9L12 15L6 9" stroke="white" stroke-width="2"></path></svg>
+                </a>
+                <a href="#" class="nav-link">Safety</a>
+                <a href="#" class="nav-link">Help</a>
+                <a href="#" class="nav-link">COVID-19 resources</a>
+            </nav>
+        </div>
+        <div class="header-right">
+            <a href="#" class="icon-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M2 12H22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M12 2C14.5013 4.73635 15.9532 8.29203 16 12C15.9532 15.708 14.5013 19.2636 12 22C9.49872 19.2636 8.04684 15.708 8 12C8.04684 8.29203 9.49872 4.73635 12 2V2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>EN</span>
+            </a>
+            <a href="#" class="icon-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                    <rect x="4" y="4" width="4" height="4"></rect>
+                    <rect x="10" y="4" width="4" height="4"></rect>
+                    <rect x="16" y="4" width="4" height="4"></rect>
+                    <rect x="4" y="10" width="4" height="4"></rect>
+                    <rect x="10" y="10" width="4" height="4"></rect>
+                    <rect x="16" y="10" width="4" height="4"></rect>
+                    <rect x="4" y="16" width="4" height="4"></rect>
+                    <rect x="10" y="16" width="4" height="4"></rect>
+                    <rect x="16" y="16" width="4" height="4"></rect>
+                </svg>
+                <span>Products</span>
+            </a>
+            <a href="#" class="icon-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M20 21V19C20 16.7909 18.2091 15 16 15H8C5.79086 15 4 16.7909 4 19V21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Log in</span>
+            </a>
+            <a href="#" class="signup-btn">Sign up</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="hero-section">
+            <div class="hero-text">
+                <h1>Log in to access your account</h1>
+            </div>
+            <div class="hero-illustration">
+                <svg viewBox="0 0 480 240" preserveAspectRatio="xMidYMid meet">
+                    <g transform="translate(20, 20)">
+                        <!-- Woman -->
+                        <path d="M190,150 C190,120 210,100 240,100 C270,100 290,120 290,150 L290,200 L190,200 Z" fill="#4379FF"></path>
+                        <path d="M240,110 C225,110 215,95 215,80 C215,60 230,40 240,40 C250,40 265,60 265,80 C265,95 255,110 240,110 Z" fill="#a98471"></path>
+                        <path d="M200,80 Q240,0 280,80 L270,120 L210,120 Z" fill="#000000"></path>
+                        <circle cx="230" cy="80" r="10" fill="#000000"></circle>
+                        <circle cx="250" cy="80" r="10" fill="#000000"></circle>
+                        <path d="M230,80 H250" stroke="#000000" stroke-width="2"></path>
+                        
+                        <!-- Man -->
+                        <path d="M300,160 C300,130 320,110 360,110 C400,110 420,130 420,160 L420,200 L300,200 Z" fill="#000000"></path>
+                        <path d="M360,120 C340,120 330,100 330,80 C330,55 345,35 360,35 C375,35 390,55 390,80 C390,100 380,120 360,120 Z" fill="#e6c5b5"></path>
+                        <path d="M335,55 C330,40 345,25 360,25 C375,25 390,40 385,55 L375,60 L345,60 Z" fill="#7c5c4a"></path>
+                        <path d="M340,80 C340,100 380,100 380,80 L380,115 L340,115 Z" fill="#604538"></path>
+                        <path d="M345,75 C345,70 350,68 355,68 C360,68 365,70 365,75 C365,80 360,82 355,82 C350,82 345,80 345,75 M365,75 C365,70 370,68 375,68 C380,68 385,70 385,75 C385,80 380,82 375,82 C370,82 365,80 365,75" fill="#FFFFFF"></path>
+                        <path d="M355,75 H375" stroke="#FFFFFF" stroke-width="3"></path>
+
+                        <!-- Steering Wheel -->
+                        <path d="M320,170 A60,60 0 0,1 420,170" stroke="#e2e2e2" stroke-width="25" fill="none" stroke-linecap="round"></path>
+
+                        <!-- Seatbelts -->
+                        <path d="M310,115 L430,210" stroke="#e2e2e2" stroke-width="20" fill="none" stroke-linecap="round"></path>
+                        <path d="M180,210 L300,115" stroke="#e2e2e2" stroke-width="20" fill="none" stroke-linecap="round"></path>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </main>
+
+    <div class="selection-section">
+        <div class="selection-container">
+            <a href="#" class="selection-box">
+                <h2>Driver</h2>
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+            <a href="#" class="selection-box">
+                <h2>Rider</h2>
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

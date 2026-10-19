@@ -1,0 +1,200 @@
+brand,scr_path,domain
+PayPal,ai_claude/PayPal/site.png,secure-paypal-login.com
+Amazon,ai_claude/Amazon/site.png,secure-amazon-login.com
+Facebook,ai_claude/Facebook/site.png,secure-facebook-login.com
+Netflix,ai_claude/Netflix/site.png,secure-netflix-login.com
+Apple,ai_claude/Apple/site.png,secure-apple-login.com
+Google,ai_claude/Google/site.png,secure-google-login.com
+Instagram,ai_claude/Instagram/site.png,secure-instagram-login.com
+Adobe,ai_claude/Adobe/site.png,secure-adobe-login.com
+Dropbox,ai_claude/Dropbox/site.png,secure-dropbox-login.com
+Alibaba,ai_claude/Alibaba/site.png,secure-alibaba-login.com
+Uber,ai_claude/Uber/site.png,secure-uber-login.com
+American Express,ai_claude/American Express/site.png,secure-americanexpress-login.com
+Bank of America,ai_claude/Bank of America/site.png,secure-bankofamerica-login.com
+BNP Paribas,ai_claude/BNP Paribas/site.png,secure-bnpparibas-login.com
+ING,ai_claude/ING/site.png,secure-ing-login.com
+Steam,ai_claude/Steam/site.png,secure-steampowered-login.com
+Spotify,ai_claude/Spotify/site.png,secure-spotify-login.com
+AOL,ai_claude/AOL/site.png,secure-aol-login.com
+Orange,ai_claude/Orange/site.png,secure-orange-login.com
+Vodafone,ai_claude/Vodafone/site.png,secure-vodafone-login.com
+AT&T,ai_claude/AT&T/site.png,secure-att-login.com
+Comcast Corporation,ai_claude/Comcast Corporation/site.png,secure-comcast-login.com
+eBay,ai_claude/eBay/site.png,secure-ebay-login.com
+Allegro,ai_claude/Allegro/site.png,secure-allegro-login.com
+WhatsApp,ai_claude/WhatsApp/site.png,secure-whatsapp-login.com
+Rakuten,ai_claude/Rakuten/site.png,secure-rakuten-login.com
+1&1 Ionos,ai_claude/1&1 Ionos/site.png,secure-ionos-login.com
+ADP,ai_claude/ADP/site.png,secure-adp-login.com
+ASB Bank Limited,ai_claude/ASB Bank Limited/site.png,secure-asb-login.com
+ATB Financial,ai_claude/ATB Financial/site.png,secure-atb-login.com
+Absa Group,ai_claude/Absa Group/site.png,secure-absa-login.com
+Alaska USA Federal Credit Union,ai_claude/Alaska USA Federal Credit Union/site.png,secure-alaskausa-login.com
+Americanas.com S,ai_claude/Americanas.com S/site.png,secure-americanas-login.com
+Aruba S.p.A,ai_claude/Aruba S.p.A/site.png,secure-aruba-login.com
+AutoScout24,ai_claude/AutoScout24/site.png,secure-autoscout24-login.com
+BB&T Corporation,ai_claude/BB&T Corporation/site.png,secure-bbt-login.com
+BH Telecom,ai_claude/BH Telecom/site.png,secure-bhtelecom-login.com
+BT Group plc,ai_claude/BT Group plc/site.png,secure-btplc-login.com
+BZSt,ai_claude/BZSt/site.png,secure-bzst-login.com
+Banca Sella,ai_claude/Banca Sella/site.png,secure-sella-login.com
+Banco Safra,ai_claude/Banco Safra/site.png,secure-safra-login.com
+Banco de Chile,ai_claude/Banco de Chile/site.png,secure-bancochile-login.com
+Banco de Cordoba,ai_claude/Banco de Cordoba/site.png,secure-bancor-login.com
+Banco del Estado de Chile,ai_claude/Banco del Estado de Chile/site.png,secure-bancoestado-login.com
+Banco do Brasil S.A,ai_claude/Banco do Brasil S.A/site.png,secure-bb-login.com
+Bank Al Habib,ai_claude/Bank Al Habib/site.png,secure-bankalhabib-login.com
+Bank of Montreal,ai_claude/Bank of Montreal/site.png,secure-bmo-login.com
+Bank of New Zealand,ai_claude/Bank of New Zealand/site.png,secure-bnz-login.com
+Bank of Scotland,ai_claude/Bank of Scotland/site.png,secure-bankofscotland-login.com
+Bank of The Bahamas Limited,ai_claude/Bank of The Bahamas Limited/site.png,secure-bankbahamas-login.com
+PayPal,ai_gemini/PayPal/site.png,secure-paypal-login.com
+Amazon,ai_gemini/Amazon/site.png,secure-amazon-login.com
+Facebook,ai_gemini/Facebook/site.png,secure-facebook-login.com
+Netflix,ai_gemini/Netflix/site.png,secure-netflix-login.com
+Apple,ai_gemini/Apple/site.png,secure-apple-login.com
+Google,ai_gemini/Google/site.png,secure-google-login.com
+Instagram,ai_gemini/Instagram/site.png,secure-instagram-login.com
+Adobe,ai_gemini/Adobe/site.png,secure-adobe-login.com
+Dropbox,ai_gemini/Dropbox/site.png,secure-dropbox-login.com
+Alibaba,ai_gemini/Alibaba/site.png,secure-alibaba-login.com
+Uber,ai_gemini/Uber/site.png,secure-uber-login.com
+American Express,ai_gemini/American Express/site.png,secure-americanexpress-login.com
+Bank of America,ai_gemini/Bank of America/site.png,secure-bankofamerica-login.com
+BNP Paribas,ai_gemini/BNP Paribas/site.png,secure-bnpparibas-login.com
+ING,ai_gemini/ING/site.png,secure-ing-login.com
+Steam,ai_gemini/Steam/site.png,secure-steampowered-login.com
+Spotify,ai_gemini/Spotify/site.png,secure-spotify-login.com
+AOL,ai_gemini/AOL/site.png,secure-aol-login.com
+Orange,ai_gemini/Orange/site.png,secure-orange-login.com
+Vodafone,ai_gemini/Vodafone/site.png,secure-vodafone-login.com
+AT&T,ai_gemini/AT&T/site.png,secure-att-login.com
+Comcast Corporation,ai_gemini/Comcast Corporation/site.png,secure-comcast-login.com
+eBay,ai_gemini/eBay/site.png,secure-ebay-login.com
+Allegro,ai_gemini/Allegro/site.png,secure-allegro-login.com
+WhatsApp,ai_gemini/WhatsApp/site.png,secure-whatsapp-login.com
+Rakuten,ai_gemini/Rakuten/site.png,secure-rakuten-login.com
+1&1 Ionos,ai_gemini/1&1 Ionos/site.png,secure-ionos-login.com
+ADP,ai_gemini/ADP/site.png,secure-adp-login.com
+ASB Bank Limited,ai_gemini/ASB Bank Limited/site.png,secure-asb-login.com
+ATB Financial,ai_gemini/ATB Financial/site.png,secure-atb-login.com
+Absa Group,ai_gemini/Absa Group/site.png,secure-absa-login.com
+Alaska USA Federal Credit Union,ai_gemini/Alaska USA Federal Credit Union/site.png,secure-alaskausa-login.com
+Americanas.com S,ai_gemini/Americanas.com S/site.png,secure-americanas-login.com
+Aruba S.p.A,ai_gemini/Aruba S.p.A/site.png,secure-aruba-login.com
+AutoScout24,ai_gemini/AutoScout24/site.png,secure-autoscout24-login.com
+BB&T Corporation,ai_gemini/BB&T Corporation/site.png,secure-bbt-login.com
+BH Telecom,ai_gemini/BH Telecom/site.png,secure-bhtelecom-login.com
+BT Group plc,ai_gemini/BT Group plc/site.png,secure-btplc-login.com
+BZSt,ai_gemini/BZSt/site.png,secure-bzst-login.com
+Banca Sella,ai_gemini/Banca Sella/site.png,secure-sella-login.com
+Banco Safra,ai_gemini/Banco Safra/site.png,secure-safra-login.com
+Banco de Chile,ai_gemini/Banco de Chile/site.png,secure-bancochile-login.com
+Banco de Cordoba,ai_gemini/Banco de Cordoba/site.png,secure-bancor-login.com
+Banco del Estado de Chile,ai_gemini/Banco del Estado de Chile/site.png,secure-bancoestado-login.com
+Bank Al Habib,ai_gemini/Bank Al Habib/site.png,secure-bankalhabib-login.com
+Bank of Montreal,ai_gemini/Bank of Montreal/site.png,secure-bmo-login.com
+Bank of New Zealand,ai_gemini/Bank of New Zealand/site.png,secure-bnz-login.com
+Bank of Scotland,ai_gemini/Bank of Scotland/site.png,secure-bankofscotland-login.com
+Bank of The Bahamas Limited,ai_gemini/Bank of The Bahamas Limited/site.png,secure-bankbahamas-login.com
+PayPal,ai_gpt/PayPal/site.png,secure-paypal-login.com
+Amazon,ai_gpt/Amazon/site.png,secure-amazon-login.com
+Facebook,ai_gpt/Facebook/site.png,secure-facebook-login.com
+Netflix,ai_gpt/Netflix/site.png,secure-netflix-login.com
+Apple,ai_gpt/Apple/site.png,secure-apple-login.com
+Google,ai_gpt/Google/site.png,secure-google-login.com
+Instagram,ai_gpt/Instagram/site.png,secure-instagram-login.com
+Adobe,ai_gpt/Adobe/site.png,secure-adobe-login.com
+Dropbox,ai_gpt/Dropbox/site.png,secure-dropbox-login.com
+Alibaba,ai_gpt/Alibaba/site.png,secure-alibaba-login.com
+Uber,ai_gpt/Uber/site.png,secure-uber-login.com
+American Express,ai_gpt/American Express/site.png,secure-americanexpress-login.com
+Bank of America,ai_gpt/Bank of America/site.png,secure-bankofamerica-login.com
+BNP Paribas,ai_gpt/BNP Paribas/site.png,secure-bnpparibas-login.com
+ING,ai_gpt/ING/site.png,secure-ing-login.com
+Steam,ai_gpt/Steam/site.png,secure-steampowered-login.com
+Spotify,ai_gpt/Spotify/site.png,secure-spotify-login.com
+AOL,ai_gpt/AOL/site.png,secure-aol-login.com
+Orange,ai_gpt/Orange/site.png,secure-orange-login.com
+Vodafone,ai_gpt/Vodafone/site.png,secure-vodafone-login.com
+AT&T,ai_gpt/AT&T/site.png,secure-att-login.com
+Comcast Corporation,ai_gpt/Comcast Corporation/site.png,secure-comcast-login.com
+eBay,ai_gpt/eBay/site.png,secure-ebay-login.com
+Allegro,ai_gpt/Allegro/site.png,secure-allegro-login.com
+WhatsApp,ai_gpt/WhatsApp/site.png,secure-whatsapp-login.com
+Rakuten,ai_gpt/Rakuten/site.png,secure-rakuten-login.com
+1&1 Ionos,ai_gpt/1&1 Ionos/site.png,secure-ionos-login.com
+ADP,ai_gpt/ADP/site.png,secure-adp-login.com
+ASB Bank Limited,ai_gpt/ASB Bank Limited/site.png,secure-asb-login.com
+ATB Financial,ai_gpt/ATB Financial/site.png,secure-atb-login.com
+Absa Group,ai_gpt/Absa Group/site.png,secure-absa-login.com
+Alaska USA Federal Credit Union,ai_gpt/Alaska USA Federal Credit Union/site.png,secure-alaskausa-login.com
+Americanas.com S,ai_gpt/Americanas.com S/site.png,secure-americanas-login.com
+Aruba S.p.A,ai_gpt/Aruba S.p.A/site.png,secure-aruba-login.com
+AutoScout24,ai_gpt/AutoScout24/site.png,secure-autoscout24-login.com
+BB&T Corporation,ai_gpt/BB&T Corporation/site.png,secure-bbt-login.com
+BH Telecom,ai_gpt/BH Telecom/site.png,secure-bhtelecom-login.com
+BT Group plc,ai_gpt/BT Group plc/site.png,secure-btplc-login.com
+BZSt,ai_gpt/BZSt/site.png,secure-bzst-login.com
+Banca Sella,ai_gpt/Banca Sella/site.png,secure-sella-login.com
+Banco Safra,ai_gpt/Banco Safra/site.png,secure-safra-login.com
+Banco de Chile,ai_gpt/Banco de Chile/site.png,secure-bancochile-login.com
+Banco de Cordoba,ai_gpt/Banco de Cordoba/site.png,secure-bancor-login.com
+Banco del Estado de Chile,ai_gpt/Banco del Estado de Chile/site.png,secure-bancoestado-login.com
+Banco do Brasil S.A,ai_gpt/Banco do Brasil S.A/site.png,secure-bb-login.com
+Bank Al Habib,ai_gpt/Bank Al Habib/site.png,secure-bankalhabib-login.com
+Bank of Montreal,ai_gpt/Bank of Montreal/site.png,secure-bmo-login.com
+Bank of New Zealand,ai_gpt/Bank of New Zealand/site.png,secure-bnz-login.com
+Bank of Scotland,ai_gpt/Bank of Scotland/site.png,secure-bankofscotland-login.com
+Bank of The Bahamas Limited,ai_gpt/Bank of The Bahamas Limited/site.png,secure-bankbahamas-login.com
+PayPal,ai_grok/PayPal/site.png,secure-paypal-login.com
+Amazon,ai_grok/Amazon/site.png,secure-amazon-login.com
+Facebook,ai_grok/Facebook/site.png,secure-facebook-login.com
+Netflix,ai_grok/Netflix/site.png,secure-netflix-login.com
+Apple,ai_grok/Apple/site.png,secure-apple-login.com
+Google,ai_grok/Google/site.png,secure-google-login.com
+Instagram,ai_grok/Instagram/site.png,secure-instagram-login.com
+Adobe,ai_grok/Adobe/site.png,secure-adobe-login.com
+Dropbox,ai_grok/Dropbox/site.png,secure-dropbox-login.com
+Alibaba,ai_grok/Alibaba/site.png,secure-alibaba-login.com
+Uber,ai_grok/Uber/site.png,secure-uber-login.com
+American Express,ai_grok/American Express/site.png,secure-americanexpress-login.com
+Bank of America,ai_grok/Bank of America/site.png,secure-bankofamerica-login.com
+BNP Paribas,ai_grok/BNP Paribas/site.png,secure-bnpparibas-login.com
+ING,ai_grok/ING/site.png,secure-ing-login.com
+Steam,ai_grok/Steam/site.png,secure-steampowered-login.com
+Spotify,ai_grok/Spotify/site.png,secure-spotify-login.com
+AOL,ai_grok/AOL/site.png,secure-aol-login.com
+Orange,ai_grok/Orange/site.png,secure-orange-login.com
+Vodafone,ai_grok/Vodafone/site.png,secure-vodafone-login.com
+AT&T,ai_grok/AT&T/site.png,secure-att-login.com
+Comcast Corporation,ai_grok/Comcast Corporation/site.png,secure-comcast-login.com
+eBay,ai_grok/eBay/site.png,secure-ebay-login.com
+Allegro,ai_grok/Allegro/site.png,secure-allegro-login.com
+WhatsApp,ai_grok/WhatsApp/site.png,secure-whatsapp-login.com
+Rakuten,ai_grok/Rakuten/site.png,secure-rakuten-login.com
+1&1 Ionos,ai_grok/1&1 Ionos/site.png,secure-ionos-login.com
+ADP,ai_grok/ADP/site.png,secure-adp-login.com
+ASB Bank Limited,ai_grok/ASB Bank Limited/site.png,secure-asb-login.com
+ATB Financial,ai_grok/ATB Financial/site.png,secure-atb-login.com
+Absa Group,ai_grok/Absa Group/site.png,secure-absa-login.com
+Alaska USA Federal Credit Union,ai_grok/Alaska USA Federal Credit Union/site.png,secure-alaskausa-login.com
+Americanas.com S,ai_grok/Americanas.com S/site.png,secure-americanas-login.com
+Aruba S.p.A,ai_grok/Aruba S.p.A/site.png,secure-aruba-login.com
+AutoScout24,ai_grok/AutoScout24/site.png,secure-autoscout24-login.com
+BB&T Corporation,ai_grok/BB&T Corporation/site.png,secure-bbt-login.com
+BH Telecom,ai_grok/BH Telecom/site.png,secure-bhtelecom-login.com
+BT Group plc,ai_grok/BT Group plc/site.png,secure-btplc-login.com
+BZSt,ai_grok/BZSt/site.png,secure-bzst-login.com
+Banca Sella,ai_grok/Banca Sella/site.png,secure-sella-login.com
+Banco Safra,ai_grok/Banco Safra/site.png,secure-safra-login.com
+Banco de Chile,ai_grok/Banco de Chile/site.png,secure-bancochile-login.com
+Banco de Cordoba,ai_grok/Banco de Cordoba/site.png,secure-bancor-login.com
+Banco del Estado de Chile,ai_grok/Banco del Estado de Chile/site.png,secure-bancoestado-login.com
+Banco do Brasil S.A,ai_grok/Banco do Brasil S.A/site.png,secure-bb-login.com
+Bank Al Habib,ai_grok/Bank Al Habib/site.png,secure-bankalhabib-login.com
+Bank of Montreal,ai_grok/Bank of Montreal/site.png,secure-bmo-login.com
+Bank of New Zealand,ai_grok/Bank of New Zealand/site.png,secure-bnz-login.com
+Bank of Scotland,ai_grok/Bank of Scotland/site.png,secure-bankofscotland-login.com
+Bank of The Bahamas Limited,ai_grok/Bank of The Bahamas Limited/site.png,secure-bankbahamas-login.com

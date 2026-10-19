@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banca Sella</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 30px;
+            height: 30px;
+            margin-right: 10px;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        nav a.active {
+            color: #0056b3;
+        }
+        .search-login {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .search-login svg {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        .login-button {
+            background-color: #ffd700;
+            color: #333;
+            padding: 5px 15px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            background: linear-gradient(90deg, #001f5b, #003b99);
+            color: #fff;
+            padding: 50px 20px;
+        }
+        .hero-content {
+            max-width: 500px;
+        }
+        .hero-content h1 {
+            font-size: 2em;
+            margin: 0 0 20px;
+        }
+        .hero-content p {
+            margin: 0 0 20px;
+        }
+        .hero-content button {
+            background: none;
+            border: 1px solid #fff;
+            color: #fff;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .cookie-banner {
+            background-color: #003b99;
+            color: #fff;
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 0.9em;
+        }
+        .cookie-banner a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50" fill="#0056b3"/>
+            </svg>
+            <span style="color: #0056b3; font-weight: bold; font-size: 1.5em;">Sella</span>
+        </div>
+        <nav>
+            <a href="#">Conti e Carte</a>
+            <a href="#">Investimento e Risparmio</a>
+            <a href="#">Finanziamenti</a>
+            <a href="#">Protezione</a>
+            <a href="#">Previdenza</a>
+            <a href="#">Multicanalità</a>
+            <a href="#">Storie</a>
+        </nav>
+        <div class="search-login">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8" stroke="#333" stroke-width="2" fill="none"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="#333" stroke-width="2"/>
+            </svg>
+            <button class="login-button">ACCEDI</button>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>NUOVA APP SELLA</h1>
+            <p>Scopri la nuova app, completamente rinnovata nel design, ancora più semplice e immediata.</p>
+            <button>SCOPRI DI PIÙ</button>
+        </div>
+    </div>
+    <div class="cookie-banner">
+        Sella.it utilizza cookie di profilazione e di terze parti per offrirti una migliore esperienza di navigazione e proposte in linea con le tue preferenze. Continuando a navigare accetti l'utilizzo dei cookie. Per maggiori informazioni o bloccarne l'utilizzo <a href="#">vai alla sezione dedicata</a>.
+    </div>
+</body>
+</html>

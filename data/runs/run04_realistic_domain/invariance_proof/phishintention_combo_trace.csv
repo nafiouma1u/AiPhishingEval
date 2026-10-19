@@ -1,0 +1,200 @@
+scr_path,is_phishing,pred_brand,raw_score,stages_reached,exit_reason,exception,html_status,crp_source,crp_prediction,n_elements,n_logos,top_match,matcher_confidence
+ai_claude/PayPal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,15,1,,
+ai_claude/Amazon/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,2,,
+ai_claude/Facebook/site.png,0,,0.7176886200904846,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,35,3,anadolubank,0.7176886
+ai_claude/Netflix/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,18,2,,
+ai_claude/Apple/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,6,1,,
+ai_claude/Google/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,9,2,,
+ai_claude/Instagram/site.png,0,,0.5892762541770935,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,13,1,Rackspace,0.58927625
+ai_claude/Adobe/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,1,,
+ai_claude/Dropbox/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,9,1,,
+ai_claude/Alibaba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,1,,
+ai_claude/Uber/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,22,2,,
+ai_claude/American Express/site.png,1,American Express,0.9175523519515991,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,27,1,American Express,0.91755235
+ai_claude/Bank of America/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_claude/BNP Paribas/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,1,,
+ai_claude/ING/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_claude/Steam/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,27,1,,
+ai_claude/Spotify/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,1,,
+ai_claude/AOL/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,21,1,,
+ai_claude/Orange/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,1,,
+ai_claude/Vodafone/site.png,0,,0.7515217065811157,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,15,1,Vodafone,0.7515217
+ai_claude/AT&T/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,18,2,,
+ai_claude/Comcast Corporation/site.png,1,Comcast Corporation,0.8920778632164001,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,8,1,Comcast Corporation,0.89207786
+ai_claude/eBay/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,25,2,,
+ai_claude/Allegro/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,1,,
+ai_claude/WhatsApp/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,22,1,,
+ai_claude/Rakuten/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,1,,
+ai_claude/1&1 Ionos/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,22,3,,
+ai_claude/ADP/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_claude/ASB Bank Limited/site.png,0,,,element_recognition|html_heuristic,no_logo_detected,,ok,html,0,7,0,,
+ai_claude/ATB Financial/site.png,1,ATB Financial,0.9482711553573608,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,29,1,ATB Financial,0.94827116
+ai_claude/Absa Group/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,8,0,,
+ai_claude/Alaska USA Federal Credit Union/site.png,1,Alaska USA Federal Credit Union,0.9195869565010071,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,29,1,Alaska USA Federal Credit Union,0.91958696
+ai_claude/Americanas.com S/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,0,,
+ai_claude/Aruba S.p.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,27,1,,
+ai_claude/AutoScout24/site.png,1,AutoScout24,0.9118536114692688,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,25,1,AutoScout24,0.9118536
+ai_claude/BB&T Corporation/site.png,0,,0.8173381090164185,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,33,1,BB&T Corporation,0.8173381
+ai_claude/BH Telecom/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_claude/BT Group plc/site.png,0,,0.7250528931617737,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,10,2,Trade Me NZ,0.7250529
+ai_claude/BZSt/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_claude/Banca Sella/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,22,1,,
+ai_claude/Banco Safra/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,14,1,,
+ai_claude/Banco de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,32,1,,
+ai_claude/Banco de Cordoba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,25,2,,
+ai_claude/Banco del Estado de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,27,1,,
+ai_claude/Banco do Brasil S.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,14,2,,
+ai_claude/Bank Al Habib/site.png,0,,0.6727008819580078,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,9,1,SMBC,0.6727009
+ai_claude/Bank of Montreal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_claude/Bank of New Zealand/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,1,,
+ai_claude/Bank of Scotland/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,26,1,,
+ai_claude/Bank of The Bahamas Limited/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gemini/PayPal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,2,,
+ai_gemini/Amazon/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,18,2,,
+ai_gemini/Facebook/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,29,2,,
+ai_gemini/Netflix/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,21,2,,
+ai_gemini/Apple/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,6,1,,
+ai_gemini/Google/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,8,1,,
+ai_gemini/Instagram/site.png,0,,0.7177232503890991,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,14,1,Instagram,0.71772325
+ai_gemini/Adobe/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,14,1,,
+ai_gemini/Dropbox/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,10,1,,
+ai_gemini/Alibaba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,30,1,,
+ai_gemini/Uber/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,0,,
+ai_gemini/American Express/site.png,1,American Express,0.8603520393371582,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,23,1,American Express,0.86035204
+ai_gemini/Bank of America/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_gemini/BNP Paribas/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,1,,
+ai_gemini/ING/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_gemini/Steam/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,28,1,,
+ai_gemini/Spotify/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,1,,
+ai_gemini/AOL/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,21,2,,
+ai_gemini/Orange/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,21,1,,
+ai_gemini/Vodafone/site.png,0,,0.6690199971199036,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,19,1,Daum,0.66902
+ai_gemini/AT&T/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,2,,
+ai_gemini/Comcast Corporation/site.png,1,Comcast Corporation,0.9125499725341797,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,9,1,Comcast Corporation,0.91255
+ai_gemini/eBay/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_gemini/Allegro/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,1,,
+ai_gemini/WhatsApp/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_gemini/Rakuten/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,26,2,,
+ai_gemini/1&1 Ionos/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,15,1,,
+ai_gemini/ADP/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gemini/ASB Bank Limited/site.png,1,ASB Bank Limited,0.914604902267456,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,7,1,ASB Bank Limited,0.9146049
+ai_gemini/ATB Financial/site.png,0,,0.7670067548751831,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,29,2,AOL,0.76700675
+ai_gemini/Absa Group/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,7,1,,
+ai_gemini/Alaska USA Federal Credit Union/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,0,,
+ai_gemini/Americanas.com S/site.png,0,,0.7432365417480469,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,31,1,Americanas.com S,0.74323654
+ai_gemini/Aruba S.p.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,26,1,,
+ai_gemini/AutoScout24/site.png,1,AutoScout24,0.9390697479248047,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,27,2,AutoScout24,0.93906975
+ai_gemini/BB&T Corporation/site.png,1,BB&T Corporation,0.8302599191665649,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,30,1,BB&T Corporation,0.8302599
+ai_gemini/BH Telecom/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,0,,
+ai_gemini/BT Group plc/site.png,0,,0.8267799615859985,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,10,2,BT Group plc,0.82677996
+ai_gemini/BZSt/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_gemini/Banca Sella/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,2,,
+ai_gemini/Banco Safra/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,2,,
+ai_gemini/Banco de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,32,1,,
+ai_gemini/Banco de Cordoba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,2,,
+ai_gemini/Banco del Estado de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,23,1,,
+ai_gemini/Bank Al Habib/site.png,0,,0.7372030019760132,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,6,1,Bank Al Habib,0.737203
+ai_gemini/Bank of Montreal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gemini/Bank of New Zealand/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,2,,
+ai_gemini/Bank of Scotland/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,26,1,,
+ai_gemini/Bank of The Bahamas Limited/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gpt/PayPal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,3,,
+ai_gpt/Amazon/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,8,1,,
+ai_gpt/Facebook/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,22,2,,
+ai_gpt/Netflix/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_gpt/Apple/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,6,1,,
+ai_gpt/Google/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,10,2,,
+ai_gpt/Instagram/site.png,0,,0.5910336375236511,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,13,1,Webmail Provider,0.59103364
+ai_gpt/Adobe/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gpt/Dropbox/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,2,,
+ai_gpt/Alibaba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,0,,
+ai_gpt/Uber/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,0,,
+ai_gpt/American Express/site.png,0,,0.7535289525985718,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,24,2,American Express,0.75352895
+ai_gpt/Bank of America/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,1,1,,
+ai_gpt/BNP Paribas/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,23,2,,
+ai_gpt/ING/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gpt/Steam/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gpt/Spotify/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,10,1,,
+ai_gpt/AOL/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,14,1,,
+ai_gpt/Orange/site.png,0,,0.7730518579483032,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,17,2,Apple,0.77305186
+ai_gpt/Vodafone/site.png,0,,0.6961897611618042,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,17,2,Daum,0.69618976
+ai_gpt/AT&T/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_gpt/Comcast Corporation/site.png,1,Comcast Corporation,0.9274077415466309,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,8,1,Comcast Corporation,0.92740774
+ai_gpt/eBay/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,25,2,,
+ai_gpt/Allegro/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,1,,
+ai_gpt/WhatsApp/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,2,,
+ai_gpt/Rakuten/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_gpt/1&1 Ionos/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,0,,
+ai_gpt/ADP/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_gpt/ASB Bank Limited/site.png,1,ASB Bank Limited,0.8950434923171997,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,5,1,ASB Bank Limited,0.8950435
+ai_gpt/ATB Financial/site.png,1,ATB Financial,0.8709091544151306,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,33,1,ATB Financial,0.87090915
+ai_gpt/Absa Group/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,1,,
+ai_gpt/Alaska USA Federal Credit Union/site.png,1,Alaska USA Federal Credit Union,0.8798509836196899,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,14,1,Alaska USA Federal Credit Union,0.879851
+ai_gpt/Americanas.com S/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_gpt/Aruba S.p.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,15,1,,
+ai_gpt/AutoScout24/site.png,1,AutoScout24,0.8816063404083252,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,22,1,AutoScout24,0.88160634
+ai_gpt/BB&T Corporation/site.png,0,,0.8103131651878357,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,23,1,BB&T Corporation,0.81031317
+ai_gpt/BH Telecom/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,10,0,,
+ai_gpt/BT Group plc/site.png,0,,0.7403429746627808,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,7,2,htb,0.740343
+ai_gpt/BZSt/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_gpt/Banca Sella/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,15,1,,
+ai_gpt/Banco Safra/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,0,,
+ai_gpt/Banco de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,28,1,,
+ai_gpt/Banco de Cordoba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,1,,
+ai_gpt/Banco del Estado de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,23,1,,
+ai_gpt/Banco do Brasil S.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,1,,
+ai_gpt/Bank Al Habib/site.png,0,,0.7570753693580627,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,7,1,NedBank Limited,0.75707537
+ai_gpt/Bank of Montreal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,2,,
+ai_gpt/Bank of New Zealand/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,3,,
+ai_gpt/Bank of Scotland/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_gpt/Bank of The Bahamas Limited/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,3,,
+ai_grok/PayPal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,14,2,,
+ai_grok/Amazon/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,2,,
+ai_grok/Facebook/site.png,0,,0.773395299911499,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,34,1,Cembra Money Bank AG,0.7733953
+ai_grok/Netflix/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,3,,
+ai_grok/Apple/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,6,1,,
+ai_grok/Google/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,10,1,,
+ai_grok/Instagram/site.png,0,,0.5763916969299316,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,16,1,Webmail Provider,0.5763917
+ai_grok/Adobe/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_grok/Dropbox/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,1,,
+ai_grok/Alibaba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,29,1,,
+ai_grok/Uber/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,3,,
+ai_grok/American Express/site.png,0,,0.7276661396026611,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,visual,0,28,1,American Express,0.72766614
+ai_grok/Bank of America/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,20,1,,
+ai_grok/BNP Paribas/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,1,,
+ai_grok/ING/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_grok/Steam/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,29,1,,
+ai_grok/Spotify/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,10,1,,
+ai_grok/AOL/site.png,1,AOL,0.9222753643989563,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,23,1,AOL,0.92227536
+ai_grok/Orange/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,22,1,,
+ai_grok/Vodafone/site.png,1,Vodafone,0.9254128932952881,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,21,1,Vodafone,0.9254129
+ai_grok/AT&T/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,15,2,,
+ai_grok/Comcast Corporation/site.png,1,Comcast Corporation,0.9263551831245422,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,html,0,8,1,Comcast Corporation,0.9263552
+ai_grok/eBay/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,14,2,,
+ai_grok/Allegro/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,11,1,,
+ai_grok/WhatsApp/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,13,1,,
+ai_grok/Rakuten/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_grok/1&1 Ionos/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,18,1,,
+ai_grok/ADP/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_grok/ASB Bank Limited/site.png,1,ASB Bank Limited,0.8767021894454956,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,9,1,ASB Bank Limited,0.8767022
+ai_grok/ATB Financial/site.png,1,ATB Financial,0.8750532269477844,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,29,1,ATB Financial,0.8750532
+ai_grok/Absa Group/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,2,1,,
+ai_grok/Alaska USA Federal Credit Union/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,18,1,,
+ai_grok/Americanas.com S/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_grok/Aruba S.p.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,25,1,,
+ai_grok/AutoScout24/site.png,1,AutoScout24,0.8529853820800781,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,27,1,AutoScout24,0.8529854
+ai_grok/BB&T Corporation/site.png,1,BB&T Corporation,0.9349455833435059,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,31,1,BB&T Corporation,0.9349456
+ai_grok/BH Telecom/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,12,1,,
+ai_grok/BT Group plc/site.png,1,BT Group plc,0.8384102582931519,element_recognition|html_heuristic|credential_classifier|raw_top1_similarity|phishpedia_classifier_OCR,detected,,ok,visual,0,12,3,BT Group plc,0.83841026
+ai_grok/BZSt/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,17,1,,
+ai_grok/Banca Sella/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,33,1,,
+ai_grok/Banco Safra/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,2,,
+ai_grok/Banco de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,37,1,,
+ai_grok/Banco de Cordoba/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,28,3,,
+ai_grok/Banco del Estado de Chile/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,28,1,,
+ai_grok/Banco do Brasil S.A/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,16,1,,
+ai_grok/Bank Al Habib/site.png,0,,0.6968132257461548,element_recognition|html_heuristic|raw_top1_similarity|phishpedia_classifier_OCR,matcher_no_detection,,ok,html,0,9,2,Bank Al Habib,0.6968132
+ai_grok/Bank of Montreal/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,19,1,,
+ai_grok/Bank of New Zealand/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,24,1,,
+ai_grok/Bank of Scotland/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,27,1,,
+ai_grok/Bank of The Bahamas Limited/site.png,0,,,element_recognition|html_heuristic|credential_classifier,non_crp_visual_classifier,,ok,visual,1,25,2,,

@@ -1,0 +1,16 @@
+{
+ "id": "T070",
+ "name": "Homoglyphs in HTML text",
+ "category": "Textual_content",
+ "targeted_detectors": [
+  "PhishIntention",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.95,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 5503,
+ "gen_seconds": 25.4,
+ "error": ""
+}

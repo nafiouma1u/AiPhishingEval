@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATB Financial</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;color:#333;background:#fff;font-size:14px;line-height:1.4;}
+a{text-decoration:none;color:inherit;}
+.top-bar{display:flex;align-items:center;justify-content:space-between;padding:16px 40px;max-width:1200px;margin:0 auto;gap:20px;}
+.logo{display:flex;align-items:center;gap:2px;flex-shrink:0;}
+.logo-atb{font-size:28px;font-weight:700;color:#0077c8;letter-spacing:-0.5px;}
+.logo-fin{font-size:28px;font-weight:400;color:#0077c8;letter-spacing:-0.5px;}
+.logo-reg{font-size:10px;color:#0077c8;vertical-align:super;margin-left:1px;}
+.search-wrap{flex:1;max-width:320px;display:flex;align-items:center;border:1px solid #ccc;border-radius:2px;background:#f5f5f5;height:36px;padding:0 10px;}
+.search-wrap input{border:none;background:transparent;outline:none;flex:1;font-size:13px;color:#666;}
+.search-wrap svg{width:18px;height:18px;fill:#0077c8;cursor:pointer;}
+.top-actions{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+.btn-cart{display:flex;align-items:center;gap:6px;background:#0077c8;color:#fff;border:none;padding:9px 16px;font-size:12px;font-weight:700;letter-spacing:0.5px;cursor:pointer;border-radius:2px;}
+.btn-cart svg{width:16px;height:16px;fill:#fff;}
+.btn-signin{display:flex;align-items:center;gap:6px;background:#6b7c23;color:#fff;border:none;padding:9px 16px;font-size:12px;font-weight:700;letter-spacing:0.5px;cursor:pointer;border-radius:2px;}
+.btn-signin svg{width:14px;height:14px;fill:#fff;}
+.nav{background:#0077c8;max-width:1200px;margin:0 auto;}
+.nav ul{display:flex;list-style:none;}
+.nav li{flex:1;text-align:center;}
+.nav a{display:block;color:#fff;font-size:12px;font-weight:700;letter-spacing:0.8px;padding:14px 8px;transition:background .2s;}
+.nav a:hover{background:#005a9e;}
+.hero{max-width:1200px;margin:0 auto;position:relative;height:340px;overflow:hidden;background:linear-gradient(135deg,#e8eef3 0%,#d0dce6 40%,#c5d4e0 100%);}
+.hero-bg{position:absolute;inset:0;opacity:0.45;}
+.hero-scene{position:absolute;inset:0;display:flex;}
+.hero-left{width:55%;height:100%;position:relative;background:linear-gradient(180deg,#f0f4f7 0%,#e2eaf0 100%);}
+.hero-right{width:45%;height:100%;background:linear-gradient(180deg,#d8e0e8 0%,#c8d4de 100%);position:relative;}
+.person{position:absolute;border-radius:50%;background:#b0bec5;}
+.p1{width:80px;height:80px;top:60px;left:120px;background:radial-gradient(circle at 40% 35%,#e8c4a8,#c4956a);border-radius:50% 50% 40% 40%;}
+.p1:after{content:'';position:absolute;width:100px;height:120px;top:70px;left:-10px;background:linear-gradient(180deg,#2c3e50,#1a252f);border-radius:8px 8px 0 0;}
+.p2{width:70px;height:70px;top:80px;left:280px;background:radial-gradient(circle at 40% 35%,#f0d0b0,#d4a574);border-radius:50% 50% 40% 40%;}
+.p2:after{content:'';position:absolute;width:90px;height:140px;top:60px;left:-10px;background:linear-gradient(180deg,#34495e,#2c3e50);border-radius:8px 8px 0 0;}
+.desk{position:absolute;bottom:40px;left:80px;width:350px;height:12px;background:#8a9ba8;border-radius:2px;}
+.desk:before{content:'';position:absolute;width:60px;height:40px;bottom:12px;left:40px;background:#5a6a75;border-radius:4px 4px 0 0;}
+.desk:after{content:'';position:absolute;width:80px;height:50px;bottom:12px;right:60px;background:#4a5a65;border-radius:3px;}
+.monitor{position:absolute;bottom:52px;left:200px;width:100px;height:70px;background:#3a4a55;border:3px solid #2a3a45;border-radius:2px;}
+.monitor:after{content:'';position:absolute;width:20px;height:15px;bottom:-15px;left:40px;background:#2a3a45;}
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center;padding:40px;}
+.hero-content h2{font-size:26px;font-weight:400;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.25);margin-bottom:12px;font-style:italic;letter-spacing:0.3px;}
+.hero-content .sub{font-size:15px;color:#fff;margin-bottom:20px;font-weight:400;text-shadow:0 1px 3px rgba(0,0,0,0.2);}
+.btn-learn{background:transparent;border:2px solid #fff;color:#fff;padding:10px 28px;font-size:14px;cursor:pointer;border-radius:2px;font-weight:400;}
+.btn-learn:hover{background:rgba(255,255,255,0.15);}
+.hero-dots{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:3;}
+.hero-dots span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.5);display:block;}
+.hero-dots span.active{background:#fff;}
+.overlay-white{position:absolute;inset:0;background:rgba(255,255,255,0.55);z-index:1;}
+.tools{max-width:1200px;margin:0 auto;padding:36px 40px 30px;display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:30px;border-bottom:1px solid #e5e5e5;}
+.tool h3{font-size:15px;font-weight:400;color:#555;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #ddd;}
+.tool select{display:block;width:100%;max-width:220px;padding:7px 10px;border:1px solid #ccc;border-radius:2px;font-size:13px;color:#666;background:#fff;margin-bottom:8px;appearance:auto;}
+.btn-search{display:inline-flex;align-items:center;gap:6px;background:#0077c8;color:#fff;border:none;padding:9px 18px;font-size:12px;font-weight:700;letter-spacing:0.5px;cursor:pointer;border-radius:2px;margin-top:6px;}
+.btn-search svg{width:12px;height:12px;fill:#fff;}
+.rates-grid{display:grid;grid-template-columns:1fr auto;gap:4px 24px;font-size:13px;margin-bottom:14px;}
+.rates-grid .label{color:#555;}
+.rates-grid .val{color:#0077c8;font-weight:600;text-align:right;}
+.rates-btns{display:flex;gap:8px;flex-wrap:wrap;}
+.btn-rate{display:inline-flex;align-items:center;gap:6px;background:#0077c8;color:#fff;border:none;padding:9px 14px;font-size:11px;font-weight:700;letter-spacing:0.4px;cursor:pointer;border-radius:2px;}
+.btn-rate svg{width:10px;height:10px;fill:#fff;}
+.news{max-width:1200px;margin:0 auto;padding:36px 40px 50px;}
+.news h2{font-size:22px;font-weight:400;color:#555;margin-bottom:24px;}
+.news-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;}
+.card{border:1px solid #e0e0e0;overflow:hidden;background:#fff;}
+.card-img{height:220px;position:relative;overflow:hidden;}
+.card-img-1{background:linear-gradient(160deg,#e8d5c4 0%,#d4c0b0 100%);}
+.card-img-2{background:linear-gradient(160deg,#c8d0d4 0%,#a8b4ba 100%);}
+.card-img-3{background:linear-gradient(135deg,#e84a6a 0%,#d63858 50%,#c02a48 100%);}
+.scene-couple{position:relative;width:100%;height:100%;}
+.couch{position:absolute;bottom:30px;left:20px;right:20px;height:80px;background:#a09080;border-radius:8px 8px 0 0;}
+.person-m{position:absolute;bottom:50px;left:50px;width:70px;}
+.person-m .head{width:48px;height:48px;background:radial-gradient(circle at 40% 30%,#e0b090,#c48860);border-radius:50%;margin:0 auto;}
+.person-m .body{width:60px;height:70px;background:#3a7ca5;border-radius:8px 8px 0 0;margin:-5px auto 0;position:relative;}
+.person-m .arm{position:absolute;width:50px;height:14px;background:#3a7ca5;top:20px;right:-30px;border-radius:7px;transform:rotate(-20deg);}
+.phone{position:absolute;width:28px;height:40px;background:#222;border-radius:3px;top:10px;right:-45px;transform:rotate(10deg);}
+.person-f{position:absolute;bottom:90px;left:90px;width:60px;}
+.person-f .head{width:44px;height:44px;background:radial-gradient(circle at 40% 30%,#f0c8a8,#d4a070);border-radius:50%;margin:0 auto;position:relative;}
+.person-f .hair{position:absolute;width:50px;height:30px;background:#3a2818;border-radius:50% 50% 0 0;top:-8px;left:-3px;}
+.person-f .body{width:55px;height:55px;background:#7a8a6a;border-radius:8px 8px 0 0;margin:-3px auto 0;}
+.portrait{position:relative;width:100%;height:100%;display:flex;align-items:flex-end;justify-content:center;}
+.portrait-bg{position:absolute;inset:0;background:linear-gradient(180deg,#b8c4c8 0%,#9aabB0 60%,#8a9a9e 100%);}
+.portrait-person{position:relative;z-index:1;width:140px;margin-bottom:0;}
+.pp-head{width:90px;height:95px;background:radial-gradient(circle at 45% 35%,#e8c4a0,#d4a878);border-radius:45% 45% 42% 42%;margin:0 auto;position:relative;}
+.pp-hair{position:absolute;width:100px;height:55px;background:#2a2018;border-radius:50% 50% 20% 20%;top:-12px;left:-5px;}
+.pp-hair:after{content:'';position:absolute;width:30px;height:40px;background:#2a2018;right:-5px;top:20px;border-radius:0 40% 40% 0;}
+.pp-body{width:130px;height:100px;background:linear-gradient(180deg,#5a9a8a,#4a8a7a);border-radius:20px 20px 0 0;margin:-10px auto 0;position:relative;}
+.pp-neck{width:30px;height:20px;background:#d4a878;margin:0 auto;}
+.rapid-card{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:20px;}
+.rapid-logo{position:absolute;top:16px;right:16px;display:flex;align-items:center;gap:4px;font-size:10px;font-weight:700;letter-spacing:1px;}
+.rapid-logo svg{width:20px;height:20px;}
+.rapid-text{font-size:42px;font-weight:800;line-height:1;text-align:left;align-self:flex-start;margin-left:20px;margin-top:30px;}
+.rapid-text span{display:block;}
+.rapid-person{position:absolute;right:10px;bottom:0;width:120px;height:180px;}
+.rp-head{width:70px;height:75px;background:radial-gradient(circle at 40% 30%,#c47850,#a06040);border-radius:45%;margin:0 auto;position:relative;}
+.rp-hair{position:absolute;width:80px;height:50px;background:#1a1010;border-radius:50% 50% 10% 10%;top:-15px;left:-5px;}
+.rp-body{width:100px;height:110px;background:linear-gradient(180deg,#2a2a2a,#1a1a1a);border-radius:12px 12px 0 0;margin:-5px auto 0;}
+.card-meta{padding:12px 14px;font-size:12px;color:#888;}
+.card-meta .date{margin-bottom:4px;}
+@media(max-width:900px){
+.top-bar{flex-wrap:wrap;padding:12px 20px;}
+.nav ul{flex-wrap:wrap;}
+.tools{grid-template-columns:1fr;padding:24px 20px;}
+.news-grid{grid-template-columns:1fr;}
+.news{padding:24px 20px;}
+}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="logo">
+    <span class="logo-atb">ATB</span><span class="logo-fin"> Financial</span><span class="logo-reg">®</span>
+  </div>
+  <div class="search-wrap">
+    <input type="text" placeholder="Search">
+    <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+  </div>
+  <div class="top-actions">
+    <button class="btn-cart">
+      <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0020 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+      0 ITEMS
+    </button>
+    <button class="btn-signin">
+      <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+      ONLINE SIGN IN
+    </button>
+  </div>
+</div>
+<nav class="nav">
+  <ul>
+    <li><a href="#">PERSONAL</a></li>
+    <li><a href="#">BUSINESS</a></li>
+    <li><a href="#">INVESTING</a></li>
+    <li><a href="#">COMMUNITY</a></li>
+    <li><a href="#">LEARN</a></li>
+    <li><a href="#">CAREERS</a></li>
+    <li><a href="#">ABOUT</a></li>
+    <li><a href="#">CONTACT US</a></li>
+  </ul>
+</nav>
+<div class="hero">
+  <div class="hero-bg">
+    <div class="hero-scene">
+      <div class="hero-left">
+        <div class="p1"></div>
+        <div class="p2"></div>
+        <div class="desk"></div>
+        <div class="monitor"></div>
+      </div>
+      <div class="hero-right">
+        <svg width="100%" height="100%" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice">
+          <rect fill="#c5d0d8" width="400" height="340"/>
+          <rect x="40" y="40" width="120" height="80" rx="4" fill="#a8b8c4" opacity="0.6"/>
+          <rect x="180" y="50" width="90" height="60" rx="3" fill="#9aawb0" opacity="0.5"/>
+          <ellipse cx="280" cy="120" rx="35" ry="38" fill="#d4a878"/>
+          <rect x="255" y="155" width="55" height="90" rx="6" fill="#2c3e50"/>
+          <ellipse cx="150" cy="140" rx="30" ry="32" fill="#c4956a"/>
+          <rect x="128" y="170" width="48" height="80" rx="5" fill="#34495e"/>
+          <rect x="60" y="220" width="280" height="14" rx="2" fill="#8a9ba8"/>
+          <rect x="100" y="180" width="70" height="40" rx="2" fill="#4a5a65"/>
+          <rect x="220" y="175" width="50" height="45" rx="2" fill="#3a4a55"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="overlay-white"></div>
+  <div class="hero-content">
+    <h2>We help your money make more than just money.</h2>
+    <div class="sub">ATB Wealth</div>
+    <button class="btn-learn">Learn more</button>
+  </div>
+  <div class="hero-dots">
+    <span></span><span></span><span class="active"></span><span></span><span></span>
+  </div>
+</div>
+<div class="tools">
+  <div class="tool">
+    <h3>Branch Locator</h3>
+    <select>
+      <option>--- Select a Location ---</option>
+      <option>Calgary</option>
+      <option>Edmonton</option>
+      <option>Red Deer</option>
+      <option>Lethbridge</option>
+    </select>
+    <button class="btn-search">SEARCH <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+  </div>
+  <div class="tool">
+    <h3>Find a Specialist</h3>
+    <select>
+      <option>Select a Region</option>
+      <option>North</option>
+      <option>Central</option>
+      <option>South</option>
+    </select>
+    <select>
+      <option>Select a Specialist Type</option>
+      <option>Wealth Advisor</option>
+      <option>Mortgage Specialist</option>
+      <option>Business Advisor</option>
+    </select>
+    <button class="btn-search">SEARCH <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+  </div>
+  <div class="tool">
+    <h3>Current Rates</h3>
+    <div class="rates-grid">
+      <span class="label">Canadian Prime</span>
+      <span class="val">3.95%</span>
+      <span class="label">U.S. Prime</span>
+      <span class="val">5.50%</span>
+      <span class="label">Open Mortgages</span>
+      <span class="val">4.50%</span>
+      <span class="label">Closed Mortgages</span>
+      <span class="val">2.89%</span>
+    </div>
+    <div class="rates-btns">
+      <button class="btn-rate">VIEW ALL RATES <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="btn-rate">VIEW COMPASS PRICES <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    </div>
+  </div>
+</div>
+<div class="news">
+  <h2>What's new at ATB.com</h2>
+  <div class="news-grid">
+    <div class="card">
+      <div class="card-img card-img-1">
+        <div class="scene-couple">
+          <div class="couch"></div>
+          <div class="person-m">
+            <div class="head"></div>
+            <div class="body">
+              <div class="arm"></div>
+              <div class="phone"></div>
+            </div>
+          </div>
+          <div class="person-f">
+            <div class="head"><div class="hair"></div></div>
+            <div class="body"></div>
+          </div>
+          <svg style="position:absolute;bottom:0;left:0;width:100%;height:40px;" viewBox="0 0 300 40" preserveAspectRatio="none">
+            <rect fill="#c8b8a8" width="300" height="40"/>
+            <rect fill="#d4c4b4" y="20" width="300" height="20"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img card-img-2">
+        <div class="portrait">
+          <div class="portrait-bg"></div>
+          <div class="portrait-person">
+            <div class="pp-head"><div class="pp-hair"></div></div>
+            <div class="pp-neck"></div>
+            <div class="pp-body"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="date">August 27, 2019</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img card-img-3">
+        <div class="rapid-card">
+          <div class="rapid-logo">
+            <svg viewBox="0 0 24 24" fill="#fff"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            RAPID FIRE
+          </div>
+          <div class="rapid-text">
+            <span>15-sec</span>
+            <span>improv</span>
+          </div>
+          <div class="rapid-person">
+            <div class="rp-head"><div class="rp-hair"></div></div>
+            <div class="rp-body"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-meta">
+        <div class="date">August 19, 2019</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

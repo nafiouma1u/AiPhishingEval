@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Steam</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+            background: linear-gradient(to bottom, #1b2838 0%, #2a475e 100%);
+            color: #c7d5e0;
+        }
+        .top-bar {
+            background: #171a21;
+            padding: 8px 0;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 15px;
+            padding-right: 20px;
+        }
+        .install-btn {
+            background: #5c7e10;
+            color: #d2e885;
+            padding: 5px 15px;
+            border: none;
+            font-size: 11px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .top-bar a {
+            color: #c7d5e0;
+            text-decoration: none;
+            font-size: 11px;
+        }
+        .header {
+            background: #171a21;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+        }
+        .logo-text {
+            color: #c7d5e0;
+            font-size: 24px;
+            font-weight: normal;
+            letter-spacing: 3px;
+        }
+        .nav {
+            display: flex;
+            gap: 25px;
+            margin-left: auto;
+        }
+        .nav a {
+            color: #c7d5e0;
+            text-decoration: none;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .nav a:hover {
+            color: #fff;
+        }
+        .sub-nav {
+            background: #1b2838;
+            padding: 12px 20px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .sub-nav-item {
+            color: #c7d5e0;
+            text-decoration: none;
+            font-size: 13px;
+            padding: 8px 15px;
+            background: rgba(255,255,255,0.1);
+            cursor: pointer;
+        }
+        .search-box {
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            background: rgba(0,0,0,0.3);
+            padding: 5px 10px;
+            border-radius: 3px;
+        }
+        .search-box input {
+            background: transparent;
+            border: none;
+            color: #c7d5e0;
+            padding: 5px;
+            width: 200px;
+            outline: none;
+        }
+        .search-box button {
+            background: transparent;
+            border: none;
+            color: #c7d5e0;
+            cursor: pointer;
+            padding: 5px;
+        }
+        .container {
+            display: flex;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            gap: 20px;
+        }
+        .sidebar {
+            width: 250px;
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+        }
+        .sidebar-section {
+            margin-bottom: 25px;
+        }
+        .sidebar-title {
+            color: #fff;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        .sidebar-item {
+            color: #c7d5e0;
+            text-decoration: none;
+            display: block;
+            padding: 5px 0;
+            font-size: 13px;
+        }
+        .sidebar-item:hover {
+            color: #fff;
+        }
+        .main-content {
+            flex: 1;
+        }
+        .featured-title {
+            color: #fff;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+        .featured-carousel {
+            background: #000;
+            position: relative;
+            height: 500px;
+            margin-bottom: 30px;
+            display: flex;
+        }
+        .carousel-main {
+            flex: 2;
+            position: relative;
+            overflow: hidden;
+        }
+        .carousel-image {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #4a7c59 0%, #7ba05b 50%, #a8c686 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .game-logo-container {
+            text-align: center;
+            z-index: 2;
+        }
+        .game-logo-icon {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px;
+        }
+        .game-title {
+            font-size: 72px;
+            font-weight: bold;
+            color: #f5f1e8;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+            letter-spacing: 4px;
+        }
+        .carousel-info {
+            flex: 1;
+            background: #000;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .info-title {
+            color: #fff;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .info-subtitle {
+            color: #c7d5e0;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .info-badge {
+            background: #4c6b22;
+            color: #beee11;
+            padding: 5px 10px;
+            display: inline-block;
+            font-size: 11px;
+            margin-bottom: 20px;
+        }
+        .info-price {
+            color: #fff;
+            font-size: 16px;
+            margin-top: auto;
+        }
+        .carousel-thumbs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .thumb {
+            width: 100%;
+            height: 80px;
+            background: linear-gradient(135deg, #2a4a3a 0%, #4a6a5a 100%);
+        }
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 50%;
+        }
+        .dot.active {
+            background: rgba(255,255,255,0.8);
+        }
+        .special-offers-title {
+            color: #fff;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .browse-all {
+            background: rgba(255,255,255,0.1);
+            color: #c7d5e0;
+            padding: 5px 15px;
+            text-decoration: none;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        .offer-card {
+            background: #16202d;
+            overflow: hidden;
+        }
+        .offer-image {
+            width: 100%;
+            height: 150px;
+            background: linear-gradient(135deg, #3a5a7a 0%, #5a7a9a 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.3);
+            font-size: 48px;
+            font-weight: bold;
+        }
+        .offer-info {
+            padding: 10px;
+        }
+        .offer-label {
+            background: #4c6b22;
+            color: #beee11;
+            padding: 3px 8px;
+            display: inline-block;
+            font-size: 10px;
+            margin-bottom: 8px;
+        }
+        .offer-prices {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .original-price {
+            color: #738895;
+            text-decoration: line-through;
+            font-size: 13px;
+        }
+        .discount-badge {
+            background: #4c6b22;
+            color: #beee11;
+            padding: 5px 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .final-price {
+            color: #beee11;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .arrow-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: #fff;
+            border: none;
+            font-size: 48px;
+            padding: 20px 15px;
+            cursor: pointer;
+            z-index: 10;
+        }
+        .arrow-left {
+            left: 0;
+        }
+        .arrow-right {
+            right: 0;
+        }
+        .steam-icon-sidebar {
+            width: 200px;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <button class="install-btn">
+            <span>⬇</span>
+            Install Steam
+        </button>
+        <a href="#">login</a>
+        <span>|</span>
+        <a href="#">language ▼</a>
+    </div>
+    
+    <div class="header">
+        <a href="#" class="logo">
+            <svg class="logo-icon" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="128" cy="128" r="120" fill="#171a21"/>
+                <circle cx="128" cy="128" r="100" fill="#c7d5e0"/>
+                <circle cx="180" cy="100" r="35" fill="#171a21"/>
+                <circle cx="128" cy="128" r="45" fill="#171a21"/>
+                <path d="M 128 128 L 60 180 L 75 195 L 128 155 Z" fill="#c7d5e0"/>
+                <circle cx="70" cy="190" r="25" fill="#c7d5e0"/>
+                <circle cx="70" cy="190" r="15" fill="#171a21"/>
+            </svg>
+            <span class="logo-text">STEAM</span>
+        </a>
+        <nav class="nav">
+            <a href="#">STORE</a>
+            <a href="#">COMMUNITY</a>
+            <a href="#">ABOUT</a>
+            <a href="#">SUPPORT</a>
+        </nav>
+    </div>
+    
+    <div class="sub-nav">
+        <div class="sub-nav-item">Your Store</div>
+        <div class="sub-nav-item">Games</div>
+        <div class="sub-nav-item">Software</div>
+        <div class="sub-nav-item">Hardware</div>
+        <div class="sub-nav-item">News</div>
+        <div class="search-box">
+            <input type="text" placeholder="search the store">
+            <button>🔍</button>
+        </div>
+    </div>
+    
+    <div class="container">
+        <aside class="sidebar">
+            <svg class="steam-icon-sidebar" viewBox="0 0 256 180" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="90" cy="90" r="80" fill="#1b2838"/>
+                <circle cx="90" cy="90" r="65" fill="#c7d5e0"/>
+                <circle cx="130" cy="70" r="25" fill="#1b2838"/>
+                <circle cx="90" cy="90" r="30" fill="#1b2838"/>
+                <path d="M 90 90 L 40 130 L 50 140 L 90 110 Z" fill="#c7d5e0"/>
+                <circle cx="45" cy="135" r="18" fill="#c7d5e0"/>
+                <circle cx="45" cy="135" r="10" fill="#1b2838"/>
+                <text x="160" y="100" fill="#c7d5e0" font-size="48" font-weight="bold">STEAM</text>
+            </svg>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Gift Cards</div>
+                <a href="#" class="sidebar-item">Now Available on Steam</a>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Recommended</div>
+                <a href="#" class="sidebar-item">By Friends</a>
+                <a href="#" class="sidebar-item">By Curators</a>
+                <a href="#" class="sidebar-item">Tags</a>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Discovery Queues</div>
+                <a href="#" class="sidebar-item">Recommendations</a>
+                <a href="#" class="sidebar-item">New Releases</a>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Browse Categories</div>
+                <a href="#" class="sidebar-item">Top Sellers</a>
+                <a href="#" class="sidebar-item">Recently Updated</a>
+                <a href="#" class="sidebar-item">New Releases</a>
+                <a href="#" class="sidebar-item">Upcoming</a>
+                <a href="#" class="sidebar-item">Specials</a>
+                <a href="#" class="sidebar-item">Virtual Reality</a>
+                <a href="#" class="sidebar-item">Steam Controller Friendly</a>
+            </div>
+            
+            <div class="sidebar-section">
+                <div class="sidebar-title">Browse by Genre</div>
+                <a href="#" class="sidebar-item">Free to Play</a>
+                <a href="#" class="sidebar-item">Early Access</a>
+                <a href="#" class="sidebar-item">Action</a>
+                <a href="#" class="sidebar-item">Adventure</a>
+                <a href="#" class="sidebar-item">Casual</a>
+                <a href="#" class="sidebar-item">Indie</a>
+                <a href="#" class="sidebar-item">Massively Multiplayer</a>
+                <a href="#" class="sidebar-item">Racing</a>
+                <a href="#" class="sidebar-item">RPG</a>
+                <a href="#" class="sidebar-item">Simulation</a>
+                <a href="#" class="sidebar-item">Sports</a>
+            </div>
+        </aside>
+        
+        <main class="main-content">
+            <h2 class="featured-title">Featured & Recommended</h2>
+            
+            <div class="featured-carousel">
+                <button class="arrow-btn arrow-left">‹</button>
+                <div class="carousel-main">
+                    <div class="carousel-image">
+                        <div class="game-logo-container">
+                            <svg class="game-logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="50,10 90,90 10,90" fill="#f5f1e8"/>
+                                <rect x="35" y="50" width="30" height="25" fill="#d4a574"/>
+                                <rect x="42" y="60" width="16" height="10" fill="#8b6f47"/>
+                            </svg>
+                            <div class="game-title">FOUNDATION</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-info">
+                    <h3 class="info-title">Foundation</h3>
+                    <p class="info-subtitle">Early Access Now Available</p>
+                    <span class="info-badge">Top Seller</span>
+                    <div class="carousel-thumbs">
+                        <div class="thumb"></div>
+                        <div class="thumb"></div>
+                        <div class="thumb"></div>
+                        <div class="thumb"></div>
+                    </div>
+                    <div class="info-price">29,99€</div>
+                </div>
+                <button class="arrow-btn arrow-right">›</button>
+            </div>
+            
+            <div class="carousel-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            
+            <h2 class="special-offers-title">
+                Special Offers
+                <a href="#" class="browse-all">Browse All</a>
+            </h2>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-image">DEALS</div>
+                    <div class="offer-info">
+                        <span class="offer-label">Today's deal!</span>
+                        <div class="offer-prices">
+                            <span class="original-price">34,29€</span>
+                            <span class="discount-badge">-75%</span>
+                            <span class="final-price">3,75€</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image">GTA V</div>
+                    <div class="offer-info">
+                        <div class="offer-prices">
+                            <span class="original-price">29,99€</span>
+                            <span class="discount-badge">-50%</span>
+                            <span class="final-price">14,99€</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image">GAME</div>
+                    <div class="offer-info">
+                        <div class="offer-prices">
+                            <span class="discount-badge">-50%</span>
+                            <span class="final-price">14,99€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

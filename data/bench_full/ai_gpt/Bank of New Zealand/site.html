@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank of New Zealand</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #002b49;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header .logo {
+            display: flex;
+            align-items: center;
+        }
+        header .logo svg {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+        header nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .cta-buttons a {
+            color: #002b49;
+            background-color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-left: 10px;
+        }
+        .cta-buttons a.login {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1500x500') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        .hero a {
+            color: #FFD700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav-links {
+            background-color: #f8f8f8;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .nav-links a {
+            color: #002b49;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .content {
+            padding: 40px 20px;
+            display: flex;
+            justify-content: space-around;
+            background-color: #f0f0f0;
+        }
+        .content .offer {
+            text-align: center;
+            max-width: 300px;
+        }
+        .content .offer h2 {
+            font-size: 1.5em;
+            color: #002b49;
+        }
+        .content .offer p {
+            font-size: 1em;
+            color: #666;
+        }
+        footer {
+            background-color: #002b49;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm0 22C6.486 22 2 17.514 2 12S6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/><path d="M11 17h2v-6h3l-4-4-4 4h3z"/></svg>
+            <span>bnz</span>
+        </div>
+        <nav>
+            <a href="#">Personal Banking</a>
+            <a href="#">Business</a>
+            <a href="#">Institutional</a>
+            <a href="#">Private</a>
+        </nav>
+        <div class="cta-buttons">
+            <a href="#">Apply</a>
+            <a href="#">Search</a>
+            <a href="#" class="register">Register</a>
+            <a href="#" class="login">Login</a>
+        </div>
+    </header>
+    <div class="hero">
+        <h1>We want to help you achieve your great thing</h1>
+        <a href="#">Talk to us</a>
+    </div>
+    <div class="nav-links">
+        <a href="#">Everyday banking</a>
+        <a href="#">Home loans</a>
+        <a href="#">Credit cards</a>
+        <a href="#">KiwiSaver</a>
+        <a href="#">Investments</a>
+        <a href="#">Personal loans</a>
+        <a href="#">Insurance</a>
+        <a href="#">International</a>
+    </div>
+    <div class="content">
+        <div class="offer">
+            <h2>0% p.a. for 12 months on balances transferred</h2>
+            <p>Terms and conditions apply</p>
+        </div>
+        <div class="offer">
+            <h2>3.50% p.a. 365 days term deposit special</h2>
+            <p>$2k-$5m interest payment options available. Terms apply</p>
+        </div>
+    </div>
+    <footer>
+        <div>
+            <h3>Help & Support</h3>
+            <a href="#">Most Popular</a>
+        </div>
+        <div>
+            <h3>BNZ Community</h3>
+            <a href="#">Recent Topics</a>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <a href="#">Quick Links</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundeszentralamt für Steuern</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            font-size: 16px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Cookie Banner */
+        .cookie-banner {
+            background-color: #f7f7f7;
+            padding: 20px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .cookie-banner .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cookie-banner-text h2 {
+            font-size: 24px;
+            font-weight: normal;
+            margin: 0 0 10px 0;
+            color: #4a4a4a;
+        }
+
+        .cookie-banner-text p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #4a4a4a;
+        }
+
+        .cookie-banner-text a {
+            color: #2b6846;
+            text-decoration: underline;
+        }
+
+        .cookie-banner-button {
+            background-color: #2b6846;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            white-space: nowrap;
+            margin-left: 30px;
+        }
+
+        /* Green Bar */
+        .green-bar {
+            height: 5px;
+            background-color: #2b6846;
+        }
+
+        /* Header */
+        .main-header {
+            background-color: #fff;
+            padding: 15px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e0e0e0;
+            margin-bottom: 25px;
+        }
+
+        .top-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .top-nav li {
+            margin-left: 25px;
+        }
+
+        .top-nav a {
+            font-size: 11px;
+            font-weight: bold;
+            color: #666;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .top-nav a:hover {
+            color: #2b6846;
+        }
+
+        .top-nav .icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 5px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-graphic {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-eagle {
+            width: 50px;
+            height: 50px;
+            margin-right: 15px;
+        }
+
+        .logo-text-flag {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text {
+            font-size: 14px;
+            line-height: 1.2;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .logo-flag {
+            display: flex;
+            height: 5px;
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .flag-black { background-color: #000; width: 33.33%; }
+        .flag-red { background-color: #dd0000; width: 33.33%; }
+        .flag-gold { background-color: #ffcc00; width: 33.33%; }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .main-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+        }
+
+        .main-nav li {
+            margin-left: 30px;
+        }
+
+        .main-nav a {
+            font-size: 18px;
+            color: #4a4a4a;
+        }
+        
+        .main-nav a:hover {
+            color: #2b6846;
+        }
+
+        .search-icon {
+            width: 24px;
+            height: 24px;
+            margin-left: 30px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 550px;
+            background: linear-gradient(to bottom, #d4dde6 0%, #e9edf0 100%);
+            overflow: hidden;
+        }
+
+        .hero-svg-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.8);
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 36px;
+            font-weight: normal;
+            color: #333;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cookie-banner">
+        <div class="container">
+            <div class="cookie-banner-text">
+                <h2>Hinweis zur Verwendung von Cookies</h2>
+                <p>Cookies erleichtern die Bereitstellung unserer Dienste. Mit der Nutzung unserer Dienste erklären Sie sich<br>damit einverstanden, dass wir Cookies verwenden. Weitere Informationen zum Datenschutz erhalten Sie<br>über den folgenden Link: <a href="#">Datenschutz</a></p>
+            </div>
+            <button class="cookie-banner-button">Einverstanden</button>
+        </div>
+    </div>
+
+    <div class="green-bar"></div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="top-nav">
+                <ul>
+                    <li><a href="#">INHALTSVERZEICHNIS</a></li>
+                    <li><a href="#">KONTAKT</a></li>
+                    <li><a href="#">ENGLISH</a></li>
+                    <li><a href="#">
+                        <svg class="icon" viewBox="0 0 100 100" fill="#666">
+                            <path d="M20,10 h60 a10,10 0 0 1 10,10 v60 a10,10 0 0 1 -10,10 h-60 a10,10 0 0 1 -10,-10 v-60 a10,10 0 0 1 10,-10 z M35,35 a5,5 0 1 0 0,1 z M35,65 a5,5 0 1 0 0,1 z M65,35 a5,5 0 1 0 0,1 z M65,65 a5,5 0 1 0 0,1 z"></path>
+                        </svg>
+                        LEICHTE SPRACHE</a></li>
+                    <li><a href="#">
+                        <svg class="icon" viewBox="0 0 32 32" fill="#666">
+                            <path d="M10.3,23.5c-0.6,0-1.2-0.2-1.7-0.6c-0.8-0.7-1.1-1.8-0.8-2.8L9.5,13c0.2-0.7,0.8-1.2,1.5-1.4c0.7-0.2,1.5,0,2,0.5l4,4c0.5,0.5,0.5,1.4,0,1.9L12,22.9C11.6,23.3,10.9,23.5,10.3,23.5z M12.3,13.3l-1.1,5.5l5.5-5.5L12.3,13.3z"></path><path d="M16,26.5c-0.7,0-1.3-0.2-1.8-0.7l-4-4c-0.5-0.5-0.7-1.2-0.5-1.9c0.2-0.7,0.8-1.2,1.5-1.4l7.1-2.1c0.7-0.2,1.5,0,2,0.5l4,4c0.5,0.5,0.5,1.4,0,1.9l-5.5,5.5C17.9,26.2,17,26.5,16,26.5z M12.5,18.5l2.9,2.9l4.1-4.1l-5.7,1.7L12.5,18.5z"></path><path d="M21.5,29.5c-0.8,0-1.5-0.3-2.1-0.9l-5.5-5.5c-0.5-0.5-0.5-1.4,0-1.9l4-4c0.5-0.5,1.4-0.5,1.9,0c0.5,0.5,0.5,1.4,0,1.9l-3.1,3.1l5.5,5.5c0.5,0.5,0.5,1.4,0,1.9C22.9,29.2,22.2,29.5,21.5,29.5z"></path><path d="M26.5,22.5c-0.4,0-0.7-0.1-1-0.4c-0.5-0.5-0.5-1.4,0-1.9l1.1-1.1c0.5-0.5,1.4-0.5,1.9,0c0.5,0.5,0.5,1.4,0,1.9l-1.1,1.1C27.2,22.4,26.9,22.5,26.5,22.5z"></path><path d="M12.4,10.5c-0.8,0-1.5-0.3-2.1-0.9C9.8,9.1,9.7,8.2,10,7.3l1.6-4.8C11.8,1.8,12.5,1.2,13.3,1c0.8-0.2,1.6,0,2.2,0.5l4.5,3.5c0.6,0.5,0.8,1.2,0.6,1.9c-0.2,0.7-0.8,1.2-1.5,1.4L14.5,10C13.8,10.3,13.1,10.5,12.4,10.5z M13.8,3.2l-1.1,3.4l4.9-1.3L13.8,3.2z"></path>
+                        </svg>
+                        GEBÄRDENSPRACHE</a></li>
+                    <li><a href="#">BENUTZERHINWEISE</a></li>
+                </ul>
+            </div>
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <div class="logo-graphic">
+                        <svg class="logo-eagle" viewBox="0 0 500 500" fill="black">
+                            <path d="M250,80 C230,80 210,90 200,100 C190,90 170,80 150,80 C100,80 60,120 60,170 L60,250 C60,260 65,270 70,275 L100,290 L100,350 C100,400 120,420 150,420 C180,420 200,400 200,350 L200,320 L300,320 L300,350 C300,400 320,420 350,420 C380,420 400,400 400,350 L400,290 L430,275 C435,270 440,260 440,250 L440,170 C440,120 400,80 350,80 C330,80 310,90 300,100 C290,90 270,80 250,80 Z M250,90 C265,90 280,100 290,115 C295,105 305,95 315,92 C330,88 345,90 350,95 C380,105 400,130 400,160 L400,180 L350,180 L350,160 C350,140 340,130 320,130 C300,130 290,140 290,160 L290,250 L210,250 L210,160 C210,140 200,130 180,130 C160,130 150,140 150,160 L150,180 L100,180 L100,160 C100,130 120,105 150,95 C155,90 170,88 185,92 C195,95 205,105 210,115 C220,100 235,90 250,90 Z M120,200 L380,200 L380,260 L370,265 L370,350 C370,380 360,390 350,390 C340,390 330,380 330,350 L330,300 L170,300 L170,350 C170,380 160,390 150,390 C140,390 130,380 130,350 L130,265 L120,260 L120,200 Z M240,110 C230,120 225,130 225,140 C225,150 230,160 240,160 C245,160 250,158 250,150 C250,140 250,120 240,110 Z M260,110 C270,120 275,130 275,140 C275,150 270,160 260,160 C255,160 250,158 250,150 C250,140 250,120 260,110 Z M245,145 L255,145 L255,150 L245,150 Z"></path>
+                        </svg>
+                    </div>
+                    <div class="logo-text-flag">
+                        <div class="logo-text">
+                            <span>Bundeszentralamt</span><br>
+                            <span>für Steuern</span>
+                        </div>
+                        <div class="logo-flag">
+                            <div class="flag-black"></div>
+                            <div class="flag-red"></div>
+                            <div class="flag-gold"></div>
+                        </div>
+                    </div>
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">Privatpersonen</a></li>
+                        <li><a href="#">Unternehmen</a></li>
+                        <li><a href="#">Behörden</a></li>
+                        <li><a href="#">Das BZSt</a></li>
+                        <li><a href="#">Service</a></li>
+                    </ul>
+                    <a href="#" class="search-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <svg class="hero-svg-bg" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                    <linearGradient id="towerGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#b0b8c0;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#c8d0d8;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                
+                <!-- Distant small tower -->
+                <path d="M 1150 350 L 1160 350 L 1165 280 L 1145 280 Z" fill="#c0c8d0" />
+                <path d="M 1150 280 L 1160 280 L 1160 260 L 1150 260 Z" fill="#c0c8d0" />
+
+                <!-- Main bridge structure -->
+                <rect x="0" y="420" width="100%" height="80" fill="#b0bac4" />
+                <polygon points="580,420 620,420 610,100 590,100" fill="url(#towerGradient)" />
+                <rect x="595" y="100" width="10" height="20" fill="#a0a8b0" />
+                <rect x="595" y="130" width="10" height="20" fill="#a0a8b0" />
+                
+                <!-- Cables -->
+                <g stroke="#d0d8e0" stroke-width="1.5">
+                    <line x1="600" y1="150" x2="100" y2="420" />
+                    <line x1="600" y1="150" x2="150" y2="420" />
+                    <line x1="600" y1="150" x2="200" y2="420" />
+                    <line x1="600" y1="150" x2="250" y2="420" />
+                    <line x1="600" y1="150" x2="300" y2="420" />
+                    <line x1="600" y1="150" x2="350" y2="420" />
+                    <line x1="600" y1="150" x2="400" y2="420" />
+                    <line x1="600" y1="150" x2="450" y2="420" />
+                    <line x1="600" y1="150" x2="500" y2="420" />
+                    <line x1="600" y1="150" x2="550" y2="420" />
+                </g>
+                 <g stroke="#d0d8e0" stroke-width="1.5">
+                    <line x1="600" y1="150" x2="650" y2="420" />
+                    <line x1="600" y1="150" x2="700" y2="420" />
+                    <line x1="600" y1="150" x2="750" y2="420" />
+                    <line x1="600" y1="150" x2="800" y2="420" />
+                    <line x1="600" y1="150" x2="850" y2="420" />
+                    <line x1="600" y1="150" x2="900" y2="420" />
+                    <line x1="600" y1="150" x2="950" y2="420" />
+                    <line x1="600" y1="150" x2="1000" y2="420" />
+                    <line x1="600" y1="150" x2="1050" y2="420" />
+                    <line x1="600" y1="150" x2="1100" y2="420" />
+                </g>
+            </svg>
+            <div class="hero-content">
+                <div class="container">
+                    <h1>Unsere Themen für</h1>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

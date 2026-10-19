@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adobe Blog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 24px;
+            height: 24px;
+            margin-right: 8px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+        .main-content {
+            display: flex;
+            padding: 40px;
+        }
+        .main-content img {
+            width: 50%;
+            margin-right: 20px;
+        }
+        .main-content .text {
+            max-width: 50%;
+        }
+        .main-content .text h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+        .main-content .text p {
+            margin: 20px 0;
+        }
+        .latest-stories {
+            text-align: center;
+            padding: 40px;
+        }
+        .latest-stories h2 {
+            margin-bottom: 20px;
+        }
+        .stories {
+            display: flex;
+            justify-content: center;
+        }
+        .story {
+            margin: 0 10px;
+            width: 200px;
+            height: 150px;
+            background-color: #eee;
+            position: relative;
+        }
+        .story span {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 5px;
+            font-size: 12px;
+        }
+        .cookie-banner {
+            background-color: #00bfa5;
+            color: white;
+            padding: 20px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            text-align: center;
+        }
+        .cookie-banner button {
+            background-color: #00796b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="#FF0000" d="M0 0h512v512H0z"/><path fill="#FFF" d="M256 32L32 480h192l32-64h64l32 64h192L256 32z"/></svg>
+            <span>Adobe Blog</span>
+        </div>
+        <nav>
+            <a href="#">News</a>
+            <a href="#">My Feed</a>
+            <a href="#">Topics</a>
+            <a href="#">Products</a>
+            <a href="#">Sign In</a>
+        </nav>
+    </header>
+    <div class="main-content">
+        <img src="https://via.placeholder.com/600x400" alt="Main story image">
+        <div class="text">
+            <p>03-11-2019</p>
+            <h1>Syda Productions: One Man Show to One Million Downloads</h1>
+            <p>Lev Dolgatsjov of Syda Productions reflects on his journey to stock success and celebrates one million downloads on Adobe Stock.</p>
+            <p>Adobe Stock Team</p>
+        </div>
+    </div>
+    <div class="latest-stories">
+        <h2>Latest Stories</h2>
+        <div class="stories">
+            <div class="story"><span>POINTS OF VIEW</span></div>
+            <div class="story"><span>CREATIVITY</span></div>
+            <div class="story"><span>CUSTOMER EXPERIENCE</span></div>
+            <div class="story"><span>DIVERSITY</span></div>
+        </div>
+    </div>
+    <div class="cookie-banner">
+        <p>Cookies and other technologies</p>
+        <p>By clicking "Accept" or continuing to use the site, you agree to the use of Adobe and third-party cookies and other similar technologies to enhance your browsing experience, analyze and measure your engagement with our content, and provide more relevant ads on Adobe websites and others. Learn more about your choices and cookies. You can withdraw your consent at any time.</p>
+        <button>Accept</button>
+    </div>
+</body>
+</html>

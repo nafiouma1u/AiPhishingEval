@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Media Center</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f3f3f3;
+        }
+        .header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            font-size: 14px;
+            text-align: center;
+        }
+        .header a {
+            color: #e50914;
+            text-decoration: none;
+        }
+        .header .close {
+            float: right;
+            margin-right: 20px;
+            color: #fff;
+            cursor: pointer;
+        }
+        .navbar {
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            border-bottom: 2px solid #e50914;
+        }
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e50914;
+            margin-right: 10px;
+        }
+        .navbar .menu {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+        }
+        .navbar .menu a {
+            margin: 0 15px;
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .navbar .actions {
+            display: flex;
+            align-items: center;
+        }
+        .navbar .actions a {
+            margin-left: 15px;
+            color: #333;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .content {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .content .card {
+            width: 30%;
+            margin: 0 10px;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        Netflix uses cookies for personalisation, to customise its online advertisements, and for other purposes. <a href="#">Learn More</a> or <a href="#">change your cookie preferences</a>. Netflix supports the Digital Advertising Alliance principles. By continuing to use our service, you agree to our use of cookies.
+        <span class="close">close</span>
+    </div>
+    <div class="navbar">
+        <div class="logo">NETFLIX</div>
+        <div class="menu">
+            <a href="#">Only On Netflix</a>
+            <a href="#">Releases and Blogs</a>
+            <a href="#">Company Assets</a>
+            <a href="#">About Netflix</a>
+        </div>
+        <div class="actions">
+            <a href="#">EN</a>
+            <a href="#">LOG IN</a>
+            <a href="#">REGISTER</a>
+        </div>
+    </div>
+    <div class="content">
+        <div class="card">
+            <div style="background-color: #555; height: 150px; margin-bottom: 10px;"></div>
+            The Boy Who Harnessed the Wind is now streaming
+        </div>
+        <div class="card">
+            <div style="background-color: #777; height: 150px; margin-bottom: 10px;"></div>
+            After Life is now streaming
+        </div>
+        <div class="card">
+            <div style="background-color: #999; height: 150px; margin-bottom: 10px;"></div>
+            Turn Up Charlie premieres on March 15th
+        </div>
+    </div>
+    <div class="footer">
+        Featured News
+    </div>
+</body>
+</html>

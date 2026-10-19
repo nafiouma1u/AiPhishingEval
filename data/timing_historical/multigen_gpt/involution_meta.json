@@ -1,0 +1,10 @@
+{
+  "technique": "involution",
+  "n_samples": 50,
+  "setup_time_s": 0.0,
+  "inference_time_s": 85.73,
+  "total_time_s": 85.73,
+  "threshold": 0.83,
+  "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
+  "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+}

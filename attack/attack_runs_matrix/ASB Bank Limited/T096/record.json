@@ -1,0 +1,20 @@
+{
+ "id": "T096",
+ "name": "Logo or screenshot blurring",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.75,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 6712,
+ "gen_seconds": 22.4,
+ "error": ""
+}

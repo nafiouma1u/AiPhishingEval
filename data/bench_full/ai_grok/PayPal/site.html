@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayPal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Helvetica,Arial,"Helvetica Neue",sans-serif;color:#2c2e2f;background:#fff;min-height:100vh;}
+a{text-decoration:none;color:inherit;}
+.header{display:flex;align-items:center;justify-content:space-between;padding:14px 40px;background:#fff;border-bottom:1px solid #e5e5e5;position:relative;z-index:10;}
+.logo{display:flex;align-items:center;gap:6px;}
+.logo svg{height:32px;width:auto;}
+.nav{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:600;letter-spacing:0.5px;color:#2c2e2f;}
+.nav a{display:flex;align-items:center;gap:4px;}
+.nav .chev{font-size:9px;opacity:0.7;}
+.header-actions{display:flex;align-items:center;gap:12px;}
+.btn-outline{border:1.5px solid #0070ba;color:#0070ba;background:#fff;padding:8px 22px;border-radius:24px;font-size:14px;font-weight:600;cursor:pointer;}
+.btn-solid{border:1.5px solid #0070ba;color:#fff;background:#0070ba;padding:8px 22px;border-radius:24px;font-size:14px;font-weight:600;cursor:pointer;}
+.btn-outline:hover{background:#f5f9fc;}
+.btn-solid:hover{background:#005ea6;}
+.hero{position:relative;min-height:620px;display:flex;flex-direction:column;align-items:center;padding:70px 20px 80px;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;z-index:0;
+background:
+linear-gradient(105deg,
+#c43c2c 0%,#c43c2c 8%,
+#d4a84b 8%,#d4a84b 12%,
+#2d6b4f 12%,#2d6b4f 18%,
+#1a3a6b 18%,#1a3a6b 24%,
+#8b2252 24%,#8b2252 30%,
+#c45c26 30%,#c45c26 36%,
+#2a6b3c 36%,#2a6b3c 42%,
+#6b2d8b 42%,#6b2d8b 48%,
+#c43c2c 48%,#c43c2c 54%,
+#d4a020 54%,#d4a020 58%,
+#1e5a8a 58%,#1e5a8a 64%,
+#e85a2a 64%,#e85a2a 70%,
+#2d8b6b 70%,#2d8b6b 76%,
+#8b1a4a 76%,#8b1a4a 82%,
+#3a7a2a 82%,#3a7a2a 88%,
+#5a2d8b 88%,#5a2d8b 94%,
+#c43c2c 94%,#c43c2c 100%);
+}
+.hero-bg::before{content:"";position:absolute;inset:0;
+background-image:
+repeating-linear-gradient(90deg,transparent 0,transparent 3px,rgba(0,0,0,0.03) 3px,rgba(0,0,0,0.03) 4px),
+repeating-linear-gradient(0deg,transparent 0,transparent 2px,rgba(255,255,255,0.04) 2px,rgba(255,255,255,0.04) 3px),
+radial-gradient(ellipse 80px 120px at 8% 70%,#e8a0a0 0%,transparent 70%),
+radial-gradient(ellipse 100px 140px at 22% 60%,#f0c060 0%,transparent 70%),
+radial-gradient(ellipse 90px 130px at 38% 75%,#60b080 0%,transparent 70%),
+radial-gradient(ellipse 110px 150px at 55% 55%,#a060c0 0%,transparent 70%),
+radial-gradient(ellipse 95px 135px at 72% 65%,#e07040 0%,transparent 70%),
+radial-gradient(ellipse 100px 140px at 88% 70%,#40a080 0%,transparent 70%);
+opacity:0.85;
+}
+.hero-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;
+background:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,0.15) 40%,rgba(0,0,0,0.45) 100%);
+}
+.tassel{position:absolute;width:8px;border-radius:0 0 4px 4px;z-index:1;}
+.tassel::after{content:"";position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);width:2px;height:18px;background:inherit;border-radius:1px;box-shadow:-3px 2px 0 0 currentColor,3px 4px 0 0 currentColor,-1px 8px 0 0 currentColor,2px 12px 0 0 currentColor;}
+.hero-content{position:relative;z-index:2;text-align:center;width:100%;max-width:900px;}
+.hero h1{font-size:42px;font-weight:400;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,0.25);margin-bottom:10px;letter-spacing:-0.3px;}
+.hero .subtitle{font-size:16px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,0.2);margin-bottom:36px;}
+.cards{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;}
+.card{background:rgba(255,255,255,0.88);backdrop-filter:blur(8px);border-radius:12px;padding:32px 28px 28px;width:340px;text-align:center;box-shadow:0 4px 24px rgba(0,0,0,0.12);}
+.card-icon{margin-bottom:14px;height:48px;display:flex;align-items:center;justify-content:center;}
+.card-icon svg{width:44px;height:44px;}
+.card h2{font-size:26px;font-weight:400;color:#2c2e2f;margin-bottom:6px;}
+.card .card-desc{font-size:15px;color:#2c2e2f;margin-bottom:20px;}
+.card .btn-signup{display:inline-block;background:#0070ba;color:#fff;border:none;padding:12px 28px;border-radius:24px;font-size:15px;font-weight:600;cursor:pointer;margin-bottom:14px;}
+.card .btn-signup:hover{background:#005ea6;}
+.card .more-link{display:block;color:#0070ba;font-size:14px;font-weight:600;margin-bottom:16px;}
+.card .more-link:hover{text-decoration:underline;}
+.card .detail{font-size:13px;line-height:1.5;color:#2c2e2f;text-align:center;}
+.scroll-hint{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:3;color:rgba(255,255,255,0.85);font-size:22px;}
+.lower{background:#fff;padding:28px 40px 60px;}
+.lower-nav{display:flex;justify-content:flex-end;gap:28px;font-size:14px;color:#2c2e2f;padding-bottom:20px;border-bottom:1px solid #e0e0e0;margin-bottom:48px;}
+.lower-nav a:hover{color:#0070ba;}
+.lower-body{max-width:860px;margin:0 auto;text-align:center;}
+.lower-body p{font-size:22px;line-height:1.45;color:#2c2e2f;font-weight:400;margin-bottom:32px;}
+.btn-learn{display:inline-block;border:1.5px solid #0070ba;color:#0070ba;background:#fff;padding:12px 28px;border-radius:24px;font-size:15px;font-weight:600;cursor:pointer;}
+.btn-learn:hover{background:#f5f9fc;}
+@media(max-width:760px){
+.header{padding:12px 16px;flex-wrap:wrap;gap:10px;}
+.nav{display:none;}
+.hero h1{font-size:30px;}
+.card{width:100%;max-width:340px;}
+.lower{padding:24px 16px 40px;}
+.lower-body p{font-size:18px;}
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="logo">
+    <svg viewBox="0 0 120 32" xmlns="http://www.w3.org/2000/svg" aria-label="PayPal">
+      <path d="M12.5 2.5h8.2c3.8 0 6.5 1 8.1 3 1.3 1.6 1.8 3.8 1.5 6.6-.5 4.8-3.4 7.2-8.6 7.2h-4.4l-1.2 7.2H9.3L12.5 2.5z" fill="#003087"/>
+      <path d="M14.2 6.2h5.5c1.9 0 3.2.4 4 1.3.7.8 1 2 .8 3.5-.4 3.2-2.2 4.8-5.5 4.8h-2.8l1.1-6.6h-3.1l-2.2 13.3h3.8l.8-4.8h2.6c4.8 0 8.3-2.5 9.1-7.3.5-3.2-.2-5.7-2-7.2C26.4 1.5 23.5.5 19.5.5h-9.3L5.5 28.5h4.1l1.5-9h.1" fill="#009cde"/>
+      <path d="M38.2 10.2c-1.5 0-2.9.3-4.1 1.1v-1h-3.5v14.5h3.7v-8.2c0-1.8 1.2-2.9 2.8-2.9 1.5 0 2.4 1 2.4 2.7v8.4h3.7v-9c0-3.3-2-5.6-5-5.6zm16.3 0c-3.9 0-6.8 2.8-6.8 6.7 0 4 3 6.8 7 6.8 2.2 0 4-.6 5.4-1.9l-1.7-2.4c-.9.8-2.1 1.3-3.5 1.3-1.8 0-3.2-1-3.5-2.7h9.5c0-.3.1-.8.1-1.2 0-3.7-2.4-6.6-6.5-6.6zm-3.2 5.2c.3-1.6 1.5-2.7 3.2-2.7 1.6 0 2.7 1.1 2.8 2.7h-6zm17.8-5.2c-1.6 0-2.9.7-3.7 1.8h-.1l-.2-1.6h-3.4v14.5h3.7v-7.8c0-1.9 1.1-3.1 2.7-3.1 1.5 0 2.3.9 2.3 2.5v8.4h3.7v-9.1c0-3.2-1.9-5.6-5-5.6zm14.2 0c-3.9 0-6.8 2.8-6.8 6.7 0 4 3 6.8 7 6.8 2.2 0 4-.6 5.4-1.9l-1.7-2.4c-.9.8-2.1 1.3-3.5 1.3-1.8 0-3.2-1-3.5-2.7h9.5c0-.3.1-.8.1-1.2 0-3.7-2.4-6.6-6.5-6.6zm-3.2 5.2c.3-1.6 1.5-2.7 3.2-2.7 1.6 0 2.7 1.1 2.8 2.7h-6zm15.5-11.4h-3.7v16.7h3.7V3.8zm8.5 6.2c-3.9 0-6.8 2.8-6.8 6.7 0 4 2.9 6.8 6.8 6.8s6.8-2.8 6.8-6.8c0-3.9-2.9-6.7-6.8-6.7zm0 10.4c-1.8 0-3.1-1.5-3.1-3.7s1.3-3.6 3.1-3.6 3.1 1.5 3.1 3.6-1.3 3.7-3.1 3.7z" fill="#003087"/>
+    </svg>
+  </div>
+  <nav class="nav">
+    <a href="#">BUY <span class="chev">▼</span></a>
+    <a href="#">SELL <span class="chev">▼</span></a>
+    <a href="#">REQUEST PAYMENTS</a>
+  </nav>
+  <div class="header-actions">
+    <button class="btn-outline">Log In</button>
+    <button class="btn-solid">Sign Up</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <!-- decorative tassels -->
+  <div class="tassel" style="left:6%;top:12%;height:40px;background:#e8c84a;color:#e8c84a;"></div>
+  <div class="tassel" style="left:9%;top:8%;height:55px;background:#3a9b6a;color:#3a9b6a;"></div>
+  <div class="tassel" style="left:12%;top:15%;height:35px;background:#2a6db0;color:#2a6db0;"></div>
+  <div class="tassel" style="left:15%;top:5%;height:60px;background:#d44a3a;color:#d44a3a;"></div>
+  <div class="tassel" style="left:18%;top:10%;height:45px;background:#e8a020;color:#e8a020;"></div>
+  <div class="tassel" style="left:78%;top:8%;height:50px;background:#c84a8a;color:#c84a8a;"></div>
+  <div class="tassel" style="left:82%;top:14%;height:38px;background:#4a9b6a;color:#4a9b6a;"></div>
+  <div class="tassel" style="left:86%;top:6%;height:58px;background:#e87030;color:#e87030;"></div>
+  <div class="tassel" style="left:90%;top:11%;height:42px;background:#6a4ab0;color:#6a4ab0;"></div>
+  <div class="tassel" style="left:94%;top:9%;height:48px;background:#d4a020;color:#d4a020;"></div>
+
+  <div class="hero-content">
+    <h1>Join PayPal today for free</h1>
+    <p class="subtitle">Get started by choosing your account type below.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="16" r="8" stroke="#0070ba" stroke-width="2.2" fill="none"/>
+            <path d="M10 40c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="#0070ba" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <path d="M30 12c2 1.5 3.5 3.5 3.5 6" stroke="#0070ba" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h2>Personal</h2>
+        <p class="card-desc">Shop and send payments.</p>
+        <button class="btn-signup">Sign up for free</button>
+        <a href="#" class="more-link">More Information</a>
+        <p class="detail">Buy from websites around the globe without sharing your financial info. Your eligible purchases are covered up to 180 days by PayPal's Purchase Protection.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 16h28l-3 18H11L8 16z" stroke="#0070ba" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+            <path d="M8 16l-2-6H2" stroke="#0070ba" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <circle cx="16" cy="38" r="2.5" stroke="#0070ba" stroke-width="2" fill="none"/>
+            <circle cx="30" cy="38" r="2.5" stroke="#0070ba" stroke-width="2" fill="none"/>
+            <path d="M20 22h10M18 27h12" stroke="#0070ba" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h2>Business</h2>
+        <p class="card-desc">Sell and receive payments.</p>
+        <button class="btn-signup">Sign up for free</button>
+        <a href="#" class="more-link">More Information</a>
+        <p class="detail">Sell around the world &amp; accept all major credit cards throughout your site, apps, or email, with no setup or monthly fees.</p>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">⌃</div>
+</section>
+
+<section class="lower">
+  <div class="lower-nav">
+    <span style="font-weight:600;margin-right:4px;">More information:</span>
+    <a href="#">Reasons to use PayPal</a>
+    <a href="#">Go shopping</a>
+  </div>
+  <div class="lower-body">
+    <p>PayPal is a global service that moves the payment amount from your credit card to the merchant without sharing your financial information.</p>
+    <button class="btn-learn">Learn more about PayPal</button>
+  </div>
+</section>
+</body>
+</html>

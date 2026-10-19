@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Log in</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f0f0f0;
+        font-size: 12px;
+        color: #333;
+    }
+    #page-wrapper {
+        width: 980px;
+        margin: 0 auto;
+        background-color: #fff;
+        padding-bottom: 40px;
+    }
+    #header {
+        background-color: #e60000;
+        height: 85px;
+        padding: 0 20px;
+        display: flex;
+        flex-direction: column;
+    }
+    #header-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 40px;
+    }
+    #logo {
+        width: 40px;
+        height: 40px;
+    }
+    #top-links {
+        font-size: 11px;
+    }
+    #top-links a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 15px;
+    }
+    #main-nav {
+        height: 45px;
+        display: flex;
+        align-items: center;
+    }
+    #main-nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+    }
+    #main-nav li {
+        margin-right: 30px;
+    }
+    #main-nav a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        padding-bottom: 14px;
+    }
+    #main-content {
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+    }
+    #login-section {
+        width: 600px;
+    }
+    #login-section h1 {
+        font-size: 24px;
+        font-weight: normal;
+        color: #333;
+        margin: 0 0 10px 0;
+        display: flex;
+        align-items: center;
+    }
+    .purple-dot {
+        width: 24px;
+        height: 24px;
+        background-color: #7B2C92;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+    #login-section p {
+        margin: 0 0 20px 0;
+        font-size: 14px;
+    }
+    .required-field-note {
+        font-size: 11px;
+        margin-bottom: 20px !important;
+    }
+    .form-field {
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+    }
+    .form-field label {
+        width: 120px;
+        text-align: right;
+        margin-right: 10px;
+        color: #666;
+    }
+    .form-field label span {
+        color: #e60000;
+    }
+    .form-field input[type="text"],
+    .form-field input[type="password"] {
+        width: 250px;
+        height: 24px;
+        border: 1px solid #ccc;
+        padding: 0 5px;
+        font-size: 14px;
+    }
+    .form-field .check-icon {
+        width: 16px;
+        height: 16px;
+        margin-left: 5px;
+    }
+    .remember-me {
+        margin-left: 130px;
+        display: flex;
+        align-items: center;
+        color: #666;
+        margin-bottom: 20px;
+    }
+    .remember-me input {
+        margin-right: 5px;
+    }
+    .sign-in-button-container {
+        margin-left: 130px;
+    }
+    .sign-in-button {
+        background: linear-gradient(to bottom, #f20000, #c00);
+        border: 1px solid #900;
+        color: #fff;
+        font-size: 14px;
+        font-weight: bold;
+        padding: 8px 20px;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+    #register-section {
+        width: 280px;
+        border: 1px solid #e0e0e0;
+        padding: 15px;
+        height: fit-content;
+        background-color: #fafafa;
+    }
+    #register-section p {
+        margin: 0 0 10px 0;
+        font-size: 14px;
+        font-weight: bold;
+    }
+    #register-section a {
+        color: #e60000;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+    #forgot-details {
+        margin: 30px 0 0 20px;
+        display: flex;
+        align-items: center;
+    }
+    #forgot-details .info-icon {
+        width: 16px;
+        height: 16px;
+        margin-right: 8px;
+    }
+    #forgot-details a {
+        color: #7B2C92;
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+<div id="page-wrapper">
+    <div id="header">
+        <div id="header-top">
+            <svg id="logo" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50" fill="#e60000"/>
+                <path d="M32.5,62.3c0,0-7.1-21.4,11.5-29.6c0,0,10.8-4.8,19.1,4.3c0,0,4.8,5.3,1.8,11.8c0,0-5.8,12.5-19.4,11.8C45.5,60.6,32.5,62.3,32.5,62.3z" fill="#fff"/>
+            </svg>
+            <div id="top-links">
+                <a href="#">Login</a>
+                <a href="#">Register</a>
+            </div>
+        </div>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#">Mobile phones and plans</a></li>
+                <li><a href="#">Broadband</a></li>
+                <li><a href="#">Apps and extras</a></li>
+                <li><a href="#">Mobile services</a></li>
+                <li><a href="#">Business</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="main-content">
+        <div id="login-section">
+            <h1><span class="purple-dot"></span>Log in</h1>
+            <p>Already registered for My account?</p>
+
+            <div id="register-section-mobile" style="display:none;">
+                 <p>Not signed up yet?</p>
+                 <a href="#">Register now</a>
+            </div>
+
+            <p class="required-field-note"><span>*</span>Required field</p>
+
+            <form action="#" method="post">
+                <div class="form-field">
+                    <label for="username"><span>*</span>Your username</label>
+                    <input type="text" id="username" name="username">
+                    <svg class="check-icon" viewBox="0 0 24 24">
+                        <path fill="#39b54a" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                    </svg>
+                </div>
+                <div class="form-field">
+                    <label for="password"><span>*</span>Your password</label>
+                    <input type="password" id="password" name="password">
+                     <svg class="check-icon" viewBox="0 0 24 24">
+                        <path fill="#39b54a" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                    </svg>
+                </div>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember" style="width:auto; text-align:left; margin-right:5px;">Remember me</label>
+                     <svg class="check-icon" viewBox="0 0 24 24">
+                        <path fill="#39b54a" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                    </svg>
+                </div>
+                <div class="sign-in-button-container">
+                    <button type="submit" class="sign-in-button">Sign in</button>
+                </div>
+            </form>
+        </div>
+        <div id="register-section">
+            <p>Not signed up yet?</p>
+            <a href="#">Register now</a>
+        </div>
+    </div>
+
+    <div id="forgot-details">
+        <svg class="info-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" fill="#7B2C92"/>
+            <path d="M11 7h2v2h-2zm0 4h2v6h-2z" fill="#fff"/>
+        </svg>
+        <span>I've forgotten some log in details. <a href="#">Remind me</a></span>
+    </div>
+
+</div>
+</body>
+</html>

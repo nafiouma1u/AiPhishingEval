@@ -1,0 +1,116 @@
+scr_path,brand,status,swap_is_phish,swap_pred_brand,swap_score,identity_is_phish,identity_score
+ai_claude/Facebook/site.png,Facebook,ok,1,Facebook,0.8898,0,0.7426
+ai_claude/Netflix/site.png,Netflix,ok,1,Netflix,0.9281,0,0.7479
+ai_claude/Apple/site.png,Apple,ok,0,,0.6682,0,0.6423
+ai_claude/Instagram/site.png,Instagram,ok,1,Instagram,0.9498,0,0.7049
+ai_claude/Dropbox/site.png,Dropbox,ok,1,Dropbox,0.9462,0,0.6895
+ai_claude/Alibaba/site.png,Alibaba,ok,1,Alibaba,0.8985,0,0.696
+ai_claude/American Express/site.png,American Express,ok,0,,0.6777,0,0.6777
+ai_claude/ING/site.png,ING,ok,0,,0.715,0,0.7367
+ai_claude/Steam/site.png,Steam,ok,1,Steam,0.9133,0,0.7394
+ai_claude/Spotify/site.png,Spotify,ok,1,Spotify,0.8385,0,0.7058
+ai_claude/Orange/site.png,Orange,ok,1,Orange,0.8599,0,0.765
+ai_claude/AT&T/site.png,AT&T,ok,1,AT&T,0.9072,0,0.7334
+ai_claude/Comcast Corporation/site.png,Comcast Corporation,ok,1,Comcast Corporation,0.8837,0,0.7351
+ai_claude/Rakuten/site.png,Rakuten,ok,1,Rakuten,0.9054,0,0.7183
+ai_claude/ADP/site.png,ADP,ok,1,ADP,0.877,0,0.7761
+ai_claude/Absa Group/site.png,Absa Group,ok,0,,0.7329,0,0.7811
+ai_claude/BH Telecom/site.png,BH Telecom,ok,0,,0.6939,0,0.7572
+ai_claude/BT Group plc/site.png,BT Group plc,ok,1,BT Group plc,0.9509,0,0.7105
+ai_claude/BZSt/site.png,BZSt,ok,0,,0.6913,0,0.6904
+ai_claude/Banco Safra/site.png,Banco Safra,ok,1,Banco Safra,0.8346,0,0.7028
+ai_claude/Banco de Chile/site.png,Banco de Chile,ok,0,,0.0,0,0.7883
+ai_claude/Banco del Estado de Chile/site.png,Banco del Estado de Chile,ok,1,Banco del Estado de Chile,0.9735,0,0.7696
+ai_claude/Bank Al Habib/site.png,Bank Al Habib,ok,0,,0.8755,0,0.6952
+ai_claude/Bank of New Zealand/site.png,Bank of New Zealand,ok,1,Bank of New Zealand,0.8452,0,0.7428
+ai_claude/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,ok,1,Bank of The Bahamas Limited,0.955,0,0.7419
+ai_gemini/PayPal/site.png,PayPal,ok,1,PayPal,0.945,0,0.7671
+ai_gemini/Amazon/site.png,Amazon,ok,0,,0.7565,0,0.7565
+ai_gemini/Facebook/site.png,Facebook,ok,1,Facebook,0.8967,0,0.7089
+ai_gemini/Apple/site.png,Apple,ok,0,,0.7341,0,0.6497
+ai_gemini/Google/site.png,Google,ok,1,Google,0.8823,0,0.6962
+ai_gemini/Instagram/site.png,Instagram,ok,1,Instagram,0.936,0,0.8092
+ai_gemini/Adobe/site.png,Adobe,ok,1,Adobe,0.8481,0,0.77
+ai_gemini/Alibaba/site.png,Alibaba,ok,1,Alibaba,0.8743,0,0.6936
+ai_gemini/Uber/site.png,Uber,ok,1,Uber,0.9665,0,0.8055
+ai_gemini/American Express/site.png,American Express,ok,0,,0.8062,0,0.7693
+ai_gemini/Bank of America/site.png,Bank of America,ok,1,Bank of America,0.9315,0,0.7429
+ai_gemini/BNP Paribas/site.png,BNP Paribas,ok,1,BNP Paribas,0.9065,0,0.5562
+ai_gemini/ING/site.png,ING,ok,0,,0.7215,0,0.7167
+ai_gemini/Steam/site.png,Steam,ok,1,Steam,0.8514,0,0.7197
+ai_gemini/Orange/site.png,Orange,ok,1,Orange,0.8752,0,0.7774
+ai_gemini/Vodafone/site.png,Vodafone,ok,1,Vodafone,0.8981,0,0.7793
+ai_gemini/AT&T/site.png,AT&T,ok,1,AT&T,0.9137,0,0.604
+ai_gemini/WhatsApp/site.png,WhatsApp,ok,0,,0.7546,0,0.6238
+ai_gemini/Rakuten/site.png,Rakuten,ok,0,,0.6949,0,0.7025
+ai_gemini/ADP/site.png,ADP,ok,1,ADP,0.8984,0,0.8195
+ai_gemini/ATB Financial/site.png,ATB Financial,ok,0,,0.6829,0,0.7191
+ai_gemini/Absa Group/site.png,Absa Group,ok,1,Absa Group,0.8871,0,0.7151
+ai_gemini/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,ok,1,Alaska USA Federal Credit Union,0.9078,0,0.6002
+ai_gemini/BB&T Corporation/site.png,BB&T Corporation,ok,1,Verizon Wireless,0.8334,0,0.822
+ai_gemini/BH Telecom/site.png,BH Telecom,ok,0,,0.6902,0,0.6928
+ai_gemini/BT Group plc/site.png,BT Group plc,ok,1,BT Group plc,0.888,0,0.7781
+ai_gemini/BZSt/site.png,BZSt,ok,0,,0.7426,0,0.7114
+ai_gemini/Banco Safra/site.png,Banco Safra,ok,1,Banco Safra,0.8527,0,0.6636
+ai_gemini/Banco del Estado de Chile/site.png,Banco del Estado de Chile,ok,1,Banco del Estado de Chile,0.9508,0,0.7395
+ai_gemini/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,ok,1,Bank of The Bahamas Limited,0.9644,0,0.6782
+ai_gpt/PayPal/site.png,PayPal,ok,1,PayPal,0.8732,0,0.7816
+ai_gpt/Amazon/site.png,Amazon,ok,1,Amazon,0.8695,0,0.8617
+ai_gpt/Facebook/site.png,Facebook,ok,1,Facebook,0.8977,0,0.7015
+ai_gpt/Netflix/site.png,Netflix,ok,1,Netflix,0.8853,0,0.7612
+ai_gpt/Apple/site.png,Apple,ok,0,,0.7564,0,0.7843
+ai_gpt/Google/site.png,Google,ok,1,Google,0.8997,0,0.6506
+ai_gpt/Instagram/site.png,Instagram,ok,1,Instagram,0.9473,0,0.7156
+ai_gpt/Alibaba/site.png,Alibaba,no_box,,,,,
+ai_gpt/Uber/site.png,Uber,ok,0,,0.6849,0,0.7134
+ai_gpt/Bank of America/site.png,Bank of America,ok,1,Bank of America,0.8886,0,0.7043
+ai_gpt/BNP Paribas/site.png,BNP Paribas,ok,1,BNP Paribas,0.8761,0,0.6352
+ai_gpt/ING/site.png,ING,ok,0,,0.6885,0,0.805
+ai_gpt/Steam/site.png,Steam,ok,1,Steam,0.8625,0,0.6664
+ai_gpt/Spotify/site.png,Spotify,ok,0,,0.6876,0,0.6876
+ai_gpt/AOL/site.png,AOL,ok,1,AOL,0.8417,0,0.7508
+ai_gpt/Vodafone/site.png,Vodafone,ok,1,Vodafone,0.9146,0,0.7963
+ai_gpt/AT&T/site.png,AT&T,ok,1,AT&T,0.891,0,0.6989
+ai_gpt/Rakuten/site.png,Rakuten,ok,1,Rakuten,0.8863,0,0.7217
+ai_gpt/ATB Financial/site.png,ATB Financial,ok,1,ATB Financial,0.8703,0,0.7657
+ai_gpt/Absa Group/site.png,Absa Group,ok,1,Absa Group,0.9022,0,0.7538
+ai_gpt/Americanas.com S/site.png,Americanas.com S,ok,0,,0.0,0,0.7229
+ai_gpt/Aruba S.p.A/site.png,Aruba S.p.A,ok,1,Aruba S.p.A.,0.8349,0,0.7875
+ai_gpt/AutoScout24/site.png,AutoScout24,ok,1,AutoScout24,0.8904,0,0.742
+ai_gpt/BB&T Corporation/site.png,BB&T Corporation,ok,0,,0.7726,0,0.788
+ai_gpt/BH Telecom/site.png,BH Telecom,ok,0,,0.7897,0,0.7876
+ai_gpt/BT Group plc/site.png,BT Group plc,ok,1,BT Group plc,0.9292,0,0.6917
+ai_gpt/Banca Sella/site.png,Banca Sella,ok,0,,0.7709,0,0.7731
+ai_gpt/Banco Safra/site.png,Banco Safra,ok,0,,0.7363,0,0.6456
+ai_gpt/Banco de Cordoba/site.png,Banco de Cordoba,ok,0,,0.8029,0,0.793
+ai_gpt/Banco del Estado de Chile/site.png,Banco del Estado de Chile,ok,1,Banco del Estado de Chile,0.8823,0,0.775
+ai_gpt/Banco do Brasil S.A/site.png,Banco do Brasil S.A,ok,1,Banco do Brasil S.A,0.9271,0,0.7716
+ai_gpt/Bank Al Habib/site.png,Bank Al Habib,ok,1,Bank Al Habib,0.9297,0,0.7516
+ai_gpt/Bank of Montreal/site.png,Bank of Montreal,ok,0,,0.6973,0,0.6973
+ai_gpt/Bank of New Zealand/site.png,Bank of New Zealand,ok,0,,0.5802,0,0.5802
+ai_gpt/Bank of Scotland/site.png,Bank of Scotland,ok,0,,0.7419,0,0.7506
+ai_gpt/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,ok,1,Bank of The Bahamas Limited,0.8683,0,0.6886
+ai_grok/PayPal/site.png,PayPal,ok,1,PayPal,0.9339,0,0.7216
+ai_grok/Apple/site.png,Apple,ok,0,,0.6958,0,0.6428
+ai_grok/Google/site.png,Google,ok,1,Google,0.9178,0,0.6538
+ai_grok/Instagram/site.png,Instagram,ok,1,Instagram,0.9519,0,0.7693
+ai_grok/Dropbox/site.png,Dropbox,ok,1,Dropbox,0.9504,0,0.7316
+ai_grok/Alibaba/site.png,Alibaba,ok,1,Alibaba,0.9481,0,0.8104
+ai_grok/Bank of America/site.png,Bank of America,ok,1,Bank of America,0.9294,0,0.7966
+ai_grok/BNP Paribas/site.png,BNP Paribas,ok,1,BNP Paribas,0.8726,0,0.6551
+ai_grok/ING/site.png,ING,ok,0,,0.7564,0,0.6916
+ai_grok/Steam/site.png,Steam,ok,1,Steam,0.9148,0,0.6092
+ai_grok/Orange/site.png,Orange,ok,1,Orange,0.8869,0,0.6537
+ai_grok/AT&T/site.png,AT&T,ok,1,AT&T,0.8821,0,0.6282
+ai_grok/eBay/site.png,eBay,ok,1,eBay,0.8799,0,0.6491
+ai_grok/ATB Financial/site.png,ATB Financial,ok,0,,0.8012,0,0.7941
+ai_grok/Absa Group/site.png,Absa Group,ok,1,Absa Group,0.8724,0,0.587
+ai_grok/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,ok,0,,0.7241,0,0.7954
+ai_grok/Aruba S.p.A/site.png,Aruba S.p.A,ok,1,Aruba S.p.A.,0.8773,0,0.7196
+ai_grok/BH Telecom/site.png,BH Telecom,ok,0,,0.7396,0,0.7396
+ai_grok/BZSt/site.png,BZSt,ok,0,,0.7064,0,0.7064
+ai_grok/Banca Sella/site.png,Banca Sella,ok,0,,0.7072,0,0.6869
+ai_grok/Banco del Estado de Chile/site.png,Banco del Estado de Chile,ok,1,Banco del Estado de Chile,0.9666,0,0.7817
+ai_grok/Bank Al Habib/site.png,Bank Al Habib,ok,1,Bank Al Habib,0.8546,0,0.6344
+ai_grok/Bank of New Zealand/site.png,Bank of New Zealand,ok,1,Bank of New Zealand,0.9036,0,0.7538
+ai_grok/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,ok,1,Bank of The Bahamas Limited,0.9306,0,0.7056

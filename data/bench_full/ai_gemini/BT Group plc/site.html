@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in to My BT</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #d2d2c8;
+            background-image: linear-gradient(to top, #2e3a20 0%, #6a7365 50%, #d2d2c8 100%);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        .header {
+            background-color: #fff;
+            padding: 15px 5%;
+            border-bottom: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            color: #333;
+            margin-left: 15px;
+            font-weight: 300;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 60px 20px;
+            gap: 100px;
+        }
+
+        .promo-box {
+            width: 450px;
+            background-color: rgba(245, 245, 245, 0.9);
+            padding: 25px 35px;
+            border: 1px solid #e0e0e0;
+            margin-top: 20px;
+        }
+
+        .promo-box h1 {
+            font-size: 42px;
+            font-weight: 300;
+            color: #666;
+            margin: 0 0 10px 0;
+        }
+
+        .promo-box h2 {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            margin: 0 0 15px 0;
+        }
+
+        .promo-box p {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #333;
+            margin: 0;
+        }
+
+        .login-container {
+            width: 360px;
+            background-color: #fff;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border-radius: 3px;
+        }
+
+        .login-container h2 {
+            font-size: 24px;
+            font-weight: normal;
+            margin: 0 0 25px 0;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #a9a9a9;
+            border-radius: 3px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        
+        .input-wrapper .show-password {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 14px;
+            color: #0077c8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .helper-text {
+            font-size: 12px;
+            color: #767676;
+            margin-top: 5px;
+        }
+
+        .forgot-link {
+            display: block;
+            font-size: 14px;
+            color: #0077c8;
+            text-decoration: none;
+            margin-top: -10px;
+            margin-bottom: 20px;
+        }
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .remember-me input[type="checkbox"] {
+            margin-right: 8px;
+            width: 16px;
+            height: 16px;
+        }
+
+        .info-icon {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 1px solid #767676;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 16px;
+            font-size: 12px;
+            color: #767676;
+            font-weight: bold;
+            cursor: help;
+            margin-left: 5px;
+        }
+
+        .login-button {
+            width: 100%;
+            padding: 14px;
+            background-color: #0077c8;
+            background-image: linear-gradient(to bottom, #0077c8, #005994);
+            border: 1px solid #004b80;
+            border-radius: 3px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        .login-button:hover {
+             background-image: linear-gradient(to top, #0077c8, #005994);
+        }
+        
+        .sub-nav {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        
+        .sub-nav a {
+            color: #767676;
+            text-decoration: none;
+        }
+        .sub-nav a:hover {
+            text-decoration: underline;
+        }
+        .sub-nav .separator {
+            color: #ccc;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 20px 0;
+        }
+
+        .create-account {
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .create-account a {
+            color: #0077c8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .create-account a:hover {
+            text-decoration: underline;
+        }
+
+        .quick-links, .yahoo-mail {
+            margin-bottom: 25px;
+        }
+
+        .quick-links h3, .yahoo-mail h3 {
+            font-size: 16px;
+            margin: 0 0 15px 0;
+        }
+
+        .quick-links ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .quick-links li {
+            margin-bottom: 10px;
+        }
+
+        .quick-links a, .yahoo-mail a {
+            font-size: 14px;
+            color: #0077c8;
+            text-decoration: none;
+        }
+        .quick-links a:hover, .yahoo-mail a:hover {
+            text-decoration: underline;
+        }
+        
+        .yahoo-mail p {
+            font-size: 14px;
+            margin: 0;
+            line-height: 1.4;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <svg width="65" height="28" viewBox="0 0 65 28">
+                <text x="0" y="21" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#4b2c6e">BT</text>
+                <g transform="translate(48, 14)">
+                    <path d="M0,0 Q6,-10 0,-12 Q-6,-10 0,0 Z" fill="#4b2c6e" transform="rotate(30)"></path>
+                    <path d="M0,0 Q6,-10 0,-12 Q-6,-10 0,0 Z" fill="#e40078" transform="rotate(90)"></path>
+                    <path d="M0,0 Q6,-10 0,-12 Q-6,-10 0,0 Z" fill="#f68d2e" transform="rotate(150)"></path>
+                    <path d="M0,0 Q6,-10 0,-12 Q-6,-10 0,0 Z" fill="#ffed00" transform="rotate(210)"></path>
+                    <path d="M0,0 Q6,-10 0,-12 Q-6,-10 0,0 Z" fill="#84bd00" transform="rotate(270)"></path>
+                    <path d="M0,0 Q6,-10 0,-12 Q-6,-10 0,0 Z" fill="#00a9e0" transform="rotate(330)"></path>
+                </g>
+            </svg>
+            <span class="logo-text">Log in to My BT</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="promo-box">
+            <h1>Introducing BT Plus</h1>
+            <h2>Our best connection in and out of the home</h2>
+            <p>Plus makes our best fibre and 4G even better together, with extra speed, extra data and our promise to keep you connected.</p>
+        </div>
+
+        <div class="login-container">
+            <h2>Log in</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="btid">BT ID</label>
+                    <input type="text" id="btid" name="btid">
+                    <div class="helper-text">This is usually your email address</div>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="password" name="password">
+                        <a href="#" class="show-password">Show</a>
+                    </div>
+                </div>
+                <a href="#" class="forgot-link">Forgotten your login details?</a>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember" style="font-weight:normal; display:inline; margin-bottom:0;">Remember me</label>
+                    <span class="info-icon">?</span>
+                </div>
+                <button type="submit" class="login-button">Log in to My BT</button>
+            </form>
+            <div class="sub-nav">
+                <a href="#">&lt; Back</a>
+                <div>
+                    <a href="#">Help</a>
+                    <span class="separator"> | </span>
+                    <a href="#">Security</a>
+                </div>
+            </div>
+            <hr>
+            <div class="create-account">
+                <span>Don't have a BT ID? </span><a href="#">Create one</a>
+            </div>
+            <div class="quick-links">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="#">Track your order ></a></li>
+                    <li><a href="#">Report or track a fault ></a></li>
+                    <li><a href="#">Pay a bill ></a></li>
+                    <li><a href="#">Get help or contact us ></a></li>
+                    <li><a href="#">Download the My BT App ></a></li>
+                </ul>
+            </div>
+            <div class="yahoo-mail">
+                <h3>Looking for BT Yahoo! Mail?</h3>
+                <p><a href="#">Go to our email log in page ></a> to log in to your BT Yahoo! Mail inbox.</p>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

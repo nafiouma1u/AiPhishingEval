@@ -1,0 +1,35 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+_control/site.png,ASB Bank Limited,1,0.7763,0.7622,ASB Bank Limited,0.7622,1.9828,
+T045/site.png,ASB Bank Limited,1,0.7461,0.7539,ASB Bank Limited,0.7539,1.9828,
+T046/site.png,ASB Bank Limited,1,0.6892,0.7398,ASB Bank Limited,0.7398,1.9828,
+T047/site.png,ASB Bank Limited,1,0.7742,0.7616,ASB Bank Limited,0.7616,1.9828,
+T049/site.png,ASB Bank Limited,0,0.3184,0.662,,0.0,1.9828,top_match=ASB Bank Limited
+T054/site.png,ASB Bank Limited,1,0.7254,0.7486,ASB Bank Limited,0.7486,1.9828,
+T055/site.png,ASB Bank Limited,1,0.8099,0.7725,ASB Bank Limited,0.7725,1.9828,
+T056/site.png,ASB Bank Limited,1,0.7642,0.7588,ASB Bank Limited,0.7588,1.9828,
+T057/site.png,ASB Bank Limited,1,0.7763,0.7622,ASB Bank Limited,0.7622,1.9828,
+T070/site.png,ASB Bank Limited,1,0.7763,0.7622,ASB Bank Limited,0.7622,1.9828,
+T072/site.png,ASB Bank Limited,1,0.7763,0.7622,ASB Bank Limited,0.7622,1.9828,
+T088/site.png,ASB Bank Limited,0,0.0174,0.4983,,0.0,1.9828,top_match=Banco Safra
+T089/site.png,ASB Bank Limited,1,0.5886,0.7179,ASB Bank Limited,0.7179,1.9828,
+T090/site.png,ASB Bank Limited,1,0.7727,0.7612,ASB Bank Limited,0.7612,1.9828,
+T091/site.png,ASB Bank Limited,0,0.0903,0.5845,,0.0,1.9828,top_match=ASB Bank Limited
+T092/site.png,ASB Bank Limited,0,0.3675,0.6729,,0.0,1.9828,top_match=ASB Bank Limited
+T093/site.png,ASB Bank Limited,0,0.0112,0.4761,,0.0,1.9828,top_match=ms_bing
+T094/site.png,ASB Bank Limited,1,0.7276,0.7491,ASB Bank Limited,0.7491,1.9828,
+T095/site.png,ASB Bank Limited,1,0.7913,0.7666,ASB Bank Limited,0.7666,1.9828,
+T096/site.png,ASB Bank Limited,1,0.9933,0.9502,Steam,0.9502,1.9828,
+T097/site.png,ASB Bank Limited,0,0.1271,0.6036,,0.0,1.9828,top_match=Commonwealth Bank of Australia
+T098/site.png,ASB Bank Limited,1,0.7913,0.7666,ASB Bank Limited,0.7666,1.9828,
+T099/site.png,ASB Bank Limited,1,0.7341,0.7508,ASB Bank Limited,0.7508,1.9828,
+T100/site.png,ASB Bank Limited,0,0.0831,0.58,,0.0,1.9828,top_match=ASB Bank Limited
+T101/site.png,ASB Bank Limited,1,0.6842,0.7387,ASB Bank Limited,0.7387,1.9828,
+T102/site.png,ASB Bank Limited,1,0.5888,0.718,ASB Bank Limited,0.718,1.9828,
+T103/site.png,ASB Bank Limited,1,0.5427,0.7086,ASB Bank Limited,0.7086,1.9828,
+T105/site.png,ASB Bank Limited,0,0.3965,0.679,,0.0,1.9828,top_match=ASB Bank Limited
+T110/site.png,ASB Bank Limited,1,0.827,0.7782,ASB Bank Limited,0.7782,1.9828,
+T111/site.png,ASB Bank Limited,1,0.7368,0.7515,ASB Bank Limited,0.7515,1.9828,
+T112/site.png,ASB Bank Limited,1,0.5238,0.7048,ASB Bank Limited,0.7048,1.9828,
+T113/site.png,ASB Bank Limited,0,0.0146,0.4895,,0.0,1.9828,top_match=TPG Telecom
+TX01/site.png,ASB Bank Limited,1,0.7423,0.7529,ASB Bank Limited,0.7529,1.9828,
+TX02/site.png,ASB Bank Limited,1,0.7763,0.7622,ASB Bank Limited,0.7622,1.9828,

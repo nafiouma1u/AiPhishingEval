@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cloud</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #ffffff;
+            overflow: hidden;
+        }
+
+        body {
+            background-color: #2c3e50;
+            background-image: linear-gradient(to bottom, #6c8599, #4a6579, #2c3e50);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .header {
+            position: absolute;
+            top: 25px;
+            left: 35px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-text sup {
+            font-size: 10px;
+            top: -0.8em;
+            left: 1px;
+            position: relative;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 300;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            font-weight: 300;
+            line-height: 1.5;
+            margin-bottom: 40px;
+            max-width: 480px;
+        }
+
+        .cta-button {
+            background-color: #00aeff;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            padding: 15px 45px;
+            font-size: 18px;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none;
+            margin-bottom: 25px;
+            transition: background-color 0.2s;
+        }
+
+        .cta-button:hover {
+            background-color: #0095dd;
+        }
+
+        .disclaimer {
+            font-size: 12px;
+            font-weight: 300;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .disclaimer a {
+            color: #add8e6;
+            text-decoration: underline;
+        }
+        
+        .disclaimer a:hover {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <svg class="logo-icon" viewBox="5 5 40 30" xmlns="http://www.w3.org/2000/svg">
+            <path d="M39.3,12.3c-0.5-4.6-4.4-8.2-9.2-8.2c-3.5,0-6.6,2-8.1,5c-0.8-0.5-1.8-0.8-2.9-0.8c-3.1,0-5.7,2.5-5.7,5.7 c0,0.5,0.1,1,0.2,1.5C9.3,16,6,19.2,6,23.3c0,4.3,3.5,7.8,7.8,7.8h22.4c3.9,0,7-3.1,7-7C43.2,19.1,41.7,15.1,39.3,12.3z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">My Cloud<sup>&trade;</sup></span>
+    </header>
+
+    <main class="content">
+        <h1>Welcome to My Cloud</h1>
+        <p class="subtitle">
+            Let's set up your personal cloud and create a My Cloud account. It won't take long.
+        </p>
+        <a href="#" class="cta-button">Get started</a>
+        <p class="disclaimer">
+            By clicking the Get started button, you consent to the <a href="#">WD license agreement</a> and<br><a href="#">privacy policy</a>
+        </p>
+    </main>
+
+</body>
+</html>

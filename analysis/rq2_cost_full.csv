@@ -1,0 +1,12 @@
+config,family,s_per_site,params_M,gmacs_per_site,weights_MB,cache_MB,tok_in,tok_out,usd_per_1k,measurement
+phishpedia,reference,1.42,65.4,296.0,341.7,27.2,,,0,GMACs mesures 2026-08-05 (historique) ; latence bench_full 696p
+phishintention,reference,1.24,110.0,292.3,422.6,33.5,,,0,GMACs mesures 2026-08-05 (historique) ; latence bench_full 696p
+involution,reference,1.02,49.1,285.9,371.4,25.1,,,0,GMACs mesures 2026-08-05 (historique) ; latence bench_full 696p
+visualphishnet,reference,0.17,21.3,15.4,243.4,19.5,,,0,GMACs mesures 2026-08-05 (historique) ; latence bench_full 696p
+emd,reference,11.24,0,0.15,0.0,11.6,,,0,GMACs mesures 2026-08-05 (historique) ; latence bench_full 696p
+phishzoo,reference,10.89,0,,0.0,3.1,,,0,GMACs mesures 2026-08-05 (historique) ; latence bench_full 696p
+vlm_gpt,vlm,1.92,,,,,978.0,30.8,2.75,tokens estimation 12 pages ; tarifs 2026-08-05
+vlm_grok,vlm,4.26,,,,,1611.0,101.8,3.83,tokens estimation 12 pages ; tarifs 2026-08-05
+vlm_claude,vlm,3.98,,,,,1725.0,48.8,5.91,tokens estimation 12 pages ; tarifs 2026-08-05
+vlm_gemini,vlm,13.21,,,,,1588.0,432.1,6.31,tokens estimation 12 pages ; tarifs 2026-08-05
+vlm_qwen,vlm,14.94,8292,,6000.0,,1702.6,33.2,0,"tokens corpus entier (696) ; local Ollama, 0$"

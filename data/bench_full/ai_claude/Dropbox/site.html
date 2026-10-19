@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropbox - Careers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            color: #1e1919;
+            background-color: #f7f5f2;
+        }
+        
+        header {
+            background-color: #ffffff;
+            padding: 20px 0;
+            border-bottom: 1px solid #e7e5e1;
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+        }
+        
+        .logo-text {
+            font-size: 28px;
+            font-weight: 600;
+            color: #1e1919;
+            letter-spacing: -0.5px;
+        }
+        
+        nav {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e7e5e1;
+            padding: 0;
+        }
+        
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            display: block;
+            padding: 20px 0;
+            text-decoration: none;
+            color: #5e5e5e;
+            font-size: 15px;
+            font-weight: 500;
+            border-bottom: 3px solid transparent;
+            transition: color 0.2s;
+        }
+        
+        .nav-links a:hover {
+            color: #1e1919;
+        }
+        
+        .nav-links a.active {
+            color: #1e1919;
+            border-bottom-color: #0061ff;
+        }
+        
+        .search-container {
+            flex: 1;
+            max-width: 300px;
+            position: relative;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 10px 16px 10px 40px;
+            border: 1px solid #d4d1cd;
+            border-radius: 24px;
+            font-size: 14px;
+            outline: none;
+            background-color: #f7f5f2;
+        }
+        
+        .search-input:focus {
+            background-color: #ffffff;
+            border-color: #0061ff;
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            color: #9b9b9b;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 100px 40px 80px;
+            background-color: #f7f5f2;
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            color: #1e1919;
+            letter-spacing: -1px;
+        }
+        
+        .hero p {
+            font-size: 56px;
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 40px;
+            color: #1e1919;
+            letter-spacing: -1px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 16px 32px;
+            background-color: #0061ff;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: background-color 0.2s;
+        }
+        
+        .cta-button:hover {
+            background-color: #0052cc;
+        }
+        
+        .image-section {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(to right, 
+                #e8e4df 0%, 
+                #e8e4df 33%, 
+                #f5e8e4 33%, 
+                #f5e8e4 66%, 
+                #fce8e8 66%, 
+                #fce8e8 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(247, 245, 242, 0) 0%, rgba(247, 245, 242, 0.3) 100%);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 5.5L8 10.5L16 15.5L24 10.5L16 5.5Z" fill="#0061FF"/>
+                    <path d="M8 15.5L16 20.5L24 15.5L16 10.5L8 15.5Z" fill="#0061FF" opacity="0.8"/>
+                    <path d="M8 20.5L16 25.5L24 20.5L16 15.5L8 20.5Z" fill="#0061FF" opacity="0.6"/>
+                </svg>
+                <span class="logo-text">Dropbox</span>
+            </a>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="nav-content">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Work at Dropbox</a></li>
+                <li><a href="#">Teams</a></li>
+                <li><a href="#">Locations</a></li>
+                <li><a href="#">All Jobs</a></li>
+            </ul>
+            <div class="search-container">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <path d="M21 21l-4.35-4.35"/>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search jobs">
+            </div>
+        </div>
+    </nav>
+    
+    <main>
+        <section class="hero">
+            <h1>Dropbox is growing.</h1>
+            <p>Grow with us.</p>
+            <a href="#" class="cta-button">See where you fit in</a>
+        </section>
+        
+        <section class="image-section">
+            <div class="image-overlay"></div>
+        </section>
+    </main>
+</body>
+</html>

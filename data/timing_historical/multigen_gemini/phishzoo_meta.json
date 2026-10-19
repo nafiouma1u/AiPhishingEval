@@ -1,0 +1,10 @@
+{
+  "technique": "phishzoo",
+  "n_samples": 49,
+  "setup_time_s": 1.08,
+  "inference_time_s": 370.03,
+  "total_time_s": 371.11,
+  "threshold": 40.0,
+  "score_type": "SIFT_match_ratio(logo, [0..100])",
+  "notes": "verdict: ratio SIFT du meilleur match > seuil ; logos+capture caches (bench_phishzoo_fast, max_side=0)"
+}

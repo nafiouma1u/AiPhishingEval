@@ -1,0 +1,10 @@
+{
+  "model": "google/gemini-2.5-pro",
+  "n_samples": 199,
+  "calls": 199,
+  "failed_calls": 0,
+  "prompt_tokens": 378458,
+  "completion_tokens": 96087,
+  "prompt_tokens_per_site": 1901.7989949748744,
+  "completion_tokens_per_site": 482.8492462311558
+}

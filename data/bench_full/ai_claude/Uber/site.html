@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uber - Log in to access your account</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f6f6f6;
+        }
+        header {
+            background-color: #000;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        .globe-icon {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+        }
+        .products-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: none;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .user-icon {
+            width: 20px;
+            height: 20px;
+        }
+        .sign-up-btn {
+            background-color: #fff;
+            color: #000;
+            padding: 10px 20px;
+            border-radius: 24px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .hero {
+            background-color: #f6f6f6;
+            padding: 80px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .hero-text h1 {
+            font-size: 52px;
+            font-weight: 600;
+            color: #000;
+            line-height: 1.2;
+            margin-bottom: 40px;
+        }
+        .hero-illustration {
+            width: 500px;
+            height: 300px;
+        }
+        .options {
+            background-color: #fff;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .option-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: box-shadow 0.2s;
+            text-decoration: none;
+            color: #000;
+        }
+        .option-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .option-card h2 {
+            font-size: 36px;
+            font-weight: 500;
+        }
+        .arrow {
+            font-size: 32px;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="display: flex; align-items: center; gap: 32px;">
+            <a href="#" class="logo">Uber</a>
+            <nav>
+                <a href="#">Company ⌄</a>
+                <a href="#">Safety</a>
+                <a href="#">Help</a>
+                <a href="#">COVID-19 resources</a>
+            </nav>
+        </div>
+        <div class="nav-right">
+            <svg class="globe-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+            </svg>
+            <a href="#">EN</a>
+            <button class="products-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="5" cy="5" r="2" fill="white"/>
+                    <circle cx="12" cy="5" r="2" fill="white"/>
+                    <circle cx="19" cy="5" r="2" fill="white"/>
+                    <circle cx="5" cy="12" r="2" fill="white"/>
+                    <circle cx="12" cy="12" r="2" fill="white"/>
+                    <circle cx="19" cy="12" r="2" fill="white"/>
+                    <circle cx="5" cy="19" r="2" fill="white"/>
+                    <circle cx="12" cy="19" r="2" fill="white"/>
+                    <circle cx="19" cy="19" r="2" fill="white"/>
+                </svg>
+                Products
+            </button>
+            <svg class="user-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" fill="white"/>
+            </svg>
+            <a href="#">Log in</a>
+            <a href="#" class="sign-up-btn">Sign up</a>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Log in to access<br>your account</h1>
+        </div>
+        <svg class="hero-illustration" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+            <!-- Passenger (woman in blue) -->
+            <ellipse cx="200" cy="280" rx="80" ry="20" fill="#3366FF" opacity="0.3"/>
+            <path d="M 200 180 Q 180 220 160 260 L 240 260 Q 220 220 200 180 Z" fill="#3366FF"/>
+            <path d="M 160 260 L 140 300 L 180 300 L 200 260 Z" fill="#3366FF"/>
+            <path d="M 240 260 L 220 300 L 260 300 L 240 260 Z" fill="#3366FF"/>
+            <circle cx="200" cy="150" r="35" fill="#000"/>
+            <path d="M 200 120 Q 180 130 175 150 Q 175 170 200 185 Q 225 170 225 150 Q 220 130 200 120 Z" fill="#000"/>
+            <circle cx="200" cy="155" r="28" fill="#B8967D"/>
+            <ellipse cx="185" cy="160" rx="8" ry="12" fill="#000"/>
+            <ellipse cx="215" cy="160" rx="8" ry="12" fill="#000"/>
+            <path d="M 180 145 L 190 143 L 185 140 Z" fill="#8B4513"/>
+            <rect x="175" y="170" width="50" height="15" rx="3" fill="#3366FF"/>
+            <path d="M 160 260 L 180 220 L 220 220 L 240 260 Z" fill="white" opacity="0.3"/>
+            
+            <!-- Driver (man in black) -->
+            <ellipse cx="350" cy="280" rx="80" ry="20" fill="#000" opacity="0.3"/>
+            <path d="M 350 200 Q 330 240 310 280 L 390 280 Q 370 240 350 200 Z" fill="#000"/>
+            <path d="M 310 280 L 290 320 L 330 320 L 350 280 Z" fill="#000"/>
+            <path d="M 390 280 L 370 320 L 410 320 L 390 280 Z" fill="#000"/>
+            <circle cx="350" cy="170" r="35" fill="#D4A574"/>
+            <path d="M 350 145 Q 330 150 325 165 Q 325 180 340 190 L 360 190 Q 375 180 375 165 Q 370 150 350 145 Z" fill="#8B6F47"/>
+            <circle cx="350" cy="175" r="28" fill="#D4A574"/>
+            <ellipse cx="340" cy="178" rx="6" ry="8" fill="#FFF"/>
+            <ellipse cx="360" cy="178" rx="6" ry="8" fill="#FFF"/>
+            <ellipse cx="340" cy="178" rx="3" ry="4" fill="#000"/>
+            <ellipse cx="360" cy="178" rx="3" ry="4" fill="#000"/>
+            <path d="M 335 195 Q 350 200 365 195" stroke="#8B6F47" stroke-width="2" fill="none"/>
+            <rect x="332" y="172" width="36" height="12" rx="6" fill="#FFF" opacity="0.8"/>
+            <rect x="334" y="174" width="32" height="8" rx="4" fill="none" stroke="#000" stroke-width="1.5"/>
+            
+            <!-- Steering wheel -->
+            <ellipse cx="380" cy="240" rx="50" ry="45" fill="#333"/>
+            <ellipse cx="380" cy="240" rx="35" ry="30" fill="#E8D5C4"/>
+            <ellipse cx="380" cy="240" rx="25" ry="20" fill="#333"/>
+            <path d="M 330 220 Q 340 230 355 235" stroke="#E8D5C4" stroke-width="8" fill="none"/>
+        </svg>
+    </div>
+
+    <div class="options">
+        <a href="#" class="option-card">
+            <h2>Driver</h2>
+            <span class="arrow">→</span>
+        </a>
+        <a href="#" class="option-card">
+            <h2>Rider</h2>
+            <span class="arrow">→</span>
+        </a>
+    </div>
+</body>
+</html>

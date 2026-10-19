@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Americanas.com - Black Night</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f5f5;color:#333;overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+
+/* TOP PROMO BAR */
+.top-promo{background:#0a0a0a;color:#fff;display:flex;align-items:center;justify-content:center;gap:16px;padding:8px 20px;position:relative;font-size:14px;min-height:42px;}
+.top-promo .bn-mini{font-weight:900;font-size:15px;letter-spacing:-0.5px;background:linear-gradient(180deg,#ff2d55,#ff0040);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 6px #ff0040);}
+.top-promo .promo-text{font-weight:600;}
+.top-promo .promo-text span{color:#ffcc00;}
+.btn-veem{background:#e60014;color:#fff;border:none;border-radius:4px;padding:6px 18px;font-weight:700;font-size:13px;cursor:pointer;}
+.top-promo .cloud{position:absolute;opacity:0.5;font-size:18px;color:#fff;}
+.top-promo .cloud.l1{left:8%;top:4px;}
+.top-promo .cloud.l2{left:18%;bottom:2px;font-size:12px;}
+.top-promo .cloud.r1{right:12%;top:2px;}
+.top-promo .cloud.r2{right:22%;bottom:4px;font-size:14px;}
+.top-promo .close-x{position:absolute;right:12px;top:50%;transform:translateY(-50%);opacity:0.6;cursor:pointer;font-size:14px;}
+.top-promo .cond{position:absolute;right:40px;font-size:10px;opacity:0.7;}
+
+/* MAIN HEADER */
+.header{background:#e60014;padding:12px 24px 0;color:#fff;}
+.header-row{display:flex;align-items:center;gap:20px;max-width:1280px;margin:0 auto;}
+.logo{display:flex;align-items:baseline;flex-shrink:0;}
+.logo .am{font-size:28px;font-weight:700;letter-spacing:-1px;color:#fff;}
+.logo .dot{font-size:28px;font-weight:700;color:#fff;}
+.logo .com{font-size:22px;font-weight:400;color:#fff;}
+.search-wrap{flex:1;display:flex;background:#fff;border-radius:4px;overflow:hidden;max-width:520px;height:42px;}
+.search-wrap input{flex:1;border:none;outline:none;padding:0 16px;font-size:14px;color:#666;}
+.search-wrap input::placeholder{color:#999;}
+.search-wrap button{background:transparent;border:none;padding:0 14px;cursor:pointer;display:flex;align-items:center;}
+.search-wrap button svg{width:22px;height:22px;stroke:#e60014;fill:none;}
+.header-actions{display:flex;align-items:center;gap:20px;margin-left:auto;flex-shrink:0;}
+.user-area{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.3;cursor:pointer;}
+.user-area .avatar{width:32px;height:32px;border:2px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.user-area .avatar svg{width:18px;height:18px;fill:#fff;}
+.icon-btn{position:relative;cursor:pointer;display:flex;align-items:center;}
+.icon-btn svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;}
+.icon-btn .badge{position:absolute;top:-6px;right:-10px;background:#fff;color:#e60014;font-size:10px;font-weight:700;border-radius:50%;width:16px;height:16px;display:flex;align-items:center;justify-content:center;}
+
+/* SUB NAV */
+.sub-nav{background:#e60014;padding:8px 24px 10px;max-width:1280px;margin:0 auto;}
+.sub-nav ul{display:flex;list-style:none;gap:18px;flex-wrap:wrap;justify-content:center;font-size:12px;color:#fff;}
+.sub-nav a{opacity:0.95;}
+.sub-nav a:hover{text-decoration:underline;}
+.sub-nav .highlight{font-weight:700;}
+
+/* CAT NAV */
+.cat-nav{background:#fff;border-bottom:1px solid #e0e0e0;padding:10px 24px;box-shadow:0 1px 3px rgba(0,0,0,0.06);}
+.cat-nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:20px;font-size:13px;color:#333;flex-wrap:wrap;}
+.cat-nav .dept{display:flex;align-items:center;gap:6px;font-weight:600;cursor:pointer;color:#333;}
+.cat-nav .dept .hamb{display:flex;flex-direction:column;gap:3px;}
+.cat-nav .dept .hamb span{display:block;width:14px;height:2px;background:#e60014;}
+.cat-nav a{color:#555;}
+.cat-nav a:hover{color:#e60014;}
+
+/* HERO */
+.hero{background:#0a0a0a;position:relative;padding:36px 24px 48px;overflow:hidden;min-height:520px;}
+.hero-clouds{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+.hero-clouds .c{position:absolute;opacity:0.15;color:#fff;font-size:28px;}
+.hero-inner{max-width:1100px;margin:0 auto;position:relative;z-index:2;}
+.app-banner{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:28px;flex-wrap:wrap;}
+.app-banner .so{color:#fff;font-size:28px;font-weight:800;}
+.app-banner .ofertas{color:#fff;font-size:18px;}
+.app-banner .btn-app{background:#e60014;color:#fff;border:none;border-radius:6px;padding:10px 18px;font-weight:700;font-size:14px;cursor:pointer;}
+
+.carousel{display:flex;align-items:center;justify-content:center;gap:16px;position:relative;}
+.nav-arrow{width:48px;height:64px;background:#fff;border:none;border-radius:4px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,0.3);z-index:3;}
+.nav-arrow svg{width:20px;height:20px;stroke:#333;stroke-width:2.5;fill:none;}
+
+.hero-content{display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;padding:10px 0;}
+
+/* NEON BLACK NIGHT */
+.black-night{text-align:center;position:relative;}
+.bn-logo{position:relative;display:inline-block;}
+.bn-text{font-size:72px;font-weight:900;line-height:0.85;letter-spacing:-2px;color:#ff0040;
+  text-shadow:
+    0 0 7px #ff0040,
+    0 0 20px #ff0040,
+    0 0 40px #ff0040,
+    0 0 80px #e60014,
+    0 0 120px #e60014;
+  font-family:Impact,Haettenschweiler,'Arial Black',sans-serif;
+}
+.bn-text .bl{display:block;}
+.bn-moon{position:absolute;top:-18px;right:-8px;width:36px;height:36px;}
+.bn-stars{position:absolute;width:100%;height:100%;top:0;left:0;pointer-events:none;}
+.bn-stars span{position:absolute;color:#ff6b8a;font-size:10px;opacity:0.8;}
+
+/* DISCOUNTS */
+.discounts{display:flex;flex-direction:column;align-items:flex-start;gap:8px;color:#fff;}
+.disc-row{display:flex;align-items:flex-start;gap:12px;}
+.disc-item{text-align:center;}
+.disc-item .ate{font-size:14px;opacity:0.9;}
+.disc-item .num{font-size:64px;font-weight:900;line-height:1;color:#ff2d55;
+  text-shadow:0 0 10px #ff0040,0 0 30px #ff0040;}
+.disc-item .pct{font-size:36px;font-weight:900;color:#ff2d55;text-shadow:0 0 10px #ff0040;}
+.disc-item .label{font-size:13px;margin-top:2px;}
+.plus-big{font-size:48px;font-weight:900;color:#ff2d55;align-self:center;text-shadow:0 0 10px #ff0040;margin-top:20px;}
+.cupom-box{display:flex;align-items:center;gap:10px;margin-top:8px;}
+.cupom-box .plus-sm{font-size:28px;font-weight:900;color:#ff2d55;text-shadow:0 0 8px #ff0040;}
+.cupom-ticket{border:2px solid #ff2d55;border-radius:8px;padding:8px 16px;background:rgba(0,0,0,0.4);
+  box-shadow:0 0 12px rgba(255,0,64,0.5);display:flex;align-items:center;gap:8px;}
+.cupom-ticket .ticket-icon{width:28px;height:28px;}
+.cupom-ticket .ct-text{font-size:12px;line-height:1.2;}
+.cupom-ticket .ct-text strong{font-size:18px;color:#fff;}
+.btn-aproveite{background:#e60014;color:#fff;border:none;border-radius:6px;padding:10px 28px;font-weight:700;font-size:15px;cursor:pointer;margin-top:12px;align-self:flex-start;}
+
+.hero-dots{display:flex;justify-content:center;gap:6px;margin-top:24px;}
+.hero-dots span{width:24px;height:4px;background:#444;border-radius:2px;}
+.hero-dots span.active{background:#e60014;}
+.hero-cond{position:absolute;bottom:16px;right:24px;font-size:10px;color:#888;}
+
+/* COUPONS ROW */
+.coupons{background:#0a0a0a;padding:8px 24px 40px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;}
+.coupon-card{background:linear-gradient(135deg,#1a0a10,#2a0818);border:2px solid #ff2d55;border-radius:12px;padding:14px 16px;width:220px;position:relative;
+  box-shadow:0 0 15px rgba(255,0,64,0.35);}
+.coupon-card::before,.coupon-card::after{content:'';position:absolute;width:16px;height:16px;background:#0a0a0a;border-radius:50%;top:50%;transform:translateY(-50%);}
+.coupon-card::before{left:-10px;border-right:2px solid #ff2d55;}
+.coupon-card::after{right:-10px;border-left:2px solid #ff2d55;}
+.coupon-card .smile{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:20px;color:#ff2d55;opacity:0.7;writing-mode:vertical-lr;}
+.coupon-card .c-title{font-size:16px;font-weight:800;color:#fff;margin-bottom:8px;padding-left:18px;}
+.coupon-card .c-code{background:#fff;border-radius:6px;padding:8px 12px;text-align:center;font-size:12px;color:#333;margin-left:18px;}
+.coupon-card .c-code strong{font-size:15px;font-weight:800;letter-spacing:0.5px;}
+.coupon-card .c-rule{font-size:10px;color:#999;margin-top:8px;padding-left:18px;line-height:1.3;}
+
+/* OFERTA DO DIA */
+.oferta-dia{background:#fff;padding:28px 24px;display:flex;align-items:center;gap:24px;max-width:1280px;margin:0 auto;flex-wrap:wrap;}
+.oferta-logo{display:flex;align-items:center;gap:8px;}
+.oferta-logo .a-icon{width:40px;height:40px;background:#e60014;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:22px;}
+.oferta-logo .od-text{font-size:18px;font-weight:700;line-height:1.15;color:#222;}
+.oferta-logo .od-text span{display:block;font-size:13px;font-weight:400;color:#666;}
+.divider-v{width:1px;height:48px;background:#ddd;}
+.oferta-title{font-size:20px;font-weight:700;color:#222;}
+.oferta-title .sub{font-weight:400;font-size:16px;color:#555;}
+.countdown{display:flex;gap:10px;margin-left:auto;}
+.cd-item{text-align:center;}
+.cd-circle{width:56px;height:56px;border-radius:50%;border:3px solid #e60014;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:#222;}
+.cd-label{font-size:12px;color:#888;margin-top:2px;}
+
+/* decorative SVG clouds as absolute elements */
+.cloud-svg{position:absolute;opacity:0.12;pointer-events:none;}
+</style>
+</head>
+<body>
+
+<!-- TOP PROMO -->
+<div class="top-promo">
+  <span class="cloud l1">☁</span>
+  <span class="cloud l2">☁</span>
+  <span class="bn-mini">black night</span>
+  <span class="promo-text">cupons de até <span>R$ 200</span></span>
+  <button class="btn-veem">veeem!</button>
+  <span class="cloud r1">☁</span>
+  <span class="cloud r2">☁</span>
+  <span class="cond">ⓘ consulte as condições.</span>
+  <span class="close-x">✕</span>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-row">
+    <div class="logo">
+      <span class="am">americanas</span><span class="dot">.</span><span class="com">com</span>
+    </div>
+    <div class="search-wrap">
+      <input type="text" placeholder="tem tuuudo, pode procurar :)" />
+      <button aria-label="buscar">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </div>
+    <div class="header-actions">
+      <div class="user-area">
+        <div class="avatar">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        </div>
+        <div>olá, faça seu login<br>ou cadastre-se ▾</div>
+      </div>
+      <div class="icon-btn" title="favoritos">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-8.5C.5 9 2.5 5 6.5 5c2 0 3.5 1.2 4.5 2.5C12 6.2 13.5 5 15.5 5c4 0 6 4 4 7.5C19 16.5 12 21 12 21z"/></svg>
+      </div>
+      <div class="icon-btn" title="sacola">
+        <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg>
+        <span class="badge">0</span>
+      </div>
+    </div>
+  </div>
+  <nav class="sub-nav">
+    <ul>
+      <li><a href="#">â empresas</a></li>
+      <li><a href="#">compre da China</a></li>
+      <li><a href="#">dia das crianças</a></li>
+      <li><a href="#">baixe o app</a></li>
+      <li><a href="#">desconto + cashback</a></li>
+      <li><a href="#">pegue hoje</a></li>
+      <li><a href="#">venda com a gente</a></li>
+      <li><a href="#" class="highlight">â oferta do dia</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- CATEGORY NAV -->
+<nav class="cat-nav">
+  <div class="cat-nav-inner">
+    <div class="dept">
+      <div class="hamb"><span></span><span></span><span></span></div>
+      compre por departamento ▾
+    </div>
+    <a href="#">celulares</a>
+    <a href="#">beleza &amp; perfumaria</a>
+    <a href="#">móveis</a>
+    <a href="#">brinquedos</a>
+    <a href="#">informática</a>
+    <a href="#">eletrodomésticos</a>
+    <a href="#">produtos da Amazônia</a>
+  </div>
+</nav>
+
+<!-- HERO BLACK NIGHT -->
+<section class="hero">
+  <div class="hero-clouds">
+    <span class="c" style="top:8%;left:5%;">☁</span>
+    <span class="c" style="top:20%;left:15%;font-size:18px;">☁</span>
+    <span class="c" style="top:5%;right:20%;">☁</span>
+    <span class="c" style="top:40%;right:8%;font-size:22px;">☁</span>
+    <span class="c" style="bottom:30%;left:8%;font-size:16px;">☁</span>
+    <span class="c" style="bottom:15%;right:15%;">☁</span>
+    <span class="c" style="top:55%;left:40%;font-size:14px;opacity:0.08;">☁</span>
+    <!-- plus stars -->
+    <span class="c" style="top:12%;left:30%;font-size:12px;opacity:0.3;">+</span>
+    <span class="c" style="top:25%;right:30%;font-size:10px;opacity:0.25;">+</span>
+    <span class="c" style="bottom:40%;left:25%;font-size:11px;opacity:0.2;">+</span>
+    <span class="c" style="top:60%;right:25%;font-size:9px;opacity:0.3;">+</span>
+  </div>
+
+  <div class="hero-inner">
+    <div class="app-banner">
+      <span class="so">só no app</span>
+      <span class="ofertas">· ofertas inééditas como você nunca viu!</span>
+      <button class="btn-app">baixe e descubra ›</button>
+    </div>
+
+    <div class="carousel">
+      <button class="nav-arrow" aria-label="anterior">
+        <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
+
+      <div class="hero-content">
+        <!-- BLACK NIGHT LOGO -->
+        <div class="black-night">
+          <div class="bn-logo">
+            <!-- crescent moon SVG -->
+            <svg class="bn-moon" viewBox="0 0 40 40" style="filter:drop-shadow(0 0 8px #ff0040);">
+              <defs>
+                <radialGradient id="moonG" cx="40%" cy="40%" r="50%">
+                  <stop offset="0%" stop-color="#ff6b8a"/>
+                  <stop offset="100%" stop-color="#ff0040"/>
+                </radialGradient>
+              </defs>
+              <path d="M28 6a16 16 0 1 0 0 28 14 14 0 1 1 0-28z" fill="url(#moonG)"/>
+            </svg>
+            <div class="bn-text">
+              <span class="bl">black</span>
+              <span class="bl">night</span>
+            </div>
+            <!-- decorative stars around -->
+            <svg width="200" height="160" style="position:absolute;top:-20px;left:-30px;pointer-events:none;overflow:visible;">
+              <circle cx="20" cy="30" r="1.5" fill="#ff6b8a" opacity="0.8"/>
+              <circle cx="180" cy="20" r="1.2" fill="#ff2d55" opacity="0.7"/>
+              <circle cx="10" cy="100" r="1" fill="#ff6b8a" opacity="0.6"/>
+              <circle cx="190" cy="90" r="1.5" fill="#ff0040" opacity="0.8"/>
+              <circle cx="50" cy="10" r="1" fill="#fff" opacity="0.5"/>
+              <circle cx="160" cy="140" r="1.2" fill="#ff6b8a" opacity="0.6"/>
+              <path d="M30 50l1 2 2 1-2 1-1 2-1-2-2-1 2-1z" fill="#ff2d55" opacity="0.7"/>
+              <path d="M170 60l1 2 2 1-2 1-1 2-1-2-2-1 2-1z" fill="#ff6b8a" opacity="0.8"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- DISCOUNTS -->
+        <div class="discounts">
+          <div class="disc-row">
+            <div class="disc-item">
+              <div class="ate">até</div>
+              <div><span class="num">80</span><span class="pct">%</span></div>
+              <div class="label">de desconto</div>
+            </div>
+            <div class="plus-big">+</div>
+            <div class="disc-item">
+              <div class="ate">até</div>
+              <div><span class="num">15</span><span class="pct">%</span></div>
+              <div class="label">de desconto<br>à vista</div>
+            </div>
+          </div>
+          <div class="cupom-box">
+            <span class="plus-sm">+</span>
+            <div class="cupom-ticket">
+              <svg class="ticket-icon" viewBox="0 0 32 32" fill="none">
+                <rect x="2" y="8" width="28" height="16" rx="3" stroke="#ff2d55" stroke-width="2" fill="rgba(255,45,85,0.15)"/>
+                <circle cx="2" cy="16" r="3" fill="#0a0a0a"/>
+                <circle cx="30" cy="16" r="3" fill="#0a0a0a"/>
+                <line x1="20" y1="10" x2="20" y2="22" stroke="#ff2d55" stroke-width="1.5" stroke-dasharray="2 2"/>
+              </svg>
+              <div class="ct-text">cupons<br>de até <strong>R$ 200</strong></div>
+            </div>
+          </div>
+          <button class="btn-aproveite">aproveite</button>
+        </div>
+      </div>
+
+      <button class="nav-arrow" aria-label="próximo">
+        <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+
+    <div class="hero-dots">
+      <span class="active"></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+  <div class="hero-cond">ⓘ consulte as condições.</div>
+</section>
+
+<!-- COUPON CARDS -->
+<section class="coupons">
+  <div class="coupon-card">
+    <span class="smile">:)</span>
+    <div class="c-title">10% de desconto</div>
+    <div class="c-code">cupom: <strong>BLACK10</strong></div>
+    <div class="c-rule">ⓘ em produtos vendidos por Americanas.com. confira as regras.</div>
+  </div>
+  <div class="coupon-card">
+    <span class="smile">:)</span>
+    <div class="c-title">R$ 50 de desconto</div>
+    <div class="c-code">cupom: <strong>BLACK50</strong></div>
+    <div class="c-rule">ⓘ em compras acima de R$ 350. confira as regras.</div>
+  </div>
+  <div class="coupon-card">
+    <span class="smile">:)</span>
+    <div class="c-title">R$ 100 de desconto</div>
+    <div class="c-code">cupom: <strong>BLACK100</strong></div>
+    <div class="c-rule">ⓘ em compras acima de R$ 600. confira as regras.</div>
+  </div>
+  <div class="coupon-card">
+    <span class="smile">:)</span>
+    <div class="c-title">R$ 200 de desconto</div>
+    <div class="c-code">cupom: <strong>BLACK200</strong></div>
+    <div class="c-rule">ⓘ em compras acima de R$ 1.950. confira as regras.</div>
+  </div>
+</section>
+
+<!-- OFERTA DO DIA -->
+<section class="oferta-dia">
+  <div class="oferta-logo">
+    <div class="a-icon">á</div>
+    <div class="od-text">oferta<br>do dia</div>
+  </div>
+  <div class="divider-v"></div>
+  <div class="oferta-title">
+    Ofertas exclusivas para você :)
+    <div class="sub">Corre que é só hoje</div>
+  </div>
+  <div class="countdown">
+    <div class="cd-item">
+      <div class="cd-circle">07</div>
+      <div class="cd-label">h</div>
+    </div>
+    <div class="cd-item">
+      <div class="cd-circle">37</div>
+      <div class="cd-label">m</div>
+    </div>
+    <div class="cd-item">
+      <div class="cd-circle">48</div>
+      <div class="cd-label">s</div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <style>
+        :root {
+            --fb-blue: #4267B2;
+            --fb-bg-gray: #F0F2F5;
+            --fb-card-bg: #FFFFFF;
+            --fb-text-primary: #1C1E21;
+            --fb-text-secondary: #65676B;
+            --fb-border-gray: #DADDE1;
+            --fb-active-blue: #1877F2;
+            --fb-hover-bg: #F2F2F2;
+            --fb-live-red: #FA383E;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: var(--fb-bg-gray);
+            color: var(--fb-text-primary);
+        }
+
+        .header {
+            background-color: var(--fb-blue);
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            border-bottom: 1px solid #29487d;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-f {
+            width: 24px;
+            height: 24px;
+            background-color: white;
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 8px;
+        }
+
+        .logo-f svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--fb-blue);
+        }
+
+        .search-bar {
+            background-color: white;
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            width: 450px;
+        }
+
+        .search-bar input {
+            border: none;
+            background: transparent;
+            padding: 7px 8px;
+            font-size: 14px;
+            width: 100%;
+        }
+
+        .search-bar input:focus {
+            outline: none;
+        }
+
+        .search-button {
+            background-color: #F5F6F7;
+            border: none;
+            border-left: 1px solid var(--fb-border-gray);
+            padding: 4px 10px;
+            cursor: pointer;
+        }
+
+        .search-button svg {
+            width: 16px;
+            height: 16px;
+            fill: #606770;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            padding: 0 8px;
+            height: 42px;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+        }
+        
+        .nav-item.profile {
+            padding: 0 10px 0 6px;
+        }
+
+        .nav-item:hover {
+            background-color: rgba(0, 0, 0, 0.15);
+        }
+
+        .profile-pic {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-color: #BCC0C4;
+            margin-right: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .profile-pic svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+            position: relative;
+            top: 2px;
+        }
+
+        .nav-separator {
+            width: 1px;
+            height: 20px;
+            background-color: #3B5998;
+            margin: 0 8px;
+        }
+
+        .icon-nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .icon-nav .icon-item {
+            padding: 0 10px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .icon-nav .icon-item svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+            opacity: 0.8;
+        }
+        
+        .icon-nav .icon-item:hover svg {
+            opacity: 1;
+        }
+
+        .main-container {
+            display: flex;
+            padding-top: 42px;
+        }
+
+        .left-sidebar {
+            width: 280px;
+            padding: 16px;
+            height: calc(100vh - 42px);
+            overflow-y: auto;
+            position: fixed;
+        }
+
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .sidebar-header .icon {
+            width: 36px;
+            height: 36px;
+            background-color: #1877F2;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+        }
+
+        .sidebar-header .icon svg {
+            width: 24px;
+            height: 24px;
+            fill: white;
+        }
+
+        .sidebar-header h1 {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+            color: var(--fb-text-primary);
+        }
+
+        .sidebar-nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar-nav li a {
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: var(--fb-text-primary);
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .sidebar-nav li.active a {
+            background-color: #E7F3FF;
+            color: var(--fb-active-blue);
+            font-weight: bold;
+        }
+
+        .sidebar-nav li:not(.active) a:hover {
+            background-color: var(--fb-hover-bg);
+        }
+
+        .sidebar-buttons {
+            margin: 16px 0;
+            padding: 0 8px;
+        }
+
+        .sidebar-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .btn-primary {
+            background-color: var(--fb-active-blue);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #166FE5;
+        }
+
+        .btn-secondary {
+            background-color: #E4E6EB;
+            color: var(--fb-text-primary);
+        }
+        
+        .btn-secondary:hover {
+            background-color: #D8DADF;
+        }
+
+        .sidebar-btn .icon {
+            margin-right: 8px;
+        }
+
+        .sidebar-btn .icon svg {
+            width: 20px;
+            height: 20px;
+            fill: currentColor;
+        }
+        
+        .btn-primary .icon svg {
+            fill: white;
+        }
+
+        .sidebar-section {
+            padding: 16px 8px 0;
+            border-top: 1px solid var(--fb-border-gray);
+        }
+
+        .sidebar-section h3 {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--fb-text-secondary);
+            margin: 0 0 12px;
+        }
+
+        .game-list ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .game-list li a {
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: var(--fb-text-primary);
+            font-size: 15px;
+            font-weight: 500;
+        }
+        
+        .game-list li a:hover {
+            background-color: var(--fb-hover-bg);
+        }
+
+        .game-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 14px;
+            overflow: hidden;
+        }
+
+        .live-indicator {
+            width: 8px;
+            height: 8px;
+            background-color: var(--fb-live-red);
+            border-radius: 50%;
+            margin-left: auto;
+        }
+
+        .content-area {
+            margin-left: 312px;
+            padding: 24px 40px;
+            width: calc(100% - 312px - 80px);
+        }
+
+        .featured-video {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            background-color: #000;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .video-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, #2e7d32, #4caf50, #81c784, #a5d6a7),
+                        linear-gradient(45deg, #1565c0, #42a5f5, #90caf9);
+            background-blend-mode: screen;
+        }
+        
+        .video-placeholder::before {
+            content: '';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, #ffeb3b, #f9a825);
+            border-radius: 50%;
+            box-shadow: 0 0 15px 5px #ffeb3b;
+        }
+        
+        .video-placeholder::after {
+            content: '';
+            position: absolute;
+            bottom: 15%;
+            right: 15%;
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, rgba(76, 175, 80, 0.5), rgba(33, 150, 243, 0.5));
+            border-radius: 10px;
+            transform: rotate(25deg);
+        }
+
+        .video-overlay-top {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .live-badge {
+            background-color: var(--fb-live-red);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .view-count {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+        }
+
+        .view-count svg {
+            width: 16px;
+            height: 16px;
+            fill: white;
+            margin-right: 4px;
+        }
+        
+        .video-overlay-center {
+            position: absolute;
+            background-color: rgba(0,0,0,0.7);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 24px;
+            font-weight: bold;
+            border: 2px solid rgba(255,255,255,0.5);
+        }
+
+        .video-overlay-bottom {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 60px 24px 24px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        
+        .streamer-avatar-main {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #ccc;
+            margin-right: 12px;
+            border: 2px solid white;
+        }
+
+        .streamer-info-main h2 {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 0 4px;
+        }
+
+        .streamer-info-main p {
+            font-size: 15px;
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .live-now-section {
+            margin-top: 32px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .section-header h2 {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .section-header .see-all {
+            font-size: 17px;
+            font-weight: 500;
+            color: var(--fb-active-blue);
+            text-decoration: none;
+            padding: 8px;
+            border-radius: 6px;
+        }
+        
+        .section-header .see-all:hover {
+            background-color: var(--fb-hover-bg);
+        }
+
+        .live-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .live-card {
+            background-color: var(--fb-card-bg);
+            border: 1px solid var(--fb-border-gray);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .live-card:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card-thumbnail {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+            background-color: #333;
+        }
+        
+        .card-thumbnail .video-placeholder {
+            border-radius: 0;
+        }
+        
+        .thumb-1 { background: linear-gradient(to bottom right, #3E5151, #1F2833); }
+        .thumb-2 { background: linear-gradient(to bottom right, #4CAF50, #2E7D32, #1B5E20); }
+        .thumb-3 { background: conic-gradient(from 90deg at 40% -25%, #ffd700, #f79d03, #ee6907, #e6390a, #de0d0d, #d61039, #cf1261, #c71585, #bd18ab, #b31bc1, #a91ed8, #9f20ef, #9f20ef, #9f20ef); }
+
+        .card-thumbnail .live-badge {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            font-size: 12px;
+        }
+        
+        .card-thumbnail .view-count {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            font-size: 12px;
+            padding: 2px 6px;
+        }
+        
+        .card-thumbnail .view-count svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .card-content {
+            padding: 12px;
+            display: flex;
+        }
+
+        .streamer-avatar-small {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #ccc;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .card-info {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .card-info .stream-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--fb-active-blue);
+            text-decoration: none;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .card-info .stream-title:hover {
+            text-decoration: underline;
+        }
+
+        .card-info .streamer-name, .card-info .game-name {
+            font-size: 13px;
+            color: var(--fb-text-secondary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .card-info .game-name {
+            margin-top: 2px;
+        }
+        
+        .card-footer {
+            padding: 0 12px 12px;
+        }
+        
+        .card-footer p {
+            font-size: 13px;
+            color: var(--fb-text-secondary);
+            margin: 0;
+            line-height: 1.4;
+        }
+        
+        .chat-widget {
+            position: fixed;
+            bottom: 0;
+            right: 16px;
+            width: 320px;
+            background-color: var(--fb-card-bg);
+            border: 1px solid var(--fb-border-gray);
+            border-bottom: none;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 12px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        
+        .chat-widget-icons {
+            display: flex;
+            gap: 8px;
+        }
+        
+        .chat-widget-icons svg {
+            width: 20px;
+            height: 20px;
+            fill: #65676B;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="logo-f">
+                <svg viewBox="0 0 36 36"><path d="M28.15,17.91a2.8,2.8,0,0,0-2.56-3H22.33V12.23a1.12,1.12,0,0,0-1.12-1.12H18.09a1.12,1.12,0,0,0-1.12,1.12v2.68H14.89a1.12,1.12,0,0,0-1.12,1.12v2.89a1.12,1.12,0,0,0,1.12,1.12h2.08V28.15a1.12,1.12,0,0,0,1.12,1.12h3.12a1.12,1.12,0,0,0,1.12-1.12V21.6h2.43a1.12,1.12,0,0,0,1.11-1L28.15,17.91Z"></path></svg>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+                <button class="search-button">
+                    <svg viewBox="0 0 16 16"><g fill-rule="evenodd" transform="translate(-448 -544)"><g fill-rule="nonzero"><path d="M10.746 12.14a6.018 6.018 0 1 1 1.395-1.395l3.38 3.38a.997.997 0 0 1-1.41 1.41l-3.365-3.395zM6.498 11.5a5 5 0 1 0 0-10 5 5 0 0 0 0 10z" transform="translate(448 544)"></path></g></g></svg>
+                </button>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="nav-item profile">
+                <div class="profile-pic">
+                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                </div>
+                Alex
+            </div>
+            <div class="nav-item">Home</div>
+            <div class="nav-item">Find Friends</div>
+            <div class="nav-separator"></div>
+            <div class="icon-nav">
+                <div class="icon-item">
+                    <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"></path></svg>
+                </div>
+                <div class="icon-item">
+                    <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"></path></svg>
+                </div>
+                <div class="icon-item">
+                    <svg viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"></path></svg>
+                </div>
+            </div>
+            <div class="nav-separator"></div>
+            <div class="icon-nav">
+                <div class="icon-item">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"></path></svg>
+                </div>
+                <div class="icon-item">
+                    <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"></path></svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="left-sidebar">
+            <div class="sidebar-header">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24"><path d="M21.4,9.63l-2.8-4.2A2,2,0,0,0,16.8,4.5H7.2a2,2,0,0,0-1.8,1L2.6,9.63A2,2,0,0,0,2,10.8V17.5a2,2,0,0,0,2,2H20a2,2,0,0,0,2-2V10.8A2,2,0,0,0,21.4,9.63ZM7.2,6.5H16.8l2.1,3.15H5.1ZM20,17.5H4V11.5H20ZM8,13.5v2H6v-2Zm4,0h4v2H12Z"></path></svg>
+                </div>
+                <h1>Gaming video</h1>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#">Browse all games</a></li>
+                    <li><a href="#">VR Games</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-buttons">
+                <button class="sidebar-btn btn-primary">
+                    <span class="icon"><svg viewBox="0 0 24 24"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4zM15 16H5V8h10v8zm-6-1h2v-2h2v-2h-2V9H9v2H7v2h2z"></path></svg></span>
+                    Go Live
+                </button>
+                <button class="sidebar-btn btn-secondary">
+                    <span class="icon"><svg viewBox="0 0 24 24"><path d="M12,2A10,10,0,1,0,22,12,10,10,0,0,0,12,2Zm0,18a8,8,0,1,1,8-8A8,8,0,0,1,12,20Zm4-8a4,4,0,1,1-4-4A4,4,0,0,1,16,12Zm-4-2a2,2,0,1,0,2,2A2,2,0,0,0,12,10Zm0,8a4.47,4.47,0,0,1-4-2.65,2.4,2.4,0,0,1,4.8,0A4.47,4.47,0,0,1,12,18Z"></path></svg></span>
+                    Streamer Dashboard
+                </button>
+                <button class="sidebar-btn btn-secondary">
+                    <span class="icon"><svg viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"></path></svg></span>
+                    View Collection
+                </button>
+            </div>
+            <div class="sidebar-section game-list">
+                <h3>Live Esports Leagues</h3>
+                <ul>
+                    <li><a href="#"><div class="game-icon" style="background-color: #000;"><svg style="width:20px; height:20px; fill:white;" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"></path></svg></div>ESL One Dota 2<span class="live-indicator"></span></a></li>
+                    <li><a href="#"><div class="game-icon" style="background-color: #00A9E0;"><svg style="width:20px; height:20px; fill:white;" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"></path></svg></div>ESL Pro League ...<span class="live-indicator"></span></a></li>
+                </ul>
+            </div>
+            <div class="sidebar-section game-list">
+                <h3>Popular Games</h3>
+                <ul>
+                    <li><a href="#"><div class="game-icon" style="background-color: #009DFF;">F</div>Fortnite</a></li>
+                    <li><a href="#"><div class="game-icon" style="background-color: #F2A900; color: #000; font-size: 8px;">PUBG</div>PUBG Mobile</a></li>
+                    <li><a href="#"><div class="game-icon" style="background-color: #000; border: 2px solid #DA292A;"><svg style="width:20px; height:20px; fill:#DA292A;" viewBox="0 0 24 24"><path d="M12 2l-10 6 10 16 10-16-10-6zm0 2.24l7.31 4.38-2.81 7.38h-9l-2.81-7.38 7.31-4.38z"></path></svg></div>Apex Legends</a></li>
+                    <li><a href="#"><div class="game-icon" style="background-color: #000;">P</div>PLAYERUNKNOWN'S ...</a></li>
+                    <li><a href="#"><div class="game-icon" style="background: linear-gradient(#4e4376, #2b5876);"><svg style="width:18px; height:18px; fill:white;" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>Mobile Legends</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <div class="featured-video">
+                <div class="video-placeholder"></div>
+                <div class="video-overlay-top">
+                    <span class="live-badge">LIVE</span>
+                    <span class="view-count">
+                        <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                        1K
+                    </span>
+                </div>
+                <div class="video-overlay-center">Ended</div>
+                <div class="video-overlay-bottom">
+                    <div class="streamer-avatar-main" style="background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);"></div>
+                    <div class="streamer-info-main">
+                        <h2>KAHIT ANONG GUSTO MO</h2>
+                        <p>Mobile Legends with Chin Valdes</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="live-now-section">
+                <div class="section-header">
+                    <h2>Live now</h2>
+                    <a href="#" class="see-all">See all</a>
+                </div>
+                <div class="live-grid">
+                    <div class="live-card">
+                        <div class="card-thumbnail">
+                            <div class="video-placeholder thumb-1"></div>
+                            <span class="live-badge">LIVE</span>
+                            <span class="view-count">
+                                <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                                818
+                            </span>
+                        </div>
+                        <div class="card-content">
+                            <div class="streamer-avatar-small" style="background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);"></div>
+                            <div class="card-info">
+                                <a href="#" class="stream-title">Rainbow 6 Siege Tactics Wee</a>
+                                <span class="streamer-name">Tom Clancy's Rainbow S... with DooM49</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <p>2 hours ago<br>Rainbow 6 Siege Tactics Wee ------------------ BECOME A...</p>
+                        </div>
+                    </div>
+                    <div class="live-card">
+                        <div class="card-thumbnail">
+                            <div class="video-placeholder thumb-2"></div>
+                            <span class="live-badge">LIVE</span>
+                            <span class="view-count">
+                                <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                                884
+                            </span>
+                        </div>
+                        <div class="card-content">
+                            <div class="streamer-avatar-small" style="background-image: linear-gradient(to right, #43e97b 0%, #38f9d7 100%);"></div>
+                            <div class="card-info">
+                                <a href="#" class="stream-title">PUBG MOBILE PAKISTAN/INDIA - SUB GAMES SPECIAL - LIVE GAMING...</a>
+                                <span class="streamer-name">PUBG Mobile with PUBG Mobile Live</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <p>about an hour ago<br>PUBG MOBILE PAKISTAN/INDIA - SUB GAMES SPECIAL - LIVE GAMING...</p>
+                        </div>
+                    </div>
+                    <div class="live-card">
+                        <div class="card-thumbnail">
+                            <div class="video-placeholder thumb-3"></div>
+                            <span class="live-badge">LIVE</span>
+                            <span class="view-count">
+                                <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                                365
+                            </span>
+                        </div>
+                        <div class="card-content">
+                            <div class="streamer-avatar-small" style="background-image: linear-gradient(to top, #96fbc4 0%, #f9f586 100%);"></div>
+                            <div class="card-info">
+                                <a href="#" class="stream-title">One time for the one time!</a>
+                                <span class="streamer-name">Fortnite with Helms World</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <p>4 hours ago<br>Monday Mayhem with Helms World babyyyyyy! Let's go, Let's Go, Let's Grow!...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <div class="chat-widget">
+        <span>Chat</span>
+        <div class="chat-widget-icons">
+            <svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"></path></svg>
+            <svg viewBox="0 0 24 24"><path d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.23-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.03.24.24.42.49.42h4c.25 0 .46-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z"></path></svg>
+        </div>
+    </div>
+
+</body>
+</html>

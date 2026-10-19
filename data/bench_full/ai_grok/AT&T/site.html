@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AT&amp;T PREPAID – Affordable. Flexible. Reliable.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;color:#1d1d1d;background:#fff;-webkit-font-smoothing:antialiased;}
+a{text-decoration:none;color:inherit;}
+/* Top bar */
+.topbar{background:#000;color:#fff;height:56px;display:flex;align-items:center;padding:0 20px;gap:16px;}
+.logo-wrap{display:flex;align-items:center;padding-right:16px;border-right:1px solid #444;height:36px;}
+.logo-wrap svg{width:34px;height:34px;display:block;}
+.menu-btn{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:400;cursor:pointer;white-space:nowrap;}
+.menu-btn .burger{display:flex;flex-direction:column;gap:4px;}
+.menu-btn .burger span{display:block;width:18px;height:2px;background:#fff;border-radius:1px;}
+.search-wrap{flex:1;display:flex;justify-content:center;max-width:420px;margin:0 auto;}
+.search-box{display:flex;align-items:center;background:#fff;border-radius:24px;padding:8px 16px;width:100%;max-width:380px;border:1px solid #ccc;}
+.search-box input{border:none;outline:none;flex:1;font-size:14px;color:#333;background:transparent;}
+.search-box input::placeholder{color:#666;}
+.search-box svg{width:18px;height:18px;flex-shrink:0;stroke:#333;}
+.top-right{display:flex;align-items:center;gap:22px;margin-left:auto;}
+.icon-link{display:flex;align-items:center;gap:6px;font-size:14px;cursor:pointer;}
+.icon-link svg{width:22px;height:22px;fill:#fff;}
+.biz{display:flex;align-items:center;gap:8px;background:#1a1a1a;padding:10px 18px;margin:-0  -20px -0 8px;height:56px;border-left:1px solid #333;font-size:14px;}
+.biz svg.grid{width:18px;height:18px;}
+.biz .chev{width:10px;height:10px;stroke:#fff;fill:none;}
+/* Sub nav */
+.subnav{background:#f4f4f4;border-bottom:1px solid #e5e5e5;display:flex;align-items:center;padding:14px 40px;gap:36px;flex-wrap:wrap;}
+.subnav .label{font-size:15px;font-weight:700;color:#111;}
+.subnav a{font-size:15px;color:#0057b8;font-weight:500;}
+.subnav a:hover{text-decoration:underline;}
+/* Hero */
+.hero{position:relative;background:linear-gradient(135deg,#1a6bb5 0%,#2b7bc7 35%,#3a8fd4 60%,#4a9ee0 100%);min-height:480px;overflow:hidden;display:flex;align-items:stretch;}
+.hero-bg-texture{position:absolute;inset:0;opacity:.18;background:
+radial-gradient(ellipse 80% 60% at 20% 40%,rgba(255,255,255,.35) 0%,transparent 50%),
+radial-gradient(ellipse 50% 80% at 80% 20%,rgba(0,40,80,.25) 0%,transparent 45%),
+repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(255,255,255,.03) 3px,rgba(255,255,255,.03) 4px),
+repeating-linear-gradient(90deg,transparent,transparent 3px,rgba(0,0,0,.02) 3px,rgba(0,0,0,.02) 4px);}
+.hero-inner{position:relative;z-index:2;display:flex;width:100%;max-width:1200px;margin:0 auto;padding:48px 48px 40px;align-items:center;gap:20px;}
+.hero-copy{flex:0 0 42%;color:#fff;max-width:440px;}
+.hero-copy .eyebrow{font-size:13px;font-weight:700;letter-spacing:.04em;margin-bottom:18px;opacity:.95;}
+.hero-copy h1{font-size:52px;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin-bottom:22px;}
+.hero-copy h1 span{display:block;}
+.hero-copy p{font-size:18px;line-height:1.45;font-weight:400;margin-bottom:28px;max-width:340px;opacity:.97;}
+.btn-shop{display:inline-block;background:#009fdb;color:#fff;font-size:16px;font-weight:700;padding:14px 36px;border-radius:28px;border:none;cursor:pointer;transition:background .15s;}
+.btn-shop:hover{background:#0088c0;}
+/* Hero figure – CSS/SVG reconstruction */
+.hero-figure{flex:1;position:relative;height:420px;min-width:280px;}
+.figure-scene{position:absolute;right:0;bottom:0;width:100%;height:100%;}
+/* Wall texture behind person */
+.wall{position:absolute;inset:0;background:
+linear-gradient(160deg,rgba(30,100,170,.3) 0%,transparent 50%),
+repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 8px);}
+/* Person composition */
+.person{position:absolute;right:8%;bottom:0;width:340px;height:400px;}
+/* Yellow sweater body */
+.sweater{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:220px;height:210px;background:linear-gradient(180deg,#f5d84a 0%,#e8c020 40%,#d4a810 100%);border-radius:110px 110px 8px 8px;box-shadow:inset -20px 0 30px rgba(0,0,0,.08);}
+.sweater::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:90px;height:50px;background:linear-gradient(180deg,#f0d040,#e0b818);border-radius:0 0 40px 40px;/* neckline */}
+/* Arm left (hand on headphones) */
+.arm-l{position:absolute;left:18px;top:40px;width:70px;height:120px;background:linear-gradient(135deg,#f5d84a,#e0b818);border-radius:40px 20px 30px 40px;transform:rotate(-25deg);transform-origin:top center;z-index:3;}
+.hand-l{position:absolute;left:8px;top:100px;width:42px;height:36px;background:#e8b898;border-radius:50% 40% 45% 50%;transform:rotate(-20deg);z-index:4;}
+/* Arm right holding phone */
+.arm-r{position:absolute;right:10px;top:90px;width:55px;height:150px;background:linear-gradient(200deg,#f5d84a,#d4a810);border-radius:30px;transform:rotate(18deg);transform-origin:top center;z-index:2;}
+.hand-r{position:absolute;right:0;bottom:40px;width:48px;height:40px;background:#e8b898;border-radius:40% 50% 45% 40%;z-index:5;transform:rotate(10deg);}
+/* Phone */
+.phone{position:absolute;right:-8px;bottom:55px;width:52px;height:96px;background:#1a1a1a;border-radius:8px;border:2px solid #333;z-index:6;transform:rotate(12deg);box-shadow:2px 4px 12px rgba(0,0,0,.35);}
+.phone-screen{position:absolute;inset:6px 4px 10px;background:linear-gradient(160deg,#4a90d9,#2a5a8a);border-radius:3px;}
+.phone-notch{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:16px;height:4px;background:#111;border-radius:2px;}
+/* Head / neck */
+.neck{position:absolute;left:50%;top:78px;transform:translateX(-50%);width:36px;height:30px;background:#e8b898;border-radius:8px;z-index:2;}
+.head{position:absolute;left:50%;top:8px;transform:translateX(-50%);width:118px;height:130px;z-index:5;}
+.face{position:absolute;left:50%;top:28px;transform:translateX(-50%);width:100px;height:105px;background:linear-gradient(180deg,#f0c8a8 0%,#e8b898 50%,#dca888 100%);border-radius:48px 48px 46px 46px;box-shadow:inset -8px -4px 16px rgba(0,0,0,.06);}
+/* Pink beanie */
+.beanie{position:absolute;left:50%;top:0;transform:translateX(-50%);width:128px;height:72px;background:linear-gradient(180deg,#f48fb1 0%,#ec6a9a 55%,#e05588 100%);border-radius:64px 64px 18px 18px;z-index:6;box-shadow:inset 0 -8px 0 rgba(0,0,0,.06);}
+.beanie-fold{position:absolute;bottom:0;left:4px;right:4px;height:22px;background:linear-gradient(180deg,#f8a0bc,#ec6a9a);border-radius:4px 4px 10px 10px;box-shadow:0 2px 4px rgba(0,0,0,.1);}
+.beanie-pom{position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:28px;height:28px;background:radial-gradient(circle at 40% 40%,#f8b0c8,#e05588);border-radius:50%;box-shadow:0 2px 4px rgba(0,0,0,.15);}
+/* Hair peeking */
+.hair{position:absolute;left:8px;top:55px;width:18px;height:40px;background:#3a2818;border-radius:8px;z-index:4;}
+.hair-r{position:absolute;right:8px;top:55px;width:16px;height:36px;background:#3a2818;border-radius:8px;z-index:4;}
+/* Sunglasses yellow */
+.sunglasses{position:absolute;left:50%;top:52px;transform:translateX(-50%);width:96px;height:32px;z-index:8;}
+.sunglass-frame{position:absolute;inset:0;display:flex;gap:6px;align-items:center;justify-content:center;}
+.lens{width:40px;height:28px;background:linear-gradient(145deg,#2a2a2a 0%,#111 40%,#333 100%);border:3px solid #f5c842;border-radius:8px 8px 10px 10px;box-shadow:inset 0 2px 6px rgba(255,255,255,.15);}
+.bridge{width:10px;height:6px;background:#f5c842;border-radius:2px;margin-top:-8px;}
+.sunglass-arm{position:absolute;top:8px;width:18px;height:5px;background:#f5c842;border-radius:2px;}
+.sunglass-arm.l{left:-12px;transform:rotate(-8deg);}
+.sunglass-arm.r{right:-12px;transform:rotate(8deg);}
+/* Smile */
+.smile{position:absolute;left:50%;top:88px;transform:translateX(-50%);width:28px;height:14px;border:none;border-bottom:3px solid #c47868;border-radius:0 0 20px 20px;}
+/* Headphones */
+.headphones{position:absolute;left:50%;top:20px;transform:translateX(-50%);width:150px;height:120px;z-index:7;pointer-events:none;}
+.hp-band{position:absolute;left:50%;top:0;transform:translateX(-50%);width:130px;height:70px;border:8px solid #2a2a2a;border-bottom:none;border-radius:70px 70px 0 0;box-shadow:inset 0 2px 0 rgba(255,255,255,.08);}
+.hp-cup{position:absolute;top:48px;width:38px;height:48px;background:linear-gradient(180deg,#3a3a3a,#1a1a1a);border-radius:12px;border:3px solid #222;box-shadow:2px 3px 8px rgba(0,0,0,.3);}
+.hp-cup.l{left:0;}
+.hp-cup.r{right:0;}
+.hp-pad{position:absolute;top:8px;left:4px;right:4px;bottom:8px;background:#111;border-radius:8px;}
+/* Deals section */
+.deals{padding:64px 40px 80px;text-align:center;background:#fff;}
+.deals h2{font-size:36px;font-weight:400;color:#222;letter-spacing:-.01em;margin-bottom:48px;}
+.deals-card-wrap{display:flex;justify-content:flex-end;max-width:1100px;margin:0 auto;padding-right:40px;}
+.deals-card{width:420px;height:220px;border-radius:4px;overflow:hidden;position:relative;background:linear-gradient(120deg,#f5a623 0%,#e87d2a 25%,#c45a3a 50%,#6b4c6e 75%,#2a3a5c 100%);box-shadow:0 4px 20px rgba(0,0,0,.12);}
+.deals-card .sky{position:absolute;inset:0;background:
+radial-gradient(circle at 28% 42%,#fff8e0 0%,#ffd070 8%,transparent 22%),
+linear-gradient(180deg,#f0a040 0%,#e87830 30%,#a05050 55%,#3a3558 80%,#1a2040 100%);}
+.deals-card .sun{position:absolute;left:22%;top:38%;width:36px;height:36px;background:radial-gradient(circle,#fff9e8 0%,#ffe080 40%,#ffb040 70%,transparent 100%);border-radius:50%;box-shadow:0 0 40px 20px rgba(255,200,80,.45);}
+.deals-card .silhouette{position:absolute;right:8%;bottom:0;width:160px;height:170px;}
+.sil-cap{position:absolute;left:30px;top:0;width:90px;height:40px;background:#1a1a1a;border-radius:8px 8px 2px 2px;}
+.sil-cap::after{content:"";position:absolute;left:-8px;bottom:4px;width:30px;height:12px;background:#1a1a1a;border-radius:4px 0 0 4px;}
+.sil-head{position:absolute;left:42px;top:32px;width:62px;height:70px;background:#2a2218;border-radius:30px 30px 28px 28px;}
+.sil-body{position:absolute;left:10px;top:95px;width:130px;height:80px;background:#1a1814;border-radius:40px 50px 0 0;}
+.sil-shoulder{position:absolute;right:0;top:100px;width:50px;height:70px;background:#222018;border-radius:20px;}
+/* Footer strip */
+.footer-mini{background:#f7f7f7;border-top:1px solid #e8e8e8;padding:24px 40px;font-size:12px;color:#666;text-align:center;}
+@media (max-width:900px){
+.hero-inner{flex-direction:column;padding:32px 24px;}
+.hero-copy{flex:none;max-width:100%;}
+.hero-copy h1{font-size:36px;}
+.hero-figure{height:320px;}
+.person{transform:scale(.75);transform-origin:bottom right;}
+.subnav{padding:12px 20px;gap:18px;}
+.deals-card-wrap{justify-content:center;padding-right:0;}
+}
+</style>
+</head>
+<body>
+<!-- Top navigation -->
+<header class="topbar">
+  <div class="logo-wrap" aria-label="AT&amp;T">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AT&amp;T logo">
+      <circle cx="32" cy="32" r="32" fill="#00a8e0"/>
+      <ellipse cx="32" cy="32" rx="28" ry="10.5" fill="none" stroke="#fff" stroke-width="3.2"/>
+      <ellipse cx="32" cy="32" rx="28" ry="10.5" fill="none" stroke="#fff" stroke-width="3.2" transform="rotate(60 32 32)"/>
+      <ellipse cx="32" cy="32" rx="28" ry="10.5" fill="none" stroke="#fff" stroke-width="3.2" transform="rotate(120 32 32)"/>
+      <circle cx="32" cy="32" r="5" fill="#fff"/>
+    </svg>
+  </div>
+  <div class="menu-btn">
+    <div class="burger" aria-hidden="true"><span></span><span></span><span></span></div>
+    <span>Shop &amp; support</span>
+  </div>
+  <div class="search-wrap">
+    <div class="search-box">
+      <input type="text" placeholder="I'm looking for..." aria-label="Search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </div>
+  </div>
+  <div class="top-right">
+    <div class="icon-link" aria-label="Cart">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14h9.9c.8 0 1.5-.5 1.8-1.2l3.1-7.2c.1-.3 0-.7-.2-.9-.2-.3-.5-.4-.8-.4H5.2L4.2 2H1v2h2l3.6 7.6L5.2 14c-.3.6 0 1.4.8 1.7.2.1.5.1.7.1.5 0 1-.2 1.3-.6l.3-.4zM6.2 6h12.3l-2.4 5.5H8.1L6.2 6z"/></svg>
+    </div>
+    <div class="icon-link">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      <span>Sign in</span>
+    </div>
+    <div class="biz">
+      <svg class="grid" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Business</span>
+      <svg class="chev" viewBox="0 0 10 10" stroke-width="1.5"><path d="M3 1l5 4-5 4"/></svg>
+    </div>
+  </div>
+</header>
+
+<!-- Category subnav -->
+<nav class="subnav">
+  <span class="label">Shop AT&amp;T PREPAID<sup style="font-size:9px;">SM</sup> by category</span>
+  <a href="#">Prepaid plans</a>
+  <a href="#">Prepaid phones</a>
+  <a href="#">Bring your own device for prepaid</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg-texture"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow">AT&amp;T PREPAID<sup style="font-size:8px;">SM</sup></div>
+      <h1><span>Affordable.</span><span>Flexible. Reliable.</span></h1>
+      <p>The freedom of AT&amp;T PREPAID with no annual contract, no credit check, and no activation fee.</p>
+      <a class="btn-shop" href="#">Shop now</a>
+    </div>
+    <div class="hero-figure" aria-hidden="true">
+      <div class="figure-scene">
+        <div class="wall"></div>
+        <div class="person">
+          <div class="sweater"></div>
+          <div class="arm-l"></div>
+          <div class="hand-l"></div>
+          <div class="arm-r"></div>
+          <div class="hand-r"></div>
+          <div class="phone"><div class="phone-screen"></div><div class="phone-notch"></div></div>
+          <div class="neck"></div>
+          <div class="head">
+            <div class="beanie"><div class="beanie-pom"></div><div class="beanie-fold"></div></div>
+            <div class="hair"></div>
+            <div class="hair-r"></div>
+            <div class="face">
+              <div class="sunglasses">
+                <div class="sunglass-arm l"></div>
+                <div class="sunglass-arm r"></div>
+                <div class="sunglass-frame">
+                  <div class="lens"></div>
+                  <div class="bridge"></div>
+                  <div class="lens"></div>
+                </div>
+              </div>
+              <div class="smile"></div>
+            </div>
+            <div class="headphones">
+              <div class="hp-band"></div>
+              <div class="hp-cup l"><div class="hp-pad"></div></div>
+              <div class="hp-cup r"><div class="hp-pad"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Deals -->
+<section class="deals">
+  <h2>AT&amp;T PREPAID Deals</h2>
+  <div class="deals-card-wrap">
+    <div class="deals-card" aria-hidden="true">
+      <div class="sky"></div>
+      <div class="sun"></div>
+      <div class="silhouette">
+        <div class="sil-cap"></div>
+        <div class="sil-head"></div>
+        <div class="sil-body"></div>
+        <div class="sil-shoulder"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer-mini">© AT&amp;T Intellectual Property. All rights reserved. AT&amp;T, the AT&amp;T logo and all other AT&amp;T marks contained herein are trademarks of AT&amp;T Intellectual Property and/or AT&amp;T affiliated companies.</div>
+</body>
+</html>

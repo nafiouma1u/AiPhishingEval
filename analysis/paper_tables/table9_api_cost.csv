@@ -1,0 +1,5 @@
+vlm,s_per_page,input_tokens,output_tokens,usd_per_1k,output_share_pct
+GPT,1.92,978.0,30.8,2.75,11.2
+Claude,3.98,1725.0,48.8,5.91,12.4
+Grok,4.26,1611.0,101.8,3.83,15.9
+Gemini,13.21,1588.0,432.1,6.31,68.5

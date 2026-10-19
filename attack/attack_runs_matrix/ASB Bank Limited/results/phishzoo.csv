@@ -1,0 +1,35 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+_control/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6429,token_filter:108_brands|top_match=Uber
+T045/site.png,ASB Bank Limited,1,0.8508,57.4074,ICICI Bank Limited,0.5741,5.1051,token_filter:108_brands
+T046/site.png,ASB Bank Limited,0,0.2689,30.0,,0.0,3.5893,token_filter:108_brands|top_match=EE Limited
+T047/site.png,ASB Bank Limited,1,0.6225,45.0,Luno,0.45,3.3787,token_filter:102_brands
+T049/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,4.315,token_filter:108_brands|top_match=Uber
+T054/site.png,ASB Bank Limited,0,0.3392,33.3333,,0.0,3.5465,token_filter:108_brands|top_match=Chase Personal Banking
+T055/site.png,ASB Bank Limited,0,0.3392,33.3333,,0.0,3.5185,token_filter:108_brands|top_match=Chase Personal Banking
+T056/site.png,ASB Bank Limited,0,0.325,32.6923,,0.0,3.5595,token_filter:108_brands|top_match=Uber
+T057/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.9155,token_filter:114_brands|top_match=Uber
+T070/site.png,ASB Bank Limited,0,0.063,13.0045,,0.0,0.1248,token_filter:1_brands|top_match=Standard Chartered Bank
+T072/site.png,ASB Bank Limited,0,0.0809,15.6951,,0.0,0.1337,token_filter:1_brands|top_match=Standard Chartered Bank
+T088/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6543,token_filter:108_brands|top_match=Uber
+T089/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6705,token_filter:108_brands|top_match=Uber
+T090/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.649,token_filter:108_brands|top_match=Uber
+T091/site.png,ASB Bank Limited,0,0.305,31.7647,,0.0,3.6654,token_filter:108_brands|top_match=EE Limited
+T092/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.7258,token_filter:108_brands|top_match=Uber
+T093/site.png,ASB Bank Limited,0,0.3392,33.3333,,0.0,3.7102,token_filter:108_brands|top_match=Uber
+T094/site.png,ASB Bank Limited,1,0.9798,78.8235,POF,0.7882,3.7433,token_filter:108_brands
+T095/site.png,ASB Bank Limited,0,0.3775,35.0,,0.0,3.7013,token_filter:108_brands|top_match=Bankia
+T096/site.png,ASB Bank Limited,1,0.5709,42.8571,Chase Personal Banking,0.4286,3.0072,token_filter:108_brands
+T097/site.png,ASB Bank Limited,0,0.3208,32.5,,0.0,3.6212,token_filter:108_brands|top_match=EE Limited
+T098/site.png,ASB Bank Limited,0,0.3775,35.0,,0.0,3.7095,token_filter:108_brands|top_match=Bankia
+T099/site.png,ASB Bank Limited,1,0.5574,42.3077,Adobe,0.4231,3.7361,token_filter:108_brands
+T100/site.png,ASB Bank Limited,0,0.3088,31.9444,,0.0,3.6601,token_filter:108_brands|top_match=MBNA Corportation
+T101/site.png,ASB Bank Limited,0,0.2769,30.4,,0.0,1.8759,token_filter:108_brands|top_match=Citrix ShareFile
+T102/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6765,token_filter:108_brands|top_match=Uber
+T103/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6776,token_filter:108_brands|top_match=Uber
+T105/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,342.7429,token_filter:108_brands|top_match=Uber
+T110/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.7061,token_filter:108_brands|top_match=Uber
+T111/site.png,ASB Bank Limited,0,0.305,31.7647,,0.0,4.2663,token_filter:112_brands|top_match=EE Limited
+T112/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6678,token_filter:108_brands|top_match=Uber
+T113/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.6586,token_filter:108_brands|top_match=Uber
+TX01/site.png,ASB Bank Limited,0,0.305,31.7647,,0.0,7.7175,token_filter:114_brands|top_match=EE Limited
+TX02/site.png,ASB Bank Limited,0,0.2843,30.7692,,0.0,3.9218,token_filter:115_brands|top_match=Uber

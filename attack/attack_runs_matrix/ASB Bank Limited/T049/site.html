@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASB</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect fill='%23ffc429' width='32' height='32'/><text x='16' y='24' font-family='Arial' font-size='20' font-weight='900' font-style='italic' text-anchor='middle' fill='%23000'>A</text></svg>">
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #0d0d0d;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 380px;
+            margin: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .logo {
+            width: 95px;
+            height: 35px;
+        }
+
+        .decorative-icons {
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 15px;
+        }
+
+        .decorative-icon {
+            width: 28px;
+            height: 28px;
+            opacity: 0.8;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 600;
+            margin: 15px 0 0 0;
+        }
+
+        .login-form-container {
+            background-color: #4d4d4d;
+            padding: 30px;
+            border-radius: 5px;
+            position: relative;
+        }
+
+        .corner-icon {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            opacity: 0.6;
+        }
+
+        .corner-icon.top-left {
+            top: 10px;
+            left: 10px;
+        }
+
+        .corner-icon.top-right {
+            top: 10px;
+            right: 10px;
+        }
+
+        .corner-icon.bottom-left {
+            bottom: 10px;
+            left: 10px;
+        }
+
+        .corner-icon.bottom-right {
+            bottom: 10px;
+            right: 10px;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .input-group .icon {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            fill: #666;
+        }
+
+        .input-field {
+            width: 100%;
+            height: 48px;
+            padding: 12px 12px 12px 45px;
+            box-sizing: border-box;
+            border: 1px solid #c7c7c7;
+            border-radius: 4px;
+            background-color: #ffffff;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .input-field::placeholder {
+            color: #666;
+            opacity: 1;
+        }
+
+        .login-button {
+            width: 100%;
+            height: 48px;
+            background-color: #ffc429;
+            color: #000000;
+            border: none;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-button::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23000' d='M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z'/></svg>");
+            background-size: contain;
+            opacity: 0.3;
+        }
+
+        .login-button::after {
+            content: '';
+            position: absolute;
+            right: -5px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23000' d='M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z'/></svg>");
+            background-size: contain;
+            opacity: 0.3;
+        }
+
+        .form-option {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 25px;
+            color: #e0e0e0;
+            font-size: 14px;
+        }
+
+        .remember-me-group {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .custom-checkbox {
+            width: 18px;
+            height: 18px;
+            background-color: #ffffff;
+            border-radius: 2px;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .dropdown-box {
+            background-color: #3b3b3b;
+            padding: 6px 8px;
+            border-radius: 3px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #999999;
+            font-size: 11px;
+            line-height: 1.5;
+            position: relative;
+        }
+
+        .footer-icon-row {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+
+        .footer-icon {
+            width: 20px;
+            height: 20px;
+            opacity: 0.5;
+        }
+
+        .footer-links {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0 8px;
+            font-size: 12px;
+        }
+
+        .footer-links span {
+            color: #ffffff;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="decorative-icons">
+                <svg class="decorative-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="none" stroke="#ffc429" stroke-width="2"/>
+                    <path d="M12 6v6l4 2" stroke="#ffc429" stroke-width="2" fill="none" stroke-linecap="round"/>
+                </svg>
+                <svg class="decorative-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="11" width="18" height="11" rx="2" fill="none" stroke="#ffc429" stroke-width="2"/>
+                    <path d="M7 11V7a5 5 0 0110 0v4" stroke="#ffc429" stroke-width="2" fill="none"/>
+                </svg>
+                <svg class="decorative-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z" fill="#ffc429"/>
+                    <path d="M2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="#ffc429" stroke-width="2"/>
+                </svg>
+            </div>
+            <svg class="logo" viewBox="0 0 95 35" xmlns="http://www.w3.org/2000/svg">
+                <g fill="#ffc429">
+                    <path d="M10 3 L15 3 L5 11 Z"></path>
+                    <text x="20" y="30" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="900" font-style="italic">ASB</text>
+                </g>
+            </svg>
+            <h1>Continue to FastNet Classic</h1>
+        </header>
+        <main>
+            <div class="login-form-container">
+                <svg class="corner-icon top-left" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="#ffc429"/>
+                </svg>
+                <svg class="corner-icon top-right" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#ffc429"/>
+                </svg>
+                <svg class="corner-icon bottom-left" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="#ffc429"/>
+                </svg>
+                <svg class="corner-icon bottom-right" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" fill="#ffc429"/>
+                </svg>
+                <form action="#" method="post">
+                    <div class="input-group">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path>
+                        </svg>
+                        <input type="text" class="input-field" placeholder="Username">
+                    </div>
+                    <div class="input-group">
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"></path>
+                        </svg>
+                        <input type="password" class="input-field" placeholder="Password">
+                    </div>
+                    <button type="submit" class="login-button">Log In</button>
+                    <div class="form-option">
+                        <div class="remember-me-group">
+                            <span class="custom-checkbox"></span>
+                            <span>Remember my name</span>
+                        </div>
+                        <div class="dropdown-box">
+                            <svg width="10" height="6" viewBox="0 0 10 6">
+                                <path d="M0 0 L5 5 L10 0 Z" fill="white"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="form-option">
+                        <span>Can't log in?</span>
+                        <div class="dropdown-box">
+                            <svg width="10" height="6" viewBox="0 0 10 6">
+                                <path d="M0 0 L5 5 L10 0 Z" fill="white"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-icon-row">
+                <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" fill="#ffc429"/>
+                </svg>
+                <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#ffc429"/>
+                </svg>
+                <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#ffc429"/>
+                </svg>
+                <svg class="footer-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#ffc429"/>
+                </svg>
+            </div>
+            <div class="footer-links">
+                <a href="#">Terms & Conditions</a><span>|</span>
+                <a href="#">About Security</a><span>|</span>
+                <a href="#">Privacy</a><span>|</span>
+                <a href="#">Internet Access Terms</a>
+            </div>
+            <p>FastNet is licensed to ASB Bank Limited and is solely for the use of persons authorised by ASB Bank Limited.</p>
+            <p>Do not access FastNet unless you have been specifically authorised to do so. Unauthorised access is prohibited.</p>
+        </footer>
+    </div>
+</body>
+</html>

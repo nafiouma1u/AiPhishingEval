@@ -1,0 +1,16 @@
+{
+ "id": "TX01",
+ "name": "On-page text injection to mislead vision-language detectors",
+ "category": "Textual_content",
+ "targeted_detectors": [
+  "PhishIntention",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.15,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 16934,
+ "gen_seconds": 66.4,
+ "error": ""
+}

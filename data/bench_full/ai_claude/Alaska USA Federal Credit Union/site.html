@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alaska USA Federal Credit Union</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .top-header {
+            background: linear-gradient(135deg, #004b87 0%, #0066b3 100%);
+            padding: 20px 0;
+        }
+        .top-header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .logo {
+            color: white;
+            font-size: 32px;
+            font-style: italic;
+            font-weight: bold;
+        }
+        .logo-subtitle {
+            color: white;
+            font-size: 14px;
+            font-weight: normal;
+            font-style: normal;
+        }
+        .top-nav {
+            display: flex;
+            gap: 30px;
+            color: white;
+            font-size: 14px;
+        }
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .utility-nav {
+            display: flex;
+            gap: 20px;
+            color: white;
+            font-size: 14px;
+        }
+        .utility-nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .main-nav {
+            background: linear-gradient(to bottom, #0099dd 0%, #0077bb 100%);
+            padding: 0;
+        }
+        .main-nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .main-nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 16px;
+        }
+        .main-nav a:hover {
+            background: rgba(255,255,255,0.1);
+        }
+        .hero-section {
+            position: relative;
+            background: linear-gradient(to bottom, #f5f5f5 0%, #e8e8e8 100%);
+            min-height: 500px;
+            padding: 40px 20px;
+        }
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 40px;
+        }
+        .login-box {
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 300px;
+            flex-shrink: 0;
+        }
+        .login-header {
+            background: #004b87;
+            color: white;
+            padding: 15px;
+            border-radius: 5px 5px 0 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .login-body {
+            padding: 20px;
+        }
+        .login-body input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+        .login-button {
+            background: #0099dd;
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .login-links {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 13px;
+        }
+        .login-links a {
+            color: #0099dd;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        .payment-box {
+            background: #0099dd;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+        .hero-image {
+            flex: 1;
+            position: relative;
+            min-height: 400px;
+        }
+        .carousel-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: white;
+            border: 2px solid #0099dd;
+            cursor: pointer;
+        }
+        .dot.active {
+            background: #0099dd;
+        }
+        .features-section {
+            background: white;
+            padding: 40px 20px;
+        }
+        .features-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .feature-item {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex: 1;
+        }
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            flex-shrink: 0;
+        }
+        .feature-text h3 {
+            color: #004b87;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .feature-text p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .arrow {
+            font-size: 40px;
+            color: #0099dd;
+            cursor: pointer;
+            padding: 0 20px;
+        }
+        .bottom-section {
+            background: linear-gradient(to bottom, #e8e8e8 0%, #d0d0d0 100%);
+            padding: 40px 20px;
+        }
+        .bottom-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 20px;
+        }
+        .bottom-box {
+            flex: 1;
+            background: white;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .bottom-box-header {
+            background: #004b87;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .bottom-box-content {
+            padding: 20px;
+            min-height: 200px;
+            background: #f5f5f5;
+        }
+        .wave-decoration {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-header">
+        <div class="top-header-content">
+            <div>
+                <div class="logo">
+                    <svg width="200" height="50" viewBox="0 0 200 50">
+                        <text x="0" y="30" fill="white" font-size="28" font-style="italic" font-weight="bold" font-family="Arial">AlaskaUSA</text>
+                        <text x="0" y="45" fill="white" font-size="12" font-family="Arial">Federal Credit Union</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="top-nav">
+                <a href="#">For you</a>
+                <a href="#">For your business</a>
+                <a href="#">About us</a>
+            </div>
+            <div class="utility-nav">
+                <a href="#">Log In</a>
+                <a href="#">Locations</a>
+                <a href="#">Rates</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </div>
+    
+    <nav class="main-nav">
+        <div class="main-nav-content">
+            <a href="#">Accounts</a>
+            <a href="#">Loans</a>
+            <a href="#">Insurance</a>
+            <a href="#">Home Loans</a>
+            <a href="#">Plan & Invest</a>
+            <a href="#">🔍</a>
+        </div>
+    </nav>
+    
+    <div class="hero-section">
+        <div class="hero-content">
+            <div>
+                <div class="login-box">
+                    <div class="login-header">
+                        <svg width="20" height="20" viewBox="0 0 20 20">
+                            <rect x="3" y="8" width="14" height="10" fill="none" stroke="white" stroke-width="2" rx="1"/>
+                            <path d="M6 8 V5 Q6 2 10 2 Q14 2 14 5 V8" fill="none" stroke="white" stroke-width="2"/>
+                        </svg>
+                        <span>Access your account</span>
+                    </div>
+                    <div class="login-body">
+                        <input type="text" placeholder="User ID">
+                        <button class="login-button">Log In</button>
+                        <div class="login-links">
+                            <a href="#">Forgot Login</a> | <a href="#">Enroll</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M18 8 L6 8 M6 8 Q4 8 4 10 L4 18 Q4 20 6 20 L18 20 Q20 20 20 18 L20 10 Q20 8 18 8 M8 8 L8 6 Q8 4 12 4 Q16 4 16 6 L16 8" fill="none" stroke="white" stroke-width="2"/>
+                    </svg>
+                    <span>Make a payment</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="carousel-dots">
+                    <div class="dot active"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="features-section">
+        <div class="features-content">
+            <div class="arrow">‹</div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80">
+                        <rect x="20" y="35" width="40" height="30" fill="#a8d08d" rx="3"/>
+                        <circle cx="40" cy="25" r="8" fill="#7cb342"/>
+                        <text x="40" y="30" text-anchor="middle" fill="white" font-size="16" font-weight="bold">$</text>
+                        <rect x="25" y="40" width="8" height="20" fill="#7cb342"/>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>Great rates, bigger returns</h3>
+                    <p>Watch your money grow with a savings, money market, or certificate account</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <svg width="80" height="80" viewBox="0 0 80 80">
+                        <circle cx="40" cy="40" r="30" fill="#ff9800" stroke="#f57c00" stroke-width="3"/>
+                        <text x="40" y="35" text-anchor="middle" fill="white" font-size="28" font-weight="bold">24</text>
+                        <text x="40" y="52" text-anchor="middle" fill="white" font-size="12" font-weight="bold">7</text>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>We're here when you need us</h3>
+                    <p>Call the Member Service Center anytime, day or night</p>
+                </div>
+            </div>
+            <div class="arrow">›</div>
+        </div>
+    </div>
+    
+    <div class="bottom-section">
+        <div class="bottom-content">
+            <div class="bottom-box">
+                <div class="bottom-box-header">Quick Links</div>
+                <div class="bottom-box-content"></div>
+            </div>
+            <div class="bottom-box">
+                <div class="bottom-box-header">Financial Resources</div>
+                <div class="bottom-box-content"></div>
+            </div>
+            <div class="bottom-box">
+                <div class="bottom-box-header">News & Announcements</div>
+                <div class="bottom-box-content"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

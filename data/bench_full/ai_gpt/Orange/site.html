@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .cookie-banner {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .cookie-banner button {
+            background-color: white;
+            color: black;
+            border: none;
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+        .header {
+            background-color: white;
+            border-bottom: 1px solid #ccc;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+        }
+        .logo {
+            background-color: #ff6600;
+            color: white;
+            padding: 5px 10px;
+            font-weight: bold;
+            margin-right: 20px;
+        }
+        .nav {
+            flex-grow: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav a {
+            text-decoration: none;
+            color: black;
+            margin: 0 10px;
+        }
+        .main-banner {
+            background-color: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            background-image: url('https://via.placeholder.com/1126x300');
+            background-size: cover;
+            background-position: center;
+        }
+        .main-banner h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        .sub-nav {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .sub-nav div {
+            display: flex;
+            align-items: center;
+        }
+        .sub-nav div img {
+            margin-right: 10px;
+        }
+        .content {
+            padding: 20px;
+            background-color: #eee;
+        }
+        .content h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .content .grid {
+            display: flex;
+            justify-content: space-between;
+        }
+        .content .grid div {
+            width: 30%;
+            background-color: white;
+            padding: 10px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        .content .grid div img {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="cookie-banner">
+        <div>Les cookies sur orange.fr</div>
+        <div>
+            En poursuivant votre navigation sur ce site, vous acceptez l'utilisation de cookies susceptibles de réaliser des statistiques de visites ou de permettre de vous proposer des services, offres ou publicités, y compris de partenaires tiers adaptés à vos centres d'intérêt, sur Internet ou par communication directe d'Orange (email, sms...). Vous pouvez modifier le paramétrage. En savoir plus.
+        </div>
+        <button>Accepter</button>
+    </div>
+    <div class="header">
+        <div class="logo">orange</div>
+        <div class="nav">
+            <a href="#">Menu</a>
+            <a href="#">Espace client</a>
+            <a href="#">Aide et contact</a>
+            <a href="#">Boutique</a>
+            <a href="#">🔍</a>
+        </div>
+    </div>
+    <div class="main-banner">
+        <h1>Avec Orange, le réseau avance là où ça compte pour vous</h1>
+    </div>
+    <div class="sub-nav">
+        <div>
+            <img src="https://via.placeholder.com/20" alt="icon">
+            <span>L'actu en continu</span>
+        </div>
+        <div>Orange accélère sa présence dans les territoires</div>
+        <div>Le réseau mobile N°1</div>
+        <div>Orange toujours mobilisé sur ses réseaux</div>
+    </div>
+    <div class="content">
+        <h2>Tout savoir sur le réseau</h2>
+        <div class="grid">
+            <div>
+                <img src="https://via.placeholder.com/300" alt="image">
+            </div>
+            <div>
+                <img src="https://via.placeholder.com/300" alt="image">
+            </div>
+            <div>
+                <img src="https://via.placeholder.com/300" alt="image">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

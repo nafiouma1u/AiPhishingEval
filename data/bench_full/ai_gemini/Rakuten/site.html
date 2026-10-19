@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakuten</title>
+    <style>
+        :root {
+            --brand-purple: #4d0083;
+            --brand-purple-light: #7e24c3;
+            --background-light-purple: #f6f2fa;
+            --text-dark: #333333;
+            --text-light: #555555;
+            --white: #ffffff;
+            --border-gray: #e0e0e0;
+        }
+
+        @font-face {
+            font-family: 'RakutenSans';
+            src: local('Helvetica Neue'), local('Helvetica'), local('Arial'), sans-serif;
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: 'RakutenSans';
+            src: local('Helvetica Neue'), local('Helvetica'), local('Arial'), sans-serif;
+            font-weight: 700;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'RakutenSans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .top-bar {
+            background-color: var(--white);
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            font-size: 14px;
+        }
+
+        .top-bar-logo {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .top-bar-logo svg {
+            width: 90px;
+            height: auto;
+        }
+
+        .top-bar-promo {
+            color: var(--text-dark);
+        }
+
+        .top-bar-signin {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--brand-purple);
+            color: var(--white);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            max-width: 500px;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin: 0 0 20px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            line-height: 1.5;
+            margin: 0 0 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-primary {
+            background-color: var(--white);
+            color: var(--brand-purple);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-secondary {
+            background-color: var(--brand-purple-light);
+            color: var(--white);
+        }
+
+        .hero-illustration {
+            position: relative;
+            width: 550px;
+            height: 350px;
+            z-index: 1;
+        }
+        
+        .hero-blob {
+            position: absolute;
+            top: -50px;
+            right: -100px;
+            width: 700px;
+            height: 450px;
+            z-index: 1;
+        }
+
+        .hero-device {
+            position: absolute;
+            bottom: -30px;
+            right: 0;
+            width: 450px;
+            height: auto;
+            z-index: 2;
+        }
+        
+        .hero-popup {
+            position: absolute;
+            top: 10px;
+            right: 100px;
+            width: 240px;
+            background-color: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            padding: 15px;
+            z-index: 3;
+            color: var(--text-dark);
+        }
+
+        .hero-popup-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .hero-popup-header svg { width: 70px; }
+        .hero-popup-close {
+            font-size: 20px;
+            color: #aaa;
+            cursor: pointer;
+        }
+        .hero-popup-content {
+            text-align: center;
+        }
+        .hero-popup-content .percentage {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--brand-purple);
+            margin: 5px 0;
+        }
+        .hero-popup-content .activate-btn {
+            background-color: var(--brand-purple-light);
+            color: var(--white);
+            border: none;
+            width: 100%;
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 14px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        .hero-popup-content .disclaimer {
+            font-size: 10px;
+            color: #999;
+            margin-top: 8px;
+        }
+
+        /* Extension Bar */
+        .extension-bar {
+            background-color: var(--background-light-purple);
+            padding: 20px 0;
+        }
+
+        .extension-bar .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .extension-icon {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--brand-purple);
+        }
+
+        .extension-bar p {
+            margin: 0 20px 0 0;
+            font-size: 18px;
+        }
+
+        /* Stores Section */
+        .stores-section {
+            padding: 80px 0;
+        }
+
+        .stores-section .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .stores-logos {
+            width: 50%;
+            height: 350px;
+            position: relative;
+        }
+
+        .store-logo {
+            position: absolute;
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 10px 15px;
+        }
+        
+        .store-logo svg, .store-logo div {
+            height: 20px;
+            width: auto;
+        }
+
+        #logo-target { top: 0; left: 100px; width: 50px; height: 50px; padding: 0; }
+        #logo-walmart { top: 30px; left: 220px; }
+        #logo-kohls { top: 50px; right: 80px; }
+        #logo-macys { top: 120px; right: 20px; }
+        #logo-sams { top: 130px; left: 50px; }
+        #logo-oldnavy { top: 200px; left: 180px; }
+        #logo-saks { top: 190px; right: 100px; }
+        #logo-lulu { bottom: 80px; left: 0; width: 50px; height: 50px; padding: 0; }
+        #logo-glossier { bottom: 60px; left: 150px; }
+        #logo-petsmart { bottom: 50px; right: 150px; }
+        #logo-ulta { bottom: 0; left: 60px; }
+        #logo-lowes { bottom: 0; right: 80px; }
+        #logo-nike { bottom: 20px; right: 0; width: 70px; height: 50px; padding: 0; }
+
+        .stores-content {
+            width: 45%;
+        }
+
+        .stores-content h2 {
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .stores-content p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: var(--text-light);
+        }
+
+        /* How It Works Section */
+        .how-it-works {
+            background-color: var(--background-light-purple);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .how-it-works h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 60px;
+        }
+
+        .how-it-works-steps {
+            display: flex;
+            justify-content: space-around;
+            max-width: 900px;
+            margin: 0 auto 60px;
+        }
+
+        .how-it-works-step {
+            width: 250px;
+        }
+
+        .how-it-works-step svg {
+            height: 80px;
+            margin-bottom: 20px;
+        }
+
+        .how-it-works-step h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .how-it-works-step p {
+            font-size: 16px;
+            line-height: 1.5;
+            color: var(--text-light);
+        }
+        
+        .btn-tertiary {
+            background-color: var(--white);
+            color: var(--brand-purple-light);
+            border: 1px solid var(--border-gray);
+        }
+
+        /* Paid Members Section */
+        .paid-members {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+        
+        .paid-members .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            position: relative;
+        }
+
+        .paid-members h2 {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.2;
+            max-width: 600px;
+            margin: 0;
+        }
+        
+        .paid-illustration {
+            margin-top: 40px;
+            width: 500px;
+            height: 300px;
+            position: relative;
+        }
+        
+        .paid-blob {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+        
+        .paid-elements {
+            position: absolute;
+            top: 20px;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="container">
+            <a href="#" class="top-bar-logo">
+                <svg viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M25.932 31.1V10.3H31.332V18.1L38.232 10.3H45.032L37.632 18.3L45.432 31.1H38.432L33.432 22.4L31.332 24.5V31.1H25.932ZM59.178 23.3C61.478 23.3 63.078 22.1 63.078 19.7C63.078 17.2 61.478 16.1 59.178 16.1H56.578V23.3H59.178ZM51.178 31.1V10.3H59.578C64.478 10.3 68.478 12.9 68.478 17.9C68.478 21.2 66.678 23.8 63.778 25.1L69.278 31.1H62.778L57.878 25.1H56.578V31.1H51.178ZM72.712 31.1V10.3H78.112V31.1H72.712ZM97.042 31.1V25.5H85.842V20.1H96.142V15.9H85.842V10.3H102.442V5.2H80.442V31.1H97.042ZM106.84 31.1V10.3H112.24V25.9H121.94V31.1H106.84ZM138.013 20.7C138.013 26.9 133.413 31.6 127.313 31.6C121.213 31.6 116.613 26.9 116.613 20.7C116.613 14.5 121.213 9.8 127.313 9.8C133.413 9.8 138.013 14.5 138.013 20.7ZM132.613 20.7C132.613 17.3 130.313 15 127.313 15C124.313 15 122.013 17.3 122.013 20.7C122.013 24.1 124.313 26.4 127.313 26.4C130.313 26.4 132.613 24.1 132.613 20.7ZM157.082 31.1L151.382 23.4C150.782 24.1 149.382 25.1 147.182 25.1C144.782 25.1 143.682 23.8 143.682 22.2V10.3H149.082V21.1C149.082 22.1 149.682 22.5 150.482 22.5C151.082 22.5 151.982 22.1 152.582 21.4L155.882 17.1L150.382 10.3H157.182L160.382 14.8L163.582 10.3H169.582L157.082 31.1Z" fill="#4D0083"/>
+                    <path d="M11.36 5.19995C17.66 5.19995 22.72 10.26 22.72 16.56C22.72 22.86 17.66 27.92 11.36 27.92C5.06001 27.92 0 22.86 0 16.56C0 10.26 5.06001 5.19995 11.36 5.19995ZM11.36 25.34C16.24 25.34 20.14 21.44 20.14 16.56C20.14 11.68 16.24 7.77995 11.36 7.77995C6.48001 7.77995 2.58001 11.68 2.58001 16.56C2.58001 21.44 6.48001 25.34 11.36 25.34ZM12.3 12.38H14.88V14.3H12.3V20.78H9.82001V14.3H7.42001V12.38H12.3Z" fill="#BF0000"/>
+                    <path d="M56.5781 10.3H51.1781V5.2H68.4781V10.3H63.0781V31.1H57.6781V10.3H56.5781Z" fill="#4D0083"/>
+                    <path d="M143.682 31.1V26.4H154.882V21.4H143.682V15.9H154.082V10.3H143.682V5.2H159.482V31.1H143.682Z" fill="#4D0083"/>
+                    <path d="M173.813 31.1V10.3H179.213V25.9H188.913V31.1H173.813Z" fill="#4D0083"/>
+                    <path d="M199.998 10.3V31.1H194.598V10.3H199.998Z" fill="#4D0083"/>
+                </svg>
+            </a>
+            <span class="top-bar-promo">Join today and get a $10 bonus when you spend $25.*</span>
+            <a href="#" class="top-bar-signin">Sign In</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Get Cash Back at 3,500+ stores</h1>
+                    <p>Join for free to start your lifetime of savings. Cha-ching.</p>
+                    <a href="#" class="btn btn-primary">Join Now</a>
+                </div>
+                <div class="hero-illustration">
+                    <div class="hero-blob">
+                        <svg viewBox="0 0 700 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M699.5 225C699.5 349.264 542.88 450 350 450C157.12 450 0.5 349.264 0.5 225C0.5 100.736 157.12 0 350 0C542.88 0 699.5 100.736 699.5 225Z" fill="#5A0099"/>
+                        </svg>
+                    </div>
+                    <div class="hero-device">
+                        <svg viewBox="0 0 450 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="sleevePattern" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(45)">
+                                    <rect width="10" height="20" fill="#FFC1CC"/>
+                                    <rect x="10" width="10" height="20" fill="#89D5D2"/>
+                                </pattern>
+                            </defs>
+                            <path d="M256.3,279.7c-21.5-14.9-50.3-22-79.1-22c-31.5,0-62.8,8.4-90.2,24.9l-10.3,6.3l-5-17.2c-1.4-4.7-5.8-7.9-10.7-7.9h-4.3c-5.8,0-10.6,4.2-11.5,9.9l-10.4,65.2c-0.4,2.3,1.3,4.4,3.6,4.4h19.3c1.7,0,3.2-1.1,3.7-2.7l1.3-4.2c1.4-4.7,5.8-7.9,10.7-7.9h4.3c5.8,0,10.6,4.2,11.5,9.9l10.4,65.2c0.4,2.3,2.5,3.9,4.8,3.9h14.5c2.6,0,4.8-2.1,4.8-4.8v-72.8c0-10.4,8.5-18.9,18.9-18.9h234.5c10.4,0,18.9,8.5,18.9,18.9v1.2c0,2.6-2.1,4.8-4.8,4.8h-14.5c-2.3,0-4.3-1.6-4.8-3.9l-10.4-65.2c-0.9-5.7-5.7-9.9-11.5-9.9h-4.3c-4.9,0-9.3,3.2-10.7,7.9l-1.3,4.2c-0.5,1.6-2,2.7-3.7,2.7h-19.3c-2.3,0-4-2.1-3.6-4.4l10.4-65.2c0.9-5.7,5.7-9.9,11.5-9.9h4.3c4.9,0,9.3,3.2,10.7,7.9l5,17.2L256.3,279.7z" fill="url(#sleevePattern)"/>
+                            <path d="M218.4,258.9c-27.1-16.3-58-24.6-88.9-24.6s-61.8,8.3-88.9,24.6l-2.1,1.3c-1.3,0.8-2.9,0.5-3.8-0.8l-1.8-2.7c-0.8-1.3-0.5-2.9,0.8-3.8l2.1-1.3c28.3-17.1,60.6-25.9,93.6-25.9s65.3,8.8,93.6,25.9l2.1,1.3c1.3,0.8,1.6,2.5,0.8,3.8l-1.8,2.7C221.3,259.4,219.7,259.7,218.4,258.9z" fill="#F2D4C2"/>
+                            <path d="M445.8,206.5H12.2c-4.4,0-8-3.6-8-8V29.3c0-4.4,3.6-8,8-8h433.6c4.4,0,8,3.6,8,8v169.2C453.8,202.9,450.2,206.5,445.8,206.5z" fill="#E8E8E8"/>
+                            <path d="M439.8,194.5H18.2c-2.2,0-4-1.8-4-4V35.3c0-2.2,1.8-4,4-4h421.6c2.2,0,4,1.8,4,4v155.2C443.8,192.7,442,194.5,439.8,194.5z" fill="#FFFFFF"/>
+                            <path d="M458,218.5H0v-4h458V218.5z" fill="#D1D1D1"/>
+                            <path d="M308,226.5h-158c-2.2,0-4-1.8-4-4v-2h166v2C312,224.7,310.2,226.5,308,226.5z" fill="#C1C1C1"/>
+                            
+                            <rect x="35" y="50" width="100" height="10" rx="2" fill="#E0E0E0"/>
+                            <rect x="35" y="70" width="150" height="10" rx="2" fill="#E0E0E0"/>
+                            <rect x="35" y="100" width="80" height="80" fill="#F5F5F5"/>
+                            <rect x="135" y="100" width="80" height="80" fill="#F5F5F5"/>
+                            <rect x="235" y="100" width="80" height="80" fill="#F5F5F5"/>
+                        </svg>
+                    </div>
+                    <div class="hero-popup">
+                        <div class="hero-popup-header">
+                            <svg viewBox="0 0 113 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.064 19.5781V5.02813H16.564V10.2781L21.214 5.02813H25.914L20.864 10.4281L26.164 19.5781H21.314L17.814 13.3281L16.564 14.5781V19.5781H13.064ZM33.241 13.8781C34.841 13.8781 35.941 13.0281 35.941 11.3281C35.941 9.57813 34.841 8.77813 33.241 8.77813H31.541V13.8781H33.241ZM28.041 19.5781V5.02813H33.491C36.941 5.02813 39.641 6.82813 39.641 10.1281C39.641 12.3781 38.341 14.1781 36.341 15.0281L39.991 19.5781H35.791L32.241 15.0281H31.541V19.5781H28.041ZM42.168 19.5781V5.02813H45.668V19.5781H42.168ZM60.688 19.5781V15.5281H52.988V11.7281H60.188V8.62812H52.988V5.02813H64.088V0.928125H50.288V19.5781H60.688ZM67.746 19.5781V5.02813H71.246V15.7781H78.046V19.5781H67.746ZM86.731 12.1281C86.731 16.3281 83.731 19.8781 79.631 19.8781C75.531 19.8781 72.531 16.3281 72.531 12.1281C72.531 7.92813 75.531 4.37812 79.631 4.37812C83.731 4.37812 86.731 7.92813 86.731 12.1281ZM83.531 12.1281C83.531 9.67813 81.831 8.12812 79.631 8.12812C77.431 8.12812 75.731 9.67813 75.731 12.1281C75.731 14.5781 77.431 16.1281 79.631 16.1281C81.831 16.1281 83.531 14.5781 83.531 12.1281ZM100.17 19.5781L96.42 14.0281C95.97 14.5781 94.92 15.2781 93.37 15.2781C91.72 15.2781 90.97 14.2781 90.97 13.1781V5.02813H94.47V12.5281C94.47 13.2281 94.87 13.5281 95.42 13.5281C95.82 13.5281 96.42 13.2281 96.82 12.7281L99.17 9.77812L95.37 5.02813H99.97L102.12 8.02812L104.27 5.02813H108.32L100.17 19.5781Z" fill="#4D0083"></path><path d="M6.96 1.00005C11.16 1.00005 14.52 4.36005 14.52 8.56005C14.52 12.76 11.16 16.12 6.96 16.12C2.76 16.12 -0.6 12.76 -0.6 8.56005C-0.6 4.36005 2.76 1.00005 6.96 1.00005ZM6.96 14.48C10.2 14.48 12.7 11.98 12.7 8.56005C12.7 5.14005 10.2 2.64005 6.96 2.64005C3.72 2.64005 1.22 5.14005 1.22 8.56005C1.22 11.98 3.72 14.48 6.96 14.48ZM7.58 6.38005H9.44V7.66005H7.58V12.1401H5.72V7.66005H3.98V6.38005H7.58Z" fill="#BF0000"></path></svg>
+                            <span class="hero-popup-close">&times;</span>
+                        </div>
+                        <div class="hero-popup-content">
+                            <div class="percentage">10%</div>
+                            <button class="activate-btn">Activate Cash Back</button>
+                            <div class="disclaimer">Cash Back rates may vary</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="extension-bar">
+            <div class="container">
+                <div class="extension-icon">R</div>
+                <p>Find coupons and Cash Back in just 1 click with our extension.</p>
+                <a href="#" class="btn btn-secondary">Add to Chrome</a>
+            </div>
+        </section>
+
+        <section class="stores-section">
+            <div class="container">
+                <div class="stores-logos">
+                    <div class="store-logo" id="logo-target">
+                        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="#E60000" stroke-width="10"></circle><circle cx="50" cy="50" r="25" fill="#E60000"></circle></svg>
+                    </div>
+                    <div class="store-logo" id="logo-walmart">
+                        <svg viewBox="0 0 110 25" style="height: 20px;"><text x="0" y="18" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0071ce">Walmart</text><path d="M98 12.5 L101 10 L104 12.5 L101 15 Z M104 6 L106 4 L108 6 L106 8 Z M104 19 L106 17 L108 19 L106 21 Z M110 12.5 L112 10.5 L114 12.5 L112 14.5 Z M92 12.5 L94 10.5 L96 12.5 L94 14.5 Z" fill="#fdbb30"></path></svg>
+                    </div>
+                    <div class="store-logo" id="logo-kohls">
+                        <div style="font-family: Arial, sans-serif; font-weight: 900; font-size: 20px; color: #333;">KOHL'S</div>
+                    </div>
+                    <div class="store-logo" id="logo-macys">
+                        <svg viewBox="0 0 100 25" style="height: 20px;"><text x="0" y="18" font-family="serif" font-size="24" fill="#333">macy's</text><path d="M85,2 L88,10 L97,10 L90,15 L93,23 L85,18 L77,23 L80,15 L73,10 L82,10 Z" fill="#ce0000"></path></svg>
+                    </div>
+                    <div class="store-logo" id="logo-sams">
+                        <svg viewBox="0 0 120 25" style="height: 20px;"><text x="0" y="18" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#006747">sam's club</text><path d="M105 12.5 L112.5 5 L120 12.5 L112.5 20 Z" fill="#8cc63f"></path></svg>
+                    </div>
+                    <div class="store-logo" id="logo-oldnavy" style="background-color: #003e6a; border-radius: 20px; padding: 5px 15px;">
+                        <div style="font-family: Arial, sans-serif; font-weight: 900; font-size: 16px; color: white;">OLD NAVY</div>
+                    </div>
+                    <div class="store-logo" id="logo-saks">
+                        <div style="font-family: 'Times New Roman', serif; font-size: 18px; font-style: italic; font-weight: bold;">Saks Fifth Avenue</div>
+                    </div>
+                    <div class="store-logo" id="logo-lulu">
+                        <svg viewBox="0 0 32 32" fill="#e60028"><path d="M10.8 16c0 2.87 2.33 5.2 5.2 5.2s5.2-2.33 5.2-5.2-2.33-5.2-5.2-5.2-5.2 2.33-5.2 5.2zM5.6 10.8C5.6 5.95 9.55 2 14.4 2h3.2c4.85 0 8.8 3.95 8.8 8.8v12.4c-2.42-2.42-5.66-4-9.2-4s-6.78 1.58-9.2 4V10.8z"></path></svg>
+                    </div>
+                    <div class="store-logo" id="logo-glossier">
+                        <div style="font-family: 'Times New Roman', serif; font-weight: bold; font-size: 20px;">Glossier.</div>
+                    </div>
+                    <div class="store-logo" id="logo-petsmart">
+                        <div style="font-family: Arial, sans-serif; font-weight: 900; font-size: 16px; color: #004B93;">PETSMART</div>
+                    </div>
+                    <div class="store-logo" id="logo-ulta">
+                        <div style="font-family: Arial, sans-serif; font-weight: bold; font-size: 20px; color: #E30081;">ULTA</div>
+                    </div>
+                    <div class="store-logo" id="logo-lowes" style="background-color: #004890; border-radius: 5px; padding: 5px 10px;">
+                        <div style="font-family: Arial, sans-serif; font-weight: 900; font-size: 18px; color: white;">LOWE'S</div>
+                    </div>
+                    <div class="store-logo" id="logo-nike">
+                        <svg viewBox="0 0 75 25" fill="black"><path d="M0,10 C15,20 30,22 45,15 C55,10 70,8 75,10 C70,15 50,20 40,20 C25,20 10,15 0,10 Z"></path></svg>
+                    </div>
+                </div>
+                <div class="stores-content">
+                    <h2>Get paid for shopping at all your favorite stores</h2>
+                    <p>Sound too good to be true? Here's the deal: Stores pay us a commission for sending you their way. We share that with you as Cash Back. Everyone wins!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <div class="container">
+                <h2>How it works</h2>
+                <div class="how-it-works-steps">
+                    <div class="how-it-works-step">
+                        <svg viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M90,60 H10 C5,60 1,56 1,51 V10 C1,5 5,1 10,1 H90 C95,1 99,5 99,10 V51 C99,56 95,60 90,60 Z" stroke="#333" stroke-width="2" fill="#F5F5F5"/>
+                            <rect x="10" y="10" width="80" height="40" fill="white"/>
+                            <rect x="20" y="60" width="60" height="10" rx="2" fill="#E0E0E0"/>
+                            <rect x="40" y="70" width="20" height="10" fill="#E0E0E0"/>
+                            <rect x="35" y="20" width="30" height="20" rx="3" fill="#4D0083"/>
+                            <text x="50" y="36" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">R</text>
+                        </svg>
+                        <h3>Join</h3>
+                        <p>Sign up for a free account in less than 30 seconds.</p>
+                    </div>
+                    <div class="how-it-works-step">
+                        <svg viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15,40 H85 L80,55 H20 Z" fill="#A9A9A9"/>
+                            <rect x="10" y="30" width="80" height="15" rx="5" fill="#4D0083"/>
+                            <text x="50" y="42" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">BUY</text>
+                            <path d="M50 20 L52 15 L54 20 L59 22 L54 24 L52 29 L50 24 L45 22 Z" fill="#FFD700"/>
+                            <path d="M80 25 L82 22 L84 25 L87 26 L84 27 L82 30 L80 27 L77 26 Z" fill="#FFD700" opacity="0.7"/>
+                            <path d="M20 25 L22 22 L24 25 L27 26 L24 27 L22 30 L20 27 L17 26 Z" fill="#FFD700" opacity="0.7"/>
+                        </svg>
+                        <h3>Shop</h3>
+                        <p>Start shopping on rakuten.com, the Rakuten App or our extension.</p>
+                    </div>
+                    <div class="how-it-works-step">
+                        <svg viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M85,65 C80,75 70,78 60,75 L55,60 L70,50 Z" fill="#F2D4C2"/>
+                            <path d="M75,68 C70,78 60,81 50,78 L45,63 L60,53 Z" fill="#DEB887"/>
+                            <rect x="10" y="30" width="80" height="25" rx="3" fill="#8FBC8F"/>
+                            <rect x="12" y="32" width="76" height="21" rx="2" stroke="white" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+                            <circle cx="30" cy="42.5" r="5" fill="white"/>
+                            <circle cx="70" cy="42.5" r="5" fill="white"/>
+                        </svg>
+                        <h3>Get Paid</h3>
+                        <p>Watch your Cash Back balance grow, then get paid via check or PayPal.</p>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-tertiary">Add to Chrome</a>
+            </div>
+        </section>
+
+        <section class="paid-members">
+            <div class="container">
+                <h2>We've paid members over $3.2 billion in Cash Back</h2>
+                <div class="paid-illustration">
+                    <div class="paid-blob">
+                        <svg width="400" height="200" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M400 100C400 155.228 310.457 200 200 200C89.543 200 0 155.228 0 100C0 44.7715 89.543 0 200 0C310.457 0 400 44.7715 400 100Z" fill="#F6F2FA"/>
+                        </svg>
+                    </div>
+                    <div class="paid-elements">
+                        <svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M150 250 C140 270 120 280 100 270 L90 220 L130 210 Z" fill="#F2D4C2"/>
+                            <path d="M130 255 C120 275 100 285 80 275 L70 225 L110 215 Z" fill="#DEB887"/>
+                            
+                            <rect x="150" y="100" width="200" height="120" rx="10" fill="#7E24C3" transform="rotate(-10 250 160)"/>
+                            <rect x="165" y="110" width="170" height="100" rx="5" fill="#4D0083" transform="rotate(-10 250 160)"/>
+                            
+                            <text x="180" y="130" fill="white" font-size="12" font-weight="bold" transform="rotate(-10 250 160)">Rakuten</text>
+                            <rect x="180" y="140" width="150" height="10" fill="#A9A9A9" transform="rotate(-10 250 160)"/>
+                            
+                            <text x="180" y="180" fill="white" font-size="14" font-family="monospace" transform="rotate(-10 250 160)">BIG-FAT-CHECK *********</text>
+                            <text x="300" y="200" fill="white" font-size="24" font-weight="bold" transform="rotate(-10 250 160)">$$$</text>
+                            
+                            <path d="M380 80 L385 70 L390 80" stroke="#7E24C3" stroke-width="3" fill="none"/>
+                            <path d="M400 100 L405 90 L410 100" stroke="#FFD700" stroke-width="3" fill="none"/>
+                            <rect x="120" y="90" width="10" height="20" fill="#89D5D2" transform="rotate(30 125 100)"/>
+                            <circle cx="420" cy="150" r="5" fill="#FFC1CC"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

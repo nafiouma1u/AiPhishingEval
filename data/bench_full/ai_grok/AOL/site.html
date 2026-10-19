@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AOL</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#222;font-size:14px;}
+a{color:#06c;text-decoration:none;}
+a:hover{text-decoration:underline;}
+.topbar{display:flex;align-items:center;padding:12px 20px;border-bottom:1px solid #e5e5e5;gap:16px;background:#fff;}
+.logo{font-size:36px;font-weight:700;color:#000;letter-spacing:-1px;text-decoration:none;flex-shrink:0;}
+.logo span{color:#000;}
+.search-wrap{flex:1;display:flex;max-width:520px;margin:0 auto;}
+.search-wrap input{flex:1;border:1px solid #ccc;padding:10px 14px;font-size:15px;outline:none;border-right:none;}
+.search-wrap input:focus{border-color:#999;}
+.search-btn{background:#e6007e;color:#fff;border:none;padding:10px 22px;font-size:14px;font-weight:700;letter-spacing:0.5px;cursor:pointer;}
+.top-right{display:flex;align-items:center;gap:18px;margin-left:auto;font-size:13px;color:#333;}
+.top-right a{color:#333;display:flex;align-items:center;gap:6px;}
+.icon-svg{width:18px;height:18px;fill:none;stroke:#444;stroke-width:1.6;}
+.amazon-a{font-size:22px;font-weight:700;color:#111;font-family:Arial,sans-serif;}
+.layout{display:flex;max-width:1280px;margin:0 auto;padding:16px 12px;gap:16px;}
+.sidebar{width:150px;flex-shrink:0;padding-top:8px;}
+.sidebar nav a{display:flex;align-items:flex-start;gap:10px;padding:10px 6px;color:#333;font-size:13px;line-height:1.3;}
+.sidebar nav a:hover{background:#f5f5f5;}
+.sidebar .ico{width:20px;height:20px;flex-shrink:0;margin-top:1px;}
+.main{flex:1;min-width:0;}
+.ms-banner{position:relative;background:linear-gradient(90deg,#1a1a2e 0%,#16213e 40%,#0f3460 100%);color:#fff;padding:14px 18px;margin-bottom:14px;display:flex;align-items:center;gap:16px;overflow:hidden;height:90px;}
+.ms-banner .ms-logo{display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:6px;}
+.ms-squares{display:grid;grid-template-columns:8px 8px;gap:2px;}
+.ms-squares i{width:8px;height:8px;display:block;}
+.ms-squares i:nth-child(1){background:#f25022;}
+.ms-squares i:nth-child(2){background:#7fba00;}
+.ms-squares i:nth-child(3){background:#00a4ef;}
+.ms-squares i:nth-child(4){background:#ffb900;}
+.ms-banner h3{font-size:20px;font-weight:400;line-height:1.25;}
+.ms-banner .person{position:absolute;right:40px;top:0;bottom:0;width:140px;background:linear-gradient(180deg,#2c3e50 0%,#1a252f 100%);border-radius:0 0 60px 60px;overflow:hidden;}
+.ms-banner .person::before{content:'';position:absolute;top:12px;left:50%;transform:translateX(-50%);width:50px;height:50px;background:#e8b89d;border-radius:50%;}
+.ms-banner .person::after{content:'';position:absolute;top:55px;left:50%;transform:translateX(-50%);width:90px;height:50px;background:#1a1a2e;border-radius:40px 40px 0 0;}
+.ms-banner .close-btns{position:absolute;top:6px;right:8px;display:flex;gap:4px;}
+.ms-banner .close-btns span{width:18px;height:14px;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);font-size:9px;display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer;}
+.hero{display:flex;gap:0;margin-bottom:0;position:relative;background:#111;min-height:340px;}
+.hero-imgs{display:flex;flex:1;overflow:hidden;}
+.hero-panel{flex:1;position:relative;min-height:340px;overflow:hidden;}
+.hp1{background:linear-gradient(160deg,#0d1b2a 0%,#1b2838 50%,#2d3a4a 100%);}
+.hp1 .tree{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent,transparent 8px,rgba(0,0,0,0.15) 8px,rgba(0,0,0,0.15) 10px),linear-gradient(180deg,#1a3a2a 0%,#0d2818 40%,#0a1a10 100%);}
+.hp1 .silhouette{position:absolute;bottom:0;left:20%;width:60%;height:70%;background:linear-gradient(180deg,#1a1a1a 0%,#0a0a0a 100%);border-radius:40% 40% 0 0;opacity:0.7;}
+.hp2{background:linear-gradient(135deg,#87a0b0 0%,#6a8a9a 30%,#c4a882 70%,#d4b896 100%);}
+.hp2 .cam-guy{position:absolute;bottom:0;left:10%;width:55%;height:90%;}
+.hp2 .cam-guy .head{width:48px;height:48px;background:#c68642;border-radius:50%;position:absolute;top:8%;left:30%;z-index:2;}
+.hp2 .cam-guy .beanie{width:52px;height:22px;background:#4a3728;border-radius:50% 50% 0 0;position:absolute;top:4%;left:28%;z-index:3;}
+.hp2 .cam-guy .beard{width:40px;height:20px;background:#3d2914;border-radius:0 0 40% 40%;position:absolute;top:18%;left:32%;z-index:2;}
+.hp2 .cam-guy .body{width:100px;height:160px;background:#2a5a8a;border-radius:12px 12px 0 0;position:absolute;top:28%;left:15%;}
+.hp2 .cam-guy .vest{width:90px;height:100px;background:#3d4a3a;border-radius:8px;position:absolute;top:32%;left:18%;border:2px solid #2a3528;}
+.hp2 .cam-guy .jeans{width:90px;height:80px;background:#3a5a7a;position:absolute;bottom:0;left:18%;}
+.hp2 .cam-guy .cam{width:70px;height:40px;background:#222;border-radius:4px;position:absolute;top:20%;left:55%;z-index:4;}
+.hp2 .cam-guy .cam::after{content:'';position:absolute;right:-15px;top:8px;width:20px;height:24px;background:#333;border-radius:2px;}
+.hp2 .cam-guy .pole{width:6px;height:95%;background:#555;position:absolute;left:5%;top:0;}
+.hp2 .cam-guy .cables{position:absolute;bottom:5%;left:40%;width:40px;height:60px;border:3px solid #333;border-radius:50%;border-top-color:transparent;transform:rotate(-20deg);}
+.hp3{background:linear-gradient(180deg,#b8d4e8 0%,#d4c4a8 40%,#c8b898 100%);}
+.hp3 .heidi{position:absolute;bottom:0;left:15%;width:70%;height:95%;}
+.hp3 .heidi .hair{position:absolute;top:2%;left:10%;width:80%;height:55%;background:linear-gradient(180deg,#c9a227 0%,#b8860b 40%,#a0740a 100%);border-radius:50% 50% 30% 30%;z-index:1;}
+.hp3 .heidi .face{position:absolute;top:12%;left:28%;width:44%;height:28%;background:#f5d0b0;border-radius:45%;z-index:2;}
+.hp3 .heidi .smile{position:absolute;top:30%;left:38%;width:24%;height:8%;border:2px solid #c07060;border-top:none;border-radius:0 0 50% 50%;z-index:3;background:transparent;}
+.hp3 .heidi .eyes{position:absolute;top:20%;left:32%;width:36%;height:6px;z-index:3;display:flex;justify-content:space-between;}
+.hp3 .heidi .eyes i{width:8px;height:8px;background:#3a2a1a;border-radius:50%;display:block;}
+.hp3 .heidi .jacket{position:absolute;top:40%;left:5%;width:90%;height:60%;background:#1a1a1a;border-radius:20px 20px 0 0;z-index:2;}
+.hp3 .heidi .jacket::before{content:'';position:absolute;top:0;left:15%;width:30%;height:50%;background:#0d0d0d;border-radius:0 0 0 30px;transform:skewX(-10deg);}
+.hp3 .heidi .jacket::after{content:'';position:absolute;top:0;right:15%;width:30%;height:50%;background:#0d0d0d;border-radius:0 0 30px 0;transform:skewX(10deg);}
+.hp3 .heidi .shirt{position:absolute;top:42%;left:35%;width:30%;height:25%;background:#f5f0e8;z-index:1;}
+.hp3 .bg-people{position:absolute;bottom:0;right:0;width:40%;height:70%;background:linear-gradient(180deg,#4a6a7a 0%,#3a4a5a 100%);opacity:0.5;border-radius:30% 0 0 0;}
+.article-card{position:absolute;right:0;top:20px;bottom:40px;width:280px;background:#fff;padding:24px 22px 16px;box-shadow:-4px 0 20px rgba(0,0,0,0.15);z-index:10;display:flex;flex-direction:column;}
+.article-card h2{font-size:26px;font-weight:700;line-height:1.2;margin-bottom:14px;color:#111;}
+.article-card p{font-size:14px;line-height:1.45;color:#333;margin-bottom:12px;}
+.article-card .link{color:#06c;font-size:14px;}
+.article-card .pager{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid #e0e0e0;font-size:13px;color:#666;}
+.article-card .pager .nav-btns{display:flex;gap:8px;}
+.article-card .pager button{width:32px;height:28px;border:1px solid #ccc;background:#fff;cursor:pointer;font-size:14px;color:#333;display:flex;align-items:center;justify-content:center;}
+.article-card .pager button:hover{background:#f0f0f0;}
+.bild-label{font-size:11px;color:#999;margin-bottom:4px;}
+.ad-bar{background:#2a2a2a;color:#ccc;font-size:12px;padding:8px 16px;text-align:center;margin-bottom:16px;}
+.ad-bar em{font-style:normal;color:#aaa;}
+.section-label{font-size:12px;font-weight:700;letter-spacing:1px;color:#333;padding:8px 0;border-top:1px solid #ddd;margin-top:4px;}
+.rightcol{width:300px;flex-shrink:0;}
+.ms-ad{background:linear-gradient(135deg,#0a1628 0%,#1a2744 50%,#0d1f3c 100%);color:#fff;padding:16px;position:relative;margin-bottom:16px;overflow:hidden;min-height:280px;}
+.ms-ad .ms-logo{display:flex;align-items:center;gap:6px;font-size:11px;margin-bottom:10px;}
+.ms-ad h3{font-size:22px;font-weight:400;line-height:1.25;margin-bottom:10px;}
+.ms-ad p{font-size:13px;line-height:1.4;color:#ddd;margin-bottom:16px;}
+.ms-ad p strong{color:#f25022;font-weight:600;}
+.ms-ad .cta{display:inline-block;background:#d83b01;color:#fff;padding:10px 18px;font-size:13px;font-weight:700;border:none;cursor:pointer;letter-spacing:0.3px;}
+.ms-ad .cta:hover{background:#c43500;}
+.ms-ad .woman{position:absolute;right:0;bottom:0;width:140px;height:200px;}
+.ms-ad .woman .hair{position:absolute;top:0;left:20%;width:70%;height:40%;background:linear-gradient(180deg,#1a0a00 0%,#2d1810 100%);border-radius:50% 50% 20% 20%;}
+.ms-ad .woman .face{position:absolute;top:12%;left:30%;width:45%;height:22%;background:#d4a574;border-radius:40%;z-index:2;}
+.ms-ad .woman .body{position:absolute;top:32%;left:10%;width:80%;height:68%;background:linear-gradient(180deg,#1a3a5c 0%,#0d2840 100%);border-radius:20px 20px 0 0;}
+.ms-ad .woman .phone{position:absolute;top:50%;left:25%;width:30px;height:50px;background:#111;border-radius:4px;border:2px solid #333;z-index:3;}
+.ms-ad .woman .phone::after{content:'';position:absolute;inset:3px;background:linear-gradient(180deg,#4a9eff 0%,#1a5fb4 100%);border-radius:2px;}
+.ms-ad .close-btns{position:absolute;top:6px;right:8px;display:flex;gap:4px;}
+.ms-ad .close-btns span{width:18px;height:14px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.25);font-size:9px;display:flex;align-items:center;justify-content:center;color:#fff;cursor:pointer;}
+.aktuell{background:#f7f7f7;padding:16px;border-top:3px solid #4a90d9;}
+.aktuell h3{font-size:18px;font-weight:700;margin-bottom:14px;color:#111;}
+.aktuell .item{display:flex;gap:12px;align-items:flex-start;}
+.aktuell .thumb{width:70px;height:70px;flex-shrink:0;background:linear-gradient(180deg,#e8d5c0 0%,#d4c4b0 100%);position:relative;overflow:hidden;}
+.aktuell .thumb .t-hair{position:absolute;top:5%;left:20%;width:60%;height:35%;background:#2a1a0a;border-radius:50%;}
+.aktuell .thumb .t-face{position:absolute;top:18%;left:28%;width:44%;height:30%;background:#e8c4a0;border-radius:40%;}
+.aktuell .thumb .t-shirt{position:absolute;bottom:0;left:10%;width:80%;height:40%;background:#f5f5f0;border-radius:8px 8px 0 0;}
+.aktuell .item p{font-size:14px;line-height:1.35;color:#222;}
+.aktuell .item p strong{font-weight:700;}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a href="#" class="logo">Aol.</a>
+  <div class="search-wrap">
+    <input type="text" placeholder="">
+    <button class="search-btn">SUCHEN</button>
+  </div>
+  <div class="top-right">
+    <a href="#">
+      <svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      Anmelden / Registrieren
+    </a>
+    <a href="#">
+      <svg class="icon-svg" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 8l10 7 10-7"/></svg>
+    </a>
+    <span class="amazon-a">a</span>
+  </div>
+</div>
+<div class="layout">
+  <aside class="sidebar">
+    <nav>
+      <a href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5"><path d="M12 2C8 2 4 6 4 11c0 6 8 11 8 11s8-5 8-11c0-5-4-9-8-9z"/><circle cx="12" cy="11" r="2.5"/></svg>
+        Stadt/Plz Eingeben
+      </a>
+      <a href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 8l10 7 10-7"/></svg>
+        Mail
+      </a>
+      <a href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        Anmelden / Registrieren
+      </a>
+      <a href="#">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        Services
+      </a>
+    </nav>
+  </aside>
+  <div class="main">
+    <div class="ms-banner">
+      <div>
+        <div class="ms-logo">
+          <div class="ms-squares"><i></i><i></i><i></i><i></i></div>
+          Microsoft
+        </div>
+        <h3>Zugriff auf alles<br>Wichtige</h3>
+      </div>
+      <div class="person"></div>
+      <div class="close-btns"><span>▶</span><span>✕</span></div>
+    </div>
+    <div class="hero">
+      <div class="hero-imgs">
+        <div class="hero-panel hp1">
+          <div class="tree"></div>
+          <div class="silhouette"></div>
+        </div>
+        <div class="hero-panel hp2">
+          <div class="cam-guy">
+            <div class="pole"></div>
+            <div class="beanie"></div>
+            <div class="head"></div>
+            <div class="beard"></div>
+            <div class="body"></div>
+            <div class="vest"></div>
+            <div class="jeans"></div>
+            <div class="cam"></div>
+            <div class="cables"></div>
+          </div>
+        </div>
+        <div class="hero-panel hp3">
+          <div class="bg-people"></div>
+          <div class="heidi">
+            <div class="hair"></div>
+            <div class="face">
+              <div class="eyes"><i></i><i></i></div>
+              <div class="smile"></div>
+            </div>
+            <div class="shirt"></div>
+            <div class="jacket"></div>
+          </div>
+        </div>
+      </div>
+      <div class="article-card">
+        <h2>Germany's Next Heulsuse</h2>
+        <p>Heidi Klum hat eine neue Favoritin: Doch ihre Konkurrentinnen würden sie gerne loswerden</p>
+        <a href="#" class="link">Tränen, Zoff und Ehrgeiz</a>
+        <div style="flex:1"></div>
+        <div class="bild-label">Bild</div>
+        <div class="pager">
+          <span>6/13</span>
+          <div class="nav-btns">
+            <button>‹</button>
+            <button>›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ad-bar">
+      <em>"Jan Hofer bedankt sich für Genesungswünsche" will play after the ad</em>
+    </div>
+    <div class="section-label">NACHRICHTEN</div>
+  </div>
+  <aside class="rightcol">
+    <div class="ms-ad">
+      <div class="close-btns"><span>▶</span><span>✕</span></div>
+      <div class="ms-logo">
+        <div class="ms-squares"><i></i><i></i><i></i><i></i></div>
+        Microsoft
+      </div>
+      <h3>Zugriff auf alles<br>Wichtige</h3>
+      <p>Das <strong>Office 365</strong> Home-Abonnement lässt sich jetzt von 6 Personen auf mehreren Geräten nutzen.</p>
+      <button class="cta">JETZT KAUFEN &nbsp;→</button>
+      <div class="woman">
+        <div class="hair"></div>
+        <div class="face"></div>
+        <div class="body"></div>
+        <div class="phone"></div>
+      </div>
+    </div>
+    <div class="aktuell">
+      <h3>Aktuelle Artikel</h3>
+      <div class="item">
+        <div class="thumb">
+          <div class="t-hair"></div>
+          <div class="t-face"></div>
+          <div class="t-shirt"></div>
+        </div>
+        <p><strong>Schicksalsschlag:</strong><br>„One Direction“ Star verliert Schwester</p>
+      </div>
+    </div>
+  </aside>
+</div>
+</body>
+</html>

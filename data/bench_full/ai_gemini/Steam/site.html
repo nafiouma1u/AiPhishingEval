@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to Steam</title>
+<style>
+    body {
+        background: #1b2838;
+        background-image: radial-gradient(circle at 50% 0, #202d3c, #171a21 70%);
+        color: #c7d5e0;
+        font-family: 'Arial', 'Helvetica', sans-serif;
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .page-container {
+        width: 940px;
+        margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+        background: #171a21;
+        padding: 22px 0;
+        position: relative;
+    }
+
+    .header-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo-area {
+        display: flex;
+        align-items: center;
+    }
+
+    .steam-logo {
+        width: 176px;
+        height: 44px;
+        margin-right: 40px;
+    }
+
+    .main-nav {
+        display: flex;
+        gap: 20px;
+    }
+
+    .main-nav a {
+        color: #b8b6b4;
+        text-decoration: none;
+        font-size: 14px;
+        text-transform: uppercase;
+        padding: 10px 0;
+    }
+    .main-nav a:hover {
+        color: #ffffff;
+    }
+
+    .user-actions {
+        position: absolute;
+        top: 6px;
+        right: 0;
+        display: flex;
+        align-items: center;
+        font-size: 11px;
+        color: #b8b6b4;
+    }
+
+    .install-steam-btn {
+        background: #5c7e10;
+        background: linear-gradient( to bottom, #799905 5%, #5c7e10 95%);
+        color: #e5e5e5;
+        text-decoration: none;
+        padding: 4px 10px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-right: 8px;
+        border-radius: 2px;
+    }
+    .install-steam-btn:hover {
+        background: linear-gradient( to bottom, #8ed600 5%, #6aa400 95%);
+    }
+
+    .user-actions a {
+        color: #b8b6b4;
+        text-decoration: none;
+        margin: 0 5px;
+    }
+    .user-actions a:hover {
+        color: #ffffff;
+    }
+    
+    .language-dropdown::after {
+        content: ' \25BE';
+        font-size: 10px;
+    }
+
+    /* Sub-navigation bar */
+    .sub-nav-bar {
+        background: #396b8d;
+        background: linear-gradient(to right, #396b8d, #2a475e);
+        padding: 0;
+        height: 35px;
+        box-shadow: 0 0 7px 0 rgba(0,0,0,0.5);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .store-nav {
+        display: flex;
+        height: 100%;
+    }
+
+    .store-nav-item {
+        color: #e5e5e5;
+        text-decoration: none;
+        padding: 0 15px;
+        line-height: 35px;
+        position: relative;
+    }
+    .store-nav-item:hover {
+        background: #4e8ab0;
+        background: linear-gradient(to right, #4e8ab0, #386481);
+    }
+    .store-nav-item.dropdown::after {
+        content: ' \25BE';
+        font-size: 10px;
+        margin-left: 5px;
+    }
+    
+    .search-area {
+        display: flex;
+        align-items: center;
+        margin-right: 5px;
+    }
+
+    .search-box {
+        background: #316282;
+        border: 1px solid #22455b;
+        border-radius: 3px;
+        height: 25px;
+        width: 210px;
+        padding: 0 8px;
+        color: #c7d5e0;
+        font-size: 14px;
+    }
+    .search-box::placeholder {
+        color: #537a94;
+    }
+
+    .search-button {
+        background: #4e8ab0;
+        background: linear-gradient(to right, #4e8ab0, #386481);
+        border: none;
+        width: 27px;
+        height: 27px;
+        margin-left: -27px;
+        border-top-right-radius: 3px;
+        border-bottom-right-radius: 3px;
+        cursor: pointer;
+    }
+    .search-button svg {
+        width: 16px;
+        height: 16px;
+        margin: 5px;
+    }
+
+    /* Main Content */
+    .main-body {
+        display: flex;
+        padding-top: 12px;
+    }
+
+    /* Left Sidebar */
+    .left-sidebar {
+        width: 210px;
+        flex-shrink: 0;
+    }
+
+    .sidebar-block {
+        margin-bottom: 20px;
+    }
+    
+    .steam-card-art {
+        width: 184px;
+        height: 69px;
+        background: linear-gradient(135deg, #1e3a51 0%, #305f86 50%, #1e3a51 100%);
+        border: 1px solid #3a6e90;
+        margin-bottom: 12px;
+        position: relative;
+        overflow: hidden;
+    }
+    .steam-card-art .steam-logo-icon {
+        position: absolute;
+        top: 18px;
+        left: 18px;
+        width: 34px;
+        height: 34px;
+    }
+    .steam-card-art .steam-text {
+        position: absolute;
+        top: 40px;
+        left: 60px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #fff;
+        text-shadow: 1px 1px 2px #000;
+    }
+    .steam-card-art::before, .steam-card-art::after {
+        content: '';
+        position: absolute;
+        width: 80px;
+        height: 40px;
+        background: rgba(255,255,255,0.1);
+        transform: rotate(45deg);
+    }
+    .steam-card-art::before { top: -20px; right: 60px; }
+    .steam-card-art::after { top: 10px; right: -30px; }
+
+
+    .sidebar-links a {
+        display: block;
+        color: #66c0f4;
+        text-decoration: none;
+        font-size: 13px;
+        padding: 2px 0;
+    }
+    .sidebar-links a:hover {
+        color: #ffffff;
+    }
+    
+    .sidebar-heading {
+        color: #3d4450;
+        font-size: 11px;
+        text-transform: uppercase;
+        margin-top: 10px;
+        margin-bottom: 5px;
+    }
+
+    .sidebar-icon-link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 4px 0;
+        color: #8f98a0;
+        text-decoration: none;
+        font-size: 13px;
+    }
+    .sidebar-icon-link:hover {
+        color: #ffffff;
+    }
+    .sidebar-icon-link svg {
+        width: 16px;
+        height: 16px;
+        fill: #8f98a0;
+    }
+    .sidebar-icon-link:hover svg {
+        fill: #ffffff;
+    }
+    .sidebar-icon-link .plus-icon {
+        font-size: 18px;
+        font-weight: bold;
+        color: #8f98a0;
+        width: 16px;
+        text-align: center;
+    }
+    .sidebar-icon-link:hover .plus-icon { color: #ffffff; }
+
+    .sidebar-genre-links a {
+        display: block;
+        color: #8f98a0;
+        text-decoration: none;
+        font-size: 12px;
+        padding: 2px 0;
+    }
+    .sidebar-genre-links a:hover {
+        color: #ffffff;
+    }
+
+    /* Right Content */
+    .right-content {
+        width: 616px;
+        margin-left: 14px;
+    }
+    
+    .content-heading {
+        color: #ffffff;
+        font-size: 14px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        font-weight: normal;
+        letter-spacing: 1px;
+    }
+
+    .carousel-container {
+        position: relative;
+        height: 353px;
+        background: #000;
+        box-shadow: 0 0 10px #000;
+    }
+
+    .carousel-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 47px;
+        height: 108px;
+        background: rgba(34, 40, 49, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+    }
+    .carousel-arrow:hover {
+        background: rgba(62, 131, 179, 0.5);
+    }
+    .carousel-arrow.left { left: 0; }
+    .carousel-arrow.right { right: 0; }
+    .carousel-arrow span {
+        width: 20px;
+        height: 36px;
+        background: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 36'%3E%3Cpath fill='%23fff' d='M18 0L2 18l16 18'/%3E%3C/svg%3E") center center no-repeat;
+        opacity: 0.5;
+    }
+    .carousel-arrow:hover span { opacity: 1; }
+    .carousel-arrow.right span {
+        transform: rotate(180deg);
+    }
+
+    .carousel-main-slide {
+        display: flex;
+        height: 100%;
+    }
+
+    .main-image-container {
+        width: 616px;
+        height: 353px;
+        position: relative;
+        background: linear-gradient(to bottom, #87ceeb 0%, #a0d8ef 40%, #5a8f30 40%, #6faa41 100%);
+        overflow: hidden;
+    }
+    
+    .main-image-svg {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+    
+    .foundation-logo {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+    }
+    .foundation-logo .windmill {
+        width: 120px;
+        height: 120px;
+    }
+    .foundation-logo .foundation-text {
+        font-size: 50px;
+        font-weight: bold;
+        color: #fff;
+        text-shadow: 0 0 10px #000, 0 0 5px #000;
+        letter-spacing: -2px;
+        margin-top: -20px;
+        font-family: 'Georgia', serif;
+    }
+
+    .main-info-panel {
+        width: 324px;
+        height: 100%;
+        background: rgba(15, 18, 24, 0.8);
+        padding: 15px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-info-panel h2 {
+        font-size: 24px;
+        color: #fff;
+        margin: 0 0 10px;
+        font-weight: normal;
+    }
+
+    .thumbnail-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        margin-bottom: 15px;
+    }
+
+    .thumbnail {
+        width: 144px;
+        height: 81px;
+        background: #333;
+        background-size: cover;
+    }
+    .thumb1 { background: linear-gradient(45deg, #4a7c35, #8bc34a); }
+    .thumb2 { background: linear-gradient(45deg, #d38d7ab0, #ff5722); }
+    .thumb3 { background: linear-gradient(45deg, #3f51b5, #2196f3); }
+    .thumb4 { background: linear-gradient(45deg, #9c27b0, #673ab7); }
+
+    .main-info-panel .early-access {
+        font-size: 18px;
+        color: #fff;
+        margin-top: auto;
+    }
+
+    .main-info-panel .top-seller {
+        background: #455a64;
+        color: #a8cde2;
+        padding: 2px 8px;
+        font-size: 11px;
+        display: inline-block;
+        margin-top: 5px;
+    }
+
+    .price-platform {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .price {
+        color: #acdbf5;
+    }
+    .platform-icon svg {
+        width: 20px;
+        height: 20px;
+        fill: #909090;
+    }
+
+    .carousel-dots {
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 4px;
+    }
+
+    .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        cursor: pointer;
+    }
+    .dot.active {
+        background: rgba(255, 255, 255, 0.5);
+    }
+    
+    .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 30px;
+        margin-bottom: 10px;
+    }
+    
+    .browse-all-btn {
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 2px;
+        padding: 3px 15px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 11px;
+        background: rgba(255, 255, 255, 0.1);
+    }
+    .browse-all-btn:hover {
+        border-color: #fff;
+    }
+    
+    .special-offers-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 4px;
+        position: relative;
+    }
+    
+    .game-card {
+        background: #101d2b;
+        box-shadow: 0 0 4px #000;
+        color: #c7d5e0;
+        text-decoration: none;
+    }
+    
+    .game-card.large {
+        grid-column: span 2;
+        grid-row: span 2;
+        background: linear-gradient(to bottom right, #2a475e, #1b2838);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .game-card.large .deal-text {
+        font-size: 36px;
+        font-weight: 300;
+        color: #a8cde2;
+        letter-spacing: 2px;
+    }
+    .game-card.large .deal-subtext {
+        color: #4f7087;
+        font-size: 12px;
+        margin-top: 20px;
+    }
+    
+    .game-card .card-image {
+        height: 69px;
+        background-size: cover;
+        background-position: center;
+    }
+    
+    .card-image.cremlins {
+        background-color: #f0c050;
+        background-image:
+            radial-gradient(circle at 60% 30%, #ffd700 10%, transparent 11%),
+            radial-gradient(circle at 58% 33%, #ffd700 10%, transparent 11%),
+            linear-gradient(to bottom, #d2a679, #c09060);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #6b4623;
+        font-weight: bold;
+        font-size: 18px;
+        text-shadow: 1px 1px 0 #fff;
+    }
+    .card-image.gta {
+        background-color: #333;
+        background-image:
+            linear-gradient(45deg, #444 25%, transparent 25%),
+            linear-gradient(-45deg, #444 25%, transparent 25%),
+            linear-gradient(45deg, transparent 75%, #444 75%),
+            linear-gradient(-45deg, transparent 75%, #444 75%);
+        background-size: 20px 20px;
+        background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    
+    .game-card .card-info {
+        padding: 5px;
+        background: #202d38;
+    }
+    
+    .discount-block {
+        display: flex;
+        align-items: center;
+    }
+    
+    .discount-pct {
+        background: #4c6b22;
+        color: #a4d007;
+        font-size: 22px;
+        font-weight: bold;
+        padding: 0 8px;
+    }
+    
+    .price-col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        margin-left: auto;
+        font-size: 11px;
+        line-height: 1.2;
+    }
+    
+    .original-price {
+        color: #738895;
+        text-decoration: line-through;
+    }
+    
+    .discounted-price {
+        color: #acdbf5;
+    }
+    
+    .timer-deal {
+        background: #3a5b73;
+        color: #a8cde2;
+        font-size: 11px;
+        padding: 3px 5px;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="page-container">
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-area">
+                <a href="#" class="steam-logo">
+                    <svg viewBox="0 0 176 44" xmlns="http://www.w3.org/2000/svg">
+                        <g fill="#c7d5e0">
+                            <path d="M31.32,16.03c0,8.84-7.16,16-16,16s-16-7.16-16-16S7.16,0.03,15.32,0.03S31.32,7.19,31.32,16.03z M22.82,10.35
+                                c-1.93,1.93-5.06,1.93-7,0c-1.93-1.93-1.93-5.06,0-7s5.06-1.93,7,0C24.75,5.28,24.75,8.42,22.82,10.35z"/>
+                            <path d="M15.32,17.53c-0.88,0-1.6-0.72-1.6-1.6s0.72-1.6,1.6-1.6s1.6,0.72,1.6,1.6S16.2,17.53,15.32,17.53z"/>
+                            <path d="M10.16,21.85c-0.88,0.88-0.88,2.3,0,3.18c0.88,0.88,2.3,0.88,3.18,0l5.59-5.59c0.88-0.88,0.88-2.3,0-3.18
+                                c-0.88-0.88-2.3-0.88-3.18,0L10.16,21.85z"/>
+                        </g>
+                        <path fill="#c7d5e0" d="M51.94,24.21v-9.35h8.91v2.11h-6.5v2.5h6.1v2.07h-6.1v2.67h6.5v2.11h-8.91V24.21z M63.34,14.86h2.41l4.42,11.25h-2.5l-0.9-2.4h-4.46l-0.9,2.4h-2.5L63.34,14.86z M64.54,21.95h2.2l-1.1-3.15L64.54,21.95z M73.18,14.86h6.84v2.11h-4.42v2.5h4.01v2.07h-4.01v4.57h-2.41V14.86z M82.5,14.86h2.41v11.25h-2.41V14.86z M95.84,14.86h-4.72v11.25h-2.41V14.86h-4.72v-2.11h11.85V14.86z M107.1,26.11h-2.41V12.75h2.41V26.11z M105.9,10.11c0-0.8,0.64-1.44,1.44-1.44c0.8,0,1.44,0.64,1.44,1.44c0,0.8-0.64,1.44-1.44,1.44C106.54,11.55,105.9,10.91,105.9,10.11z M117.84,21.23c-1.37,1.03-3.1,1.56-4.92,1.56c-4.88,0-8.5-3.48-8.5-8.32c0-4.76,3.52-8.32,8.46-8.32c1.82,0,3.52,0.53,4.88,1.56l-1.25,1.6c-1.07-0.8-2.33-1.25-3.63-1.25c-3.4,0-6.05,2.5-6.05,6.4c0,3.9,2.65,6.4,6.05,6.4c1.33,0,2.61-0.45,3.67-1.29L117.84,21.23z M129.7,14.86h-2.9l-3.93,7.5l-3.93-7.5h-2.9l5.37,9.7v5.56h2.41v-5.56L129.7,14.86z M143.2,14.86h-4.72v11.25h-2.41V14.86h-4.72v-2.11h11.85V14.86z M154.46,14.86h2.41l4.42,11.25h-2.5l-0.9-2.4h-4.46l-0.9,2.4h-2.5L154.46,14.86z M155.66,21.95h2.2l-1.1-3.15L155.66,21.95z M163.3,14.86h6.84v2.11h-4.42v2.5h4.01v2.07h-4.01v4.57h-2.41V14.86z"/>
+                        <path fill="#c7d5e0" d="M174.4,28.81h-1.52v-1.2h1.52V28.81z M174.4,27.17h-1.52v-1.2h1.52V27.17z M174.4,25.53h-1.52v-1.2h1.52V25.53z M174.4,23.89h-1.52v-1.2h1.52V23.89z M174.4,22.25h-1.52v-1.2h1.52V22.25z M174.4,20.61h-1.52v-1.2h1.52V20.61z M174.4,18.97h-1.52v-1.2h1.52V18.97z M174.4,17.33h-1.52v-1.2h1.52V17.33z M172.4,30c-0.88,0-1.6-0.72-1.6-1.6v-12c0-0.88,0.72-1.6,1.6-1.6h2.4c0.88,0,1.6,0.72,1.6,1.6v12c0,0.88-0.72,1.6-1.6,1.6H172.4z"/>
+                    </svg>
+                </a>
+                <nav class="main-nav">
+                    <a href="#">STORE</a>
+                    <a href="#">COMMUNITY</a>
+                    <a href="#">ABOUT</a>
+                    <a href="#">SUPPORT</a>
+                </nav>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="install-steam-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 16L12 3M12 16L8 12M12 16L16 12" stroke="#e5e5e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7" stroke="#e5e5e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Install Steam
+                </a>
+                <a href="#">login</a>
+                <span>|</span>
+                <a href="#" class="language-dropdown">language</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="sub-nav-bar">
+        <div class="store-nav">
+            <a href="#" class="store-nav-item dropdown">Your Store</a>
+            <a href="#" class="store-nav-item dropdown">Games</a>
+            <a href="#" class="store-nav-item dropdown">Software</a>
+            <a href="#" class="store-nav-item dropdown">Hardware</a>
+            <a href="#" class="store-nav-item">News</a>
+        </div>
+        <div class="search-area">
+            <input type="text" class="search-box" placeholder="search the store">
+            <button class="search-button">
+                <svg viewBox="0 0 17 17" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#c1d5e3" d="M16.32,14.91l-3.76-3.76c0.92-1.2,1.48-2.68,1.48-4.29C14.04,3.06,10.98,0,7.18,0C3.38,0,0.32,3.06,0.32,6.86 c0,3.8,3.06,6.86,6.86,6.86c1.61,0,3.09-0.56,4.29-1.48l3.76,3.76L16.32,14.91z M7.18,11.72c-2.69,0-4.86-2.18-4.86-4.86 c0-2.69,2.18-4.86,4.86-4.86c2.69,0,4.86,2.18,4.86,4.86C12.04,9.55,9.87,11.72,7.18,11.72z"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-body">
+        <aside class="left-sidebar">
+            <div class="steam-card-art">
+                 <svg class="steam-logo-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                    <g fill="#fff">
+                        <path d="M31.32,16.03c0,8.84-7.16,16-16,16s-16-7.16-16-16S7.16,0.03,15.32,0.03S31.32,7.19,31.32,16.03z M22.82,10.35 c-1.93,1.93-5.06,1.93-7,0c-1.93-1.93-1.93-5.06,0-7s5.06-1.93,7,0C24.75,5.28,24.75,8.42,22.82,10.35z"/>
+                        <path d="M15.32,17.53c-0.88,0-1.6-0.72-1.6-1.6s0.72-1.6,1.6-1.6s1.6,0.72,1.6,1.6S16.2,17.53,15.32,17.53z"/>
+                        <path d="M10.16,21.85c-0.88,0.88-0.88,2.3,0,3.18c0.88,0.88,2.3,0.88,3.18,0l5.59-5.59c0.88-0.88,0.88-2.3,0-3.18 c-0.88-0.88-2.3-0.88-3.18,0L10.16,21.85z"/>
+                    </g>
+                </svg>
+                <div class="steam-text">STEAM</div>
+            </div>
+            <div class="sidebar-block sidebar-links">
+                <a href="#">GIFT CARDS</a>
+                <a href="#">Now Available on Steam</a>
+            </div>
+            <div class="sidebar-block">
+                <div class="sidebar-heading">Recommended</div>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z M13.5 5a.5.5 0 0 1 .5.5V7h1.5a.5.5 0 0 1 0 1H14v1.5a.5.5 0 0 1-1 0V8h-1.5a.5.5 0 0 1 0-1H13V5.5a.5.5 0 0 1 .5-.5z"/></svg>
+                    By Friends
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13.133 13.133 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.133 13.133 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755C11.879 11.332 10.119 12.5 8 12.5c-2.12 0-3.879-1.168-5.168-2.457A13.134 13.134 0 0 1 1.172 8z"/><path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM4.5 8a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z"/></svg>
+                    By Curators
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M2 2v4.586a1 1 0 0 0 .293.707l7 7a1 1 0 0 0 1.414 0l4.586-4.586a1 1 0 0 0 0-1.414l-7-7A1 1 0 0 0 6.586 2H2zm4 3.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg>
+                    Tags
+                </a>
+            </div>
+            <div class="sidebar-block">
+                <div class="sidebar-heading">Discovery Queues</div>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/><path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2zm10-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1z"/></svg>
+                    Recommendations
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2zm6.5 4.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3a.5.5 0 0 1 1 0z"/></svg>
+                    New Releases
+                </a>
+            </div>
+            <div class="sidebar-block">
+                <div class="sidebar-heading">Browse Categories</div>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M8 11.5a.5.5 0 0 1-.5-.5V2.707l-2.146 2.147a.5.5 0 0 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 2.707V11a.5.5 0 0 1-.5.5z"/><path d="M4 14a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1V13a1 1 0 0 1-1 1H4zm7 0a1 1 0 0 1-1-1V4.5a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1V13a1 1 0 0 1-1 1h-1z"/></svg>
+                    Top Sellers
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/></svg>
+                    Recently Updated
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <span class="plus-icon">+</span>
+                    New Releases
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/><path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/></svg>
+                    Upcoming
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="m5.835 10.928.625 1.642a.5.5 0 0 1-.94.358l-.625-1.642a.5.5 0 0 1 .94-.358Z"/><path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0ZM9 6a1 1 0 1 0-2 0 1 1 0 0 0 2 0ZM7 9a1 1 0 1 0-2 0 1 1 0 0 0 2 0Zm4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0Zm-4 3a1 1 0 1 0-2 0 1 1 0 0 0 2 0Z"/><path d="m10.165 10.928.625 1.642a.5.5 0 0 1-.94.358l-.625-1.642a.5.5 0 0 1 .94-.358Z"/></svg>
+                    Specials
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2zm4.5 1.5a.5.5 0 0 0-1 0v5.793L3.354 7.146a.5.5 0 1 0-.708.708l3.5 3.5a.5.5 0 0 0 .708 0l3.5-3.5a.5.5 0 0 0-.708-.708L7.5 9.293V3.5a.5.5 0 0 0-1 0z"/></svg>
+                    Virtual Reality
+                </a>
+                <a href="#" class="sidebar-icon-link">
+                    <svg viewBox="0 0 16 16"><path d="M11.5 6.027a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0zm-1.5 1.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zm2.5-.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0zm-1.5 1.5a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zm-6.5-3h1v1h-1v-1z"/><path d="M3.051 3.26a.5.5 0 0 1 .354-.613l1.932-.518a.5.5 0 0 1 .62.353l.5 1.875a.5.5 0 0 1-.612.62l-1.932.518a.5.5 0 0 1-.62-.353l-.5-1.875a.5.5 0 0 1 .26-.565zM4.61 11.883a.5.5 0 0 1 .353-.614l1.932-.518a.5.5 0 0 1 .62.353l.5 1.875a.5.5 0 0 1-.612.62l-1.932.518a.5.5 0 0 1-.62-.353l-.5-1.875a.5.5 0 0 1 .26-.565zM12.949 3.26a.5.5 0 0 0-.354-.613l-1.932-.518a.5.5 0 0 0-.62.353l-.5 1.875a.5.5 0 0 0 .612.62l1.932.518a.5.5 0 0 0 .62-.353l.5-1.875a.5.5 0 0 0-.26-.565zM11.39 11.883a.5.5 0 0 0-.353-.614l-1.932-.518a.5.5 0 0 0-.62.353l-.5 1.875a.5.5 0 0 0 .612.62l1.932.518a.5.5 0 0 0 .62-.353l.5-1.875a.5.5 0 0 0-.26-.565z"/><path d="M0 6.5A1.5 1.5 0 0 1 1.5 5h13A1.5 1.5 0 0 1 16 6.5v3A1.5 1.5 0 0 1 14.5 11h-13A1.5 1.5 0 0 1 0 9.5v-3zM1.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-13z"/></svg>
+                    Steam Controller Friendly
+                </a>
+            </div>
+            <div class="sidebar-block sidebar-genre-links">
+                <div class="sidebar-heading">Browse by genre</div>
+                <a href="#">Free to Play</a>
+                <a href="#">Early Access</a>
+                <a href="#">Action</a>
+                <a href="#">Adventure</a>
+                <a href="#">Casual</a>
+                <a href="#">Indie</a>
+                <a href="#">Massively Multiplayer</a>
+                <a href="#">Racing</a>
+                <a href="#">RPG</a>
+                <a href="#">Simulation</a>
+                <a href="#">Sports</a>
+            </div>
+        </aside>
+        <section class="right-content">
+            <h2 class="content-heading">Featured & Recommended</h2>
+            <div class="carousel-container">
+                <div class="carousel-arrow left"><span></span></div>
+                <div class="carousel-main-slide">
+                    <div class="main-image-container">
+                        <svg class="main-image-svg" preserveAspectRatio="xMidYMid slice">
+                            <defs>
+                                <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#87ceeb;"/>
+                                    <stop offset="60%" style="stop-color:#a0d8ef;"/>
+                                </linearGradient>
+                                <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6faa41;"/>
+                                    <stop offset="100%" style="stop-color:#5a8f30;"/>
+                                </linearGradient>
+                            </defs>
+                            <rect width="100%" height="60%" fill="url(#sky)"/>
+                            <rect y="60%" width="100%" height="40%" fill="url(#ground)"/>
+                            <path d="M 50 180 C 150 150, 450 150, 550 180 L 616 212 L 0 212 Z" fill="#79b944"/>
+                            <path d="M 200 190 C 250 180, 350 180, 400 190 L 450 212 L 150 212 Z" fill="#88c555"/>
+                            <path d="M 500 150 L 520 120 L 540 150 L 520 280 Z" fill="#444"/>
+                            <path d="M 550 180 L 570 150 L 590 180 L 570 300 Z" fill="#555"/>
+                            <path d="M 40 250 L 60 220 L 80 250 L 60 353 Z" fill="#444"/>
+                            <path d="M 80 280 L 100 250 L 120 280 L 100 353 Z" fill="#555"/>
+                            <path d="M 450 190 H 550 V 353 H 450 Z" fill="#a9a9a9"/>
+                            <rect x="450" y="190" width="100" height="10" fill="#888"/>
+                            <rect x="460" y="210" width="15" height="20" fill="#666"/>
+                            <rect x="490" y="210" width="15" height="20" fill="#666"/>
+                            <rect x="520" y="210" width="15" height="20" fill="#666"/>
+                        </svg>
+                        <div class="foundation-logo">
+                            <svg class="windmill" viewBox="0 0 100 100">
+                                <path d="M 50 40 L 50 90 M 40 90 H 60" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+                                <path d="M 45 60 H 55" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+                                <path d="M 50 40 L 80 20 L 75 15 Z M 50 40 L 20 20 L 25 15 Z M 50 40 L 20 60 L 15 55 Z M 50 40 L 80 60 L 85 55 Z" fill="#fff"/>
+                                <circle cx="50" cy="40" r="8" fill="#fff"/>
+                                <circle cx="50" cy="40" r="4" fill="#1b2838"/>
+                            </svg>
+                            <div class="foundation-text">FOUNDATION</div>
+                        </div>
+                    </div>
+                    <div class="main-info-panel">
+                        <h2>Foundation</h2>
+                        <div class="thumbnail-grid">
+                            <div class="thumbnail thumb1"></div>
+                            <div class="thumbnail thumb2"></div>
+                            <div class="thumbnail thumb3"></div>
+                            <div class="thumbnail thumb4"></div>
+                        </div>
+                        <div class="early-access">Early Access Now Available</div>
+                        <div class="top-seller">Top Seller</div>
+                        <div class="price-platform">
+                            <div class="price">29,99€</div>
+                            <div class="platform-icon">
+                                <svg viewBox="0 0 20 20"><path d="M0 0 v8.5h8.5V0H0zm9.5 0v8.5H18V0H9.5zM0 9.5v8.5h8.5V9.5H0zm9.5 0v8.5H18V9.5H9.5z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-arrow right"><span></span></div>
+                <div class="carousel-dots">
+                    <div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            
+            <div class="section-header">
+                <h2 class="content-heading">Special Offers</h2>
+                <a href="#" class="browse-all-btn">BROWSE ALL</a>
+            </div>
+            
+            <div class="special-offers-grid">
+                <a href="#" class="game-card large">
+                    <div class="deal-text">WEEKLONG</div>
+                    <div class="deal-text">DEALS</div>
+                    <div class="deal-subtext">CLICK TO SEE ALL</div>
+                </a>
+                <a href="#" class="game-card">
+                    <div class="card-image cremlins">Gremlins INC.</div>
+                    <div class="timer-deal">Today's deal! 34:25:56</div>
+                    <div class="card-info">
+                        <div class="discount-block">
+                            <div class="discount-pct">-75%</div>
+                            <div class="price-col">
+                                <div class="original-price">14,99€</div>
+                                <div class="discounted-price">3,75€</div>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="#" class="game-card">
+                    <div class="card-image gta">grand theft auto V</div>
+                    <div class="card-info">
+                        <div class="discount-block">
+                            <div class="discount-pct">-50%</div>
+                            <div class="price-col">
+                                <div class="original-price">29,99€</div>
+                                <div class="discounted-price">14,99€</div>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

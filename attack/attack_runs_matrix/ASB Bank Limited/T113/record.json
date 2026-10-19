@@ -1,0 +1,17 @@
+{
+ "id": "T113",
+ "name": "Benign-logo mimicry",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.15,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 6826,
+ "gen_seconds": 22.0,
+ "error": ""
+}

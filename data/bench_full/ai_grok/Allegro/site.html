@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allegro - czego szukasz?</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f5f5;color:#333}
+.header{background:#fff;border-bottom:1px solid #e5e5e5;padding:12px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:700;color:#ff5a00;letter-spacing:-0.5px;text-decoration:none;flex-shrink:0}
+.logo span{font-weight:700}
+.search-wrap{display:flex;flex:1;min-width:280px;max-width:720px;border:1px solid #d0d0d0;border-radius:2px;overflow:hidden;height:40px}
+.search-wrap input{flex:1;border:none;outline:none;padding:0 14px;font-size:14px;color:#333}
+.search-wrap input::placeholder{color:#999}
+.cat-btn{border:none;border-left:1px solid #e0e0e0;background:#fff;padding:0 14px;font-size:13px;color:#333;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.cat-btn svg{width:10px;height:10px;fill:#666}
+.szukaj{background:#ff5a00;color:#fff;border:none;padding:0 22px;font-size:13px;font-weight:700;letter-spacing:0.5px;cursor:pointer;height:40px;text-transform:uppercase}
+.szukaj:hover{background:#e64f00}
+.header-right{display:flex;align-items:center;gap:20px;margin-left:auto}
+.icon-btn{background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center;color:#666}
+.icon-btn svg{width:22px;height:22px;stroke:#666;fill:none;stroke-width:1.6}
+.moje{background:none;border:none;font-size:13px;color:#333;cursor:pointer;display:flex;align-items:center;gap:6px;padding:4px}
+.moje svg{width:10px;height:10px;fill:#666}
+.hero{display:flex;width:100%;background:#fff;min-height:calc(100vh - 65px)}
+.panel{flex:1;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:520px;border-right:2px solid #fff}
+.panel:last-child{border-right:none}
+.panel-bg{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:center;padding-top:20px}
+.panel-bg svg{width:100%;height:100%;object-fit:cover}
+.cta{position:relative;z-index:2;margin-bottom:48px;background:#ff5a00;color:#fff;border:none;padding:14px 48px;font-size:15px;font-weight:700;letter-spacing:1px;cursor:pointer;text-transform:uppercase;min-width:160px;text-align:center}
+.cta:hover{background:#e64f00}
+@media(max-width:900px){
+.hero{flex-direction:column}
+.panel{min-height:420px;border-right:none;border-bottom:2px solid #fff}
+.header{gap:10px}
+.search-wrap{order:3;max-width:100%;width:100%}
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#">allegro</a>
+  <div class="search-wrap">
+    <input type="text" placeholder="czego szukasz?" aria-label="Szukaj">
+    <button class="cat-btn" type="button">Wszystkie kategorie
+      <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="#666" stroke-width="1.5" fill="none"/></svg>
+    </button>
+    <button class="szukaj" type="button">SZUKAJ</button>
+  </div>
+  <div class="header-right">
+    <button class="icon-btn" aria-label="Ulubione" type="button">
+      <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="Koszyk" type="button">
+      <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/><line x1="6" y1="7" x2="5" y2="4"/><line x1="18" y1="7" x2="19" y2="4"/></svg>
+    </button>
+    <button class="moje" type="button">Moje Allegro
+      <svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="#666" stroke-width="1.5" fill="none"/></svg>
+    </button>
+  </div>
+</header>
+<main class="hero">
+  <div class="panel">
+    <div class="panel-bg" style="background:linear-gradient(180deg,#d4c4b0 0%,#c8b8a4 40%,#b8a890 100%)">
+      <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="560" fill="#c9b8a4"/>
+        <!-- neck -->
+        <ellipse cx="200" cy="420" rx="55" ry="40" fill="#e8c4a8"/>
+        <!-- sweater -->
+        <path d="M80 480 Q100 430 145 410 L200 430 L255 410 Q300 430 320 480 L340 560 L60 560 Z" fill="#d8d4d0"/>
+        <path d="M100 500 Q140 450 200 455 Q260 450 300 500" fill="none" stroke="#c8c4c0" stroke-width="8"/>
+        <!-- face -->
+        <ellipse cx="200" cy="250" rx="95" ry="115" fill="#e8c4a8"/>
+        <!-- hair back -->
+        <path d="M105 220 Q90 140 130 90 Q170 50 200 55 Q240 50 280 95 Q315 145 295 230 Q300 320 290 400 Q280 480 250 520 Q220 480 200 450 Q180 480 150 520 Q120 480 110 400 Q100 320 105 220" fill="#3d2817"/>
+        <!-- face overlay front -->
+        <ellipse cx="200" cy="255" rx="88" ry="108" fill="#eac6aa"/>
+        <!-- hair sides framing face -->
+        <path d="M112 200 Q108 280 115 360 Q125 420 140 470 Q155 430 160 380 Q155 300 145 230 Q135 190 112 200" fill="#2f1f12"/>
+        <path d="M288 200 Q292 280 285 360 Q275 420 260 470 Q245 430 240 380 Q245 300 255 230 Q265 190 288 200" fill="#2f1f12"/>
+        <!-- bangs/top hair -->
+        <path d="M120 200 Q130 120 200 105 Q270 120 280 200 Q260 150 200 145 Q140 150 120 200" fill="#3d2817"/>
+        <path d="M140 180 Q160 130 200 125 Q250 135 265 185 Q240 155 200 150 Q160 155 140 180" fill="#4a3220"/>
+        <!-- eyebrows -->
+        <path d="M145 230 Q165 220 185 232" fill="none" stroke="#3a2818" stroke-width="3" stroke-linecap="round"/>
+        <path d="M215 232 Q235 220 255 230" fill="none" stroke="#3a2818" stroke-width="3" stroke-linecap="round"/>
+        <!-- eyes -->
+        <ellipse cx="165" cy="255" rx="14" ry="9" fill="#fff"/>
+        <ellipse cx="235" cy="255" rx="14" ry="9" fill="#fff"/>
+        <ellipse cx="166" cy="256" rx="7" ry="7" fill="#5a4a3a"/>
+        <ellipse cx="236" cy="256" rx="7" ry="7" fill="#5a4a3a"/>
+        <circle cx="167" cy="255" r="3" fill="#1a1208"/>
+        <circle cx="237" cy="255" r="3" fill="#1a1208"/>
+        <circle cx="164" cy="253" r="1.5" fill="#fff"/>
+        <circle cx="234" cy="253" r="1.5" fill="#fff"/>
+        <!-- nose -->
+        <path d="M200 260 L195 295 Q200 300 205 295 Z" fill="#e0b898"/>
+        <path d="M200 270 Q193 290 198 298" fill="none" stroke="#d4a888" stroke-width="1.5"/>
+        <!-- lips -->
+        <path d="M175 325 Q200 340 225 325" fill="none" stroke="#c47870" stroke-width="3" stroke-linecap="round"/>
+        <path d="M178 325 Q200 318 222 325" fill="none" stroke="#d49088" stroke-width="2"/>
+        <!-- cheeks -->
+        <ellipse cx="145" cy="290" rx="18" ry="10" fill="#e8b0a0" opacity="0.35"/>
+        <ellipse cx="255" cy="290" rx="18" ry="10" fill="#e8b0a0" opacity="0.35"/>
+      </svg>
+    </div>
+    <button class="cta" type="button">ONA</button>
+  </div>
+  <div class="panel">
+    <div class="panel-bg" style="background:linear-gradient(180deg,#e8dcc8 0%,#ddd0bc 50%,#d0c4b0 100%)">
+      <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="560" fill="#ddd0bc"/>
+        <!-- neck -->
+        <ellipse cx="200" cy="400" rx="50" ry="35" fill="#e0b890"/>
+        <!-- white shirt -->
+        <path d="M90 460 Q110 400 150 385 L200 400 L250 385 Q290 400 310 460 L330 560 L70 560 Z" fill="#f5f5f5"/>
+        <path d="M185 400 L200 480 L215 400" fill="#eee"/>
+        <path d="M150 385 Q175 410 185 400" fill="#f8f8f8"/>
+        <path d="M250 385 Q225 410 215 400" fill="#f0f0f0"/>
+        <!-- collar -->
+        <path d="M155 390 L200 420 L245 390 L250 385 L200 410 L150 385 Z" fill="#fff" stroke="#e8e8e8" stroke-width="1"/>
+        <!-- face -->
+        <ellipse cx="200" cy="240" rx="92" ry="110" fill="#e2ba92"/>
+        <!-- ears -->
+        <ellipse cx="108" cy="250" rx="18" ry="28" fill="#dcb088"/>
+        <ellipse cx="292" cy="250" rx="18" ry="28" fill="#dcb088"/>
+        <!-- hair -->
+        <path d="M110 220 Q100 130 145 85 Q185 50 200 52 Q230 48 270 90 Q305 140 290 220 Q295 180 200 170 Q110 180 110 220" fill="#5c4030"/>
+        <path d="M115 200 Q120 140 160 110 Q200 90 245 115 Q280 145 285 205" fill="none" stroke="#4a3428" stroke-width="2" opacity="0.3"/>
+        <!-- hair sides short -->
+        <path d="M110 220 Q105 280 115 320 Q120 280 125 240 Z" fill="#5c4030"/>
+        <path d="M290 220 Q295 280 285 320 Q280 280 275 240 Z" fill="#5c4030"/>
+        <!-- forehead -->
+        <ellipse cx="200" cy="195" rx="75" ry="50" fill="#e4bc94"/>
+        <!-- eyebrows -->
+        <path d="M140 220 Q160 208 180 220" fill="none" stroke="#4a3420" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M220 220 Q240 208 260 220" fill="none" stroke="#4a3420" stroke-width="3.5" stroke-linecap="round"/>
+        <!-- glasses -->
+        <rect x="125" y="232" width="58" height="42" rx="8" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+        <rect x="217" y="232" width="58" height="42" rx="8" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+        <path d="M183 250 L217 250" stroke="#1a1a1a" stroke-width="4"/>
+        <path d="M125 248 L108 242" stroke="#1a1a1a" stroke-width="3.5"/>
+        <path d="M275 248 L292 242" stroke="#1a1a1a" stroke-width="3.5"/>
+        <!-- eyes behind glasses -->
+        <ellipse cx="154" cy="252" rx="12" ry="8" fill="#fff"/>
+        <ellipse cx="246" cy="252" rx="12" ry="8" fill="#fff"/>
+        <ellipse cx="155" cy="253" rx="6.5" ry="6.5" fill="#6b5344"/>
+        <ellipse cx="247" cy="253" rx="6.5" ry="6.5" fill="#6b5344"/>
+        <circle cx="156" cy="252" r="2.8" fill="#1a1008"/>
+        <circle cx="248" cy="252" r="2.8" fill="#1a1008"/>
+        <circle cx="153" cy="250" r="1.2" fill="#fff"/>
+        <circle cx="245" cy="250" r="1.2" fill="#fff"/>
+        <!-- nose -->
+        <path d="M200 255 Q192 290 200 300 Q208 290 200 255" fill="#d8ae88"/>
+        <path d="M200 270 Q193 292 200 298" fill="none" stroke="#c9a078" stroke-width="1.5"/>
+        <!-- stubble / beard -->
+        <ellipse cx="200" cy="340" rx="70" ry="45" fill="#c4a078" opacity="0.5"/>
+        <path d="M135 310 Q140 360 170 375 Q200 385 230 375 Q260 360 265 310" fill="#b89870" opacity="0.35"/>
+        <!-- denser stubble dots suggestion via pattern -->
+        <ellipse cx="200" cy="345" rx="55" ry="35" fill="#a88860" opacity="0.2"/>
+        <!-- mouth slight smile -->
+        <path d="M170 330 Q200 348 230 330" fill="none" stroke="#b07060" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- chin -->
+        <ellipse cx="200" cy="360" rx="30" ry="18" fill="#deb690" opacity="0.5"/>
+      </svg>
+    </div>
+    <button class="cta" type="button">ON</button>
+  </div>
+  <div class="panel">
+    <div class="panel-bg" style="background:linear-gradient(180deg,#e5d5c0 0%,#dcccb8 45%,#d0c0a8 100%)">
+      <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <rect width="400" height="560" fill="#dcccb8"/>
+        <!-- neck -->
+        <ellipse cx="200" cy="400" rx="45" ry="30" fill="#f0d0b0"/>
+        <!-- striped shirt -->
+        <path d="M85 450 Q110 395 155 380 L200 395 L245 380 Q290 395 315 450 L340 560 L60 560 Z" fill="#f8f8f8"/>
+        <!-- horizontal stripes -->
+        <clipPath id="shirtClip"><path d="M85 450 Q110 395 155 380 L200 395 L245 380 Q290 395 315 450 L340 560 L60 560 Z"/></clipPath>
+        <g clip-path="url(#shirtClip)">
+          <rect x="60" y="410" width="280" height="14" fill="#2a2a2a"/>
+          <rect x="60" y="438" width="280" height="14" fill="#2a2a2a"/>
+          <rect x="60" y="466" width="280" height="14" fill="#2a2a2a"/>
+          <rect x="60" y="494" width="280" height="14" fill="#2a2a2a"/>
+          <rect x="60" y="522" width="280" height="14" fill="#2a2a2a"/>
+          <rect x="60" y="550" width="280" height="14" fill="#2a2a2a"/>
+        </g>
+        <!-- face -->
+        <ellipse cx="200" cy="245" rx="100" ry="118" fill="#f2d2b4"/>
+        <!-- ears -->
+        <ellipse cx="100" cy="255" rx="16" ry="24" fill="#eec8a8"/>
+        <ellipse cx="300" cy="255" rx="16" ry="24" fill="#eec8a8"/>
+        <!-- long hair -->
+        <path d="M95 200 Q80 100 140 55 Q190 25 200 28 Q230 22 290 60 Q330 110 305 210 Q320 300 315 400 Q310 480 290 530 Q270 500 265 450 Q270 350 275 280 Q280 220 270 180 Q250 120 200 115 Q145 120 130 180 Q120 230 125 300 Q130 400 135 460 Q130 500 110 530 Q90 480 90 400 Q85 300 95 200" fill="#c4a070"/>
+        <!-- hair highlights -->
+        <path d="M150 80 Q180 50 220 55 Q200 70 170 100" fill="#d4b888" opacity="0.5"/>
+        <path d="M100 250 Q95 350 105 450" fill="none" stroke="#b89060" stroke-width="8" opacity="0.3"/>
+        <path d="M300 250 Q305 350 295 450" fill="none" stroke="#b89060" stroke-width="8" opacity="0.3"/>
+        <!-- face front over hair sides slightly -->
+        <ellipse cx="200" cy="250" rx="90" ry="108" fill="#f2d2b4"/>
+        <!-- hair framing -->
+        <path d="M110 180 Q105 280 120 380 Q130 320 135 250 Q138 200 125 170 Z" fill="#c4a070"/>
+        <path d="M290 180 Q295 280 280 380 Q270 320 265 250 Q262 200 275 170 Z" fill="#c4a070"/>
+        <!-- top hair over forehead -->
+        <path d="M120 200 Q140 120 200 110 Q265 120 280 200 Q255 145 200 140 Q145 145 120 200" fill="#c8a878"/>
+        <!-- eyebrows -->
+        <path d="M140 225 Q160 215 180 226" fill="none" stroke="#a08050" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M220 226 Q240 215 260 225" fill="none" stroke="#a08050" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- eyes big childlike -->
+        <ellipse cx="160" cy="255" rx="16" ry="12" fill="#fff"/>
+        <ellipse cx="240" cy="255" rx="16" ry="12" fill="#fff"/>
+        <ellipse cx="161" cy="256" rx="9" ry="9" fill="#6b8a6a"/>
+        <ellipse cx="241" cy="256" rx="9" ry="9" fill="#6b8a6a"/>
+        <circle cx="162" cy="255" r="4" fill="#1a2010"/>
+        <circle cx="242" cy="255" r="4" fill="#1a2010"/>
+        <circle cx="158" cy="252" r="2" fill="#fff"/>
+        <circle cx="238" cy="252" r="2" fill="#fff"/>
+        <!-- nose small -->
+        <path d="M200 265 Q195 290 200 295 Q205 290 200 265" fill="#e8c4a0"/>
+        <!-- big smile -->
+        <path d="M155 320 Q200 365 245 320" fill="#c45a5a"/>
+        <path d="M160 322 Q200 355 240 322" fill="#fff"/>
+        <path d="M165 322 Q200 348 235 322" fill="none" stroke="#e8a0a0" stroke-width="1"/>
+        <!-- teeth line -->
+        <line x1="170" y1="330" x2="230" y2="330" stroke="#e0e0e0" stroke-width="1"/>
+        <!-- cheeks rosy -->
+        <ellipse cx="130" cy="295" rx="22" ry="14" fill="#f0a090" opacity="0.4"/>
+        <ellipse cx="270" cy="295" rx="22" ry="14" fill="#f0a090" opacity="0.4"/>
+      </svg>
+    </div>
+    <button class="cta" type="button">DZIECKO</button>
+  </div>
+</main>
+</body>
+</html>

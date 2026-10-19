@@ -1,0 +1,17 @@
+{
+ "id": "T090",
+ "name": "Non-uniform logo resizing",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.85,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 5525,
+ "gen_seconds": 21.9,
+ "error": ""
+}

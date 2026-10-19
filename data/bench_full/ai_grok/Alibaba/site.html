@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alibaba.com - Global trade starts here.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:#333;background:#fff;font-size:14px;line-height:1.4;}
+a{text-decoration:none;color:inherit;}
+.top-bar{background:#fff;border-bottom:1px solid #e8e8e8;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#666;}
+.top-left{display:flex;align-items:center;gap:28px;}
+.logo-wrap{display:flex;align-items:center;gap:6px;}
+.logo-svg{height:32px;width:auto;}
+.logo-tag{font-size:10px;color:#999;margin-left:2px;line-height:1.2;}
+.top-nav{display:flex;gap:20px;align-items:center;}
+.top-nav a{color:#333;font-size:13px;display:flex;align-items:center;gap:4px;}
+.top-nav a:hover{color:#ff6a00;}
+.caret{display:inline-block;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid #666;margin-left:3px;vertical-align:middle;}
+.top-right{display:flex;align-items:center;gap:8px;font-size:12px;color:#666;}
+.top-right a{color:#666;}
+.top-right a:hover{color:#ff6a00;}
+.sep{color:#ddd;margin:0 4px;}
+.main-header{background:#fff;padding:12px 24px;display:flex;align-items:center;gap:16px;border-bottom:1px solid #f0f0f0;}
+.categories-btn{display:flex;align-items:center;gap:8px;padding:8px 12px;border:none;background:transparent;cursor:pointer;font-size:14px;color:#333;white-space:nowrap;}
+.hamburger{display:flex;flex-direction:column;gap:3px;}
+.hamburger span{display:block;width:16px;height:2px;background:#333;}
+.search-box{flex:1;display:flex;align-items:stretch;max-width:720px;border:2px solid #ff6a00;border-radius:4px;overflow:visible;position:relative;height:42px;}
+.search-type{display:flex;align-items:center;padding:0 12px;background:#fff;border-right:1px solid #eee;font-size:13px;color:#333;white-space:nowrap;cursor:pointer;gap:4px;}
+.search-input-wrap{flex:1;display:flex;align-items:center;position:relative;}
+.search-input-wrap input{width:100%;border:none;outline:none;padding:0 12px;font-size:13px;height:100%;}
+.search-input-wrap input::placeholder{color:#bbb;}
+.cam-icon{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:22px;height:22px;opacity:0.55;cursor:pointer;}
+.search-btn{background:#ff6a00;color:#fff;border:none;padding:0 28px;font-size:16px;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:6px;border-radius:0 2px 2px 0;}
+.search-btn:hover{background:#e55f00;}
+.new-badge{position:absolute;top:-10px;right:70px;background:#00a854;color:#fff;font-size:10px;font-weight:700;padding:1px 6px;border-radius:2px;z-index:2;}
+.header-actions{display:flex;align-items:center;gap:20px;margin-left:auto;}
+.ha-item{display:flex;align-items:center;gap:6px;font-size:12px;color:#666;cursor:pointer;}
+.ha-item:hover{color:#ff6a00;}
+.ha-item .ha-text{display:flex;flex-direction:column;line-height:1.3;}
+.ha-item .ha-text strong{color:#333;font-weight:500;}
+.ha-icon{width:28px;height:28px;flex-shrink:0;}
+.hero{position:relative;background:linear-gradient(135deg,#1a237e 0%,#283593 15%,#1565c0 35%,#0277bd 50%,#6a1b9a 75%,#4a148c 100%);overflow:hidden;min-height:480px;padding:40px 48px 60px;}
+.hero::before{content:"";position:absolute;inset:0;background:
+radial-gradient(ellipse 80% 60% at 70% 40%,rgba(0,200,255,0.35) 0%,transparent 50%),
+radial-gradient(ellipse 50% 80% at 90% 20%,rgba(255,100,200,0.3) 0%,transparent 45%),
+radial-gradient(ellipse 60% 50% at 40% 80%,rgba(100,50,255,0.4) 0%,transparent 50%),
+linear-gradient(120deg,transparent 30%,rgba(255,255,255,0.08) 45%,transparent 60%),
+linear-gradient(60deg,transparent 40%,rgba(0,255,255,0.1) 55%,transparent 70%);
+pointer-events:none;}
+.hero-streaks{position:absolute;inset:0;overflow:hidden;pointer-events:none;}
+.hero-streaks span{position:absolute;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.5),transparent);transform-origin:left center;}
+.hero-streaks span:nth-child(1){width:60%;top:20%;left:10%;transform:rotate(-15deg);opacity:0.6;}
+.hero-streaks span:nth-child(2){width:80%;top:45%;left:0;transform:rotate(-12deg);opacity:0.4;}
+.hero-streaks span:nth-child(3){width:50%;top:70%;left:20%;transform:rotate(-18deg);opacity:0.5;}
+.hero-streaks span:nth-child(4){width:70%;top:30%;left:30%;transform:rotate(8deg);opacity:0.3;background:linear-gradient(90deg,transparent,rgba(100,200,255,0.6),transparent);}
+.hero-content{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;max-width:1200px;}
+.hero-left{flex:1;max-width:560px;padding-top:10px;}
+.march-expo{display:inline-block;background:linear-gradient(180deg,#ff8f00,#ff6a00);color:#fff;font-weight:800;font-size:18px;padding:14px 18px;border-radius:4px;text-align:center;line-height:1.15;margin-bottom:28px;box-shadow:0 4px 12px rgba(255,106,0,0.4);letter-spacing:0.5px;}
+.march-expo small{display:block;font-size:11px;font-weight:600;letter-spacing:2px;opacity:0.95;}
+.hero-title{color:#fff;font-size:42px;font-weight:400;line-height:1.2;margin-bottom:8px;text-shadow:0 2px 8px rgba(0,0,0,0.2);}
+.hero-title strong{font-weight:700;font-size:46px;display:block;margin-top:4px;}
+.app-badges{display:flex;align-items:center;gap:12px;margin:28px 0 20px;flex-wrap:wrap;}
+.store-btn{display:inline-flex;align-items:center;gap:8px;background:#000;color:#fff;padding:8px 14px;border-radius:6px;font-size:11px;line-height:1.2;min-width:140px;}
+.store-btn .store-label{font-size:9px;opacity:0.85;}
+.store-btn .store-name{font-size:15px;font-weight:600;}
+.qr-box{width:72px;height:72px;background:#fff;padding:4px;border-radius:2px;display:flex;align-items:center;justify-content:center;}
+.qr-svg{width:64px;height:64px;}
+.get-link{color:rgba(255,255,255,0.85);font-size:14px;margin:16px 0 10px;cursor:pointer;}
+.get-link:hover{color:#fff;text-decoration:underline;}
+.download-form{display:flex;align-items:center;gap:0;margin-top:8px;flex-wrap:wrap;}
+.email-input{padding:10px 14px;border:none;border-radius:2px 0 0 2px;font-size:13px;width:200px;outline:none;height:40px;}
+.slide-verify{display:flex;align-items:center;height:40px;background:#e8e8e8;border-radius:0 2px 2px 0;overflow:hidden;width:260px;}
+.slide-arrow{background:#f5f5f5;height:100%;width:42px;display:flex;align-items:center;justify-content:center;border-right:1px solid #ddd;cursor:pointer;color:#999;font-size:16px;font-weight:700;}
+.slide-text{flex:1;text-align:center;color:#999;font-size:13px;user-select:none;}
+.hero-phones{position:relative;width:480px;height:420px;flex-shrink:0;margin-right:20px;}
+.phone{position:absolute;background:#1a1a1a;border-radius:28px;border:3px solid #2a2a2a;box-shadow:0 20px 50px rgba(0,0,0,0.45),inset 0 0 0 2px #444;overflow:hidden;}
+.phone-screen{background:linear-gradient(180deg,#1e3a8a,#312e81);width:100%;height:100%;position:relative;overflow:hidden;}
+.phone-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:40%;height:18px;background:#1a1a1a;border-radius:0 0 12px 12px;z-index:5;}
+.phone-status{display:flex;justify-content:space-between;padding:6px 14px 2px;font-size:9px;color:#fff;opacity:0.9;}
+.phone-a{width:200px;height:400px;right:160px;top:30px;transform:rotate(-8deg);z-index:2;}
+.phone-b{width:210px;height:420px;right:0;top:10px;transform:rotate(6deg);z-index:3;}
+.supplier-badge{position:absolute;top:0;right:40px;background:rgba(60,60,80,0.85);color:#fff;font-size:11px;padding:6px 12px;border-radius:3px;z-index:10;backdrop-filter:blur(4px);}
+.ph-header{background:linear-gradient(90deg,#ff6a00,#ff8f00);padding:8px 10px;color:#fff;font-size:10px;font-weight:600;}
+.ph-tabs{display:flex;gap:4px;padding:6px 8px;font-size:8px;color:rgba(255,255,255,0.8);flex-wrap:wrap;}
+.ph-tabs span{padding:2px 6px;background:rgba(255,255,255,0.15);border-radius:10px;}
+.ph-tabs span.active{background:#fff;color:#333;}
+.ph-card{margin:6px 8px;background:#fff;border-radius:6px;padding:6px;font-size:8px;color:#333;}
+.ph-card-row{display:flex;gap:4px;margin-top:4px;}
+.ph-prod{flex:1;background:#f5f5f5;border-radius:4px;padding:4px;text-align:center;}
+.ph-prod-img{height:36px;background:linear-gradient(135deg,#ddd,#eee);border-radius:3px;margin-bottom:3px;display:flex;align-items:center;justify-content:center;}
+.ph-price{color:#ff6a00;font-weight:700;font-size:9px;}
+.ph-off{color:#e53935;font-size:7px;}
+.ph-banner{margin:6px 8px;background:linear-gradient(135deg,#1565c0,#6a1b9a);border-radius:6px;padding:10px;color:#fff;font-size:9px;text-align:center;}
+.ph-banner strong{display:block;font-size:11px;margin:4px 0;}
+.ph-deal-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0 8px 8px;}
+.bottom-section{background:#fff;padding:50px 48px 80px;display:flex;align-items:center;gap:60px;max-width:1200px;margin:0 auto;position:relative;}
+.bottom-phone{width:220px;height:380px;background:#1a1a1a;border-radius:28px;border:3px solid #333;box-shadow:0 12px 40px rgba(0,0,0,0.2);overflow:hidden;flex-shrink:0;position:relative;}
+.bp-screen{background:#f0f2f5;height:100%;padding-top:24px;}
+.bp-status{display:flex;justify-content:space-between;padding:0 12px;font-size:9px;color:#333;margin-bottom:8px;}
+.bp-chat{background:#fff;margin:8px;border-radius:8px;padding:10px;font-size:10px;box-shadow:0 1px 3px rgba(0,0,0,0.08);}
+.bp-chat-head{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-weight:600;font-size:11px;}
+.bp-avatar{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#ff6a00,#ffb74d);}
+.bp-msg{background:#e3f2fd;padding:6px 8px;border-radius:6px;margin:4px 0;font-size:9px;color:#555;}
+.bp-msg.me{background:#fff3e0;margin-left:20px;}
+.bp-translate{background:#fff;margin:8px;border-radius:8px;padding:8px;border:1px solid #e0e0e0;}
+.bp-translate-title{font-size:10px;font-weight:600;color:#1565c0;margin-bottom:4px;}
+.bp-translate p{font-size:8px;color:#888;line-height:1.4;}
+.bottom-text h2{font-size:36px;font-weight:700;color:#333;line-height:1.25;margin-bottom:24px;}
+.bottom-text ul{list-style:none;}
+.bottom-text li{font-size:16px;color:#555;padding:6px 0;display:flex;align-items:center;gap:10px;}
+.bottom-text li::before{content:"";width:8px;height:8px;background:#ff6a00;border-radius:50%;flex-shrink:0;}
+.dots{position:absolute;bottom:-30px;left:50%;transform:translateX(-50%);display:flex;gap:8px;}
+.dots span{width:8px;height:8px;border-radius:50%;background:#ddd;}
+.dots span.active{background:#ff6a00;}
+.floating-box{position:absolute;bottom:200px;left:50%;transform:translateX(-30%);width:100px;height:100px;border:1px solid #e0e0e0;background:rgba(255,255,255,0.9);z-index:1;}
+@media(max-width:960px){
+.hero-phones{display:none;}
+.hero-title{font-size:32px;}
+.hero-title strong{font-size:36px;}
+.top-nav{display:none;}
+.bottom-section{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <div class="top-left">
+    <div class="logo-wrap">
+      <svg class="logo-svg" viewBox="0 0 240 48" xmlns="http://www.w3.org/2000/svg">
+        <path d="M28 8c-2 6-8 14-14 20l6 2c4-6 10-14 12-20h-4z" fill="#ff6a00"/>
+        <path d="M8 30c8-2 18-4 28-2-2 4-6 8-12 12-6-4-12-8-16-10z" fill="#ff6a00"/>
+        <circle cx="14" cy="14" r="5" fill="none" stroke="#ff6a00" stroke-width="2.5"/>
+        <text x="48" y="28" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#ff6a00">Alibaba.com</text>
+        <text x="48" y="42" font-family="Arial,Helvetica,sans-serif" font-size="8" fill="#999">Global trade starts here.</text>
+      </svg>
+    </div>
+    <nav class="top-nav">
+      <a href="#">Sourcing Solutions <span class="caret"></span></a>
+      <a href="#">Services &amp; Membership <span class="caret"></span></a>
+      <a href="#">Help &amp; Community <span class="caret"></span></a>
+    </nav>
+  </div>
+  <div class="top-right">
+    <a href="#">One Request, Multiple Quotes</a>
+    <span class="sep">|</span>
+    <a href="#">Get the App</a>
+  </div>
+</div>
+
+<div class="main-header">
+  <button class="categories-btn">
+    <div class="hamburger"><span></span><span></span><span></span></div>
+    Categories <span class="caret"></span>
+  </button>
+  <div class="search-box">
+    <span class="new-badge">NEW</span>
+    <div class="search-type">Products <span class="caret"></span></div>
+    <div class="search-input-wrap">
+      <input type="text" placeholder="What are you looking for...">
+      <svg class="cam-icon" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M7 6l1.5-3h7L17 6"/></svg>
+    </div>
+    <button class="search-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>
+      Search
+    </button>
+  </div>
+  <div class="header-actions">
+    <div class="ha-item">
+      <svg class="ha-icon" viewBox="0 0 48 48"><circle cx="24" cy="16" r="8" fill="none" stroke="#666" stroke-width="2.5"/><path d="M8 40c0-8 7-14 16-14s16 6 16 14" fill="none" stroke="#666" stroke-width="2.5"/></svg>
+      <div class="ha-text"><span>Sign In <span style="color:#ddd">|</span> Join Free</span><strong>My Alibaba</strong></div>
+    </div>
+    <div class="ha-item">
+      <svg class="ha-icon" viewBox="0 0 48 48"><rect x="10" y="14" width="28" height="24" rx="2" fill="none" stroke="#666" stroke-width="2.5"/><path d="M16 14v-2a8 8 0 0 1 16 0v2" fill="none" stroke="#666" stroke-width="2.5"/><text x="24" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#666">$</text></svg>
+      <div class="ha-text"><strong>Order</strong><span>Protection</span></div>
+    </div>
+    <div class="ha-item">
+      <svg class="ha-icon" viewBox="0 0 48 48"><path d="M24 40s-14-9-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 9-14 18-14 18z" fill="none" stroke="#666" stroke-width="2.5"/><circle cx="36" cy="12" r="8" fill="#999"/><text x="36" y="16" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">0</text></svg>
+      <div class="ha-text"><strong>Favorites</strong></div>
+    </div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="hero-streaks"><span></span><span></span><span></span><span></span></div>
+  <div class="supplier-badge">Alibaba Supplier App</div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="march-expo">MARCH<br>EXPO</div>
+      <h1 class="hero-title">Take your business on the go<br><strong>with the Alibaba.com App</strong></h1>
+      <div class="app-badges">
+        <a class="store-btn" href="#">
+          <svg width="20" height="24" viewBox="0 0 20 24"><path d="M16.5 12.5c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.3 2.5 1.3-.1 1.8-.8 3.4-.8s2 .8 3.4.8 2.3-1.2 3.1-2.4c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.8 4.2c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3 1.6-.7.8-1.3 2.1-1.1 3.3 1.2.1 2.4-.6 3-1.6z" fill="#fff"/></svg>
+          <div><div class="store-label">Download on the</div><div class="store-name">App Store</div></div>
+        </a>
+        <a class="store-btn" href="#">
+          <svg width="20" height="22" viewBox="0 0 20 22"><path d="M1 1.5l10 9.5L1 20.5V1.5z" fill="#4285F4"/><path d="M1 1.5L11 11l5.5-3L4 0 1 1.5z" fill="#EA4335"/><path d="M1 20.5L11 11l5.5 3L4 22l-3-1.5z" fill="#34A853"/><path d="M16.5 8L11 11l5.5 3L19 12.2c.7-.4.7-1.5 0-2L16.5 8z" fill="#FBBC05"/></svg>
+          <div><div class="store-label">Android App on</div><div class="store-name">Google play</div></div>
+        </a>
+        <div class="qr-box">
+          <svg class="qr-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <rect width="64" height="64" fill="#fff"/>
+            <g fill="#000">
+              <rect x="4" y="4" width="22" height="22"/>
+              <rect x="8" y="8" width="14" height="14" fill="#fff"/>
+              <rect x="11" y="11" width="8" height="8"/>
+              <rect x="38" y="4" width="22" height="22"/>
+              <rect x="42" y="8" width="14" height="14" fill="#fff"/>
+              <rect x="45" y="11" width="8" height="8"/>
+              <rect x="4" y="38" width="22" height="22"/>
+              <rect x="8" y="42" width="14" height="14" fill="#fff"/>
+              <rect x="11" y="45" width="8" height="8"/>
+              <rect x="30" y="4" width="4" height="4"/><rect x="30" y="12" width="4" height="4"/>
+              <rect x="30" y="20" width="4" height="4"/><rect x="4" y="30" width="4" height="4"/>
+              <rect x="12" y="30" width="4" height="4"/><rect x="20" y="30" width="4" height="4"/>
+              <rect x="28" y="28" width="4" height="4"/><rect x="34" y="30" width="4" height="4"/>
+              <rect x="40" y="28" width="4" height="4"/><rect x="46" y="30" width="4" height="4"/>
+              <rect x="52" y="28" width="4" height="4"/><rect x="58" y="30" width="4" height="4"/>
+              <rect x="30" y="36" width="4" height="4"/><rect x="36" y="36" width="4" height="4"/>
+              <rect x="42" y="36" width="4" height="4"/><rect x="48" y="38" width="4" height="4"/>
+              <rect x="54" y="36" width="6" height="6"/><rect x="30" y="42" width="4" height="4"/>
+              <rect x="38" y="44" width="6" height="6"/><rect x="48" y="44" width="4" height="4"/>
+              <rect x="54" y="46" width="4" height="4"/><rect x="30" y="50" width="6" height="6"/>
+              <rect x="40" y="52" width="4" height="4"/><rect x="48" y="52" width="8" height="4"/>
+              <rect x="58" y="52" width="2" height="8"/><rect x="36" y="58" width="8" height="2"/>
+              <rect x="48" y="58" width="4" height="2"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="get-link">Get download link</div>
+      <div class="download-form">
+        <input class="email-input" type="text" placeholder="Email address">
+        <div class="slide-verify">
+          <div class="slide-arrow">&gt;&gt;</div>
+          <div class="slide-text">Please slide to verify</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-phones">
+      <div class="phone phone-a">
+        <div class="phone-screen">
+          <div class="phone-notch"></div>
+          <div class="phone-status"><span>14:13</span><span>▮▮▮ 4G</span></div>
+          <div class="ph-header" style="background:linear-gradient(90deg,#e65100,#ff6a00);margin-top:4px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:9px;">← preheating</span>
+              <span style="font-size:8px;opacity:0.8;">4-31</span>
+            </div>
+          </div>
+          <div class="ph-banner" style="margin-top:8px;">
+            <div style="font-size:8px;opacity:0.9;">MARCH EXPO</div>
+            <strong>Discover<br>New Opportunities</strong>
+            <div style="margin-top:6px;display:flex;justify-content:center;gap:4px;">
+              <span style="background:rgba(0,0,0,0.3);padding:2px 5px;border-radius:2px;font-size:8px;">01</span>
+              <span style="background:rgba(0,0,0,0.3);padding:2px 5px;border-radius:2px;font-size:8px;">01</span>
+              <span style="background:rgba(0,0,0,0.3);padding:2px 5px;border-radius:2px;font-size:8px;">43</span>
+              <span style="background:rgba(0,0,0,0.3);padding:2px 5px;border-radius:2px;font-size:8px;">52</span>
+            </div>
+          </div>
+          <div class="ph-card">
+            <div style="font-weight:600;font-size:9px;margin-bottom:4px;">Discover New Trendy Products</div>
+            <div style="color:#888;font-size:7px;">cutting-edge products for you</div>
+            <div class="ph-card-row">
+              <div class="ph-prod"><div class="ph-prod-img"><svg width="24" height="20" viewBox="0 0 24 20"><rect x="2" y="4" width="20" height="12" rx="1" fill="#bbb"/><circle cx="12" cy="10" r="3" fill="#999"/></svg></div></div>
+              <div class="ph-prod"><div class="ph-prod-img"><svg width="24" height="20" viewBox="0 0 24 20"><ellipse cx="12" cy="10" rx="8" ry="6" fill="#ccc"/></svg></div></div>
+            </div>
+          </div>
+          <div class="ph-card" style="background:linear-gradient(135deg,#1565c0,#0d47a1);color:#fff;">
+            <div style="font-size:8px;">Discover New Trendy Products</div>
+          </div>
+        </div>
+      </div>
+      <div class="phone phone-b">
+        <div class="phone-screen" style="background:linear-gradient(180deg,#0d47a1,#1a237e);">
+          <div class="phone-notch"></div>
+          <div class="phone-status"><span>14:16</span><span>▮▮▮ 4G</span></div>
+          <div style="padding:6px 10px;color:#fff;">
+            <div style="font-size:11px;font-weight:700;letter-spacing:1px;">WEEKLY DEALS</div>
+          </div>
+          <div class="ph-tabs">
+            <span class="active">Bags &amp; Shoes</span>
+            <span>All Deals</span>
+            <span>Electronics</span>
+            <span>Apparel</span>
+          </div>
+          <div style="display:flex;gap:3px;padding:2px 8px;font-size:7px;color:#fff;">
+            <span style="background:rgba(0,0,0,0.35);padding:1px 4px;border-radius:2px;">01</span>
+            <span style="background:rgba(0,0,0,0.35);padding:1px 4px;border-radius:2px;">01</span>
+            <span style="background:rgba(0,0,0,0.35);padding:1px 4px;border-radius:2px;">43</span>
+            <span style="background:rgba(0,0,0,0.35);padding:1px 4px;border-radius:2px;">02</span>
+          </div>
+          <div class="ph-deal-grid" style="margin-top:6px;">
+            <div class="ph-prod" style="background:#fff;">
+              <div class="ph-prod-img" style="height:48px;background:linear-gradient(135deg,#e0e0e0,#f5f5f5);">
+                <svg width="32" height="28" viewBox="0 0 32 28"><rect x="4" y="8" width="24" height="14" rx="2" fill="#999"/><path d="M10 8V6a6 6 0 0 1 12 0v2" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+              </div>
+              <div class="ph-price">US $1.39</div>
+              <div class="ph-off">10% OFF</div>
+            </div>
+            <div class="ph-prod" style="background:#fff;">
+              <div class="ph-prod-img" style="height:48px;background:linear-gradient(135deg,#e8e8e8,#fafafa);">
+                <svg width="32" height="28" viewBox="0 0 32 28"><path d="M6 18c0-6 4-12 10-12s10 6 10 12" fill="none" stroke="#888" stroke-width="2"/><ellipse cx="16" cy="20" rx="10" ry="4" fill="#aaa"/></svg>
+              </div>
+              <div class="ph-price">US $7.70</div>
+              <div class="ph-off">10% OFF</div>
+            </div>
+            <div class="ph-prod" style="background:#fff;">
+              <div class="ph-prod-img" style="height:48px;background:linear-gradient(135deg,#ddd,#eee);">
+                <svg width="28" height="28" viewBox="0 0 28 28"><rect x="6" y="4" width="16" height="20" rx="2" fill="#777"/><rect x="10" y="8" width="8" height="6" fill="#bbb"/></svg>
+              </div>
+              <div class="ph-price">US $5.60</div>
+              <div class="ph-off">30% OFF</div>
+            </div>
+            <div class="ph-prod" style="background:#fff;">
+              <div class="ph-prod-img" style="height:48px;background:linear-gradient(135deg,#e0e0e0,#f0f0f0);">
+                <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10" fill="#ccc"/><circle cx="14" cy="14" r="4" fill="#999"/></svg>
+              </div>
+              <div class="ph-price">US $...</div>
+            </div>
+          </div>
+          <div style="padding:4px 8px;display:flex;gap:6px;font-size:7px;color:rgba(255,255,255,0.7);">
+            <span style="color:#ff6a00;font-weight:600;">Best Seller</span>
+            <span>Popular</span>
+            <span>Recommend</span>
+          </div>
+          <div class="ph-card" style="display:flex;gap:6px;align-items:flex-start;">
+            <div style="width:50px;height:50px;background:linear-gradient(135deg,#c4a35a,#8d6e3a);border-radius:4px;flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+              <svg width="30" height="30" viewBox="0 0 30 30"><rect x="5" y="10" width="20" height="14" rx="2" fill="#5d4037"/><path d="M10 10V8a5 5 0 0 1 10 0v2" stroke="#5d4037" fill="none" stroke-width="1.5"/></svg>
+            </div>
+            <div style="flex:1;">
+              <div style="font-size:8px;font-weight:600;">Subcategory</div>
+              <div style="font-size:7px;color:#888;">All Under US$7.99</div>
+              <div style="font-size:7px;color:#aaa;margin-top:2px;">Backpacks · Handbags · Shoes</div>
+              <div class="ph-price" style="margin-top:2px;">US $7.70 <span class="ph-off">30% OFF</span></div>
+              <div style="font-size:6px;color:#4caf50;margin-top:1px;">Free Shipping to U.S.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bottom-section">
+  <div class="bottom-phone">
+    <div class="bp-screen">
+      <div class="bp-status"><span>← Hank zhao</span><span>17:13</span></div>
+      <div class="bp-chat">
+        <div class="bp-chat-head">
+          <div class="bp-avatar"></div>
+          <span>Hank zhao</span>
+        </div>
+        <div style="font-size:8px;color:#999;margin-bottom:4px;">Original International Edition Xiaomi Amazfit...</div>
+        <div style="font-size:8px;color:#ff6a00;">US $ 30 - 42 / Piece</div>
+      </div>
+      <div class="bp-chat">
+        <div class="bp-msg">Hello, I am interested in your products.</div>
+        <div class="bp-msg me">Thank you for your inquiry!</div>
+        <div class="bp-msg">Can you send me the catalog?</div>
+      </div>
+      <div class="bp-translate">
+        <div class="bp-translate-title">Real-Time Translation</div>
+        <p>You can try to translate inputted messages in real time on...</p>
+        <div style="margin-top:6px;background:#e3f2fd;padding:4px 6px;border-radius:4px;font-size:8px;color:#1565c0;">What else can I do for you?</div>
+      </div>
+    </div>
+  </div>
+  <div class="bottom-text">
+    <h2>Access to millions of products<br>anytime, anywhere</h2>
+    <ul>
+      <li>Keep in touch with the latest offers &amp; promotions</li>
+    </ul>
+  </div>
+</section>
+</body>
+</html>

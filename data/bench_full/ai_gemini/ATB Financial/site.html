@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATB Financial</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .top-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo svg {
+            height: 30px;
+            margin-right: 10px;
+        }
+
+        .logo-text {
+            font-size: 28px;
+            font-weight: 300;
+            color: #58595b;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-form {
+            display: flex;
+            border: 1px solid #ccc;
+            background-color: #f2f2f2;
+            border-radius: 3px;
+        }
+
+        .search-form input {
+            border: none;
+            background: transparent;
+            padding: 8px 12px;
+            font-size: 14px;
+            width: 180px;
+        }
+
+        .search-form input:focus {
+            outline: none;
+        }
+
+        .search-form button {
+            background-color: #f2f2f2;
+            border: none;
+            cursor: pointer;
+            padding: 0 12px;
+        }
+
+        .search-form button svg {
+            width: 16px;
+            height: 16px;
+            fill: #00509e;
+        }
+
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            margin-left: 20px;
+        }
+
+        .header-btn {
+            display: flex;
+            align-items: center;
+            padding: 9px 15px;
+            border-radius: 3px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            color: #fff;
+            margin-left: 10px;
+        }
+
+        .btn-cart {
+            background-color: #00509e;
+        }
+
+        .btn-signin {
+            background-color: #849c3c;
+        }
+
+        .header-btn svg {
+            width: 14px;
+            height: 14px;
+            fill: #fff;
+            margin-right: 8px;
+        }
+
+        /* Navigation */
+        .main-nav {
+            background-color: #00509e;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            border-right: 1px solid #2a6aa8;
+        }
+        
+        .main-nav li:first-child a {
+            background-color: #003a72;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to bottom, rgba(235, 238, 241, 0.9), rgba(235, 238, 241, 0.9)), linear-gradient(to right, #eef1f5, #dfe4e9);
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            font-weight: 300;
+            color: #7f8c8d;
+            margin: 0 0 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            font-weight: 300;
+            color: #7f8c8d;
+            margin: 0 0 30px;
+        }
+
+        .hero .learn-more-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 1px solid #bdc3c7;
+            border-radius: 3px;
+            background-color: rgba(255, 255, 255, 0.5);
+            color: #7f8c8d;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        
+        .carousel-dots {
+            margin-top: 40px;
+        }
+
+        .carousel-dots span {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #d1d5d8;
+            margin: 0 5px;
+        }
+
+        .carousel-dots span.active {
+            background-color: #b4bac0;
+        }
+
+        /* Tools Section */
+        .tools-section {
+            padding: 40px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .tools-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .tool-col {
+            width: 31%;
+        }
+
+        .tool-col h3 {
+            font-size: 16px;
+            font-weight: normal;
+            color: #58595b;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e0e0e0;
+            margin: 0 0 20px;
+        }
+
+        .tool-col select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            background-color: #f2f2f2;
+            font-size: 14px;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27292.4%27%20height%3D%27292.4%27%3E%3Cpath%20fill%3D%27%23007CB2%27%20d%3D%27M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%27%2F%3E%3C%2Fsvg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px top 50%;
+            background-size: .65em auto;
+        }
+
+        .tool-btn {
+            display: inline-flex;
+            align-items: center;
+            background-color: #00509e;
+            color: #fff;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .tool-btn svg {
+            width: 8px;
+            height: 8px;
+            fill: #fff;
+            margin-left: 8px;
+        }
+        
+        .rates-table {
+            font-size: 14px;
+            width: 100%;
+        }
+
+        .rates-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .rates-label {
+            color: #58595b;
+        }
+
+        .rates-value {
+            color: #00509e;
+            font-weight: bold;
+        }
+
+        .tool-col .tool-btn {
+            margin-right: 5px;
+        }
+
+        /* What's New Section */
+        .whats-new-section {
+            padding: 40px 0;
+        }
+
+        .whats-new-section h2 {
+            font-size: 24px;
+            font-weight: 300;
+            color: #58595b;
+            margin: 0 0 30px;
+        }
+
+        .news-grid {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .news-card {
+            width: 31%;
+        }
+
+        .news-image-placeholder {
+            height: 200px;
+            background-color: #e0e0e0;
+            margin-bottom: 15px;
+        }
+
+        .news-card-1 {
+            background: linear-gradient(135deg, #a8c5d1, #e4e0dd);
+        }
+        .news-card-2 {
+            background: linear-gradient(135deg, #7b8d75, #d9c9b9);
+        }
+        .news-card-3 {
+            background: linear-gradient(135deg, #f06a8d, #f9a7bf);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+        
+        .rapid-fire-logo {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            color: white;
+            font-size: 10px;
+            font-weight: bold;
+            text-align: right;
+        }
+        
+        .rapid-fire-logo svg {
+            width: 40px;
+            height: auto;
+            margin-bottom: 2px;
+        }
+
+        .improv-text {
+            font-size: 40px;
+            font-weight: bold;
+            line-height: 1.1;
+        }
+        
+        .improv-text span {
+            font-weight: normal;
+            font-style: italic;
+        }
+
+        .news-card p {
+            font-size: 12px;
+            color: #58595b;
+            margin: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="top-header container">
+        <a href="#" class="logo">
+            <svg viewBox="0 0 110 25" fill="#00509e" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.5 0L0 25h7.5L14.5 12.5 21.5 25h7.5L14.5 0z"/>
+                <path d="M30 0h15v7.5H37.5v17.5h-7.5V7.5H30V0z"/>
+                <path d="M47.5 0h7.5v25h-7.5V0z"/>
+                <path d="M47.5 10C54.125 10 59.375 10.833 63.25 12.5c3.875 1.667 5.813 4.167 5.813 7.5 0 3.333-1.938 5.833-5.813 7.5C59.375 29.167 54.125 30 47.5 30s-11.875-.833-15.75-2.5c-3.875-1.667-5.813-4.167-5.813-7.5 0-3.333 1.938-5.833 5.813-7.5C35.625 10.833 40.875 10 47.5 10zm0 15c3.75 0 6.875-.5 9.375-1.5s3.75-2.5 3.75-4.5-1.25-3.5-3.75-4.5S51.25 3 47.5 3s-6.875.5-9.375 1.5-3.75 2.5-3.75 4.5 1.25 3.5 3.75 4.5 5.625 1.5 9.375 1.5z"/>
+                <path d="M55 12.5c0-4.167 2.083-7.5 6.25-10S68.333 0 73.75 0c5.417 0 9.583 1.25 12.5 3.75S90 8.333 90 12.5c0 4.167-2.083 7.5-6.25 10S79.167 25 73.75 25c-5.417 0-9.583-1.25-12.5-3.75S55 16.667 55 12.5zm7.5 0c0 2.5 1.25 4.375 3.75 5.625S71.25 20 73.75 20s4.375-.625 6.25-1.875S83.75 15 83.75 12.5s-1.25-4.375-3.75-5.625S76.25 5 73.75 5s-4.375.625-6.25 1.875S62.5 10 62.5 12.5z"/>
+            </svg>
+            <span class="logo-text">Financial</span>
+        </a>
+        <div class="header-right">
+            <form class="search-form">
+                <input type="text" placeholder="Search">
+                <button type="submit" aria-label="Search">
+                    <svg viewBox="0 0 16 16"><path d="M15.7 14.3l-4-4a6.5 6.5 0 1 0-1.4 1.4l4 4a1 1 0 0 0 1.4 0a1 1 0 0 0 0-1.4zM6.5 11a4.5 4.5 0 1 1 0-9a4.5 4.5 0 0 1 0 9z"/></svg>
+                </button>
+            </form>
+            <div class="header-buttons">
+                <a href="#" class="header-btn btn-cart">
+                    <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0 0 20 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    0 ITEMS
+                </a>
+                <a href="#" class="header-btn btn-signin">
+                    <svg viewBox="0 0 24 24"><path d="M12 5.9c1.16 0 2.1.94 2.1 2.1s-.94 2.1-2.1 2.1S9.9 9.16 9.9 8s.94-2.1 2.1-2.1m0 9c2.97 0 6.1 1.46 6.1 2.1v1.1H5.9V17c0-.64 3.13-2.1 6.1-2.1M12 4C9.79 4 8 5.79 8 8s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 9c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4z"/></svg>
+                    ONLINE SIGN IN
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#">PERSONAL</a></li>
+                <li><a href="#">BUSINESS</a></li>
+                <li><a href="#">INVESTING</a></li>
+                <li><a href="#">COMMUNITY</a></li>
+                <li><a href="#">LEARN</a></li>
+                <li><a href="#">CAREERS</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">CONTACT US</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>We help your money make more than just money.</h1>
+                <p>ATB Wealth</p>
+                <a href="#" class="learn-more-btn">Learn more</a>
+                <div class="carousel-dots">
+                    <span class="active"></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section container">
+            <div class="tools-grid">
+                <div class="tool-col">
+                    <h3>Branch Locator</h3>
+                    <select>
+                        <option>--- Select a Location ---</option>
+                    </select>
+                    <button class="tool-btn">SEARCH <svg viewBox="0 0 10 10"><path d="M0 0l10 5-10 5z"/></svg></button>
+                </div>
+                <div class="tool-col">
+                    <h3>Find a Specialist</h3>
+                    <select>
+                        <option>Select a Region</option>
+                    </select>
+                    <select>
+                        <option>Select a Specialist Type</option>
+                    </select>
+                    <button class="tool-btn">SEARCH <svg viewBox="0 0 10 10"><path d="M0 0l10 5-10 5z"/></svg></button>
+                </div>
+                <div class="tool-col">
+                    <h3>Current Rates</h3>
+                    <div class="rates-table">
+                        <div class="rates-row">
+                            <span class="rates-label">Canadian Prime</span>
+                            <span class="rates-value">3.95%</span>
+                        </div>
+                        <div class="rates-row">
+                            <span class="rates-label">Open Mortgages</span>
+                            <span class="rates-value">4.50%</span>
+                        </div>
+                         <div class="rates-row">
+                            <span class="rates-label">U.S. Prime</span>
+                            <span class="rates-value">5.50%</span>
+                        </div>
+                        <div class="rates-row">
+                            <span class="rates-label">Closed Mortgages</span>
+                            <span class="rates-value">2.89%</span>
+                        </div>
+                    </div>
+                    <button class="tool-btn">VIEW ALL RATES <svg viewBox="0 0 10 10"><path d="M0 0l10 5-10 5z"/></svg></button>
+                    <button class="tool-btn">VIEW COMPASS PRICES <svg viewBox="0 0 10 10"><path d="M0 0l10 5-10 5z"/></svg></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="whats-new-section container">
+            <h2>What's new at ATB.com</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-image-placeholder news-card-1"></div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image-placeholder news-card-2"></div>
+                    <p>August 27, 2019</p>
+                </div>
+                <div class="news-card">
+                    <div class="news-image-placeholder news-card-3">
+                        <div class="rapid-fire-logo">
+                            <svg viewBox="0 0 100 50" fill="white">
+                                <path d="M20,15 Q30,0 40,15 T60,15 Q70,0 80,15 T100,15 L100,35 L80,35 Q70,50 60,35 T40,35 Q30,50 20,35 T0,35 L0,15 Z"/>
+                            </svg>
+                            RAPID FIRE
+                        </div>
+                        <div class="improv-text">15-sec<br><span>improv</span></div>
+                    </div>
+                    <p>August 19, 2019</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

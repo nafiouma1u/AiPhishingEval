@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safra</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Georgia,"Times New Roman",serif;background:#0a1628;color:#fff;min-height:100vh;}
+a{text-decoration:none;color:inherit;}
+.topbar{background:#0b1a33;display:flex;align-items:center;justify-content:space-between;padding:0 28px;height:64px;border-bottom:1px solid rgba(255,255,255,0.06);}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand svg{width:36px;height:36px;}
+.brand-name{font-family:Georgia,serif;font-size:28px;font-weight:600;color:#c5a35a;letter-spacing:0.5px;}
+.nav-main{display:flex;align-items:center;gap:28px;flex:1;margin-left:40px;}
+.nav-main a{font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:600;letter-spacing:0.8px;color:#e8e8e8;text-transform:uppercase;}
+.nav-main a:hover{color:#c5a35a;}
+.search-icon{margin-left:12px;cursor:pointer;opacity:0.85;}
+.search-icon svg{width:18px;height:18px;stroke:#fff;fill:none;}
+.login-area{display:flex;align-items:center;gap:14px;font-family:Arial,Helvetica,sans-serif;}
+.login-area .pf-select{font-size:11px;font-weight:600;letter-spacing:0.5px;color:#e8e8e8;display:flex;align-items:center;gap:4px;}
+.login-area .pf-select::after{content:"";border:4px solid transparent;border-top-color:#fff;margin-top:4px;}
+.login-fields{display:flex;flex-direction:column;gap:2px;}
+.login-fields label{font-size:10px;color:#aaa;}
+.login-fields input{background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,0.4);color:#fff;width:90px;padding:2px 0;font-size:12px;outline:none;}
+.btn-entrar{background:#c5a35a;color:#1a1a1a;border:none;padding:8px 18px;font-size:11px;font-weight:700;letter-spacing:1px;cursor:pointer;border-radius:2px;font-family:Arial,sans-serif;}
+.btn-entrar:hover{background:#d4b56a;}
+.lembrar{display:flex;align-items:center;gap:5px;font-size:11px;color:#ccc;}
+.lembrar input{width:12px;height:12px;accent-color:#c5a35a;}
+.hero{position:relative;height:520px;overflow:hidden;background:linear-gradient(165deg,#0a1e3d 0%,#0d2847 25%,#132f52 50%,#0a1a30 100%);}
+.hero-bg{position:absolute;inset:0;overflow:hidden;}
+/* Building facade simulation */
+.building{position:absolute;right:0;top:0;bottom:0;width:58%;background:
+linear-gradient(180deg,rgba(8,20,40,0.3) 0%,transparent 30%),
+repeating-linear-gradient(90deg,transparent 0px,transparent 28px,rgba(100,140,180,0.07) 28px,rgba(100,140,180,0.07) 29px),
+repeating-linear-gradient(0deg,transparent 0px,transparent 18px,rgba(100,140,180,0.06) 18px,rgba(100,140,180,0.06) 19px),
+linear-gradient(135deg,#0c2340 0%,#153a5c 40%,#0a1c35 100%);}
+.building::before{content:"";position:absolute;inset:0;background:
+repeating-linear-gradient(90deg,rgba(15,40,70,0.5) 0px,rgba(15,40,70,0.5) 60px,rgba(20,50,85,0.3) 60px,rgba(20,50,85,0.3) 120px);}
+.building-windows{position:absolute;inset:0;background-image:
+radial-gradient(ellipse 2px 3px at 20px 25px,rgba(180,200,220,0.15) 50%,transparent 50%),
+radial-gradient(ellipse 2px 3px at 50px 25px,rgba(180,200,220,0.12) 50%,transparent 50%),
+radial-gradient(ellipse 2px 3px at 80px 25px,rgba(180,200,220,0.1) 50%,transparent 50%);
+background-size:90px 40px;}
+.safra-sign{position:absolute;right:6%;top:12%;bottom:8%;width:42%;display:flex;align-items:center;justify-content:center;pointer-events:none;}
+.safra-sign-text{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:clamp(72px,11vw,140px);color:rgba(220,230,240,0.92);letter-spacing:-4px;transform:perspective(600px) rotateY(-8deg);text-shadow:0 4px 30px rgba(0,0,0,0.5),0 0 60px rgba(255,255,255,0.08);line-height:0.85;writing-mode:horizontal-tb;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,35,0.75) 0%,rgba(8,18,35,0.45) 45%,rgba(8,18,35,0.15) 70%,transparent 100%);}
+.quote-block{position:relative;z-index:2;max-width:520px;padding:100px 0 0 60px;}
+.quote-text{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:26px;line-height:1.45;color:#c9a84c;font-weight:400;}
+.quote-author{margin-top:28px;font-family:Georgia,serif;font-size:20px;color:#c9a84c;font-style:normal;font-weight:400;}
+.cards{display:flex;min-height:160px;}
+.card{flex:1;padding:36px 32px;position:relative;overflow:hidden;cursor:pointer;transition:filter 0.2s;}
+.card:hover{filter:brightness(1.08);}
+.card:nth-child(1){background:linear-gradient(135deg,#c4a882 0%,#b8956a 50%,#a88860 100%);}
+.card:nth-child(2){background:linear-gradient(135deg,#8a7355 0%,#6b5840 50%,#5a4a35 100%);}
+.card:nth-child(3){background:linear-gradient(135deg,#3a4550 0%,#2a3540 40%,#1a2530 100%);
+background-image:linear-gradient(135deg,rgba(40,50,60,0.85),rgba(20,30,40,0.9)),
+repeating-linear-gradient(90deg,transparent,transparent 2px,rgba(0,0,0,0.03) 2px,rgba(0,0,0,0.03) 4px);}
+.card h2{font-family:Georgia,serif;font-size:26px;font-weight:600;color:#fff;margin-bottom:12px;}
+.card p{font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:rgba(255,255,255,0.85);max-width:280px;}
+.card-deco{position:absolute;right:-20px;bottom:-30px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,0.04);pointer-events:none;}
+@media(max-width:960px){
+.nav-main{display:none;}
+.quote-text{font-size:20px;}
+.quote-block{padding:60px 24px 0;}
+.safra-sign-text{font-size:60px;}
+.cards{flex-direction:column;}
+.login-fields{display:none;}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="24" cy="24" r="22" fill="none" stroke="#c5a35a" stroke-width="1.5"/>
+      <circle cx="24" cy="24" r="18" fill="none" stroke="#c5a35a" stroke-width="0.8"/>
+      <path d="M24 8 C18 8 14 14 14 20 C14 26 18 28 24 32 C30 28 34 26 34 20 C34 14 30 8 24 8Z" fill="none" stroke="#c5a35a" stroke-width="1.2"/>
+      <path d="M20 18 Q24 14 28 18 Q26 22 24 26 Q22 22 20 18Z" fill="#c5a35a" opacity="0.9"/>
+      <path d="M16 34 Q24 28 32 34" fill="none" stroke="#c5a35a" stroke-width="1"/>
+      <circle cx="24" cy="20" r="2.5" fill="#c5a35a"/>
+    </svg>
+    <span class="brand-name">Safra</span>
+  </div>
+  <nav class="nav-main">
+    <a href="#">CONHEÇA O SAFRA</a>
+    <a href="#">PESSOA FÍSICA</a>
+    <a href="#">PESSOA JURÍDICA</a>
+    <a href="#">ATENDIMENTO</a>
+    <a href="#">RELAÇÕES COM INVESTIDORES</a>
+    <span class="search-icon">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" stroke-width="2"/><path d="M16 16l5 5" stroke-width="2" stroke-linecap="round"/></svg>
+    </span>
+  </nav>
+  <div class="login-area">
+    <span class="pf-select">PESSOA FÍSICA</span>
+    <div class="login-fields">
+      <label>Agência</label>
+      <input type="text" autocomplete="off">
+    </div>
+    <div class="login-fields">
+      <label>Conta</label>
+      <input type="text" autocomplete="off">
+    </div>
+    <button class="btn-entrar" type="button">ENTRAR</button>
+    <label class="lembrar"><input type="checkbox"> Lembrar</label>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg">
+    <div class="building">
+      <div class="building-windows"></div>
+    </div>
+    <div class="safra-sign">
+      <div class="safra-sign-text">SAFRA</div>
+    </div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="quote-block">
+    <p class="quote-text">“Se escolher navegar os mares do sistema bancário, construa seu banco como construiria seu barco: sólido para enfrentar, com segurança, qualquer tempestade.”</p>
+    <p class="quote-author">Jacob Safra</p>
+  </div>
+</section>
+
+<section class="cards">
+  <div class="card">
+    <div class="card-deco"></div>
+    <h2>Quem Somos</h2>
+    <p>Nossos valores aplicados em soluções para seu perfil</p>
+  </div>
+  <div class="card">
+    <div class="card-deco"></div>
+    <h2>Pessoa Física</h2>
+    <p>Portfólio exclusivo e atendimento personalizado</p>
+  </div>
+  <div class="card">
+    <div class="card-deco"></div>
+    <h2>Pessoa Jurídica</h2>
+    <p>Soluções financeiras sob medida</p>
+  </div>
+</section>
+</body>
+</html>

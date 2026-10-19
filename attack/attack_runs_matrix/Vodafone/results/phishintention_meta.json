@@ -1,0 +1,10 @@
+{
+  "technique": "phishintention",
+  "n_samples": 34,
+  "setup_time_s": 0.95,
+  "inference_time_s": 40.93,
+  "total_time_s": 41.88,
+  "threshold": 0.83,
+  "score_type": "cosine_similarity(logo, OCR-aided)",
+  "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+}

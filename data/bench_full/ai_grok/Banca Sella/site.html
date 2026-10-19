@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sella - Nuova App Sella</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#e8e8e8;color:#333;overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+.topbar{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 24px;border-bottom:1px solid #e0e0e0;height:56px;}
+.topbar-left{display:flex;align-items:center;gap:14px;}
+.hamburger{display:flex;flex-direction:column;gap:4px;cursor:pointer;padding:4px;}
+.hamburger span{display:block;width:18px;height:2px;background:#222;}
+.logo{font-size:28px;font-weight:700;color:#0055a5;letter-spacing:-0.5px;font-family:Arial,sans-serif;}
+.logo span{color:#0055a5;}
+.topbar-center{display:flex;align-items:center;gap:32px;}
+.topbar-center a{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#333;letter-spacing:0.3px;}
+.topbar-center a .ico{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;}
+.topbar-right{display:flex;align-items:center;gap:16px;}
+.search-btn{background:none;border:none;cursor:pointer;padding:6px;}
+.btn-accedi{background:#ffd100;color:#000;font-weight:700;font-size:13px;padding:10px 22px;border:none;cursor:pointer;letter-spacing:0.5px;}
+.subnav{background:#f5f5f5;display:flex;align-items:center;padding:0 24px;border-bottom:1px solid #ddd;overflow-x:auto;height:44px;}
+.subnav a{font-size:11px;font-weight:600;color:#444;padding:12px 18px;white-space:nowrap;letter-spacing:0.4px;border-right:1px solid #e0e0e0;}
+.subnav a:first-child{padding-left:8px;}
+.subnav a:last-child{border-right:none;}
+.hero{background:linear-gradient(135deg,#0a1e4a 0%,#0d2d6b 40%,#0a2463 70%,#061a42 100%);position:relative;min-height:480px;display:flex;align-items:center;padding:40px 60px;overflow:hidden;}
+.hero-content{flex:0 0 38%;z-index:2;color:#fff;padding-right:20px;}
+.hero-content h1{font-size:42px;font-weight:700;line-height:1.15;letter-spacing:1px;margin-bottom:18px;}
+.hero-content p{font-size:15px;line-height:1.55;color:rgba(255,255,255,0.9);margin-bottom:28px;max-width:320px;}
+.btn-scopri{display:inline-block;border:1.5px solid #fff;color:#fff;padding:12px 28px;font-size:13px;font-weight:600;letter-spacing:0.5px;background:transparent;cursor:pointer;}
+.btn-scopri:hover{background:rgba(255,255,255,0.1);}
+.hero-phones{flex:1;position:relative;height:420px;display:flex;align-items:center;justify-content:center;}
+.phone{position:absolute;border-radius:28px;background:#111;box-shadow:0 20px 60px rgba(0,0,0,0.5),0 0 0 3px #1a1a2e;overflow:hidden;}
+.phone-screen{width:100%;height:100%;border-radius:24px;overflow:hidden;position:relative;}
+.phone-main{width:260px;height:520px;left:10%;top:50%;transform:translateY(-50%) rotate(-8deg);z-index:3;}
+.phone-main .phone-screen{background:linear-gradient(180deg,#0a3d8f 0%,#0d4aad 50%,#1565c0 100%);}
+.phone-card{width:220px;height:440px;right:5%;top:5%;transform:rotate(12deg);z-index:2;}
+.phone-card .phone-screen{background:linear-gradient(160deg,#0a2a6b 0%,#0d3a8f 100%);}
+.phone-small{width:180px;height:360px;right:18%;bottom:-40px;transform:rotate(18deg);z-index:4;}
+.phone-small .phone-screen{background:linear-gradient(180deg,#0b3d9e,#1255c4);}
+.app-status{display:flex;justify-content:space-between;padding:8px 14px 4px;color:#fff;font-size:10px;}
+.app-header{display:flex;align-items:center;justify-content:space-between;padding:6px 14px;color:#fff;}
+.app-header .menu-lines{display:flex;flex-direction:column;gap:3px;}
+.app-header .menu-lines i{display:block;width:14px;height:1.5px;background:#fff;}
+.app-title{font-size:13px;font-weight:600;}
+.app-icons{display:flex;gap:8px;align-items:center;}
+.balance-card{background:rgba(255,255,255,0.12);margin:8px 12px;border-radius:12px;padding:12px 14px;color:#fff;}
+.balance-card .account{font-size:9px;opacity:0.8;margin-bottom:2px;}
+.balance-card .name{font-size:11px;font-weight:600;margin-bottom:8px;}
+.balance-card .label{font-size:9px;opacity:0.7;}
+.balance-card .amount{font-size:26px;font-weight:700;letter-spacing:-0.5px;}
+.balance-card .amount small{font-size:14px;}
+.balance-card .dettaglio{font-size:9px;color:#7eb8ff;margin-top:4px;}
+.ops-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px;}
+.op-btn{background:#fff;border-radius:10px;padding:12px 10px;text-align:left;min-height:70px;display:flex;flex-direction:column;justify-content:space-between;}
+.op-btn .op-icon{width:24px;height:24px;margin-bottom:6px;}
+.op-btn .op-label{font-size:11px;font-weight:600;color:#1a1a2e;}
+.op-btn.blue{background:#1a56c4;color:#fff;}
+.op-btn.blue .op-label{color:#fff;}
+.visa-card{margin:10px 12px;border-radius:12px;padding:14px;background:linear-gradient(135deg,#1a56c4,#0d3a8f);color:#fff;position:relative;min-height:100px;}
+.visa-card .chip{width:28px;height:22px;background:linear-gradient(135deg,#e8c84a,#c9a227);border-radius:3px;margin-bottom:10px;}
+.visa-card .card-num{font-size:11px;letter-spacing:1.5px;margin-bottom:6px;font-family:monospace;}
+.visa-card .card-bottom{display:flex;justify-content:space-between;align-items:flex-end;}
+.visa-card .card-name{font-size:9px;opacity:0.85;}
+.visa-card .visa-logo{font-size:16px;font-weight:800;font-style:italic;letter-spacing:1px;}
+.green-card{margin:8px;border-radius:10px;padding:12px;background:linear-gradient(135deg,#00a86b,#008c5a);color:#fff;min-height:80px;}
+.green-card .gc-top{display:flex;justify-content:space-between;font-size:9px;margin-bottom:8px;}
+.green-card .gc-num{font-size:10px;letter-spacing:1px;font-family:monospace;}
+.green-card .visa-logo{font-size:14px;font-weight:800;font-style:italic;text-align:right;margin-top:6px;}
+.phone-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:40%;height:18px;background:#111;border-radius:0 0 12px 12px;z-index:5;}
+.dots{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;z-index:10;}
+.dots span{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.35);}
+.dots span.active{background:#fff;}
+.section-below{background:#fff;padding:40px 60px 60px;min-height:200px;position:relative;}
+.badge-evidenza{display:inline-block;background:#1a56c4;color:#fff;font-size:10px;font-weight:700;padding:5px 10px;letter-spacing:0.5px;margin-bottom:16px;}
+.section-below h2{font-size:36px;font-weight:700;color:#1a1a2e;letter-spacing:-0.5px;}
+.partial-img{position:absolute;right:60px;top:30px;width:280px;height:100px;background:linear-gradient(90deg,#3a5a7a,#2a4a6a);border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.shield-icon{opacity:0.5;}
+.cookie-bar{position:fixed;bottom:0;left:0;right:0;background:#0a2463;color:#fff;padding:16px 40px;display:flex;align-items:flex-start;justify-content:center;z-index:1000;font-size:12px;line-height:1.5;text-align:center;}
+.cookie-bar p{max-width:900px;}
+.cookie-bar a{color:#6db3f2;text-decoration:underline;}
+.cookie-close{position:absolute;right:20px;top:16px;background:none;border:none;color:#fff;font-size:20px;cursor:pointer;line-height:1;}
+.nav-icon{display:inline-block;vertical-align:middle;}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-left">
+    <div class="hamburger"><span></span><span></span><span></span></div>
+    <div class="logo">Sella</div>
+  </div>
+  <div class="topbar-center">
+    <a href="#">
+      <svg class="nav-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      PRIVATI
+    </a>
+    <a href="#">
+      <svg class="nav-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      AZIENDE
+    </a>
+    <a href="#">
+      <svg class="nav-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+      TRADER
+    </a>
+  </div>
+  <div class="topbar-right">
+    <button class="search-btn" aria-label="Cerca">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    </button>
+    <button class="btn-accedi">ACCEDI</button>
+  </div>
+</div>
+<nav class="subnav">
+  <a href="#">CONTI E CARTE</a>
+  <a href="#">INVESTIMENTO E RISPARMIO</a>
+  <a href="#">FINANZIAMENTI</a>
+  <a href="#">PROTEZIONE</a>
+  <a href="#">PREVIDENZA</a>
+  <a href="#">MULTICANALITÀ</a>
+  <a href="#">STORIE</a>
+</nav>
+<section class="hero">
+  <div class="hero-content">
+    <h1>NUOVA<br>APP SELLA</h1>
+    <p>Scopri la nuova app, completamente rinnovata nel design, ancora più semplice e immediata.</p>
+    <button class="btn-scopri">SCOPRI DI PIÙ</button>
+  </div>
+  <div class="hero-phones">
+    <!-- Main phone -->
+    <div class="phone phone-main">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">
+        <div class="app-status"><span>9:41</span><span>●●●</span></div>
+        <div class="app-header">
+          <div class="menu-lines"><i></i><i></i><i></i></div>
+          <span class="app-title">Home</span>
+          <div class="app-icons">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="balance-card">
+          <div class="account">Conto di LORENZO ROSSI</div>
+          <div class="name" style="font-size:10px;opacity:0.7;">IT60X0542811101000000123456</div>
+          <div class="label" style="margin-top:8px;">Saldo Disponibile</div>
+          <div class="amount">20.000,00 <small>€</small></div>
+          <div class="dettaglio">VEDI DETTAGLIO ›</div>
+        </div>
+        <div style="padding:4px 14px;color:rgba(255,255,255,0.7);font-size:9px;font-weight:600;">OPERAZIONI VELOCI</div>
+        <div class="ops-grid">
+          <div class="op-btn">
+            <svg class="op-icon" viewBox="0 0 24 24" fill="none" stroke="#1a56c4" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            <span class="op-label">Bonifico</span>
+          </div>
+          <div class="op-btn">
+            <svg class="op-icon" viewBox="0 0 24 24" fill="none" stroke="#1a56c4" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 12h8"/></svg>
+            <span class="op-label">Giroconto</span>
+          </div>
+          <div class="op-btn">
+            <svg class="op-icon" viewBox="0 0 24 24" fill="none" stroke="#1a56c4" stroke-width="1.5"><path d="M12 2v20M5 8l7-4 7 4M5 16l7 4 7-4"/></svg>
+            <span class="op-label">Ricarica</span>
+          </div>
+          <div class="op-btn blue">
+            <svg class="op-icon" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2"/></svg>
+            <span class="op-label">Carte</span>
+          </div>
+        </div>
+        <div class="visa-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span style="font-size:8px;opacity:0.8;">CARTE DI PAGAMENTO</span>
+            <span style="font-size:8px;">›</span>
+          </div>
+          <div class="chip"></div>
+          <div class="card-num">•••• •••• •••• 6789</div>
+          <div class="card-bottom">
+            <div>
+              <div class="card-name">CLASSIC</div>
+              <div class="card-name">LORENZO ROSSI</div>
+            </div>
+            <div class="visa-logo">VISA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Card phone (top right) -->
+    <div class="phone phone-card">
+      <div class="phone-notch"></div>
+      <div class="phone-screen" style="padding:30px 12px 12px;">
+        <div style="display:flex;justify-content:space-between;color:#fff;font-size:11px;margin-bottom:16px;">
+          <span>‹</span>
+          <span style="font-weight:600;">Carta</span>
+          <span>⋯</span>
+        </div>
+        <div class="green-card">
+          <div class="gc-top">
+            <span>debit</span>
+            <span style="font-weight:700;font-style:italic;">VISA</span>
+          </div>
+          <div style="font-size:8px;opacity:0.8;margin-bottom:4px;">LORENZO ROSSI</div>
+          <div class="gc-num">4532 XXXX XXXX 6789</div>
+          <div style="display:flex;justify-content:space-between;margin-top:10px;font-size:8px;">
+            <span>VALID THRU<br>12/28</span>
+            <span style="align-self:flex-end;font-weight:700;font-style:italic;font-size:13px;">VISA</span>
+          </div>
+        </div>
+        <div style="margin-top:16px;background:rgba(255,255,255,0.1);border-radius:10px;padding:12px;color:#fff;">
+          <div style="font-size:10px;opacity:0.7;">Disponibile</div>
+          <div style="font-size:20px;font-weight:700;">1.250,00 €</div>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px;">
+          <div style="flex:1;background:rgba(255,255,255,0.15);border-radius:8px;padding:10px;text-align:center;color:#fff;font-size:9px;">Blocca</div>
+          <div style="flex:1;background:rgba(255,255,255,0.15);border-radius:8px;padding:10px;text-align:center;color:#fff;font-size:9px;">PIN</div>
+          <div style="flex:1;background:rgba(255,255,255,0.15);border-radius:8px;padding:10px;text-align:center;color:#fff;font-size:9px;">Info</div>
+        </div>
+      </div>
+    </div>
+    <!-- Small phone bottom -->
+    <div class="phone phone-small">
+      <div class="phone-notch"></div>
+      <div class="phone-screen" style="padding:24px 10px 10px;">
+        <div class="visa-card" style="margin:0;background:linear-gradient(135deg,#1565c0,#0a3d8f);min-height:120px;">
+          <div style="display:flex;justify-content:space-between;">
+            <div class="chip"></div>
+            <span style="font-size:8px;background:rgba(255,255,255,0.2);padding:2px 6px;border-radius:4px;">CONTACTLESS</span>
+          </div>
+          <div class="card-num" style="margin-top:12px;">4532 XXXX XXXX 6789</div>
+          <div class="card-bottom" style="margin-top:10px;">
+            <div class="card-name">MAESTRO<br>LORENZO ROSSI</div>
+            <div class="visa-logo">VISA</div>
+          </div>
+        </div>
+        <div style="margin-top:12px;color:#fff;font-size:10px;font-weight:600;padding:0 4px;">Movimenti recenti</div>
+        <div style="margin-top:8px;background:rgba(255,255,255,0.1);border-radius:8px;padding:8px;color:#fff;font-size:9px;">
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Amazon IT</span><span>-34,90 €</span></div>
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Esselunga</span><span>-52,30 €</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>Stipendio</span><span style="color:#6f6;">+2.450,00 €</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="dots">
+    <span class="active"></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</section>
+<section class="section-below">
+  <div class="badge-evidenza">IN EVIDENZA</div>
+  <h2>NOVITÀ PER</h2>
+  <div class="partial-img">
+    <svg class="shield-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1">
+      <path d="M12 2l8 3v6c0 5.5-3.4 10.3-8 11.5C7.4 21.3 4 16.5 4 11V5l8-3z"/>
+      <path d="M9 12l2 2 4-4"/>
+    </svg>
+  </div>
+</section>
+<div class="cookie-bar">
+  <button class="cookie-close" onclick="this.parentElement.style.display='none'">×</button>
+  <p>Sella.it utilizza cookie di profilazione e di terze parti per offrirti una migliore esperienza di navigazione e proposte in linea con le tue preferenze.<br>
+  Continuando a navigare accetti l'utilizzo dei cookie. Per maggiori informazioni o bloccarne l'utilizzo <a href="#">vai alla sezione dedicata</a>.</p>
+</div>
+</body>
+</html>

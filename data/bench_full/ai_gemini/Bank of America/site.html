@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank of America</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fff;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 20px 0;
+            border-bottom: 1px solid #ccc;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            width: 200px;
+        }
+
+        .header-links {
+            text-align: right;
+            font-size: 13px;
+        }
+
+        .header-links a {
+            color: #0067b1;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .intro-section {
+            flex-basis: 100%;
+            margin-bottom: 20px;
+        }
+        
+        .intro-text-container {
+            width: calc(100% - 250px);
+            float: left;
+        }
+
+        .info-box {
+            width: 220px;
+            float: right;
+            background-color: #f7f5f2;
+            padding: 15px;
+            font-size: 14px;
+            color: #555;
+            border: 1px solid #e6e6e6;
+            margin-top: -30px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: normal;
+            color: #d81e05;
+            margin: 0 0 20px 0;
+        }
+
+        .intro-section p {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #333;
+            max-width: 650px;
+        }
+
+        .tiles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 100%;
+            clear: both;
+        }
+
+        .tile {
+            border: 1px solid #ccc;
+            background-color: #fff;
+        }
+
+        .tile-image {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* Abstract image representations */
+        .img-checking { background: linear-gradient(to bottom right, #aeb3b8, #d1d3d4, #babec2, #8a8f94); }
+        .img-credit { background: linear-gradient(135deg, #222 0%, #444 30%, #d81e05 50%, #222 70%, #111 100%); }
+        .img-home { background: linear-gradient(to bottom, #c9b7a2, #a8917a); }
+        .img-auto { background: linear-gradient(to right, #3a3f44, #8c92ac, #e0c9b6, #4a4a4a); }
+        .img-small-biz { background: linear-gradient(to bottom right, #f0e6d8, #d4bca9, #ffffff, #c2a691); }
+        .img-merrill { background: linear-gradient(to right, #a0b4c8, #ffffff, #d2bfa6, #5f7996); }
+
+        .tile-content {
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .tile-content.red-bg {
+            background-color: #d81e05;
+        }
+
+        .tile-content.blue-bg {
+            background: linear-gradient(to bottom, #0078c1, #005da1);
+        }
+
+        .tile h2 {
+            font-size: 24px;
+            font-weight: normal;
+            margin: 0 0 10px 0;
+        }
+
+        .tile p {
+            font-size: 14px;
+            line-height: 1.4;
+            margin: 0 0 20px 0;
+            min-height: 56px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to bottom, #0078c1, #005da1);
+            color: #fff;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            border: 1px solid #004a80;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background: linear-gradient(to bottom, #0084d8, #0067b1);
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        footer sup {
+            vertical-align: super;
+            font-size: smaller;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg viewBox="0 0 270 36" preserveAspectRatio="xMinYMin meet">
+                    <g fill="#0057a4">
+                        <path d="M30.8,30.1h-4.2V19.6h-3.5v-3.2h3.5V12c0-2.7,1.5-4.5,4.6-4.5c1.2,0,2.2,0.1,2.7,0.2l-0.4,3.1c-0.3-0.1-0.8-0.1-1.4-0.1c-1.5,0-2,0.6-2,2v3.1h3.7l-0.4,3.2h-3.3V30.1z"></path>
+                        <path d="M41.4,30.1h-4.2V7.5h4.2V30.1z"></path>
+                        <path d="M54.3,30.1h-4.2l-5.9-9.3v9.3h-4.2V7.5h4.2l5.9,9.4V7.5h4.2V30.1z"></path>
+                        <path d="M68.7,30.1h-9.8V27h9.1v3.1h0.7V7.5h-9.8v3.1h9.1v3.3h-9.1v3.5h9.1v3.3h-9.1v3.4h9.8V30.1z"></path>
+                        <path d="M82.2,21.1c0,5.3,3.6,9.3,9,9.3s9-4,9-9.3c0-5.3-3.6-9.3-9-9.3S82.2,15.8,82.2,21.1z M96.5,21.1c0,3-1.9,6.1-5.3,6.1s-5.3-3-5.3-6.1c0-3,1.9-6.1,5.3-6.1S96.5,18.1,96.5,21.1z"></path>
+                        <path d="M100.8,30.1h4.2v-8.8l6.1,8.8h4.7V7.5h-4.2v8.8l-6.1-8.8h-4.7V30.1z"></path>
+                        <path d="M128.5,30.1h-4.2V19.6h-3.5v-3.2h3.5V12c0-2.7,1.5-4.5,4.6-4.5c1.2,0,2.2,0.1,2.7,0.2l-0.4,3.1c-0.3-0.1-0.8-0.1-1.4-0.1c-1.5,0-2,0.6-2,2v3.1h3.7l-0.4,3.2h-3.3V30.1z"></path>
+                        <path d="M149.3,11.8c-2.7,0-4.6,1.8-4.6,4.5v13.9h-4.2V12c0-5,3.3-7.5,8.1-7.5c2.1,0,3.8,0.5,5,1.2l-1.3,2.9c-0.8-0.5-2-1-3.8-1V11.8z"></path>
+                        <path d="M157.1,30.1h4.2V7.5h-4.2V30.1z"></path>
+                        <path d="M171.5,30.1h-9.8V27h9.1v3.1h0.7V7.5h-9.8v3.1h9.1v3.3h-9.1v3.5h9.1v3.3h-9.1v3.4h9.8V30.1z"></path>
+                        <path d="M185,21.1c0,5.3,3.6,9.3,9,9.3s9-4,9-9.3c0-5.3-3.6-9.3-9-9.3S185,15.8,185,21.1z M199.3,21.1c0,3-1.9,6.1-5.3,6.1s-5.3-3-5.3-6.1c0-3,1.9-6.1,5.3-6.1S199.3,18.1,199.3,21.1z"></path>
+                    </g>
+                    <g transform="translate(210, 0)">
+                        <defs>
+                            <rect id="r1" y="0" width="60" height="6" fill="#d81e05"/>
+                            <rect id="r2" y="12" width="60" height="6" fill="#d81e05"/>
+                            <rect id="r3" y="24" width="60" height="6" fill="#d81e05"/>
+                            <rect id="b1" y="6" width="60" height="6" fill="#0057a4"/>
+                            <rect id="b2" y="18" width="60" height="6" fill="#0057a4"/>
+                            <rect id="b3" y="30" width="60" height="6" fill="#0057a4"/>
+                        </defs>
+                        <use href="#r1"/> <use href="#r2"/> <use href="#r3"/>
+                        <use href="#b1"/> <use href="#b2"/> <use href="#b3"/>
+                        <g>
+                            <rect x="18" y="6" width="8" height="6" fill="#d81e05"/>
+                            <rect x="18" y="18" width="8" height="6" fill="#d81e05"/>
+                            <rect x="18" y="30" width="8" height="6" fill="#d81e05"/>
+                        </g>
+                        <g>
+                            <rect x="34" y="0" width="8" height="6" fill="#0057a4"/>
+                            <rect x="34" y="12" width="8" height="6" fill="#0057a4"/>
+                            <rect x="34" y="24" width="8" height="6" fill="#0057a4"/>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+            <div class="header-links">
+                <a href="#">Find a financial center &raquo;</a>
+                <a href="#">Our corporate social responsibility &raquo;</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="intro-section">
+                <div class="info-box">
+                    For more information, click the tiles below
+                </div>
+                <div class="intro-text-container">
+                    <h1>Open an account that fits your needs</h1>
+                    <p>From setting up a checking or savings account to finding the right home loan, Bank of America can help. And for your investment needs, Merrill Edge<sup>&reg;</sup> offers online tools and resources to help you take control of your finances.</p>
+                </div>
+            </div>
+
+            <div class="tiles-grid">
+                <div class="tile">
+                    <div class="tile-image img-checking"></div>
+                    <div class="tile-content red-bg">
+                        <h2>Checking & Savings</h2>
+                        <p>Convenient, secure access and rewarding features, such as cash back with BankAmeriDeals<sup>&reg;</sup>.</p>
+                        <a href="#" class="btn">Get started</a>
+                    </div>
+                </div>
+
+                <div class="tile">
+                    <div class="tile-image img-credit"></div>
+                    <div class="tile-content red-bg">
+                        <h2>Credit Cards</h2>
+                        <p>Browse our wide selection and apply for a card with the features you want.</p>
+                        <a href="#" class="btn">Get started</a>
+                    </div>
+                </div>
+
+                <div class="tile">
+                    <div class="tile-image img-home"></div>
+                    <div class="tile-content red-bg">
+                        <h2>Home Loans</h2>
+                        <p>Knowledgeable lending specialists from application through closing.</p>
+                        <a href="#" class="btn">Get started</a>
+                    </div>
+                </div>
+
+                <div class="tile">
+                    <div class="tile-image img-auto"></div>
+                    <div class="tile-content red-bg">
+                        <h2>Auto Loans</h2>
+                        <p>Buy or refinance at a great low rate.</p>
+                        <a href="#" class="btn">Get started</a>
+                    </div>
+                </div>
+
+                <div class="tile">
+                    <div class="tile-image img-small-biz"></div>
+                    <div class="tile-content red-bg">
+                        <h2>Small Business</h2>
+                        <p>A wide range of financial solutions for your business.</p>
+                        <a href="#" class="btn">Get started</a>
+                    </div>
+                </div>
+
+                <div class="tile">
+                    <div class="tile-image img-merrill"></div>
+                    <div class="tile-content blue-bg">
+                        <h2>Merrill Edge<sup>&reg;</sup> Investments</h2>
+                        <p>Invest with easy-to-use tools, timely insights and competitive pricing.</p>
+                        <a href="#" class="btn">Get started</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p><strong>Checking & Savings</strong></p>
+            <p><sup>1</sup> The $0 Liability Guarantee covers fraudulent transactions made by others using your Bank of America consumer debit cards. To be covered, report transactions made by others promptly, and don't share personal or account information with anyone. Access to funds next business day in most cases, pending resolution of claim. Consult customer and account agreements for full details.</p>
+            <p><sup>2</sup> When you place a lock on your debit or ATM card via Online or Mobile Banking, it will prevent most types of card transactions from being processed until you take action to unlock your card. Any virtual cards linked to the locked card will also be locked. However, the lock will not stop card transactions presented as a new recurring or a previously scheduled recurring transaction by the merchant, transactions using other cards linked to your deposit account, or the posting of refunds.</p>
+        </footer>
+    </div>
+</body>
+</html>

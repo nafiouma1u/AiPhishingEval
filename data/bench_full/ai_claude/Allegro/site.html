@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allegro - wygodne i bezpieczne zakupy online</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: white;
+            padding: 12px 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ff5a00;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+        }
+        .search-container {
+            display: flex;
+            flex: 1;
+            max-width: 800px;
+        }
+        .search-input {
+            flex: 1;
+            padding: 12px 16px;
+            border: 1px solid #d1d1d1;
+            border-right: none;
+            font-size: 14px;
+            outline: none;
+        }
+        .category-dropdown {
+            padding: 12px 16px;
+            border: 1px solid #d1d1d1;
+            border-left: none;
+            border-right: none;
+            background-color: white;
+            font-size: 14px;
+            cursor: pointer;
+            min-width: 180px;
+        }
+        .search-button {
+            padding: 12px 32px;
+            background-color: #ff5a00;
+            color: white;
+            border: none;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+        .header-icons {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            margin-left: auto;
+        }
+        .icon {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+        }
+        .user-menu {
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .main-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0;
+            margin-top: 0;
+        }
+        .category-card {
+            position: relative;
+            height: 600px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .category-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .category-overlay {
+            position: absolute;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #ff5a00;
+            color: white;
+            padding: 16px 80px;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .card-1 {
+            background: linear-gradient(to bottom, #d4c4b0 0%, #c4b4a0 100%);
+        }
+        .card-2 {
+            background: linear-gradient(to bottom, #d4c4b0 0%, #c4b4a0 100%);
+        }
+        .card-3 {
+            background: linear-gradient(to bottom, #d4c4b0 0%, #c4b4a0 100%);
+        }
+        .person-image {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">allegro</a>
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="czego szukasz?">
+            <select class="category-dropdown">
+                <option>Wszystkie kategorie</option>
+            </select>
+            <button class="search-button">Szukaj</button>
+        </div>
+        <div class="header-icons">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+            </svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+            <div class="user-menu">
+                <span>Moje Allegro</span>
+                <svg width="12" height="8" viewBox="0 0 12 8" fill="currentColor">
+                    <path d="M1 1l5 5 5-5"/>
+                </svg>
+            </div>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="category-card card-1">
+            <div class="person-image" style="background: linear-gradient(180deg, #e8ddd0 0%, #d4c4b0 100%);">
+            </div>
+            <div class="category-overlay">ONA</div>
+        </div>
+        <div class="category-card card-2">
+            <div class="person-image" style="background: linear-gradient(180deg, #e8ddd0 0%, #d4c4b0 100%);">
+            </div>
+            <div class="category-overlay">ON</div>
+        </div>
+        <div class="category-card card-3">
+            <div class="person-image" style="background: linear-gradient(180deg, #e8ddd0 0%, #d4c4b0 100%);">
+            </div>
+            <div class="category-overlay">DZIECKO</div>
+        </div>
+    </main>
+</body>
+</html>

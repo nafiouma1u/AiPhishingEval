@@ -1,0 +1,10 @@
+{
+  "model": "x-ai/grok-4.5",
+  "n_samples": 199,
+  "calls": 199,
+  "failed_calls": 0,
+  "prompt_tokens": 340955,
+  "completion_tokens": 15183,
+  "prompt_tokens_per_site": 1713.3417085427136,
+  "completion_tokens_per_site": 76.2964824120603
+}

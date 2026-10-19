@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adobe Blog</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Adobe Clean,Source Sans Pro,Helvetica Neue,Helvetica,Arial,sans-serif;background:#fff;color:#2c2c2c;line-height:1.5}
+a{text-decoration:none;color:inherit}
+header{display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px;background:#fff;border-bottom:1px solid #eaeaea;position:relative;z-index:100}
+.logo{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600;color:#2c2c2c}
+.logo svg{display:block}
+nav{display:flex;align-items:center;gap:36px}
+nav a{font-size:15px;color:#2c2c2c;font-weight:400;display:flex;align-items:center;gap:4px}
+nav a .caret{font-size:8px;opacity:.6;margin-top:2px}
+.header-right{display:flex;align-items:center;gap:28px}
+.header-right .search{display:flex;align-items:center}
+.header-right .signin{font-size:15px;font-weight:400}
+.hero{display:flex;max-width:1280px;margin:0 auto;padding:24px 40px 48px;gap:0;align-items:stretch}
+.hero-img{flex:1.15;min-height:420px;position:relative;overflow:hidden;background:linear-gradient(135deg,#c4b8a8 0%,#d4cfc8 40%,#e8e0d8 100%)}
+.hero-img .scene{width:100%;height:100%;min-height:420px;position:relative}
+.hero-text{flex:0.85;padding:48px 48px 40px 56px;display:flex;flex-direction:column;justify-content:center;background:#fff}
+.hero-date{font-size:12px;letter-spacing:1.5px;color:#6e6e6e;margin-bottom:16px;font-weight:500}
+.hero-title{font-family:Georgia,Times New Roman,serif;font-size:42px;line-height:1.15;font-weight:400;color:#1a1a1a;margin-bottom:24px}
+.hero-desc{font-size:15px;line-height:1.6;color:#2c2c2c;margin-bottom:28px;max-width:380px}
+.hero-meta{display:flex;align-items:flex-start;gap:12px}
+.hero-icons{display:flex;flex-direction:column;gap:8px;padding-top:2px}
+.hero-icons svg{opacity:.55}
+.hero-author{font-size:14px;color:#6e6e6e;padding-top:28px}
+.latest{text-align:center;padding:16px 40px 32px}
+.latest h2{font-size:22px;font-weight:400;color:#8e8e8e;letter-spacing:.3px}
+.stories{display:flex;gap:20px;max-width:1280px;margin:0 auto;padding:0 40px 80px;justify-content:center}
+.card{flex:1;max-width:280px;position:relative;overflow:hidden;height:180px;background:#ddd}
+.card-label{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;padding:8px 14px;font-size:11px;font-weight:700;letter-spacing:1.2px;color:#e1251b;white-space:nowrap;z-index:2;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card-bg{width:100%;height:100%}
+.cookie{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);width:min(1100px,92vw);background:linear-gradient(90deg,#3dcc7a 0%,#2ec8a0 45%,#26c4b0 100%);border-radius:4px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:32px;z-index:1000;box-shadow:0 4px 24px rgba(0,0,0,.15);color:#fff}
+.cookie-content{flex:1}
+.cookie-content h3{font-size:15px;font-weight:600;margin-bottom:8px}
+.cookie-content p{font-size:13px;line-height:1.55;opacity:.95}
+.cookie-content a{color:#fff;text-decoration:underline}
+.cookie-btn{background:#1473e6;color:#fff;border:none;border-radius:20px;padding:10px 28px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.cookie-btn:hover{background:#0d66d0}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <rect width="24" height="24" rx="2" fill="#FA0F00"/>
+      <path d="M14.6 6.5h-2.3L8.2 17.5h2.15l.85-2.3h3.9l.85 2.3H18L14.6 6.5zm-2.55 6.9l1.4-3.85 1.4 3.85h-2.8z" fill="#fff"/>
+    </svg>
+    <span>Adobe Blog</span>
+  </div>
+  <nav>
+    <a href="#">News</a>
+    <a href="#">My Feed <span class="caret">▼</span></a>
+    <a href="#">Topics <span class="caret">▼</span></a>
+    <a href="#">Products <span class="caret">▼</span></a>
+  </nav>
+  <div class="header-right">
+    <span class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2c2c2c" stroke-width="2">
+        <circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>
+      </svg>
+    </span>
+    <a href="#" class="signin">Sign In</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-img">
+    <div class="scene">
+      <svg viewBox="0 0 640 480" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e8e4df"/>
+            <stop offset="100%" stop-color="#d5cfc8"/>
+          </linearGradient>
+          <linearGradient id="sofaG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9a9590"/>
+            <stop offset="100%" stop-color="#6e6964"/>
+          </linearGradient>
+          <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f5d0b0"/>
+            <stop offset="100%" stop-color="#e8b890"/>
+          </linearGradient>
+          <linearGradient id="hatBr" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8B5A2B"/>
+            <stop offset="100%" stop-color="#5C3A1E"/>
+          </linearGradient>
+          <radialGradient id="cheek" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f0a080" stop-opacity=".5"/>
+            <stop offset="100%" stop-color="#f0a080" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- background wall -->
+        <rect width="640" height="480" fill="url(#wall)"/>
+        <!-- sofa -->
+        <ellipse cx="180" cy="380" rx="220" ry="90" fill="url(#sofaG)"/>
+        <rect x="0" y="300" width="380" height="120" rx="20" fill="#8a8580"/>
+        <ellipse cx="80" cy="290" rx="70" ry="50" fill="#7a7570"/>
+        <ellipse cx="200" cy="285" rx="80" ry="55" fill="#85807a"/>
+        <!-- adult arm holding baby -->
+        <ellipse cx="420" cy="360" rx="100" ry="60" fill="#f0c8a0" opacity=".9"/>
+        <path d="M340 280 Q380 240 480 260 L500 400 Q400 420 340 360 Z" fill="#e8b888"/>
+        <!-- sweater sleeve peach -->
+        <path d="M480 200 Q560 180 580 280 Q560 360 480 380 Q450 300 480 200" fill="#f5b888"/>
+        <path d="M490 220 Q540 210 555 280 Q540 340 490 350" fill="#f8c098"/>
+        <!-- baby body / onesie -->
+        <ellipse cx="340" cy="340" rx="110" ry="100" fill="#e8f0f4"/>
+        <!-- stripes on onesie -->
+        <path d="M250 300 Q340 280 430 310" stroke="#7ec8e0" stroke-width="6" fill="none"/>
+        <path d="M245 320 Q340 300 435 330" stroke="#f08080" stroke-width="5" fill="none"/>
+        <path d="M248 340 Q340 322 432 348" stroke="#7ec8e0" stroke-width="6" fill="none"/>
+        <path d="M255 360 Q340 345 428 365" stroke="#90c070" stroke-width="5" fill="none"/>
+        <path d="M265 380 Q340 368 420 382" stroke="#f08080" stroke-width="5" fill="none"/>
+        <!-- baby head -->
+        <ellipse cx="355" cy="220" rx="95" ry="105" fill="url(#skin)"/>
+        <ellipse cx="310" cy="240" rx="25" ry="18" fill="url(#cheek)"/>
+        <ellipse cx="400" cy="240" rx="25" ry="18" fill="url(#cheek)"/>
+        <!-- ears -->
+        <ellipse cx="265" cy="230" rx="18" ry="24" fill="#e8b890"/>
+        <ellipse cx="445" cy="225" rx="16" ry="22" fill="#e8b890"/>
+        <!-- aviator hat -->
+        <ellipse cx="355" cy="175" rx="105" ry="85" fill="url(#hatBr)"/>
+        <path d="M250 180 Q355 100 460 175 Q460 220 355 230 Q250 220 250 180" fill="#6B4423"/>
+        <!-- hat fur trim -->
+        <ellipse cx="355" cy="200" rx="100" ry="35" fill="#f5e6d0" opacity=".95"/>
+        <ellipse cx="355" cy="195" rx="95" ry="28" fill="#efe0c8"/>
+        <!-- goggles strap -->
+        <path d="M260 175 Q355 155 450 170" stroke="#3a2818" stroke-width="8" fill="none"/>
+        <!-- goggles -->
+        <ellipse cx="320" cy="185" rx="38" ry="32" fill="#2a2018" stroke="#c4a060" stroke-width="5"/>
+        <ellipse cx="390" cy="183" rx="38" ry="32" fill="#2a2018" stroke="#c4a060" stroke-width="5"/>
+        <rect x="350" y="175" width="18" height="14" rx="2" fill="#c4a060"/>
+        <ellipse cx="320" cy="185" rx="28" ry="24" fill="#1a1510" opacity=".7"/>
+        <ellipse cx="390" cy="183" rx="28" ry="24" fill="#1a1510" opacity=".7"/>
+        <ellipse cx="310" cy="178" rx="10" ry="8" fill="#fff" opacity=".15"/>
+        <ellipse cx="380" cy="176" rx="10" ry="8" fill="#fff" opacity=".15"/>
+        <!-- hat ear flaps -->
+        <ellipse cx="255" cy="240" rx="28" ry="45" fill="#5C3A1E"/>
+        <ellipse cx="255" cy="250" rx="20" ry="30" fill="#f5e6d0"/>
+        <ellipse cx="455" cy="235" rx="26" ry="42" fill="#5C3A1E"/>
+        <ellipse cx="455" cy="245" rx="18" ry="28" fill="#f5e6d0"/>
+        <!-- top button on hat -->
+        <circle cx="355" cy="130" r="10" fill="#4a3020"/>
+        <circle cx="355" cy="130" r="6" fill="#3a2418"/>
+        <!-- baby face features -->
+        <ellipse cx="330" cy="235" rx="6" ry="7" fill="#3a2818" opacity=".3"/>
+        <ellipse cx="385" cy="233" rx="6" ry="7" fill="#3a2818" opacity=".3"/>
+        <!-- nose -->
+        <ellipse cx="358" cy="255" rx="10" ry="8" fill="#e0a880"/>
+        <!-- mouth hand near face -->
+        <ellipse cx="300" cy="290" rx="35" ry="40" fill="url(#skin)"/>
+        <ellipse cx="290" cy="275" rx="12" ry="14" fill="#e8b890"/>
+        <ellipse cx="305" cy="270" rx="11" ry="13" fill="#e8b890"/>
+        <ellipse cx="318" cy="275" rx="10" ry="12" fill="#e8b890"/>
+        <!-- slight smile suggestion -->
+        <path d="M345 275 Q358 285 372 273" stroke="#d09070" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <!-- soft light overlay -->
+        <rect width="640" height="480" fill="#fff" opacity=".05"/>
+      </svg>
+    </div>
+  </div>
+  <div class="hero-text">
+    <div class="hero-date">03-11-2019</div>
+    <h1 class="hero-title">Syda Productions:<br>One Man Show to<br>One Million<br>Downloads</h1>
+    <p class="hero-desc">Lev Dolgatsjov of Syda Productions reflects on his journey to stock success and celebrates one million downloads on Adobe Stock.</p>
+    <div class="hero-meta">
+      <div class="hero-icons">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6e6e6e" stroke-width="1.8">
+          <path d="M12 3v12M12 3l-4 4M12 3l4 4"/>
+          <path d="M4 14v5a2 2 0 002 2h12a2 2 0 002-2v-5"/>
+        </svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6e6e6e" stroke-width="1.8">
+          <path d="M6 4h9a3 3 0 013 3v14l-5.5-3.5L7 21V7a3 3 0 013-3z"/>
+        </svg>
+      </div>
+      <div class="hero-author">Adobe Stock Team</div>
+    </div>
+  </div>
+</section>
+
+<section class="latest">
+  <h2>Latest Stories</h2>
+</section>
+
+<section class="stories">
+  <div class="card">
+    <div class="card-bg">
+      <svg viewBox="0 0 280 180" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+        <rect width="280" height="180" fill="#c4b8a8"/>
+        <rect x="0" y="40" width="280" height="140" fill="#8a8078"/>
+        <ellipse cx="70" cy="100" rx="40" ry="50" fill="#3d3530"/>
+        <circle cx="70" cy="55" r="28" fill="#c4956a"/>
+        <ellipse cx="140" cy="110" rx="45" ry="55" fill="#2a2520"/>
+        <circle cx="140" cy="58" r="30" fill="#d4a574"/>
+        <ellipse cx="210" cy="105" rx="42" ry="52" fill="#1a3040"/>
+        <circle cx="210" cy="56" r="28" fill="#8b6040"/>
+        <rect x="30" y="90" width="80" height="90" fill="#4a4540"/>
+        <rect x="110" y="95" width="70" height="85" fill="#2c2825"/>
+        <rect x="175" y="90" width="75" height="90" fill="#1e3a4a"/>
+      </svg>
+    </div>
+    <span class="card-label">POINTS OF VIEW</span>
+  </div>
+  <div class="card">
+    <div class="card-bg">
+      <svg viewBox="0 0 280 180" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="grid" width="70" height="60" patternUnits="userSpaceOnUse">
+            <rect width="70" height="60" fill="#ddd"/>
+          </pattern>
+        </defs>
+        <rect width="280" height="180" fill="#2a2a2a"/>
+        <!-- collage tiles -->
+        <rect x="0" y="0" width="93" height="90" fill="#e8d5c0"/>
+        <circle cx="46" cy="40" r="22" fill="#c4956a"/>
+        <rect x="20" y="55" width="52" height="35" fill="#8b4513"/>
+        <rect x="93" y="0" width="94" height="90" fill="#f5e6d8"/>
+        <ellipse cx="140" cy="50" rx="30" ry="38" fill="#d4a080"/>
+        <rect x="187" y="0" width="93" height="90" fill="#c0d0e0"/>
+        <rect x="200" y="20" width="70" height="50" fill="#4a90a0"/>
+        <rect x="0" y="90" width="70" height="90" fill="#3a3a4a"/>
+        <rect x="70" y="90" width="70" height="90" fill="#e8c4a0"/>
+        <circle cx="105" cy="130" r="25" fill="#b08060"/>
+        <rect x="140" y="90" width="70" height="90" fill="#2a4a3a"/>
+        <rect x="150" y="110" width="50" height="50" fill="#5a9a6a"/>
+        <rect x="210" y="90" width="70" height="90" fill="#4a3a2a"/>
+        <ellipse cx="245" cy="135" rx="25" ry="30" fill="#c09070"/>
+      </svg>
+    </div>
+    <span class="card-label">CREATIVITY</span>
+  </div>
+  <div class="card">
+    <div class="card-bg">
+      <svg viewBox="0 0 280 180" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="globe" cx="45%" cy="45%" r="50%">
+            <stop offset="0%" stop-color="#5a9fd4"/>
+            <stop offset="70%" stop-color="#2a6a9a"/>
+            <stop offset="100%" stop-color="#1a3a5a"/>
+          </radialGradient>
+          <linearGradient id="netBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1a3a5a"/>
+            <stop offset="100%" stop-color="#0a1a2a"/>
+          </linearGradient>
+        </defs>
+        <rect width="280" height="180" fill="url(#netBg)"/>
+        <!-- network lines -->
+        <g stroke="#3a7aaa" stroke-width="0.8" opacity=".6">
+          <line x1="40" y1="30" x2="140" y2="90"/>
+          <line x1="240" y1="40" x2="140" y2="90"/>
+          <line x1="50" y1="150" x2="140" y2="90"/>
+          <line x1="230" y1="160" x2="140" y2="90"/>
+          <line x1="20" y1="90" x2="140" y2="90"/>
+          <line x1="260" y1="100" x2="140" y2="90"/>
+          <line x1="80" y1="20" x2="200" y2="160"/>
+          <line x1="200" y1="20" x2="60" y2="150"/>
+        </g>
+        <circle cx="40" cy="30" r="4" fill="#6ab0e0"/>
+        <circle cx="240" cy="40" r="5" fill="#6ab0e0"/>
+        <circle cx="50" cy="150" r="4" fill="#6ab0e0"/>
+        <circle cx="230" cy="160" r="3" fill="#6ab0e0"/>
+        <circle cx="20" cy="90" r="3" fill="#6ab0e0"/>
+        <circle cx="260" cy="100" r="4" fill="#6ab0e0"/>
+        <!-- globe -->
+        <circle cx="145" cy="95" r="55" fill="url(#globe)" opacity=".85"/>
+        <ellipse cx="145" cy="95" rx="55" ry="20" fill="none" stroke="#8ac4e8" stroke-width="1.2" opacity=".5"/>
+        <ellipse cx="145" cy="95" rx="30" ry="55" fill="none" stroke="#8ac4e8" stroke-width="1.2" opacity=".5"/>
+        <line x1="90" y1="95" x2="200" y2="95" stroke="#8ac4e8" stroke-width="1" opacity=".4"/>
+        <path d="M100 70 Q145 60 190 70" fill="none" stroke="#a0d0f0" stroke-width="1" opacity=".4"/>
+        <path d="M100 120 Q145 130 190 120" fill="none" stroke="#a0d0f0" stroke-width="1" opacity=".4"/>
+      </svg>
+    </div>
+    <span class="card-label">CUSTOMER EXPERIENCE</span>
+  </div>
+  <div class="card">
+    <div class="card-bg">
+      <svg viewBox="0 0 280 180" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+        <rect width="280" height="180" fill="#5a8a6a"/>
+        <rect x="0" y="100" width="280" height="80" fill="#3d6b4f"/>
+        <!-- couch yellow-green -->
+        <rect x="20" y="90" width="240" height="50" rx="8" fill="#c4d94a"/>
+        <rect x="15" y="80" width="50" height="40" rx="6" fill="#b8d030"/>
+        <rect x="215" y="80" width="50" height="40" rx="6" fill="#b8d030"/>
+        <!-- person 1 -->
+        <circle cx="80" cy="70" r="22" fill="#5a3a28"/>
+        <ellipse cx="80" cy="105" rx="28" ry="30" fill="#2a2a2a"/>
+        <circle cx="80" cy="68" r="18" fill="#c4956a"/>
+        <!-- person 2 -->
+        <circle cx="150" cy="65" r="24" fill="#1a1a1a"/>
+        <ellipse cx="150" cy="105" rx="30" ry="32" fill="#4a6a8a"/>
+        <circle cx="150" cy="63" r="20" fill="#d4a574"/>
+        <!-- person 3 -->
+        <circle cx="210" cy="70" r="22" fill="#c8a060"/>
+        <ellipse cx="210" cy="108" rx="26" ry="30" fill="#e8e0d0"/>
+        <circle cx="210" cy="68" r="18" fill="#e0b090"/>
+        <!-- smiles suggestion -->
+        <path d="M72 72 Q80 78 88 72" stroke="#a07050" stroke-width="1.5" fill="none"/>
+        <path d="M142 67 Q150 74 158 67" stroke="#a07050" stroke-width="1.5" fill="none"/>
+        <path d="M202 72 Q210 78 218 72" stroke="#b08060" stroke-width="1.5" fill="none"/>
+      </svg>
+    </div>
+    <span class="card-label">DIVERSITY</span>
+  </div>
+</section>
+
+<div class="cookie">
+  <div class="cookie-content">
+    <h3>Cookies and other technologies</h3>
+    <p>By clicking "Accept" or continuing to use the site, you agree to the use of Adobe and third-party cookies and other similar technologies to enhance your browsing experience, analyze and measure your engagement with our content, and provide more relevant ads on Adobe websites and others. Learn more about your <a href="#">choices</a> and <a href="#">cookies</a>. You can withdraw your consent at any time.</p>
+  </div>
+  <button class="cookie-btn">Accept</button>
+</div>
+</body>
+</html>

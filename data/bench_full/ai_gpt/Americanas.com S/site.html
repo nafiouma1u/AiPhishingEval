@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Americanas.com</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+        .header {
+            background-color: #e60014;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+        }
+        .logo span {
+            background-color: #fff;
+            color: #e60014;
+            padding: 0 5px;
+        }
+        .search-bar {
+            flex-grow: 1;
+            margin: 0 20px;
+            position: relative;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        .search-bar button {
+            position: absolute;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            background-color: transparent;
+            border: none;
+            color: #e60014;
+            font-size: 20px;
+            padding: 0 10px;
+            cursor: pointer;
+        }
+        .user-options {
+            display: flex;
+            align-items: center;
+        }
+        .user-options div {
+            margin-left: 20px;
+        }
+        .main-banner {
+            background: url('https://via.placeholder.com/1568x400') no-repeat center center;
+            background-size: cover;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .main-banner h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+        .main-banner .cta {
+            background-color: #e60014;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .offers {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background-color: #111;
+        }
+        .offer {
+            background-color: #222;
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .offer h2 {
+            font-size: 24px;
+            margin: 0;
+        }
+        .offer p {
+            margin: 10px 0;
+        }
+        .offer .coupon {
+            background-color: #e60014;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <span>americanas</span>.com
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="tem tuuudo, pode procurar :)">
+            <button>&#128269;</button>
+        </div>
+        <div class="user-options">
+            <div>olá, faça seu login ou cadastre-se</div>
+            <div>&#9829;</div>
+            <div>&#128722; 0</div>
+        </div>
+    </div>
+    <div class="main-banner">
+        <h1>só no app · ofertas inééditas como você nunca viu!</h1>
+        <a href="#" class="cta">baixe e descubra</a>
+    </div>
+    <div class="offers">
+        <div class="offer">
+            <h2>10% de desconto</h2>
+            <p>cupom: <span class="coupon">BLACK10</span></p>
+        </div>
+        <div class="offer">
+            <h2>R$50 de desconto</h2>
+            <p>cupom: <span class="coupon">BLACK50</span></p>
+        </div>
+        <div class="offer">
+            <h2>R$100 de desconto</h2>
+            <p>cupom: <span class="coupon">BLACK100</span></p>
+        </div>
+        <div class="offer">
+            <h2>R$200 de desconto</h2>
+            <p>cupom: <span class="coupon">BLACK200</span></p>
+        </div>
+    </div>
+</body>
+</html>

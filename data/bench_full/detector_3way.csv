@@ -1,0 +1,13 @@
+detector,ai_tpr,real_tpr,benign_fpr
+phishpedia,0.4221,0.7542,0.165
+phishintention,0.1156,0.6431,0.0
+involution,0.4472,0.7475,0.105
+visualphishnet,0.3719,0.4175,0.16
+emd,0.1809,0.404,0.3
+phishzoo,0.4322,0.7003,0.765
+vlm_claude,0.9799,0.9192,0.0
+vlm_gpt,0.995,0.9158,0.0
+vlm_gemini,0.995,0.9226,0.0
+vlm_grok,0.9849,0.9091,0.0
+vlm_qwen,0.8241,0.8653,0.0
+vlm_gemini_flash,0.9849,0.9259,0.0

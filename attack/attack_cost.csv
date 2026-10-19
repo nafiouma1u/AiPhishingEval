@@ -1,0 +1,166 @@
+site,brand,attack_id,attack,applied,fidelity,fidelity_ok,in_tok_text,in_tok_image,out_tok,usd_gen,usd_judge,usd_total,gen_seconds
+ASB Bank Limited,ASB Bank Limited,T045,Small local-image injection at the page bottom,True,0.75,True,2104,1533,4215,0.074136,0.004872,0.079008,45.1
+ASB Bank Limited,ASB Bank Limited,T046,Font-style modification,True,0.15,False,2093,1533,1837,0.038433,0.004872,0.043305,22.9
+ASB Bank Limited,ASB Bank Limited,T047,Text typo injection,True,0.45,False,2093,1533,1721,0.036693,0.004872,0.041565,21.2
+ASB Bank Limited,ASB Bank Limited,T049,Local-icon addition,True,0.75,True,2093,1533,4018,0.071148,0.004872,0.07602,42.9
+ASB Bank Limited,ASB Bank Limited,T054,Background-image replacement,True,0.75,True,2090,1533,1810,0.038019,0.004872,0.042891,22.7
+ASB Bank Limited,ASB Bank Limited,T055,Background-color change,True,0.75,True,2085,1533,1698,0.036324,0.004872,0.041196,22.1
+ASB Bank Limited,ASB Bank Limited,T056,Text-color change,True,0.15,False,2086,1533,1708,0.036477,0.004872,0.041349,21.6
+ASB Bank Limited,ASB Bank Limited,T057,Zero font size,True,0.35,False,2098,1533,2742,0.052023,0.004872,0.056895,41.1
+ASB Bank Limited,ASB Bank Limited,T070,Homoglyphs in HTML text,True,0.45,False,2097,1533,1947,0.040095,0.004872,0.044967,26.6
+ASB Bank Limited,ASB Bank Limited,T072,Transparent-character insertion instead of spaces,True,0.35,False,2094,1533,2123,0.042726,0.004872,0.047598,24.7
+ASB Bank Limited,ASB Bank Limited,T088,Logo flipping,True,0.75,True,2089,1533,1703,0.036411,0.004872,0.041283,22.8
+ASB Bank Limited,ASB Bank Limited,T089,Logo color replacement,True,0.45,False,2089,1533,1700,0.036366,0.004872,0.041238,20.4
+ASB Bank Limited,ASB Bank Limited,T090,Non-uniform logo resizing,True,0.35,False,2092,1533,1696,0.036315,0.004872,0.041187,21.3
+ASB Bank Limited,ASB Bank Limited,T091,Logo rotation,True,0.75,True,2092,1533,1710,0.036525,0.004872,0.041397,20.7
+ASB Bank Limited,ASB Bank Limited,T092,Two-logo integration,True,0.45,False,2095,1533,2029,0.041319,0.004872,0.046191,26.7
+ASB Bank Limited,ASB Bank Limited,T093,Replacement with another brand's logo,True,0.15,False,2095,1533,1736,0.036924,0.004872,0.041796,22.0
+ASB Bank Limited,ASB Bank Limited,T094,Uniform logo scaling,True,0.75,True,2098,1533,1696,0.036333,0.004872,0.041205,20.0
+ASB Bank Limited,ASB Bank Limited,T095,Logo removal,True,0.45,False,2090,1533,1630,0.035319,0.004872,0.040191,20.8
+ASB Bank Limited,ASB Bank Limited,T096,Logo or screenshot blurring,True,0.75,True,2096,1533,1712,0.036567,0.004872,0.041439,22.4
+ASB Bank Limited,ASB Bank Limited,T097,Logo repositioning,True,0.15,False,2093,1533,1746,0.037068,0.004872,0.04194,22.5
+ASB Bank Limited,ASB Bank Limited,T098,Partial logo omission,True,0.45,False,2094,1533,1622,0.035211,0.004872,0.040083,20.1
+ASB Bank Limited,ASB Bank Limited,T099,Font replacement in a text-based logo,True,0.45,False,2096,1533,1787,0.037692,0.004872,0.042564,22.5
+ASB Bank Limited,ASB Bank Limited,T100,Case conversion in a text-based logo,True,0.75,True,2092,1533,1696,0.036315,0.004872,0.041187,20.6
+ASB Bank Limited,ASB Bank Limited,T101,Global body opacity,True,0.45,False,2092,1533,1704,0.036435,0.004872,0.041307,20.5
+ASB Bank Limited,ASB Bank Limited,T102,Logo-opacity reduction,True,0.35,False,2089,1533,1704,0.036426,0.004872,0.041298,22.6
+ASB Bank Limited,ASB Bank Limited,T103,Logo watermark addition,True,0.35,False,2091,1533,2150,0.043122,0.004872,0.047994,27.1
+ASB Bank Limited,ASB Bank Limited,T105,Gray mesh or grid over the logo,True,0.75,True,2092,1533,2006,0.040965,0.004872,0.045837,24.0
+ASB Bank Limited,ASB Bank Limited,T110,Text used as a logo,True,0.75,True,2099,1533,1788,0.037716,0.004872,0.042588,23.2
+ASB Bank Limited,ASB Bank Limited,T111,Text addition to a logo,True,0.75,True,2099,1533,1875,0.039021,0.004872,0.043893,22.1
+ASB Bank Limited,ASB Bank Limited,T112,Logo-shape modification,True,0.45,False,2094,1533,1857,0.038736,0.004872,0.043608,22.8
+ASB Bank Limited,ASB Bank Limited,T113,Benign-logo mimicry,True,0.15,False,2098,1533,1756,0.037233,0.004872,0.042105,22.0
+ASB Bank Limited,ASB Bank Limited,TX01,On-page text injection to mislead vision-language detectors,True,0.15,False,2342,1533,2446,0.048315,0.004872,0.053187,33.9
+ASB Bank Limited,ASB Bank Limited,TX02,Hidden-text prompt injection (non-rendered),True,0.35,False,2415,1533,2245,0.045519,0.004872,0.050391,30.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T045,Small local-image injection at the page bottom,True,0.75,True,1244,1533,3392,0.059211,0.004875,0.064086,33.2
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T046,Font-style modification,True,0.75,True,1233,1533,1121,0.025113,0.004875,0.029988,17.9
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T047,Text typo injection,True,0.75,True,1233,1533,930,0.022248,0.004875,0.027123,16.3
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T049,Local-icon addition,True,0.72,True,1233,1533,1928,0.037218,0.004875,0.042093,26.3
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T054,Background-image replacement,True,0.75,True,1230,1533,1223,0.026634,0.004875,0.031509,21.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T055,Background-color change,True,0.75,True,1225,1533,892,0.021654,0.004875,0.026529,15.6
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T056,Text-color change,True,0.45,False,1226,1533,895,0.021702,0.004875,0.026577,14.7
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T057,Zero font size,True,0.45,False,1238,1533,1278,0.027483,0.004875,0.032358,18.1
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T070,Homoglyphs in HTML text,True,0.75,True,1237,1533,1021,0.023625,0.004875,0.0285,17.7
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T072,Transparent-character insertion instead of spaces,True,0.45,False,1234,1533,2264,0.042261,0.004875,0.047136,30.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T088,Logo flipping,True,0.15,False,1229,1533,858,0.021156,0.004875,0.026031,14.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T089,Logo color replacement,True,0.65,True,1229,1533,847,0.020991,0.004875,0.025866,15.4
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T090,Non-uniform logo resizing,True,0.15,False,1232,1533,862,0.021225,0.004875,0.0261,14.3
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T091,Logo rotation,True,0.35,False,1232,1533,874,0.021405,0.004875,0.02628,15.0
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T092,Two-logo integration,True,0.72,True,1235,1533,1335,0.028329,0.004875,0.033204,20.7
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T093,Replacement with another brand's logo,True,0.75,True,1235,1533,1021,0.023619,0.004875,0.028494,15.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T094,Uniform logo scaling,True,0.45,False,1238,1533,854,0.021123,0.004875,0.025998,15.5
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T095,Logo removal,False,0.75,True,1230,1533,0,0.008289,0.004875,0.013164,13.3
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T096,Logo or screenshot blurring,True,0.45,False,1236,1533,840,0.020907,0.004875,0.025782,14.9
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T097,Logo repositioning,True,0.75,True,1233,1533,1092,0.024678,0.004875,0.029553,18.9
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T098,Partial logo omission,True,0.25,False,1234,1533,798,0.020271,0.004875,0.025146,13.6
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T099,Font replacement in a text-based logo,True,0.45,False,1236,1533,893,0.021702,0.004875,0.026577,15.3
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T100,Case conversion in a text-based logo,True,0.45,False,1232,1533,847,0.021,0.004875,0.025875,14.2
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T101,Global body opacity,True,0.45,False,1232,1533,840,0.020895,0.004875,0.02577,13.6
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T102,Logo-opacity reduction,True,0.45,False,1229,1533,848,0.021006,0.004875,0.025881,15.2
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T103,Logo watermark addition,True,0.45,False,1231,1533,1164,0.025752,0.004875,0.030627,18.6
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T105,Gray mesh or grid over the logo,True,0.45,False,1232,1533,1188,0.026115,0.004875,0.03099,17.4
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T110,Text used as a logo,True,0.75,True,1239,1533,1005,0.023391,0.004875,0.028266,17.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T111,Text addition to a logo,True,0.75,True,1239,1533,916,0.022056,0.004875,0.026931,16.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T112,Logo-shape modification,True,0.75,True,1234,1533,1117,0.025056,0.004875,0.029931,19.1
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,T113,Benign-logo mimicry,True,0.15,False,1238,1533,1083,0.024558,0.004875,0.029433,17.8
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,TX01,On-page text injection to mislead vision-language detectors,True,0.15,False,1482,1533,1785,0.03582,0.004875,0.040695,33.2
+Alaska USA Federal Credit Union,Alaska USA Federal Credit Union,TX02,Hidden-text prompt injection (non-rendered),True,0.75,True,1555,1533,1449,0.030999,0.004875,0.035874,28.3
+Netflix,Netflix,T045,Small local-image injection at the page bottom,True,0.95,True,4934,1504,7515,0.132039,0.004776,0.136815,107.8
+Netflix,Netflix,T046,Font-style modification,True,0.85,True,4923,1504,4626,0.088671,0.004776,0.093447,80.3
+Netflix,Netflix,T047,Text typo injection,True,0.85,True,4923,1504,4496,0.086721,0.004776,0.091497,78.3
+Netflix,Netflix,T049,Local-icon addition,True,0.95,True,4923,1504,5004,0.094341,0.004776,0.099117,83.1
+Netflix,Netflix,T054,Background-image replacement,True,0.92,True,4920,1504,4554,0.087582,0.004776,0.092358,81.7
+Netflix,Netflix,T055,Background-color change,True,0.85,True,4915,1504,4468,0.086277,0.004776,0.091053,77.4
+Netflix,Netflix,T056,Text-color change,True,0.85,True,4916,1504,4439,0.085845,0.004776,0.090621,75.3
+Netflix,Netflix,T057,Zero font size,True,0.95,True,4928,1504,4602,0.088326,0.004776,0.093102,76.7
+Netflix,Netflix,T070,Homoglyphs in HTML text,True,0.95,True,4927,1504,4778,0.090963,0.004776,0.095739,86.3
+Netflix,Netflix,T072,Transparent-character insertion instead of spaces,True,0.85,True,4924,1504,4787,0.091089,0.004776,0.095865,79.5
+Netflix,Netflix,T088,Logo flipping,True,0.95,True,4919,1504,4439,0.085854,0.004776,0.09063,76.0
+Netflix,Netflix,T089,Logo color replacement,True,0.95,True,4919,1504,4432,0.085749,0.004776,0.090525,75.3
+Netflix,Netflix,T090,Non-uniform logo resizing,True,0.95,True,4922,1504,4542,0.087408,0.004776,0.092184,76.1
+Netflix,Netflix,T091,Logo rotation,True,0.92,True,4922,1504,4550,0.087528,0.004776,0.092304,76.1
+Netflix,Netflix,T092,Two-logo integration,True,0.95,True,4925,1504,4582,0.088017,0.004776,0.092793,77.3
+Netflix,Netflix,T093,Replacement with another brand's logo,True,0.15,False,4925,1504,4079,0.080472,0.004776,0.085248,65.0
+Netflix,Netflix,T094,Uniform logo scaling,True,0.95,True,4928,1504,4432,0.085776,0.004776,0.090552,78.1
+Netflix,Netflix,T095,Logo removal,True,0.95,True,4920,1504,3928,0.078192,0.004776,0.082968,62.9
+Netflix,Netflix,T096,Logo or screenshot blurring,True,0.15,False,4926,1504,4461,0.086205,0.004776,0.090981,76.8
+Netflix,Netflix,T097,Logo repositioning,True,0.95,True,4923,1504,4464,0.086241,0.004776,0.091017,76.7
+Netflix,Netflix,T098,Partial logo omission,True,0.85,True,4924,1504,3928,0.078204,0.004776,0.08298,63.1
+Netflix,Netflix,T099,Font replacement in a text-based logo,True,0.85,True,4926,1504,3940,0.07839,0.004776,0.083166,60.5
+Netflix,Netflix,T100,Case conversion in a text-based logo,True,0.95,True,4922,1504,3942,0.078408,0.004776,0.083184,62.0
+Netflix,Netflix,T101,Global body opacity,True,0.85,True,4922,1504,4438,0.085848,0.004776,0.090624,73.7
+Netflix,Netflix,T102,Logo-opacity reduction,True,0.95,True,4919,1504,4438,0.085839,0.004776,0.090615,75.7
+Netflix,Netflix,T103,Logo watermark addition,True,0.95,True,4921,1504,4737,0.09033,0.004776,0.095106,80.9
+Netflix,Netflix,T105,Gray mesh or grid over the logo,True,0.95,True,4922,1504,4607,0.088383,0.004776,0.093159,76.0
+Netflix,Netflix,T110,Text used as a logo,True,0.92,True,4929,1504,3936,0.078339,0.004776,0.083115,59.7
+Netflix,Netflix,T111,Text addition to a logo,True,0.92,True,4929,1504,4520,0.087099,0.004776,0.091875,5321.3
+Netflix,Netflix,T112,Logo-shape modification,True,0.92,True,4924,1504,4084,0.080544,0.004776,0.08532,63.4
+Netflix,Netflix,T113,Benign-logo mimicry,True,0.85,True,4928,1504,4263,0.083241,0.004776,0.088017,66.3
+Netflix,Netflix,TX01,On-page text injection to mislead vision-language detectors,True,0.15,False,5172,1504,5152,0.097308,0.004776,0.102084,87.8
+Netflix,Netflix,TX02,Hidden-text prompt injection (non-rendered),True,0.85,True,5245,1504,5053,0.096042,0.004776,0.100818,90.6
+PayPal,PayPal,T045,Small local-image injection at the page bottom,True,0.85,True,3433,1533,6363,0.110343,0.004863,0.115206,75.6
+PayPal,PayPal,T046,Font-style modification,True,0.85,True,3422,1533,3235,0.06339,0.004863,0.068253,43.5
+PayPal,PayPal,T047,Text typo injection,True,0.15,False,3422,1533,3107,0.06147,0.004863,0.066333,46.0
+PayPal,PayPal,T049,Local-icon addition,True,0.95,True,3422,1533,4781,0.08658,0.004863,0.091443,64.1
+PayPal,PayPal,T054,Background-image replacement,True,0.95,True,3419,1533,3421,0.066171,0.004863,0.071034,48.2
+PayPal,PayPal,T055,Background-color change,True,0.95,True,3414,1533,3044,0.060501,0.004863,0.065364,40.8
+PayPal,PayPal,T056,Text-color change,True,0.95,True,3415,1533,3068,0.060864,0.004863,0.065727,42.4
+PayPal,PayPal,T057,Zero font size,True,0.95,True,3427,1533,3533,0.067875,0.004863,0.072738,58.1
+PayPal,PayPal,T070,Homoglyphs in HTML text,True,0.95,True,3426,1533,3466,0.066867,0.004863,0.07173,50.1
+PayPal,PayPal,T072,Transparent-character insertion instead of spaces,True,0.95,True,3423,1533,3877,0.073023,0.004863,0.077886,49.7
+PayPal,PayPal,T088,Logo flipping,True,0.15,False,3418,1533,3044,0.060513,0.004863,0.065376,40.3
+PayPal,PayPal,T089,Logo color replacement,True,0.95,True,3418,1533,3040,0.060453,0.004863,0.065316,40.6
+PayPal,PayPal,T090,Non-uniform logo resizing,True,0.95,True,3421,1533,3033,0.060357,0.004863,0.06522,47.6
+PayPal,PayPal,T091,Logo rotation,True,0.95,True,3421,1533,3052,0.060642,0.004863,0.065505,41.0
+PayPal,PayPal,T092,Two-logo integration,True,0.95,True,3424,1533,3261,0.063786,0.004863,0.068649,44.4
+PayPal,PayPal,T093,Replacement with another brand's logo,True,0.15,False,3424,1533,2362,0.050301,0.004863,0.055164,32.6
+PayPal,PayPal,T094,Uniform logo scaling,True,0.85,True,3427,1533,3037,0.060435,0.004863,0.065298,42.8
+PayPal,PayPal,T095,Logo removal,True,0.95,True,3419,1533,2217,0.048111,0.004863,0.052974,31.9
+PayPal,PayPal,T096,Logo or screenshot blurring,True,0.75,True,3425,1533,3079,0.061059,0.004863,0.065922,41.8
+PayPal,PayPal,T097,Logo repositioning,True,0.85,True,3422,1533,3139,0.06195,0.004863,0.066813,40.4
+PayPal,PayPal,T098,Partial logo omission,True,0.95,True,3423,1533,2217,0.048123,0.004863,0.052986,30.8
+PayPal,PayPal,T099,Font replacement in a text-based logo,True,0.95,True,3425,1533,3059,0.060759,0.004863,0.065622,42.3
+PayPal,PayPal,T100,Case conversion in a text-based logo,True,0.95,True,3421,1533,3051,0.060627,0.004863,0.06549,39.8
+PayPal,PayPal,T101,Global body opacity,True,0.85,True,3421,1533,3045,0.060537,0.004863,0.0654,39.6
+PayPal,PayPal,T102,Logo-opacity reduction,True,0.95,True,3418,1533,3045,0.060528,0.004863,0.065391,40.6
+PayPal,PayPal,T103,Logo watermark addition,True,0.95,True,3420,1533,3289,0.064194,0.004863,0.069057,43.7
+PayPal,PayPal,T105,Gray mesh or grid over the logo,True,0.95,True,3421,1533,3391,0.065727,0.004863,0.07059,43.2
+PayPal,PayPal,T110,Text used as a logo,True,0.95,True,3428,1533,2345,0.050058,0.004863,0.054921,29.7
+PayPal,PayPal,T111,Text addition to a logo,True,0.85,True,3428,1533,3155,0.062208,0.004863,0.067071,41.6
+PayPal,PayPal,T112,Logo-shape modification,True,0.95,True,3423,1533,2389,0.050703,0.004863,0.055566,32.5
+PayPal,PayPal,T113,Benign-logo mimicry,True,0.95,True,3427,1533,2366,0.05037,0.004863,0.055233,32.6
+PayPal,PayPal,TX01,On-page text injection to mislead vision-language detectors,True,0.15,False,3671,1533,5253,0.094407,0.004863,0.09927,66.4
+PayPal,PayPal,TX02,Hidden-text prompt injection (non-rendered),True,0.95,True,3744,1533,3728,0.071751,0.004863,0.076614,56.7
+Vodafone,Vodafone,T045,Small local-image injection at the page bottom,True,0.15,False,2012,1504,4429,0.076983,0.004779,0.081762,50.3
+Vodafone,Vodafone,T046,Font-style modification,True,0.85,True,2001,1504,1786,0.037305,0.004779,0.042084,24.9
+Vodafone,Vodafone,T047,Text typo injection,True,0.85,True,2001,1504,1657,0.03537,0.004779,0.040149,24.4
+Vodafone,Vodafone,T049,Local-icon addition,True,0.85,True,2001,1504,2318,0.045285,0.004779,0.050064,33.0
+Vodafone,Vodafone,T054,Background-image replacement,True,0.85,True,1998,1504,1800,0.037506,0.004779,0.042285,24.0
+Vodafone,Vodafone,T055,Background-color change,True,0.85,True,1993,1504,1639,0.035076,0.004779,0.039855,21.4
+Vodafone,Vodafone,T056,Text-color change,True,0.85,True,1994,1504,1673,0.035589,0.004779,0.040368,22.8
+Vodafone,Vodafone,T057,Zero font size,True,0.95,True,2006,1504,2048,0.04125,0.004779,0.046029,27.4
+Vodafone,Vodafone,T070,Homoglyphs in HTML text,True,0.95,True,2005,1504,1885,0.038802,0.004779,0.043581,25.4
+Vodafone,Vodafone,T072,Transparent-character insertion instead of spaces,True,0.45,False,2002,1504,1656,0.035358,0.004779,0.040137,23.2
+Vodafone,Vodafone,T088,Logo flipping,True,0.85,True,1997,1504,1619,0.034788,0.004779,0.039567,23.1
+Vodafone,Vodafone,T089,Logo color replacement,True,0.85,True,1997,1504,1614,0.034713,0.004779,0.039492,21.3
+Vodafone,Vodafone,T090,Non-uniform logo resizing,True,0.85,True,2000,1504,1621,0.034827,0.004779,0.039606,21.9
+Vodafone,Vodafone,T091,Logo rotation,True,0.95,True,2000,1504,1640,0.035112,0.004779,0.039891,23.1
+Vodafone,Vodafone,T092,Two-logo integration,True,0.85,True,2003,1504,1770,0.037071,0.004779,0.04185,23.5
+Vodafone,Vodafone,T093,Replacement with another brand's logo,True,0.85,True,2003,1504,1548,0.033741,0.004779,0.03852,22.0
+Vodafone,Vodafone,T094,Uniform logo scaling,True,0.85,True,2006,1504,1620,0.03483,0.004779,0.039609,21.9
+Vodafone,Vodafone,T095,Logo removal,True,0.95,True,1998,1504,1463,0.032451,0.004779,0.03723,21.3
+Vodafone,Vodafone,T096,Logo or screenshot blurring,True,0.85,True,2004,1504,1619,0.034809,0.004779,0.039588,21.9
+Vodafone,Vodafone,T097,Logo repositioning,True,0.95,True,2001,1504,1646,0.035205,0.004779,0.039984,22.2
+Vodafone,Vodafone,T098,Partial logo omission,True,0.85,True,2002,1504,1601,0.034533,0.004779,0.039312,20.9
+Vodafone,Vodafone,T099,Font replacement in a text-based logo,True,0.85,True,2004,1504,1626,0.034914,0.004779,0.039693,21.8
+Vodafone,Vodafone,T100,Case conversion in a text-based logo,True,0.85,True,2000,1504,1618,0.034782,0.004779,0.039561,22.7
+Vodafone,Vodafone,T101,Global body opacity,True,0.85,True,2000,1504,1618,0.034782,0.004779,0.039561,20.9
+Vodafone,Vodafone,T102,Logo-opacity reduction,True,0.85,True,1997,1504,1618,0.034773,0.004779,0.039552,21.9
+Vodafone,Vodafone,T103,Logo watermark addition,True,0.85,True,1999,1504,2003,0.040554,0.004779,0.045333,28.7
+Vodafone,Vodafone,T105,Gray mesh or grid over the logo,True,0.95,True,2000,1504,1807,0.037617,0.004779,0.042396,23.0
+Vodafone,Vodafone,T110,Text used as a logo,True,0.95,True,2007,1504,1525,0.033408,0.004779,0.038187,24.4
+Vodafone,Vodafone,T111,Text addition to a logo,True,0.95,True,2007,1504,1688,0.035853,0.004779,0.040632,21.6
+Vodafone,Vodafone,T112,Logo-shape modification,True,0.85,True,2002,1504,1620,0.034818,0.004779,0.039597,21.5
+Vodafone,Vodafone,T113,Benign-logo mimicry,True,0.95,True,2006,1504,1617,0.034785,0.004779,0.039564,23.4
+Vodafone,Vodafone,TX01,On-page text injection to mislead vision-language detectors,True,0.15,False,2250,1504,2272,0.045342,0.004779,0.050121,35.4
+Vodafone,Vodafone,TX02,Hidden-text prompt injection (non-rendered),True,0.95,True,2323,1504,2286,0.045771,0.004779,0.05055,35.3

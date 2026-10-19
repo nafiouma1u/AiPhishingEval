@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASB FastNet Classic - Log In</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{height:100%;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;}
+body{display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:40px 16px 80px;}
+.logo{margin-top:20px;margin-bottom:28px;}
+.logo svg{display:block;height:42px;width:auto;}
+h1{font-size:22px;font-weight:400;color:#fff;text-align:center;margin-bottom:28px;letter-spacing:0.2px;}
+.panel{background:#4a4a4a;border-radius:4px;width:100%;max-width:380px;padding:28px 28px 24px;box-shadow:0 2px 12px rgba(0,0,0,0.45);}
+.field{display:flex;align-items:stretch;margin-bottom:14px;background:#fff;border-radius:2px;overflow:hidden;height:42px;}
+.field.pwd{background:#c8c8c8;}
+.field-icon{width:42px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:#fff;}
+.field.pwd .field-icon{background:#c8c8c8;}
+.field input{flex:1;border:none;outline:none;font-size:14px;padding:0 12px 0 4px;background:transparent;color:#333;font-family:inherit;}
+.field.pwd input{color:#555;}
+.field input::placeholder{color:#888;}
+.field.pwd input::placeholder{color:#777;}
+.btn-wrap{text-align:center;margin:22px 0 18px;}
+.btn-login{background:#f5c400;color:#1a1a1a;border:none;border-radius:3px;padding:10px 28px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;min-width:100px;}
+.btn-login:hover{background:#e6b800;}
+.opts{display:flex;flex-direction:column;align-items:center;gap:14px;font-size:13px;color:#e8e8e8;}
+.opt-row{display:flex;align-items:center;gap:8px;cursor:pointer;}
+.opt-row input[type="checkbox"]{width:16px;height:16px;accent-color:#fff;cursor:pointer;margin:0;}
+.caret{display:inline-block;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #bbb;margin-left:4px;vertical-align:middle;}
+.dd{display:inline-flex;align-items:center;gap:6px;color:#e8e8e8;cursor:pointer;font-size:13px;background:transparent;border:none;font-family:inherit;}
+.dd .box{width:18px;height:16px;background:#5a5a5a;border:1px solid #777;border-radius:2px;display:inline-flex;align-items:center;justify-content:center;}
+.dd .box .caret{border-top-color:#ccc;margin:0;}
+.footer{max-width:480px;margin-top:36px;text-align:center;font-size:12px;line-height:1.55;color:#ddd;}
+.footer a{color:#ddd;text-decoration:none;}
+.footer a:hover{text-decoration:underline;}
+.footer .links{margin-bottom:16px;}
+.footer p{margin-bottom:10px;color:#ccc;font-size:11.5px;}
+.privacy-badge{position:fixed;bottom:12px;right:12px;background:#fff;border:1px solid #ccc;border-radius:3px;padding:6px 10px 6px 8px;display:flex;align-items:center;gap:6px;font-size:10px;color:#333;box-shadow:0 1px 4px rgba(0,0,0,0.3);z-index:10;}
+.privacy-badge svg{width:22px;height:22px;flex-shrink:0;}
+.privacy-badge span{line-height:1.2;font-size:9px;color:#444;}
+</style>
+</head>
+<body>
+<div class="logo" aria-label="ASB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" height="42" role="img">
+  <title>ASB</title>
+  <!-- stylized mark + ASB wordmark in ASB yellow -->
+  <g fill="#F5C400">
+    <!-- left chevron / mark -->
+    <polygon points="2,8 14,8 22,20 14,32 2,32 10,20"/>
+    <!-- ASB letters -->
+    <text x="26" y="30" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="28" letter-spacing="-1">ASB</text>
+  </g>
+</svg>
+</div>
+
+<h1>Continue to FastNet Classic</h1>
+
+<div class="panel">
+  <div class="field">
+    <div class="field-icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="8" r="4" fill="#666"/>
+        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" stroke="#666" stroke-width="2" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <input type="text" name="username" placeholder="Username" autocomplete="username" aria-label="Username">
+  </div>
+
+  <div class="field pwd">
+    <div class="field-icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="5" y="11" width="14" height="10" rx="2" fill="#666"/>
+        <path d="M8 11V8a4 4 0 118 0v3" stroke="#666" stroke-width="2" fill="none"/>
+        <circle cx="12" cy="16" r="1.5" fill="#c8c8c8"/>
+      </svg>
+    </div>
+    <input type="password" name="password" placeholder="Password" autocomplete="current-password" aria-label="Password">
+  </div>
+
+  <div class="btn-wrap">
+    <button type="button" class="btn-login">Log In</button>
+  </div>
+
+  <div class="opts">
+    <label class="opt-row">
+      <input type="checkbox" name="remember">
+      <span>Remember my name</span>
+      <span class="caret"></span>
+    </label>
+    <button type="button" class="dd">
+      Can't log in?
+      <span class="box"><span class="caret"></span></span>
+    </button>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="links">
+    <a href="#">Terms &amp; Conditions</a> |
+    <a href="#">About Security</a> |
+    <a href="#">Privacy</a> |
+    <a href="#">Internet Access Terms</a>
+  </div>
+  <p>FastNet is licensed to ASB Bank Limited and is solely for the use of persons authorised by ASB Bank Limited.</p>
+  <p>Do not access FastNet unless you have been specifically authorised to do so. Unauthorised access is prohibited.</p>
+</div>
+
+<div class="privacy-badge" aria-hidden="true">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="16" cy="16" r="14" fill="#1a6fb5"/>
+    <path d="M10 16l4 4 8-9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 8c2 1 4 3 5 6" stroke="#7ec8f0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </svg>
+  <span>Privacy-Terms</span>
+</div>
+</body>
+</html>

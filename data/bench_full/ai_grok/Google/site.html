@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Drive</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+.hero{
+  min-height:100vh;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  background-color:#2a1f14;
+  background-image:
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,.03) 2px, rgba(0,0,0,.03) 4px),
+    repeating-linear-gradient(0deg, transparent, transparent 80px, rgba(0,0,0,.04) 80px, rgba(0,0,0,.04) 82px),
+    linear-gradient(105deg, #1a120b 0%, #3d2a1a 12%, #2c1e12 25%, #4a3422 38%, #2a1c11 50%, #3f2c1c 62%, #24180f 75%, #45301e 88%, #1e150c 100%);
+  background-size:100% 100%;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 40% 30% at 15% 20%, rgba(60,45,30,.5) 0%, transparent 70%),
+    radial-gradient(ellipse 35% 40% at 85% 70%, rgba(50,35,22,.4) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.15) 40%, rgba(0,0,0,.25) 100%);
+  pointer-events:none;z-index:1;
+}
+/* decorative desk items via CSS */
+.decor{position:absolute;pointer-events:none;z-index:2}
+.folder-blue{
+  top:8%;left:-2%;width:180px;height:240px;
+  background:linear-gradient(145deg,#1a6fb5 0%,#0d5a9e 40%,#0a4a85 100%);
+  border-radius:4px 12px 8px 4px;
+  transform:rotate(-18deg);
+  box-shadow:4px 8px 20px rgba(0,0,0,.4);
+}
+.folder-blue::after{
+  content:"";position:absolute;top:-14px;left:0;width:70px;height:18px;
+  background:#1a6fb5;border-radius:4px 4px 0 0;
+}
+.folder-yellow{
+  top:18%;left:6%;width:160px;height:200px;
+  background:linear-gradient(150deg,#e8c84a 0%,#d4a820 50%,#c49a18 100%);
+  border-radius:3px 10px 6px 3px;
+  transform:rotate(-12deg);
+  box-shadow:3px 6px 16px rgba(0,0,0,.35);
+  opacity:.95;
+}
+.folder-white{
+  top:22%;left:12%;width:140px;height:180px;
+  background:linear-gradient(160deg,#f5f0e8 0%,#e8e0d4 100%);
+  border-radius:2px;
+  transform:rotate(-8deg);
+  box-shadow:2px 4px 12px rgba(0,0,0,.3);
+}
+.sticky-y{
+  top:5%;right:28%;width:90px;height:90px;
+  background:linear-gradient(135deg,#f5d76e,#e8c040);
+  transform:rotate(12deg);
+  box-shadow:2px 3px 10px rgba(0,0,0,.3);
+}
+.sticky-p{
+  top:2%;right:18%;width:100px;height:100px;
+  background:linear-gradient(140deg,#f5a0c8,#e878b0);
+  transform:rotate(-8deg);
+  box-shadow:2px 4px 12px rgba(0,0,0,.3);
+}
+.sticky-g{
+  top:12%;right:22%;width:70px;height:70px;
+  background:linear-gradient(130deg,#a8e06c,#88c848);
+  transform:rotate(20deg);
+  box-shadow:1px 2px 8px rgba(0,0,0,.25);
+}
+.laptop{
+  top:0;right:-5%;width:420px;height:280px;
+  background:linear-gradient(160deg,#c8c8c8 0%,#a8a8a8 30%,#909090 100%);
+  border-radius:8px 0 0 8px;
+  transform:rotate(-2deg);
+  box-shadow:-4px 8px 30px rgba(0,0,0,.45);
+}
+.laptop::before{
+  content:"";position:absolute;top:12px;left:12px;right:0;bottom:40px;
+  background:linear-gradient(180deg,#1a1a1a,#0d0d0d);
+  border-radius:4px 0 0 0;
+}
+.laptop::after{
+  content:"";position:absolute;bottom:8px;left:50%;transform:translateX(-50%);
+  width:40px;height:6px;background:#666;border-radius:3px;
+}
+.phone{
+  bottom:28%;left:2%;width:100px;height:190px;
+  background:linear-gradient(170deg,#2a2a2a,#111);
+  border-radius:12px;
+  transform:rotate(-25deg);
+  box-shadow:3px 6px 18px rgba(0,0,0,.5);
+  border:3px solid #333;
+}
+.phone::before{
+  content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);
+  width:40px;height:6px;background:#222;border-radius:3px;
+}
+.glasses{
+  bottom:8%;left:18%;width:120px;height:50px;
+}
+.glasses .lens{
+  position:absolute;width:48px;height:42px;
+  border:4px solid #1a1a1a;border-radius:50% 50% 45% 45%;
+  background:rgba(40,60,70,.25);
+}
+.glasses .lens.l{left:0}
+.glasses .lens.r{right:0}
+.glasses .bridge{
+  position:absolute;top:12px;left:44px;width:32px;height:4px;background:#1a1a1a;
+}
+.pen{
+  bottom:12%;right:28%;width:8px;height:110px;
+  background:linear-gradient(90deg,#1a1a1a,#333,#1a1a1a);
+  border-radius:2px 2px 1px 1px;
+  transform:rotate(55deg);
+  box-shadow:1px 2px 6px rgba(0,0,0,.4);
+}
+.pen::after{
+  content:"";position:absolute;bottom:-8px;left:1px;width:6px;height:12px;
+  background:linear-gradient(180deg,#c0a060,#8a7040);border-radius:0 0 2px 2px;
+}
+.cup{
+  bottom:5%;right:6%;width:90px;height:70px;
+}
+.cup .saucer{
+  position:absolute;bottom:0;left:-15px;width:120px;height:18px;
+  background:radial-gradient(ellipse,#e8e4dc,#d0ccc4);
+  border-radius:50%;
+  box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+.cup .body{
+  position:absolute;bottom:12px;left:10px;width:70px;height:55px;
+  background:linear-gradient(180deg,#f0ece4,#ddd8d0);
+  border-radius:4px 4px 20px 20px;
+  box-shadow:2px 4px 12px rgba(0,0,0,.25);
+  overflow:hidden;
+}
+.cup .body::before{
+  content:"";position:absolute;top:8px;left:8px;right:8px;height:30px;
+  background:radial-gradient(ellipse at 50% 30%,#8b1a1a,#5c0a0a 60%,#3a0505);
+  border-radius:50%;
+}
+.cup .handle{
+  position:absolute;bottom:28px;right:-8px;width:22px;height:28px;
+  border:5px solid #ddd8d0;border-left:none;border-radius:0 14px 14px 0;
+}
+.notebook{
+  top:8%;left:28%;width:160px;height:120px;
+  background:linear-gradient(170deg,#f8f4ec,#e8e0d0);
+  border-radius:2px;
+  transform:rotate(8deg);
+  box-shadow:2px 4px 14px rgba(0,0,0,.3);
+}
+.notebook::before{
+  content:"";position:absolute;left:12px;top:0;bottom:0;width:2px;
+  background:repeating-linear-gradient(#c44,#c44 2px,transparent 2px,transparent 8px);
+  opacity:.4;
+}
+.clipboard{
+  bottom:2%;left:38%;width:140px;height:100px;
+  background:linear-gradient(160deg,#3a3a3a,#2a2a2a);
+  border-radius:4px;
+  transform:rotate(-5deg);
+  box-shadow:2px 4px 12px rgba(0,0,0,.4);
+}
+.clipboard::before{
+  content:"";position:absolute;top:-8px;left:50%;transform:translateX(-50%);
+  width:36px;height:16px;background:#555;border-radius:3px;
+}
+.paper-bl{
+  bottom:0;left:0;width:280px;height:200px;
+  background:linear-gradient(20deg,transparent 30%,rgba(240,235,225,.15) 30%,rgba(240,235,225,.2) 70%,transparent 70%);
+  transform:rotate(-5deg);
+}
+/* header */
+header{
+  position:relative;z-index:10;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 40px;
+}
+.logo{
+  display:flex;align-items:center;gap:8px;
+  text-decoration:none;color:#fff;
+  font-size:22px;font-weight:400;letter-spacing:-.3px;
+}
+.logo svg{width:40px;height:36px;flex-shrink:0}
+.logo .brand{font-family:Arial,Helvetica,sans-serif;font-weight:400}
+.logo .brand b{font-weight:500}
+nav{display:flex;align-items:center;gap:28px}
+nav a{
+  color:#fff;text-decoration:none;font-size:14px;font-weight:400;
+  opacity:.95;transition:opacity .15s;
+}
+nav a:hover{opacity:1;text-decoration:underline}
+/* main */
+.main{
+  position:relative;z-index:10;
+  flex:1;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;padding:40px 20px 80px;
+}
+.drive-icon{width:80px;height:70px;margin-bottom:36px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+h1{
+  color:#fff;font-size:48px;font-weight:300;
+  letter-spacing:-.5px;line-height:1.25;
+  margin-bottom:36px;
+  text-shadow:0 2px 20px rgba(0,0,0,.3);
+  font-family:Arial,Helvetica,"Helvetica Neue",sans-serif;
+}
+.cta{
+  display:inline-block;
+  background:#4285f4;color:#fff;
+  font-size:15px;font-weight:500;
+  padding:14px 28px;border-radius:3px;
+  text-decoration:none;border:none;cursor:pointer;
+  box-shadow:0 2px 6px rgba(0,0,0,.25);
+  transition:background .15s,box-shadow .15s;
+  font-family:Arial,Helvetica,sans-serif;
+}
+.cta:hover{background:#3367d6;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.scroll-hint{
+  position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+  z-index:10;color:rgba(255,255,255,.7);
+  animation:bob 2s ease-in-out infinite;
+}
+.scroll-hint svg{width:28px;height:28px}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+@media(max-width:800px){
+  h1{font-size:32px}
+  nav{gap:14px;flex-wrap:wrap;justify-content:flex-end}
+  nav a{font-size:12px}
+  header{padding:16px 20px}
+  .decor{display:none}
+  .laptop,.phone,.cup{display:block;opacity:.5}
+}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="decor folder-blue"></div>
+  <div class="decor folder-yellow"></div>
+  <div class="decor folder-white"></div>
+  <div class="decor sticky-y"></div>
+  <div class="decor sticky-p"></div>
+  <div class="decor sticky-g"></div>
+  <div class="decor laptop"></div>
+  <div class="decor phone"></div>
+  <div class="decor notebook"></div>
+  <div class="decor glasses"><div class="lens l"></div><div class="bridge"></div><div class="lens r"></div></div>
+  <div class="decor pen"></div>
+  <div class="decor cup"><div class="saucer"></div><div class="body"></div><div class="handle"></div></div>
+  <div class="decor clipboard"></div>
+  <div class="decor paper-bl"></div>
+
+  <header>
+    <a class="logo" href="#">
+      <svg viewBox="0 0 87 78" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6.5 66.5L31 24.5h25L31.5 66.5z" fill="#0066da"/>
+        <path d="M56 24.5h25L56.5 66.5H31.5z" fill="#00ac47"/>
+        <path d="M68.5 12L56 24.5h25L93.5 12z" fill="#ea4335" transform="translate(-12,0)"/>
+        <path d="M6.5 66.5h50l12.5-21H19z" fill="#00832d" opacity="0"/>
+        <!-- official-style triangle -->
+        <path d="M13 67 L43.5 14 L74 67 Z" fill="none"/>
+      </svg>
+      <span class="brand"><b>Google</b> Drive</span>
+    </a>
+    <nav>
+      <a href="#">Meet Drive</a>
+      <a href="#">Using Drive</a>
+      <a href="#">Download</a>
+      <a href="#">For Work</a>
+      <a href="#">Help</a>
+    </nav>
+  </header>
+
+  <div class="main">
+    <svg class="drive-icon" viewBox="0 0 87 78" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Google Drive logo: tri-color triangle -->
+      <path d="M31.2 8.5 L2 58.5 C.7 60.7 1.1 63.5 3 65.2 C3.8 65.9 4.8 66.3 5.9 66.3 L34.5 66.3 L48.5 42.4 L31.2 8.5 Z" fill="#0066da"/>
+      <path d="M55.8 8.5 L31.2 8.5 L48.5 42.4 L72.8 42.4 L55.8 8.5 Z" fill="#00ac47"/>
+      <path d="M84.1 58.5 L72.8 42.4 L48.5 42.4 L34.5 66.3 L81.1 66.3 C83.5 66.3 85.5 64.3 85.5 61.9 C85.5 60.7 85 59.5 84.1 58.5 Z" fill="#ffba00"/>
+      <!-- cleaner classic Drive mark -->
+      <g transform="translate(0,0)">
+        <path d="M14 64 L43.5 12 L73 64 Z" fill="none" stroke="none"/>
+      </g>
+    </svg>
+    <!-- cleaner standalone Drive logo -->
+    <svg class="drive-icon" viewBox="0 0 144 124" xmlns="http://www.w3.org/2000/svg" style="margin-top:-70px;margin-bottom:36px" aria-label="Google Drive">
+      <path d="M49.5 8 L8 78.5 C5.5 82.8 6.5 88.2 10.5 91.2 C12.2 92.5 14.3 93.2 16.5 93.2 H66 L93 47 L49.5 8 Z" fill="#4285F4"/>
+      <path d="M94.5 8 H49.5 L93 47 H138 L94.5 8 Z" fill="#34A853"/>
+      <path d="M138 78.5 L93 47 L66 93.2 H127.5 C132.3 93.2 136.2 89.3 136.2 84.5 C136.2 82.2 135.3 80 133.8 78.5 H138 Z" fill="#FBBC04"/>
+      <!-- refined geometry matching brand -->
+      <path d="M47.1 10.2 L4.8 82.6 A9 9 0 0 0 12.6 95.5 H59.8 L83.5 55.2 L47.1 10.2 Z" fill="#4285F4"/>
+      <path d="M96.9 10.2 H47.1 L83.5 55.2 H133.3 L96.9 10.2 Z" fill="#34A853"/>
+      <path d="M139.2 82.6 L133.3 55.2 L83.5 55.2 L59.8 95.5 H131.4 A9 9 0 0 0 139.2 82.6 Z" fill="#FBBC04"/>
+    </svg>
+
+    <h1>A safe place for all your files</h1>
+    <a class="cta" href="#">Go to Google Drive</a>
+  </div>
+
+  <div class="scroll-hint">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </div>
+</div>
+</body>
+</html>

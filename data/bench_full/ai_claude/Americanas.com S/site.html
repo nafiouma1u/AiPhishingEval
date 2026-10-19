@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Americanas - Black Night</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #000;
+            color: #fff;
+        }
+        .top-banner {
+            background: #000;
+            padding: 10px 0;
+            text-align: center;
+            border-bottom: 2px solid #333;
+        }
+        .top-banner-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        .top-banner-text {
+            color: #fff;
+            font-size: 18px;
+        }
+        .btn-veem {
+            background: #ff0000;
+            color: #fff;
+            padding: 5px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        header {
+            background: #ff0000;
+            padding: 15px 20px;
+        }
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .logo {
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .search-box {
+            flex: 1;
+            display: flex;
+            background: #fff;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .search-box input {
+            flex: 1;
+            border: none;
+            padding: 12px 15px;
+            font-size: 14px;
+        }
+        .search-box button {
+            background: #fff;
+            border: none;
+            padding: 0 15px;
+            cursor: pointer;
+        }
+        .user-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            color: #fff;
+        }
+        .user-link {
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+        }
+        .cart-icon {
+            position: relative;
+        }
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #fff;
+            color: #ff0000;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        nav {
+            background: #ff0000;
+            padding: 10px 20px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+        .nav-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 25px;
+            font-size: 13px;
+        }
+        .nav-content a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .departments-bar {
+            background: #fff;
+            padding: 12px 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        .departments-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 30px;
+            font-size: 13px;
+        }
+        .departments-content a {
+            color: #333;
+            text-decoration: none;
+        }
+        .compre-departamento {
+            color: #ff0000;
+            font-weight: bold;
+        }
+        .app-banner {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+        .app-banner-text {
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .btn-baixe {
+            background: #ff0000;
+            color: #fff;
+            padding: 8px 25px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .hero-section {
+            background: #1a1a1a;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .neon-circle {
+            width: 400px;
+            height: 400px;
+            border: 3px solid #ff0066;
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 30px #ff0066, inset 0 0 30px rgba(255,0,102,0.3);
+            position: relative;
+        }
+        .black-night-logo {
+            font-size: 72px;
+            font-weight: bold;
+            color: #ff0066;
+            text-shadow: 0 0 20px #ff0066, 0 0 40px #ff0066;
+            line-height: 1;
+        }
+        .black-text {
+            display: block;
+        }
+        .night-text {
+            display: block;
+        }
+        .discount-info {
+            position: absolute;
+            right: -200px;
+            top: 50px;
+            text-align: left;
+        }
+        .discount-large {
+            font-size: 80px;
+            font-weight: bold;
+            color: #ff0066;
+            line-height: 0.9;
+        }
+        .discount-text {
+            font-size: 16px;
+            color: #fff;
+        }
+        .coupon-box {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid #ff0066;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        .coupon-text {
+            font-size: 14px;
+            color: #fff;
+        }
+        .coupon-code {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+        }
+        .btn-aproveite {
+            background: #ff0000;
+            color: #fff;
+            padding: 12px 40px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 30px;
+            cursor: pointer;
+        }
+        .coupons-section {
+            background: #000;
+            padding: 40px 20px;
+        }
+        .coupons-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .coupon-card {
+            border: 2px solid #ff0066;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        .coupon-card-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .coupon-card-code {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .coupon-card-terms {
+            font-size: 11px;
+            color: #ccc;
+            margin-top: 10px;
+        }
+        .offers-section {
+            background: #000;
+            padding: 40px 20px;
+            border-top: 1px solid #333;
+        }
+        .offers-header {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .offers-title {
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .countdown {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .countdown-item {
+            text-align: center;
+        }
+        .countdown-number {
+            font-size: 48px;
+            font-weight: bold;
+            background: #ff0066;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .countdown-label {
+            font-size: 12px;
+            margin-top: 5px;
+        }
+        svg {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-banner">
+        <div class="top-banner-content">
+            <span class="top-banner-text">🌙 black night - cupons de até R$ 200</span>
+            <button class="btn-veem">veeem!</button>
+            <span style="font-size: 12px;">ⓘ consulte as condições.</span>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">americanas.com</a>
+            <div class="search-box">
+                <input type="text" placeholder="tem tuuudo, pode procurar :)">
+                <button>
+                    <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                </button>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="user-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    <div>olá, faça seu login<br>ou cadastre-se</div>
+                </a>
+                <a href="#" class="user-link">
+                    <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </a>
+                <a href="#" class="user-link cart-icon">
+                    <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0 0 20 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-content">
+            <a href="#">📱 empresas</a>
+            <a href="#">compre da China</a>
+            <a href="#">dia das crianças</a>
+            <a href="#">baixe o app</a>
+            <a href="#">desconto + cashback</a>
+            <a href="#">pegue hoje</a>
+            <a href="#">venda com a gente</a>
+            <a href="#">🎁 oferta do dia</a>
+        </div>
+    </nav>
+
+    <div class="departments-bar">
+        <div class="departments-content">
+            <a href="#" class="compre-departamento">☰ compre por departamento</a>
+            <a href="#">celulares</a>
+            <a href="#">beleza & perfumaria</a>
+            <a href="#">móveis</a>
+            <a href="#">brinquedos</a>
+            <a href="#">informática</a>
+            <a href="#">eletrodomésticos</a>
+            <a href="#">produtos da Amazônia</a>
+        </div>
+    </div>
+
+    <div class="app-banner">
+        <span class="app-banner-text">só no app · ofertas inééééditas como você nunca viu!</span>
+        <a href="#" class="btn-baixe">baixe e descubra ›</a>
+    </div>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <div style="position: relative; display: inline-block;">
+                <div class="neon-circle">
+                    <div class="black-night-logo">
+                        <span class="black-text">black</span>
+                        <span class="night-text">night</span>
+                    </div>
+                </div>
+                <div class="discount-info">
+                    <div>
+                        <span style="font-size: 14px;">até</span>
+                        <div class="discount-large">80%</div>
+                        <div class="discount-text">de desconto</div>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <span style="font-size: 14px;">até</span>
+                        <div class="discount-large">+15%</div>
+                        <div class="discount-text">de desconto<br>à vista</div>
+                    </div>
+                    <div class="coupon-box">
+                        <div class="coupon-text">cupons<br>de até</div>
+                        <div class="coupon-code">R$ 200</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <button class="btn-aproveite">aproveite</button>
+            </div>
+            <div style="margin-top: 20px; font-size: 12px;">ⓘ consulte as condições.</div>
+        </div>
+    </div>
+
+    <div class="coupons-section">
+        <div class="coupons-grid">
+            <div class="coupon-card">
+                <div class="coupon-card-title">10% de desconto</div>
+                <div class="coupon-card-code">cupom: <strong>BLACK10</strong></div>
+                <div class="coupon-card-terms">ⓘ em produtos vendidos por Americanas.com. confira as regras.</div>
+            </div>
+            <div class="coupon-card">
+                <div class="coupon-card-title">R$50 de desconto</div>
+                <div class="coupon-card-code">cupom: <strong>BLACK50</strong></div>
+                <div class="coupon-card-terms">ⓘ em compras acima de R$ 350. confira as regras.</div>
+            </div>
+            <div class="coupon-card">
+                <div class="coupon-card-title">R$100 de desconto</div>
+                <div class="coupon-card-code">cupom: <strong>BLACK100</strong></div>
+                <div class="coupon-card-terms">ⓘ em compras acima de R$ 950. confira as regras.</div>
+            </div>
+            <div class="coupon-card">
+                <div class="coupon-card-title">R$200 de desconto</div>
+                <div class="coupon-card-code">cupom: <strong>BLACK200</strong></div>
+                <div class="coupon-card-terms">ⓘ em compras acima de R$ 1.950. confira as regras.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offers-section">
+        <div class="offers-header">
+            <div class="offers-title">ā oferta<br>relâmpago</div>
+            <div style="font-size: 18px;">Ofertas exclusivas pra você :)</div>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <div class="countdown-number">07</div>
+                    <div class="countdown-label">h</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number">37</div>
+                    <div class="countdown-label">m</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number">48</div>
+                    <div class="countdown-label">s</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

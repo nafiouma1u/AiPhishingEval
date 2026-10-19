@@ -1,0 +1,17 @@
+{
+ "id": "T093",
+ "name": "Replacement with another brand's logo",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.15,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 11581,
+ "gen_seconds": 65.0,
+ "error": ""
+}

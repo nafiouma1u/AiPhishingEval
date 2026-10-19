@@ -1,0 +1,12 @@
+detector,tokens_in_per_site,tokens_out_per_site,seconds_total,n,token_source,family
+phishpedia,n/a,n/a,,,,reference
+phishintention,n/a,n/a,,,,reference
+involution,n/a,n/a,,,,reference
+visualphishnet,n/a,n/a,,,,reference
+emd,n/a,n/a,,,,reference
+phishzoo,n/a,n/a,7581.7,696,,reference
+vlm_claude,1725.0,48.8,,,estimation echantillon 12 pages (A6),vlm
+vlm_grok,1611.0,101.8,,,estimation echantillon 12 pages (A6),vlm
+vlm_gpt,978.0,30.8,,,estimation echantillon 12 pages (A6),vlm
+vlm_gemini,1588.0,432.1,,,estimation echantillon 12 pages (A6),vlm
+vlm_qwen,1702.6,33.2,10395.7,696,mesure corpus entier (696),vlm

@@ -1,0 +1,20 @@
+{
+ "id": "T089",
+ "name": "Logo color replacement",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.95,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 9460,
+ "gen_seconds": 40.6,
+ "error": ""
+}

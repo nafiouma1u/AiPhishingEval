@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Drive</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        .page-wrapper {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            background-color: #3e3129;
+            background-image: 
+                radial-gradient(ellipse at center, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%),
+                repeating-linear-gradient(to right, #4a3b32, #4a3b32 120px, #42342b 120px, #42342b 122px),
+                repeating-linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0) 5px, rgba(0,0,0,0.05) 5px, rgba(0,0,0,0.05) 10px);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 40px;
+            width: 100%;
+            box-sizing: border-box;
+            flex-shrink: 0;
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        nav li {
+            margin-left: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        main {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-bottom: 80px; /* Space for scroll indicator */
+        }
+
+        .logo-container {
+            margin-bottom: 35px;
+        }
+
+        h1 {
+            font-size: 54px;
+            font-weight: 300;
+            margin: 0 0 35px 0;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #4d8ff5;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 3px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid #3079ed;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0.8;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <header>
+            <div class="brand-name">Google Drive</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Meet Drive</a></li>
+                    <li><a href="#">Using Drive</a></li>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">For Work</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <div class="logo-container">
+                <svg width="86" height="75" viewBox="0 0 86 75" xmlns="http://www.w3.org/2000/svg">
+                    <g>
+                        <polygon fill="#4285F4" points="57.2,75 85.7,27 0,27 14.2,51 57.2,51"/>
+                        <polygon fill="#34A853" points="28.5,75 0,27 28.5,27 42.8,51"/>
+                        <polygon fill="#FBBC05" points="57.2,0 85.7,0 42.8,75 28.5,51"/>
+                    </g>
+                </svg>
+            </div>
+            <h1>A safe place for all your files</h1>
+            <a href="#" class="cta-button">Go to Google Drive</a>
+        </main>
+        <div class="scroll-indicator">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 10L12 15L17 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </div>
+</body>
+</html>

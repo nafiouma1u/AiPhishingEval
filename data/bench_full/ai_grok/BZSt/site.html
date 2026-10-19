@@ -1,0 +1,298 @@
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bundeszentralamt für Steuern</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;background:#f0f0f0;line-height:1.5}
+a{color:#00665a;text-decoration:underline}
+a:hover{text-decoration:none}
+
+/* Cookie banner */
+.cookie-banner{background:#f2f2f2;padding:36px 48px 40px;display:flex;justify-content:center;align-items:flex-start;gap:48px;border-bottom:none}
+.cookie-inner{max-width:1100px;width:100%;display:flex;justify-content:space-between;align-items:flex-start;gap:40px}
+.cookie-text h2{font-size:22px;font-weight:400;color:#222;margin-bottom:14px;letter-spacing:0.01em}
+.cookie-text p{font-size:14px;color:#333;max-width:620px;line-height:1.55}
+.cookie-text a{color:#00665a}
+.btn-accept{background:#00665a;color:#fff;border:none;padding:14px 28px;font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap;min-width:140px;text-align:center;font-family:inherit}
+.btn-accept:hover{background:#005548}
+
+/* Green bar */
+.green-bar{height:6px;background:#00665a;width:100%}
+
+/* Utility nav */
+.util-nav{background:#fff;padding:14px 40px 0;display:flex;justify-content:flex-end;align-items:center;max-width:1200px;margin:0 auto}
+.util-nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.util-nav a{font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:#555;text-decoration:none;font-weight:500}
+.util-nav a:hover{color:#00665a}
+.util-nav .icon-ear,.util-nav .icon-hands{display:inline-block;width:14px;height:14px;vertical-align:middle;margin-left:3px}
+
+/* Main header */
+.main-header{background:#fff;padding:8px 40px 18px;max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+.logo-block{display:flex;align-items:center;gap:12px;text-decoration:none;color:#111}
+.logo-eagle{width:52px;height:60px;flex-shrink:0}
+.logo-stripe{width:5px;height:58px;background:linear-gradient(to bottom,#000 0%,#000 33.33%,#dd0000 33.33%,#dd0000 66.66%,#ffcc00 66.66%,#ffcc00 100%);flex-shrink:0;margin-right:2px}
+.logo-text{font-size:15px;font-weight:700;line-height:1.25;color:#111;letter-spacing:0.01em}
+.logo-text span{display:block}
+
+/* Primary nav */
+.primary-nav{display:flex;align-items:center;gap:28px;padding-bottom:4px}
+.primary-nav a{font-size:16px;color:#1a1a1a;text-decoration:none;font-weight:400}
+.primary-nav a:hover{color:#00665a}
+.search-btn{background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center}
+.search-btn svg{width:22px;height:22px;stroke:#1a1a1a;fill:none;stroke-width:2}
+
+/* Hero */
+.hero-wrap{background:#fff;padding:0 40px 0;max-width:1200px;margin:0 auto}
+.hero{position:relative;width:100%;height:380px;overflow:hidden;background:linear-gradient(180deg,#c5d8e8 0%,#a8c4d8 40%,#8eb0c8 70%,#7a9eb8 100%)}
+.hero svg.bridge{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.hero-fade{position:absolute;bottom:0;left:0;right:0;height:70px;background:linear-gradient(to bottom,rgba(255,255,255,0),rgba(255,255,255,0.85) 60%,#fff)}
+
+/* Themes section */
+.themes{background:#fff;max-width:1200px;margin:0 auto;padding:8px 40px 60px;text-align:center}
+.themes h2{font-size:32px;font-weight:400;color:#1a1a1a;letter-spacing:0.01em}
+
+/* Outer page bg */
+.page-shell{background:#e8e8e8;min-height:100vh;padding-bottom:40px}
+.page-card{background:#fff;max-width:1200px;margin:0 auto;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+
+@media(max-width:800px){
+  .cookie-inner{flex-direction:column}
+  .main-header{flex-direction:column;align-items:flex-start}
+  .util-nav{justify-content:flex-start;padding:12px 20px 0}
+  .main-header,.hero-wrap,.themes{padding-left:20px;padding-right:20px}
+  .primary-nav{gap:16px;flex-wrap:wrap}
+  .hero{height:260px}
+}
+</style>
+</head>
+<body>
+<div class="page-shell">
+
+<!-- Cookie notice -->
+<div class="cookie-banner">
+  <div class="cookie-inner">
+    <div class="cookie-text">
+      <h2>Hinweis zur Verwendung von Cookies</h2>
+      <p>Cookies erleichtern die Bereitstellung unserer Dienste. Mit der Nutzung unserer Dienste erklären Sie sich damit einverstanden, dass wir Cookies verwenden. Weitere Informationen zum Datenschutz erhalten Sie über den folgenden Link: <a href="#">Datenschutz</a></p>
+    </div>
+    <button type="button" class="btn-accept">Einverstanden</button>
+  </div>
+</div>
+
+<div class="green-bar"></div>
+
+<div class="page-card">
+  <!-- Utility navigation -->
+  <nav class="util-nav" aria-label="Hilfsnavigation">
+    <ul>
+      <li><a href="#">INHALTSVERZEICHNIS</a></li>
+      <li><a href="#">KONTAKT</a></li>
+      <li><a href="#">ENGLISH</a></li>
+      <li><a href="#">LEICHTE SPRACHE <svg class="icon-ear" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="#666" stroke-width="1.2"/><path d="M6 5.5c0-1 1-2 2.2-1.5S10 5 10 6.5c0 1.2-.5 1.5-1.2 2.2-.5.5-.8 1-.8 1.8" fill="none" stroke="#666" stroke-width="1.2" stroke-linecap="round"/><circle cx="8" cy="12.2" r="0.7" fill="#666"/></svg></a></li>
+      <li><a href="#">GEBÄRDENSPRACHE <svg class="icon-hands" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 10c0-2 1-4 2.5-4s1.5 1 1.5 2v4M8 7c0-1.5.8-3 2-3s1.5 1.2 1.5 2.5V11M11 8.5c.3-1 1-2 2-1.5.8.4.8 1.5.5 2.5l-1.5 4" fill="none" stroke="#666" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+      <li><a href="#">BENUTZERHINWEISE</a></li>
+    </ul>
+  </nav>
+
+  <!-- Logo + primary nav -->
+  <header class="main-header">
+    <a class="logo-block" href="#" aria-label="Bundeszentralamt für Steuern – Startseite">
+      <!-- Federal eagle (Bundesadler) reconstructed as SVG -->
+      <svg class="logo-eagle" viewBox="0 0 70 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g fill="#1a1a1a">
+          <!-- body -->
+          <ellipse cx="35" cy="48" rx="14" ry="18"/>
+          <!-- chest detail -->
+          <path d="M28 42c2 6 4 10 7 14 3-4 5-8 7-14-4 2-8 2-14 0z" fill="#111"/>
+          <!-- head -->
+          <circle cx="35" cy="26" r="9"/>
+          <!-- beak -->
+          <path d="M42 26l10 3-10 2z"/>
+          <!-- left wing -->
+          <path d="M22 38C8 32 2 22 4 14c6 4 12 8 18 18-2 2-2 4 0 6z"/>
+          <path d="M20 44C6 42 0 34 2 26c5 5 11 10 16 16 0 1 1 2 2 2z"/>
+          <path d="M21 50C7 52 1 46 3 38c4 5 10 9 15 12 1 0 2 0 3 0z"/>
+          <!-- right wing -->
+          <path d="M48 38c14-6 20-16 18-24-6 4-12 8-18 18 2 2 2 4 0 6z"/>
+          <path d="M50 44c14-2 20-10 18-18-5 5-11 10-16 16 0 1-1 2-2 2z"/>
+          <path d="M49 50c14 2 20-4 18-12-4 5-10 9-15 12-1 0-2 0-3 0z"/>
+          <!-- tail -->
+          <path d="M28 64c2 8 4 12 7 14 3-2 5-6 7-14-4 1-8 1-14 0z"/>
+          <!-- legs / talons -->
+          <path d="M30 64l-4 10h4l2-6 2 6h4l-4-10z"/>
+          <path d="M36 64l-2 8 3 2 3-2-2-8z"/>
+          <!-- eye -->
+          <circle cx="37" cy="24" r="1.5" fill="#fff"/>
+          <!-- crown-ish top feathers -->
+          <path d="M30 18l2-8 3 6 3-7 3 7 3-6 2 8c-5-3-11-3-16 0z"/>
+        </g>
+      </svg>
+      <div class="logo-stripe" aria-hidden="true"></div>
+      <div class="logo-text">
+        <span>Bundeszentralamt</span>
+        <span>für Steuern</span>
+      </div>
+    </a>
+
+    <nav class="primary-nav" aria-label="Hauptnavigation">
+      <a href="#">Privatpersonen</a>
+      <a href="#">Unternehmen</a>
+      <a href="#">Behörden</a>
+      <a href="#">Das BZSt</a>
+      <a href="#">Service</a>
+      <button class="search-btn" type="button" aria-label="Suche">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l5.5 5.5" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero: cable-stayed bridge reconstructed in SVG -->
+  <div class="hero-wrap">
+    <div class="hero" role="img" aria-label="Kabelgebliebene Brücke über Wasser">
+      <svg class="bridge" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#d4e4f0"/>
+            <stop offset="45%" stop-color="#b7cfe0"/>
+            <stop offset="100%" stop-color="#8fadc4"/>
+          </linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9bb8c9"/>
+            <stop offset="100%" stop-color="#7a9aaf"/>
+          </linearGradient>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6a7a88"/>
+            <stop offset="50%" stop-color="#4a5a66"/>
+            <stop offset="100%" stop-color="#3a4852"/>
+          </linearGradient>
+          <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#5c6b76"/>
+            <stop offset="100%" stop-color="#3d4a54"/>
+          </linearGradient>
+          <linearGradient id="pylon" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#5a6a74"/>
+            <stop offset="40%" stop-color="#8a9aa6"/>
+            <stop offset="100%" stop-color="#4a5862"/>
+          </linearGradient>
+        </defs>
+
+        <!-- sky -->
+        <rect width="1200" height="380" fill="url(#sky)"/>
+
+        <!-- distant haze hills -->
+        <ellipse cx="200" cy="300" rx="280" ry="40" fill="#a8c0d0" opacity="0.35"/>
+        <ellipse cx="900" cy="295" rx="320" ry="45" fill="#a0b8c8" opacity="0.3"/>
+
+        <!-- water -->
+        <rect y="300" width="1200" height="80" fill="url(#water)"/>
+        <path d="M0 310 Q150 305 300 312 T600 308 T900 314 T1200 310 V380 H0Z" fill="#8aabc0" opacity="0.4"/>
+
+        <!-- far cables / structure suggestion left -->
+        <g stroke="#7a8e9c" stroke-width="1.2" fill="none" opacity="0.55">
+          <line x1="80" y1="300" x2="200" y2="120"/>
+          <line x1="100" y1="300" x2="200" y2="120"/>
+          <line x1="130" y1="300" x2="200" y2="120"/>
+          <line x1="160" y1="300" x2="200" y2="120"/>
+          <line x1="200" y1="120" x2="280" y2="300"/>
+          <line x1="200" y1="120" x2="320" y2="300"/>
+          <line x1="200" y1="120" x2="360" y2="300"/>
+          <line x1="200" y1="120" x2="400" y2="300"/>
+        </g>
+        <!-- left far pylon -->
+        <path d="M190 300 L195 105 L205 105 L210 300 Z" fill="url(#pylon)" opacity="0.7"/>
+        <rect x="188" y="100" width="24" height="8" rx="1" fill="#6a7a86" opacity="0.7"/>
+
+        <!-- MAIN right pylon (tall A-frame / inverted Y style cable-stayed) -->
+        <g>
+          <!-- pylon legs -->
+          <path d="M780 310 L820 40 L848 40 L890 310 Z" fill="url(#pylon)"/>
+          <path d="M800 310 L828 55 L842 55 L870 310 Z" fill="#6d7e8a" opacity="0.35"/>
+          <!-- cross beams -->
+          <rect x="812" y="90" width="40" height="6" fill="#7a8c98"/>
+          <rect x="805" y="150" width="54" height="6" fill="#7a8c98"/>
+          <rect x="798" y="210" width="68" height="5" fill="#6a7c88"/>
+          <!-- top cap -->
+          <rect x="815" y="32" width="38" height="12" rx="1" fill="#8a9aaa"/>
+          <rect x="822" y="22" width="24" height="12" fill="#7a8a98"/>
+        </g>
+
+        <!-- cable stays from main pylon - left side (fan) -->
+        <g stroke="#c8d4dc" stroke-width="1.6" fill="none" opacity="0.95">
+          <line x1="830" y1="48" x2="120" y2="268"/>
+          <line x1="830" y1="52" x2="180" y2="268"/>
+          <line x1="830" y1="56" x2="240" y2="268"/>
+          <line x1="830" y1="60" x2="300" y2="268"/>
+          <line x1="830" y1="64" x2="360" y2="268"/>
+          <line x1="830" y1="68" x2="420" y2="268"/>
+          <line x1="830" y1="72" x2="480" y2="268"/>
+          <line x1="830" y1="76" x2="540" y2="268"/>
+          <line x1="830" y1="80" x2="600" y2="268"/>
+          <line x1="830" y1="84" x2="660" y2="268"/>
+          <line x1="830" y1="90" x2="710" y2="268"/>
+          <line x1="830" y1="100" x2="750" y2="268"/>
+        </g>
+        <!-- darker cable edges for depth -->
+        <g stroke="#5a6a76" stroke-width="0.7" fill="none" opacity="0.5">
+          <line x1="830" y1="48" x2="120" y2="268"/>
+          <line x1="830" y1="56" x2="240" y2="268"/>
+          <line x1="830" y1="68" x2="420" y2="268"/>
+          <line x1="830" y1="80" x2="600" y2="268"/>
+          <line x1="830" y1="90" x2="710" y2="268"/>
+        </g>
+
+        <!-- cable stays right side -->
+        <g stroke="#c8d4dc" stroke-width="1.6" fill="none" opacity="0.95">
+          <line x1="845" y1="50" x2="1180" y2="268"/>
+          <line x1="845" y1="58" x2="1120" y2="268"/>
+          <line x1="845" y1="66" x2="1060" y2="268"/>
+          <line x1="845" y1="74" x2="1000" y2="268"/>
+          <line x1="845" y1="84" x2="950" y2="268"/>
+          <line x1="845" y1="96" x2="910" y2="268"/>
+        </g>
+
+        <!-- bridge deck -->
+        <path d="M0 268 H1200" stroke="#4a5864" stroke-width="3"/>
+        <rect x="0" y="268" width="1200" height="14" fill="url(#deck)"/>
+        <rect x="0" y="268" width="1200" height="3" fill="#8a9aaa"/>
+        <rect x="0" y="280" width="1200" height="4" fill="#3a4852"/>
+
+        <!-- deck underside shadow / girder -->
+        <path d="M0 282 H1200 L1180 300 H20 Z" fill="#2a3842" opacity="0.45"/>
+
+        <!-- railing posts suggestion -->
+        <g stroke="#6a7a86" stroke-width="1" opacity="0.6">
+          <line x1="100" y1="260" x2="100" y2="268"/><line x1="200" y1="260" x2="200" y2="268"/>
+          <line x1="300" y1="260" x2="300" y2="268"/><line x1="400" y1="260" x2="400" y2="268"/>
+          <line x1="500" y1="260" x2="500" y2="268"/><line x1="600" y1="260" x2="600" y2="268"/>
+          <line x1="700" y1="260" x2="700" y2="268"/><line x1="900" y1="260" x2="900" y2="268"/>
+          <line x1="1000" y1="260" x2="1000" y2="268"/><line x1="1100" y1="260" x2="1100" y2="268"/>
+        </g>
+        <line x1="0" y1="260" x2="1200" y2="260" stroke="#7a8a96" stroke-width="1.2" opacity="0.5"/>
+
+        <!-- pier supports under deck -->
+        <g fill="url(#steel)">
+          <path d="M150 282 L165 310 L200 310 L185 282 Z"/>
+          <path d="M430 282 L445 318 L490 318 L475 282 Z"/>
+          <path d="M780 282 L800 340 L870 340 L890 282 Z"/>
+          <path d="M1050 282 L1065 315 L1105 315 L1090 282 Z"/>
+        </g>
+
+        <!-- soft light bloom near pylon top -->
+        <ellipse cx="835" cy="55" rx="60" ry="40" fill="#e8f0f6" opacity="0.25"/>
+
+        <!-- subtle vignette bottom for photo feel -->
+        <rect y="320" width="1200" height="60" fill="url(#water)" opacity="0.3"/>
+      </svg>
+      <div class="hero-fade"></div>
+    </div>
+  </div>
+
+  <section class="themes">
+    <h2>Unsere Themen für</h2>
+  </section>
+</div>
+</div>
+</body>
+</html>

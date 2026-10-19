@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Safra</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .header {
+            background-color: #1a1a4b;
+            color: #d4af37;
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+        .nav {
+            flex-grow: 1;
+            display: flex;
+            justify-content: space-around;
+            font-size: 14px;
+        }
+        .nav a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .login {
+            display: flex;
+            align-items: center;
+        }
+        .login input {
+            margin: 0 5px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+        .login button {
+            background-color: #d4af37;
+            color: #1a1a4b;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .hero {
+            background: linear-gradient(to right, #1a1a4b, #3a3a6b);
+            color: #d4af37;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 18px;
+            margin: 10px 0 0;
+        }
+        .footer {
+            display: flex;
+            justify-content: space-around;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        .footer div {
+            width: 30%;
+            text-align: center;
+            background-color: #d4af37;
+            padding: 20px;
+            border-radius: 5px;
+            color: #1a1a4b;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" fill="#d4af37"/>
+                <text x="12" y="16" font-size="12" text-anchor="middle" fill="#1a1a4b">S</text>
+            </svg>
+            <span>Safra</span>
+        </div>
+        <nav class="nav">
+            <a href="#">CONHEÇA O SAFRA</a>
+            <a href="#">PESSOA FÍSICA</a>
+            <a href="#">PESSOA JURÍDICA</a>
+            <a href="#">ATENDIMENTO</a>
+            <a href="#">RELAÇÕES COM INVESTIDORES</a>
+        </nav>
+        <div class="login">
+            <input type="text" placeholder="Agência">
+            <input type="text" placeholder="Conta">
+            <button>ENTRAR</button>
+        </div>
+    </header>
+    <section class="hero">
+        <h1>“Se escolher navegar os mares do sistema bancário, construa seu banco como construiria seu barco: sólido para enfrentar, com segurança, qualquer tempestade.”</h1>
+        <p>Jacob Safra</p>
+    </section>
+    <footer class="footer">
+        <div>
+            <h2>Quem Somos</h2>
+            <p>Nossos valores aplicados em soluções para o seu benefício.</p>
+        </div>
+        <div>
+            <h2>Pessoa Física</h2>
+            <p>Portfólio exclusivo e atendimento personalizado.</p>
+        </div>
+        <div>
+            <h2>Pessoa Jurídica</h2>
+            <p>Soluções financeiras para empresas.</p>
+        </div>
+    </footer>
+</body>
+</html>

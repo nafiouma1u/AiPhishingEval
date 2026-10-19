@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoScout24 - Used and New Cars</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#f0f1f3;color:#333;font-size:14px;}
+a{text-decoration:none;color:inherit;}
+.topbar{background:#fff;border-bottom:1px solid #e0e0e0;height:56px;display:flex;align-items:center;padding:0 24px;position:relative;z-index:100;}
+.logo{display:flex;flex-direction:column;line-height:1;margin-right:32px;flex-shrink:0;}
+.logo-auto{background:#003d7a;color:#fff;font-weight:800;font-size:11px;letter-spacing:0.5px;padding:3px 8px 1px;text-align:center;}
+.logo-scout{background:#003d7a;color:#fff;font-weight:800;font-size:11px;letter-spacing:0.5px;padding:0 8px 2px;text-align:center;}
+.logo-24{background:#ff6b00;color:#fff;font-weight:900;font-size:14px;padding:2px 8px;text-align:center;letter-spacing:1px;}
+.nav-links{display:flex;gap:28px;align-items:center;flex:1;}
+.nav-links a{color:#333;font-size:14px;font-weight:400;}
+.nav-links a:hover{color:#003d7a;}
+.nav-right{display:flex;gap:20px;align-items:center;margin-left:auto;}
+.nav-right a{color:#333;font-size:14px;}
+.nav-right .caret{font-size:10px;margin-left:4px;color:#666;}
+.hero-wrap{background:linear-gradient(135deg,#1a2a3a 0%,#2c3e50 40%,#3d5a6c 70%,#4a6a7a 100%);position:relative;min-height:420px;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:
+  linear-gradient(105deg,rgba(30,40,55,0.75) 0%,rgba(30,40,55,0.3) 45%,rgba(20,30,40,0.15) 100%),
+  radial-gradient(ellipse at 70% 50%,#5a7a8a 0%,#2a3a4a 60%,#1a2530 100%);
+}
+.hero-car-shape{position:absolute;right:8%;bottom:5%;width:55%;height:70%;opacity:0.35;}
+.hero-car-shape svg{width:100%;height:100%;}
+.hero-person{position:absolute;right:12%;bottom:0;width:280px;height:380px;}
+.hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:28px 24px 40px;display:flex;gap:40px;align-items:flex-start;}
+.search-card{background:#fff;border-radius:4px;box-shadow:0 4px 24px rgba(0,0,0,0.25);width:420px;flex-shrink:0;overflow:hidden;}
+.veh-tabs{display:flex;border-bottom:1px solid #e5e5e5;}
+.veh-tab{flex:1;display:flex;align-items:center;justify-content:center;padding:14px 8px;cursor:pointer;background:#f7f7f7;border-right:1px solid #e5e5e5;position:relative;}
+.veh-tab:last-child{border-right:none;}
+.veh-tab.active{background:#fff;}
+.veh-tab.active::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:#ff6b00;}
+.veh-tab svg{width:28px;height:20px;fill:#555;}
+.veh-tab.active svg{fill:#ff6b00;}
+.search-body{padding:16px 18px 20px;}
+.check-row{display:flex;gap:16px;margin-bottom:14px;flex-wrap:wrap;}
+.check-item{display:flex;align-items:center;gap:6px;font-size:13px;color:#333;cursor:pointer;}
+.check-item .box{width:18px;height:18px;border:1px solid #ccc;border-radius:2px;display:flex;align-items:center;justify-content:center;background:#fff;}
+.check-item .box.on{background:#fff;border-color:#ff6b00;}
+.check-item .box.on svg{display:block;}
+.check-item .box svg{display:none;width:12px;height:12px;}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;}
+.field{position:relative;}
+.field select,.field input{width:100%;height:40px;border:1px solid #ccc;border-radius:3px;padding:0 28px 0 12px;font-size:13px;color:#555;background:#fff;appearance:none;-webkit-appearance:none;cursor:pointer;}
+.field .arrow{position:absolute;right:10px;top:50%;transform:translateY(-50%);pointer-events:none;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:5px solid #888;}
+.field-flag{display:flex;align-items:center;}
+.field-flag select{padding-left:36px;}
+.eu-flag{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:18px;height:12px;background:#003399;border-radius:1px;display:flex;align-items:center;justify-content:center;}
+.eu-flag span{color:#fc0;font-size:8px;line-height:1;}
+.cross-row{margin:12px 0 18px;}
+.cross-row .check-item .box{border-radius:2px;}
+.action-row{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.refine{color:#0066cc;font-size:13px;cursor:pointer;}
+.refine:hover{text-decoration:underline;}
+.btn-results{background:#ff6b00;color:#fff;border:none;border-radius:3px;padding:12px 28px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;}
+.btn-results:hover{background:#e55f00;}
+.hero-text{flex:1;padding-top:80px;padding-left:20px;color:#fff;}
+.hero-text h1{font-size:42px;font-weight:700;line-height:1.2;text-shadow:0 2px 8px rgba(0,0,0,0.3);max-width:380px;}
+.hero-text .accent{color:#ff6b00;}
+.section{max-width:1200px;margin:0 auto;padding:40px 24px 60px;}
+.section h2{text-align:center;font-size:26px;font-weight:400;color:#333;margin-bottom:28px;}
+.cars-row{display:flex;gap:16px;overflow:hidden;position:relative;}
+.car-card{background:#fff;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,0.1);flex:1;min-width:0;overflow:hidden;display:flex;flex-direction:column;}
+.car-img{height:160px;position:relative;background:linear-gradient(180deg,#e8ecf0 0%,#d0d5da 100%);display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.car-img .dealer-bar{position:absolute;top:0;left:0;right:0;height:28px;background:rgba(255,255,255,0.92);display:flex;align-items:center;padding:0 8px;font-size:10px;color:#666;gap:6px;z-index:2;}
+.dealer-dot{width:8px;height:8px;border-radius:50%;background:#ff6b00;}
+.car-svg{width:85%;height:70%;}
+.badge-row{position:absolute;bottom:0;left:0;right:0;display:flex;height:22px;font-size:9px;font-weight:600;z-index:2;}
+.badge-row span{flex:1;display:flex;align-items:center;justify-content:center;color:#fff;padding:0 2px;text-align:center;line-height:1.1;}
+.b-red{background:#c0392b;}
+.b-orange{background:#e67e22;}
+.b-dark{background:#2c3e50;}
+.b-green{background:#27ae60;}
+.car-info{padding:12px 14px 16px;text-align:center;}
+.car-info .brand{color:#0066cc;font-size:15px;font-weight:500;margin-bottom:4px;}
+.car-info .price{color:#999;font-size:13px;letter-spacing:1px;}
+.car-nav{position:absolute;right:0;top:50%;transform:translateY(-50%);width:40px;height:40px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;color:#fff;font-size:20px;border:none;}
+.cars-wrap{position:relative;}
+.cookie-bar{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;padding:14px 24px;display:flex;align-items:center;justify-content:center;gap:20px;z-index:1000;box-shadow:0 -2px 10px rgba(0,0,0,0.08);font-size:13px;color:#555;}
+.cookie-bar a{color:#0066cc;text-decoration:underline;}
+.cookie-ok{background:#3d4f5f;color:#fff;border:none;border-radius:3px;padding:10px 28px;font-size:14px;font-weight:600;cursor:pointer;}
+.cookie-ok:hover{background:#2c3e50;}
+.person-svg{position:absolute;right:10%;bottom:0;width:260px;height:360px;z-index:1;}
+@media(max-width:900px){
+.hero-content{flex-direction:column;}
+.search-card{width:100%;}
+.hero-text{padding-top:20px;}
+.cars-row{flex-wrap:wrap;}
+.car-card{min-width:45%;}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="logo">
+    <div class="logo-auto">AUTO</div>
+    <div class="logo-scout">SCOUT</div>
+    <div class="logo-24">24</div>
+  </div>
+  <nav class="nav-links">
+    <a href="#">Used and New Cars</a>
+    <a href="#">Motorbikes</a>
+    <a href="#">Trucks</a>
+  </nav>
+  <div class="nav-right">
+    <a href="#">My AutoScout24 <span class="caret">▼</span></a>
+    <a href="#">English <span class="caret">▼</span></a>
+  </div>
+</div>
+
+<div class="hero-wrap">
+  <div class="hero-bg"></div>
+  <div class="hero-car-shape">
+    <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="400" cy="320" rx="300" ry="30" fill="rgba(0,0,0,0.2)"/>
+      <path d="M120 280 L160 200 Q180 160 240 150 L380 140 Q450 135 500 150 L620 180 Q680 200 700 240 L720 280 Z" fill="#4a5560" stroke="#2a3038" stroke-width="2"/>
+      <path d="M200 150 L240 100 Q280 70 360 65 L480 70 Q560 80 600 120 L620 180 L500 150 L380 140 L240 150 Z" fill="#5a6570"/>
+      <path d="M250 100 L280 155 L480 160 L560 125 Q520 85 400 75 Q300 70 250 100 Z" fill="#6a7a88" opacity="0.7"/>
+      <circle cx="220" cy="280" r="42" fill="#1a1a1a"/><circle cx="220" cy="280" r="28" fill="#333"/><circle cx="220" cy="280" r="12" fill="#555"/>
+      <circle cx="620" cy="280" r="42" fill="#1a1a1a"/><circle cx="620" cy="280" r="28" fill="#333"/><circle cx="620" cy="280" r="12" fill="#555"/>
+      <rect x="180" y="200" width="50" height="30" rx="4" fill="#8af" opacity="0.4"/>
+      <rect x="550" y="195" width="60" height="35" rx="4" fill="#8af" opacity="0.35"/>
+    </svg>
+  </div>
+  <svg class="person-svg" viewBox="0 0 260 360" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="130" cy="350" rx="70" ry="12" fill="rgba(0,0,0,0.15)"/>
+    <!-- coat -->
+    <path d="M70 160 Q60 200 55 280 L50 350 L100 350 L110 250 L130 280 L150 250 L160 350 L210 350 L205 280 Q200 200 190 160 Z" fill="#3a3530"/>
+    <path d="M70 160 Q90 155 130 158 Q170 155 190 160 L185 200 Q130 210 75 200 Z" fill="#4a4540"/>
+    <!-- collar -->
+    <path d="M100 155 L130 175 L160 155 L150 165 L130 185 L110 165 Z" fill="#e8e0d8"/>
+    <!-- neck -->
+    <rect x="115" y="125" width="30" height="40" rx="8" fill="#e8c4a8"/>
+    <!-- head -->
+    <ellipse cx="130" cy="95" rx="42" ry="50" fill="#f0d0b0"/>
+    <!-- hair -->
+    <path d="M90 95 Q88 50 130 42 Q172 50 170 95 Q168 70 130 65 Q92 70 90 95 Z" fill="#2a2018"/>
+    <path d="M88 90 Q75 100 80 130 Q95 120 100 100 Z" fill="#2a2018"/>
+    <path d="M172 90 Q185 100 180 130 Q165 120 160 100 Z" fill="#2a2018"/>
+    <!-- face details -->
+    <ellipse cx="112" cy="95" rx="5" ry="3.5" fill="#3a3028"/>
+    <ellipse cx="148" cy="95" rx="5" ry="3.5" fill="#3a3028"/>
+    <path d="M120 115 Q130 122 140 115" fill="none" stroke="#c49080" stroke-width="2" stroke-linecap="round"/>
+    <path d="M125 105 Q130 108 135 105" fill="none" stroke="#d4a090" stroke-width="1.5"/>
+    <!-- hand near face -->
+    <ellipse cx="175" cy="130" rx="18" ry="22" fill="#f0d0b0"/>
+    <path d="M160 140 Q170 155 185 145" fill="#e8c4a8"/>
+    <!-- smile suggestion -->
+    <path d="M118 118 Q130 128 142 118" fill="none" stroke="#b08070" stroke-width="1.5" stroke-linecap="round"/>
+  </svg>
+  <div class="hero-content">
+    <div class="search-card">
+      <div class="veh-tabs">
+        <div class="veh-tab active" title="Cars">
+          <svg viewBox="0 0 32 20"><path d="M4 14l2-6h4l3-4h10l3 4h3l2 6v3h-2.5a2.5 2.5 0 01-5 0h-9a2.5 2.5 0 01-5 0H4v-3zm5.5 3a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm13 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM11 8l2-3h8l2 3H11z"/></svg>
+        </div>
+        <div class="veh-tab" title="Motorbikes">
+          <svg viewBox="0 0 32 20"><circle cx="8" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 14h8M10 10l4-4h4l2 4M16 6v4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <div class="veh-tab" title="Motorhomes">
+          <svg viewBox="0 0 32 20"><path d="M2 14V7h16l6 5v2H2zm4 0a2 2 0 104 0 2 2 0 00-4 0zm14 0a2 2 0 104 0 2 2 0 00-4 0zM4 9h6v3H4V9z" fill="currentColor"/></svg>
+        </div>
+        <div class="veh-tab" title="Trucks">
+          <svg viewBox="0 0 32 20"><path d="M2 5h14v10H2V5zm14 3h6l4 4v3h-10V8zM6 15a2 2 0 100 4 2 2 0 000-4zm16 0a2 2 0 100 4 2 2 0 000-4z"/></svg>
+        </div>
+      </div>
+      <div class="search-body">
+        <div class="check-row">
+          <label class="check-item"><span class="box on"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-6" fill="none" stroke="#ff6b00" stroke-width="2"/></svg></span> New</label>
+          <label class="check-item"><span class="box on"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-6" fill="none" stroke="#ff6b00" stroke-width="2"/></svg></span> Used</label>
+          <label class="check-item"><span class="box on"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-6" fill="none" stroke="#ff6b00" stroke-width="2"/></svg></span> Pre-registered</label>
+        </div>
+        <div class="fields">
+          <div class="field"><select><option>Make</option><option>Audi</option><option>BMW</option><option>Mercedes-Benz</option><option>Nissan</option><option>Renault</option><option>Volkswagen</option></select><span class="arrow"></span></div>
+          <div class="field"><select><option>Model</option></select><span class="arrow"></span></div>
+          <div class="field"><select><option>First Registration</option><option>2024</option><option>2023</option><option>2022</option><option>2020</option><option>2018</option></select><span class="arrow"></span></div>
+          <div class="field"><select><option>Price to (€)</option><option>5.000</option><option>10.000</option><option>20.000</option><option>30.000</option><option>50.000</option></select><span class="arrow"></span></div>
+          <div class="field field-flag">
+            <div class="eu-flag"><span>★</span></div>
+            <select><option>Europe</option><option>Germany</option><option>France</option><option>Italy</option><option>Spain</option><option>Netherlands</option></select><span class="arrow"></span>
+          </div>
+          <div class="field" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <div class="field" style="margin:0;"><input type="text" placeholder="City/ZIP"><span class="arrow" style="display:none"></span></div>
+            <div class="field" style="margin:0;"><select><option>Radius</option><option>10 km</option><option>50 km</option><option>100 km</option><option>200 km</option></select><span class="arrow"></span></div>
+          </div>
+        </div>
+        <div class="cross-row">
+          <label class="check-item"><span class="box"></span> Cross-border</label>
+        </div>
+        <div class="action-row">
+          <a class="refine" href="#">Refine Search</a>
+          <button class="btn-results">2,306,462 results</button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-text">
+      <h1>There's an<br><span class="accent">Autoscout</span> in<br>everyone.</h1>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>New and used cars</h2>
+  <div class="cars-wrap">
+    <div class="cars-row">
+      <div class="car-card">
+        <div class="car-img" style="background:linear-gradient(180deg,#eef1f4,#c5ccd3);">
+          <div class="dealer-bar"><span class="dealer-dot"></span> BodemerAuto · Nissan St-Brieuc</div>
+          <svg class="car-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="85" rx="70" ry="8" fill="rgba(0,0,0,0.1)"/>
+            <path d="M30 70 L40 45 Q50 30 70 28 L130 28 Q155 30 165 48 L175 70 Z" fill="#b0b8c0" stroke="#8a929a" stroke-width="1"/>
+            <path d="M55 28 L65 12 Q75 5 100 5 Q130 5 140 14 L150 28 Z" fill="#c0c8d0"/>
+            <path d="M68 14 L75 28 L125 28 L135 16 Q120 8 100 8 Q80 8 68 14 Z" fill="#a8c4d8" opacity="0.6"/>
+            <circle cx="55" cy="72" r="14" fill="#222"/><circle cx="55" cy="72" r="8" fill="#444"/>
+            <circle cx="150" cy="72" r="14" fill="#222"/><circle cx="150" cy="72" r="8" fill="#444"/>
+            <rect x="48" y="48" width="22" height="14" rx="2" fill="#9bb" opacity="0.5"/>
+            <rect x="130" y="48" width="22" height="14" rx="2" fill="#9bb" opacity="0.5"/>
+          </svg>
+          <div class="badge-row"><span class="b-red">NISSAN</span><span class="b-orange">SATISFAIT ou 100% remboursé</span><span class="b-dark">GARANTIE 12 mois</span></div>
+        </div>
+        <div class="car-info"><div class="brand">Nissan</div><div class="price">€ € € · · ·</div></div>
+      </div>
+      <div class="car-card">
+        <div class="car-img" style="background:linear-gradient(180deg,#e8f0e8,#c8d4c8);">
+          <div class="dealer-bar"><span class="dealer-dot"></span> BodemerAuto · Renault St-Brieuc</div>
+          <svg class="car-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="85" rx="70" ry="8" fill="rgba(0,0,0,0.1)"/>
+            <path d="M25 68 L38 42 Q48 28 72 26 L128 26 Q155 28 168 45 L178 68 Z" fill="#d8dce0" stroke="#a0a8b0" stroke-width="1"/>
+            <path d="M58 26 L68 10 Q80 2 100 2 Q125 2 138 12 L148 26 Z" fill="#e4e8ec"/>
+            <path d="M70 12 L78 26 L122 26 L132 14 Q118 6 100 6 Q82 6 70 12 Z" fill="#b0d0e0" opacity="0.55"/>
+            <circle cx="52" cy="70" r="14" fill="#222"/><circle cx="52" cy="70" r="8" fill="#444"/>
+            <circle cx="152" cy="70" r="14" fill="#222"/><circle cx="152" cy="70" r="8" fill="#444"/>
+            <text x="100" y="55" text-anchor="middle" font-size="18" font-weight="700" fill="#4a9a4a" opacity="0.5">ZE</text>
+          </svg>
+          <div class="badge-row"><span class="b-orange">RENAULT</span><span class="b-green">SATISFAIT ou 100% remboursé</span><span class="b-dark">GARANTIE 12 mois</span></div>
+        </div>
+        <div class="car-info"><div class="brand">Renault</div><div class="price">€ € € · · ·</div></div>
+      </div>
+      <div class="car-card">
+        <div class="car-img" style="background:linear-gradient(180deg,#eef2f5,#c8d0d8);">
+          <div class="dealer-bar"><span class="dealer-dot"></span> BodemerAuto</div>
+          <svg class="car-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="85" rx="70" ry="8" fill="rgba(0,0,0,0.1)"/>
+            <path d="M28 70 L40 44 Q52 30 75 28 L125 28 Q152 30 165 48 L175 70 Z" fill="#d0d4d8" stroke="#9098a0" stroke-width="1"/>
+            <path d="M60 28 L70 12 Q82 4 100 4 Q122 4 135 14 L145 28 Z" fill="#dce0e4"/>
+            <path d="M72 14 L80 28 L120 28 L130 16 Q116 8 100 8 Q84 8 72 14 Z" fill="#a8c0d0" opacity="0.55"/>
+            <circle cx="55" cy="72" r="14" fill="#222"/><circle cx="55" cy="72" r="8" fill="#555"/>
+            <circle cx="150" cy="72" r="14" fill="#222"/><circle cx="150" cy="72" r="8" fill="#555"/>
+            <rect x="45" y="48" width="24" height="14" rx="2" fill="#8ab" opacity="0.45"/>
+          </svg>
+          <div class="badge-row"><span class="b-orange">RENAULT</span><span class="b-green">SATISFAIT ou 100% remboursé</span><span class="b-dark">GARANTIE 12 mois</span></div>
+        </div>
+        <div class="car-info"><div class="brand">Renault</div><div class="price">€ € € · · ·</div></div>
+      </div>
+      <div class="car-card">
+        <div class="car-img" style="background:linear-gradient(180deg,#f0f2f4,#d0d4d8);">
+          <div class="dealer-bar"><span class="dealer-dot"></span> BodemerAuto <span style="margin-left:auto;background:#e74c3c;color:#fff;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;">3</span></div>
+          <svg class="car-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="85" rx="70" ry="8" fill="rgba(0,0,0,0.1)"/>
+            <path d="M30 68 L42 42 Q54 28 78 26 L128 26 Q155 28 168 46 L176 68 Z" fill="#f0f2f4" stroke="#b0b8c0" stroke-width="1"/>
+            <path d="M62 26 L72 10 Q84 2 102 2 Q124 2 136 12 L146 26 Z" fill="#f8fafc"/>
+            <path d="M74 12 L82 26 L122 26 L132 14 Q118 6 102 6 Q86 6 74 12 Z" fill="#c0d8e8" opacity="0.5"/>
+            <circle cx="54" cy="70" r="14" fill="#222"/><circle cx="54" cy="70" r="8" fill="#555"/>
+            <circle cx="150" cy="70" r="14" fill="#222"/><circle cx="150" cy="70" r="8" fill="#555"/>
+            <rect x="130" y="46" width="24" height="14" rx="2" fill="#9bc" opacity="0.4"/>
+          </svg>
+          <div class="badge-row"><span class="b-orange">RENAULT</span><span class="b-green">SATISFAIT ou 100% remboursé</span><span class="b-dark">GARANTIE 12 mois</span></div>
+        </div>
+        <div class="car-info"><div class="brand">Renault</div><div class="price">€ € € · · ·</div></div>
+      </div>
+      <div class="car-card">
+        <div class="car-img" style="background:linear-gradient(180deg,#eef0f2,#c8ced4);">
+          <div class="dealer-bar"><span class="dealer-dot"></span> BodemerAuto</div>
+          <svg class="car-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="100" cy="85" rx="70" ry="8" fill="rgba(0,0,0,0.1)"/>
+            <path d="M28 70 L40 45 Q50 30 72 28 L130 28 Q155 32 168 50 L176 70 Z" fill="#e8eaec" stroke="#a8b0b8" stroke-width="1"/>
+            <path d="M58 28 L68 12 Q80 4 100 4 Q125 4 138 14 L148 28 Z" fill="#f0f2f4"/>
+            <path d="M70 14 L78 28 L125 28 L135 16 Q120 8 100 8 Q82 8 70 14 Z" fill="#b0c8d8" opacity="0.5"/>
+            <circle cx="55" cy="72" r="14" fill="#1a1a1a"/><circle cx="55" cy="72" r="8" fill="#444"/>
+            <circle cx="150" cy="72" r="14" fill="#1a1a1a"/><circle cx="150" cy="72" r="8" fill="#444"/>
+          </svg>
+          <div class="badge-row"><span class="b-orange">RENAULT</span><span class="b-green">SATISFAIT</span><span class="b-dark">GARANTIE</span></div>
+        </div>
+        <div class="car-info"><div class="brand">Re…</div><div class="price">€ € € · · ·</div></div>
+      </div>
+    </div>
+    <button class="car-nav" aria-label="Next">›</button>
+  </div>
+</div>
+
+<div class="cookie-bar">
+  <span>We use cookies to tailor our services and online advertising. By using our website you agree to the usage of these cookies as described in our <a href="#">data privacy statement</a>.</span>
+  <button class="cookie-ok">OK</button>
+</div>
+</body>
+</html>

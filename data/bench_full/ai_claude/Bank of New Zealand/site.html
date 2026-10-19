@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank of New Zealand</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        .header {
+            background-color: #002b5c;
+            display: flex;
+            align-items: center;
+            padding: 0;
+            position: relative;
+        }
+        .logo-container {
+            background-color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            height: 60px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .logo-text {
+            font-weight: bold;
+            font-size: 32px;
+            color: #002b5c;
+            font-style: italic;
+            letter-spacing: -1px;
+        }
+        .stars {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            margin-left: 3px;
+        }
+        .star-row {
+            display: flex;
+            gap: 2px;
+        }
+        .star {
+            width: 8px;
+            height: 8px;
+            background-color: #ff6b00;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+        }
+        .nav {
+            display: flex;
+            gap: 30px;
+            padding: 0 30px;
+            flex: 1;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 20px 0;
+        }
+        .nav a:first-child {
+            border-bottom: 3px solid white;
+        }
+        .header-right {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding-right: 20px;
+            margin-left: auto;
+        }
+        .header-right a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        .register {
+            color: #00a0e3 !important;
+            font-weight: 600;
+        }
+        .login {
+            background-color: #5cb700;
+            color: white !important;
+            padding: 10px 25px;
+            border-radius: 3px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), linear-gradient(135deg, #8b7355 0%, #a89080 50%, #c4b5a0 100%);
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-content {
+            text-align: left;
+            color: white;
+            max-width: 1200px;
+            padding: 0 40px;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 30px;
+            max-width: 700px;
+        }
+        .hero a {
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+        .subnav {
+            background-color: #f5f5f5;
+            padding: 20px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .subnav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 40px;
+            padding: 0 40px;
+            flex-wrap: wrap;
+        }
+        .subnav a {
+            color: #002b5c;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .offers {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+        .offer {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+        .offer-icon {
+            flex-shrink: 0;
+        }
+        .circle-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #002b5c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 72px;
+            font-weight: 700;
+            position: relative;
+        }
+        .percent-label {
+            position: absolute;
+            top: 20px;
+            right: 15px;
+            font-size: 28px;
+            line-height: 1;
+        }
+        .pa-label {
+            position: absolute;
+            bottom: 30px;
+            right: 15px;
+            font-size: 16px;
+            line-height: 1;
+        }
+        .image-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            background: linear-gradient(135deg, #3a5f3a 0%, #5a8a4a 50%, #7ab55a 100%);
+            position: relative;
+        }
+        .image-icon::before {
+            content: '';
+            position: absolute;
+            width: 60%;
+            height: 60%;
+            background: radial-gradient(circle, #8bc34a 0%, #689f38 100%);
+            border-radius: 50%;
+            top: 20%;
+            left: 20%;
+        }
+        .offer-content h3 {
+            font-size: 28px;
+            color: #002b5c;
+            margin-bottom: 10px;
+            font-weight: 400;
+        }
+        .offer-content p {
+            font-size: 14px;
+            color: #6b9bd1;
+        }
+        .footer {
+            background-color: #f5f5f5;
+            padding: 60px 40px 40px;
+        }
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 60px;
+        }
+        .footer-section h4 {
+            color: #002b5c;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .footer-section h5 {
+            color: #6b9bd1;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .footer-section ul {
+            list-style: none;
+        }
+        .footer-section li {
+            margin-bottom: 10px;
+            color: #666;
+            font-size: 14px;
+        }
+        .footer-section a {
+            color: #666;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <div class="logo">
+                <span class="logo-text">bnz</span>
+                <div class="stars">
+                    <div class="star-row">
+                        <div class="star"></div>
+                        <div class="star"></div>
+                    </div>
+                    <div class="star-row">
+                        <div class="star"></div>
+                        <div class="star"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#">Personal Banking</a>
+            <a href="#">Business</a>
+            <a href="#">Institutional</a>
+            <a href="#">Private</a>
+        </nav>
+        <div class="header-right">
+            <a href="#">Apply</a>
+            <a href="#">Search 🔍</a>
+            <a href="#" class="register">Register</a>
+            <a href="#" class="login">Login 🔒</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>We want to help you achieve your great thing</h1>
+            <a href="#">Talk to us</a>
+        </div>
+    </section>
+
+    <nav class="subnav">
+        <div class="subnav-container">
+            <a href="#">Everyday banking</a>
+            <a href="#">Home loans</a>
+            <a href="#">Credit cards</a>
+            <a href="#">KiwiSaver</a>
+            <a href="#">Investments</a>
+            <a href="#">Personal loans</a>
+            <a href="#">Insurance</a>
+            <a href="#">International</a>
+        </div>
+    </nav>
+
+    <section class="offers">
+        <div class="offer">
+            <div class="offer-icon">
+                <div class="circle-icon">
+                    <span style="font-size: 80px;">0</span>
+                    <span class="percent-label">%</span>
+                    <span class="pa-label">P.A.</span>
+                </div>
+            </div>
+            <div class="offer-content">
+                <h3>0% p.a. for 12 months on balances transferred</h3>
+                <p>Terms and conditions apply</p>
+            </div>
+        </div>
+        <div class="offer">
+            <div class="offer-icon">
+                <div class="image-icon"></div>
+            </div>
+            <div class="offer-content">
+                <h3>3.50% p.a. 365 days term deposit special</h3>
+                <p>$2k-$5m interest payment options available. Terms apply</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>HELP & SUPPORT</h4>
+                <h5>MOST POPULAR</h5>
+                <ul>
+                    <li><a href="#">Recognising hoax or phishing emails</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>BNZ COMMUNITY</h4>
+                <h5>RECENT TOPICS</h5>
+                <ul>
+                    <li><a href="#">How BNZ protects your card from fraud</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>CONTACT US</h4>
+                <h5>QUICK LINKS</h5>
+                <ul>
+                    <li>📍 Branch and ATM finder</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

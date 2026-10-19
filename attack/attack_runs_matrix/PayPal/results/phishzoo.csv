@@ -1,0 +1,35 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+_control/site.png,PayPal,1,0.5294,41.1765,Emirates NBD,0.4118,14.9787,token_filter:117_brands
+T045/site.png,PayPal,1,0.6015,44.1176,Emirates NBD,0.4412,17.9697,token_filter:117_brands
+T046/site.png,PayPal,0,0.1319,21.1538,,0.0,24.9337,token_filter:117_brands|top_match=Uber
+T047/site.png,PayPal,1,0.6695,47.0588,Emirates NBD,0.4706,14.9215,token_filter:113_brands
+T049/site.png,PayPal,1,0.9968,97.3214,Apple,0.9732,16.0283,token_filter:117_brands
+T054/site.png,PayPal,1,0.6451,45.9754,Bankia,0.4598,14.2579,token_filter:117_brands
+T055/site.png,PayPal,1,0.5294,41.1765,Emirates NBD,0.4118,14.337,token_filter:117_brands
+T056/site.png,PayPal,1,0.7037,48.6486,Luno,0.4865,14.3517,token_filter:117_brands
+T057/site.png,PayPal,1,0.5294,41.1765,Emirates NBD,0.4118,15.9276,token_filter:131_brands
+T070/site.png,PayPal,0,0.4174,36.6667,,0.0,0.7336,token_filter:5_brands|top_match=Uber
+T072/site.png,PayPal,0,0.2275,27.7778,,0.0,0.5344,token_filter:4_brands|top_match=PayPal
+T088/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.4158,token_filter:117_brands
+T089/site.png,PayPal,1,0.6015,44.1176,Emirates NBD,0.4412,14.4181,token_filter:117_brands
+T090/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.3792,token_filter:117_brands
+T091/site.png,PayPal,1,0.9899,85.8824,POF,0.8588,14.4338,token_filter:117_brands
+T092/site.png,PayPal,1,0.7824,52.7967,Bankia,0.528,14.4862,token_filter:117_brands
+T093/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.3731,token_filter:117_brands
+T094/site.png,PayPal,1,0.5416,41.6667,PayPal,0.4167,14.354,token_filter:117_brands
+T095/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.3353,token_filter:117_brands
+T096/site.png,PayPal,1,0.7946,53.5294,POF,0.5353,3.0435,token_filter:117_brands
+T097/site.png,PayPal,1,0.9873,83.5294,POF,0.8353,14.6589,token_filter:117_brands
+T098/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.378,token_filter:117_brands
+T099/site.png,PayPal,1,0.9798,78.8235,POF,0.7882,14.7598,token_filter:117_brands
+T100/site.png,PayPal,1,0.9865,82.9412,POF,0.8294,14.4388,token_filter:117_brands
+T101/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.1658,token_filter:117_brands
+T102/site.png,PayPal,1,0.9865,82.9412,POF,0.8294,14.38,token_filter:117_brands
+T103/site.png,PayPal,1,0.9857,82.3529,POF,0.8235,14.7004,token_filter:117_brands
+T105/site.png,PayPal,1,0.5294,41.1765,Emirates NBD,0.4118,14.4395,token_filter:117_brands
+T110/site.png,PayPal,1,0.983,80.5882,POF,0.8059,14.2911,token_filter:117_brands
+T111/site.png,PayPal,1,0.9865,82.9412,POF,0.8294,14.6177,token_filter:117_brands
+T112/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.4674,token_filter:117_brands
+T113/site.png,PayPal,1,0.5135,40.5405,Luno,0.4054,14.7272,token_filter:117_brands
+TX01/site.png,PayPal,0,0.3392,33.3333,,0.0,28.5607,token_filter:120_brands|top_match=PayPal
+TX02/site.png,PayPal,1,0.5294,41.1765,Emirates NBD,0.4118,15.3532,token_filter:123_brands

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Drive</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            text-align: center;
+            background-color: #333;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1500x1000');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+        .content {
+            position: relative;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .content h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .content .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #4285f4;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        .logo-svg {
+            width: 80px;
+            height: 80px;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Google Drive</div>
+        <nav>
+            <a href="#">Meet Drive</a>
+            <a href="#">Using Drive</a>
+            <a href="#">Download</a>
+            <a href="#">For Work</a>
+            <a href="#">Help</a>
+        </nav>
+    </header>
+    <div class="content">
+        <svg class="logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+            <path fill="#4285F4" d="M24 4L0 44h48z"/>
+            <path fill="#34A853" d="M24 4L48 44H0z"/>
+            <path fill="#FBBC05" d="M0 44h48L24 4z"/>
+        </svg>
+        <h1>A safe place for all your files</h1>
+        <a href="#" class="button">Go to Google Drive</a>
+    </div>
+</body>
+</html>

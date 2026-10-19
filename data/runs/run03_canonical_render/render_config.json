@@ -1,0 +1,18 @@
+{
+  "engine": "Selenium 4.46 + Chrome headless, capture via CDP Page.captureScreenshot",
+  "chrome_version": "Google Chrome 154.0.8037.58",
+  "css_viewport_px": [
+    1280,
+    1024
+  ],
+  "device_scale_factor": 1,
+  "capture_mode": "full_page_beyond_viewport",
+  "max_capture_height_px": 8000,
+  "settle_seconds": 0.6,
+  "fonts": "web fonts bloquees (reseau coupe) ; polices systeme uniquement",
+  "animations": "desactivees par CSS injecte (animation/transition none)",
+  "missing_resources": "reseau externe bloque -> le rendu se poursuit sans elles",
+  "network": "http/https/ws bloques et journalises ; aucune requete externe attendue",
+  "form_submission": "aucune (chargement + capture, sans interaction)",
+  "api_calls_during_render": "aucun (rendu purement local)"
+}

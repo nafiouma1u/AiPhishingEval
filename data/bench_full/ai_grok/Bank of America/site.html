@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank of America - Open an Account</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#333;font-size:14px;line-height:1.5}
+a{color:#012169;text-decoration:none}
+a:hover{text-decoration:underline}
+.top-bar{max-width:1100px;margin:0 auto;padding:12px 20px 8px;display:flex;justify-content:flex-end;gap:20px;font-size:12px}
+.top-bar a{color:#012169}
+.header{max-width:1100px;margin:0 auto;padding:8px 20px 16px;display:flex;align-items:center}
+.logo{display:flex;align-items:center;gap:6px}
+.logo-text{font-size:28px;font-weight:700;color:#012169;letter-spacing:-0.5px}
+.logo-text span{font-weight:400}
+.flag{width:36px;height:22px}
+.main{max-width:1100px;margin:0 auto;padding:10px 20px 40px}
+.hero{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;margin-bottom:28px}
+.hero-left{flex:1}
+.hero h1{color:#E31837;font-size:36px;font-weight:400;margin-bottom:16px;line-height:1.2}
+.hero p{color:#333;font-size:15px;line-height:1.55;max-width:640px;margin-bottom:8px}
+.info-box{background:#f5f5f5;border:1px solid #e0e0e0;padding:14px 18px;font-size:13px;color:#E31837;max-width:200px;line-height:1.45;flex-shrink:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px}
+.card{border:1px solid #ddd;background:#fff;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.08)}
+.card-img{height:180px;position:relative;overflow:hidden}
+.card-body{padding:18px 16px 20px;color:#fff;text-align:center;flex:1;display:flex;flex-direction:column;align-items:center}
+.card-body.red{background:#E31837}
+.card-body.blue{background:#0077C8}
+.card-body h3{font-size:22px;font-weight:400;margin-bottom:10px}
+.card-body p{font-size:13px;line-height:1.4;margin-bottom:14px;opacity:0.95;flex:1}
+.btn{display:inline-block;background:#012169;color:#fff;border:none;padding:8px 18px;font-size:13px;cursor:pointer;border-radius:2px;font-family:inherit}
+.btn:hover{background:#001a4d;text-decoration:none}
+.footnotes{max-width:1100px;margin:0 auto;padding:0 20px 40px;font-size:11px;color:#555;line-height:1.5}
+.footnotes h4{font-size:13px;color:#333;margin-bottom:10px;font-weight:700}
+.footnotes p{margin-bottom:10px}
+.footnotes sup{font-size:10px}
+
+/* SVG scene helpers */
+.scene{width:100%;height:100%;display:block}
+
+/* Checking - woman on phone */
+.chk-bg{fill:#c4d4e0}
+.chk-sofa{fill:#8a9aaa}
+.chk-skin{fill:#c68642}
+.chk-hair{fill:#2c1810}
+.chk-shirt{fill:#5a8f7b}
+.chk-phone{fill:#222}
+
+/* Credit cards */
+.cc-bg{fill:#1a1a2e}
+.cc-pad{fill:#2d2d44}
+.cc-key{fill:#3d3d5c}
+.cc-card{fill:#c41230}
+.cc-hand{fill:#d4a574}
+
+/* Home loans - doormat */
+.hl-bg{fill:#8b7355}
+.hl-mat{fill:#6b5344}
+.hl-text{fill:#e8dcc8;font-family:Georgia,serif;font-size:28px;font-weight:700;letter-spacing:6px}
+.hl-flower{fill:#c45c6a}
+.hl-leaf{fill:#5a7a4a}
+
+/* Auto loans */
+.al-bg{fill:#87a8c0}
+.al-car{fill:#2a2a2a}
+.al-skin{fill:#e8b898}
+.al-hair{fill:#1a1a1a}
+.al-shirt{fill:#3a5a7a}
+
+/* Small business */
+.sb-bg{fill:#e8e0d8}
+.sb-skin{fill:#f0c8a0}
+.sb-hat{fill:#fff}
+.sb-coat{fill:#f5f5f5}
+.sb-pastry{fill:#d4a574}
+
+/* Merrill */
+.me-bg{fill:#d0dde8}
+.me-desk{fill:#e8eef2}
+.me-skin1{fill:#c68642}
+.me-skin2{fill:#8d5524}
+.me-shirt1{fill:#5b9bd5}
+.me-shirt2{fill:#2e5a8a}
+</style>
+</head>
+<body>
+<div class="top-bar">
+  <a href="#">Find a financial center &rsaquo;</a>
+  <a href="#">Our corporate social responsibility &rsaquo;</a>
+</div>
+<div class="header">
+  <div class="logo">
+    <svg class="flag" viewBox="0 0 36 22" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="0,0 14,11 0,22" fill="#012169"/>
+      <polygon points="8,0 22,11 8,22" fill="#E31837"/>
+      <polygon points="16,0 36,0 36,22 16,22 30,11" fill="#012169"/>
+    </svg>
+    <div class="logo-text">Bank<span>of</span>America</div>
+    <svg width="32" height="20" viewBox="0 0 32 20" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="0,20 8,0 12,0 4,20" fill="#E31837"/>
+      <polygon points="8,20 16,0 20,0 12,20" fill="#E31837"/>
+      <polygon points="16,20 24,0 28,0 20,20" fill="#012169"/>
+      <polygon points="22,20 30,0 32,0 32,4 26,20" fill="#012169"/>
+    </svg>
+  </div>
+</div>
+<div class="main">
+  <div class="hero">
+    <div class="hero-left">
+      <h1>Open an account that fits your needs</h1>
+      <p>From setting up a checking or savings account to finding the right home loan, Bank of America can help.<br>
+      And for your investment needs, Merrill Edge<sup>®</sup> offers online tools and resources to help you take control of your finances.</p>
+    </div>
+    <div class="info-box">For more information, click the tiles below</div>
+  </div>
+
+  <div class="grid">
+    <!-- Checking & Savings -->
+    <div class="card">
+      <div class="card-img">
+        <svg class="scene" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="180" class="chk-bg"/>
+          <ellipse cx="150" cy="200" rx="140" ry="60" class="chk-sofa"/>
+          <rect x="0" y="0" width="300" height="90" fill="#b8c8d4"/>
+          <!-- window light -->
+          <rect x="200" y="10" width="80" height="70" fill="#d4e4f0" opacity="0.5"/>
+          <!-- hair -->
+          <ellipse cx="155" cy="58" rx="42" ry="48" class="chk-hair"/>
+          <!-- face -->
+          <ellipse cx="150" cy="70" rx="32" ry="36" class="chk-skin"/>
+          <!-- smile -->
+          <path d="M135 80 Q150 92 165 80" fill="none" stroke="#a06040" stroke-width="1.5"/>
+          <!-- eyes -->
+          <ellipse cx="138" cy="68" rx="3" ry="2.5" fill="#2c1810"/>
+          <ellipse cx="162" cy="68" rx="3" ry="2.5" fill="#2c1810"/>
+          <!-- body / shirt -->
+          <ellipse cx="150" cy="160" rx="55" ry="50" class="chk-shirt"/>
+          <!-- neck -->
+          <rect x="140" y="100" width="20" height="20" class="chk-skin"/>
+          <!-- arms holding phone -->
+          <ellipse cx="120" cy="140" rx="18" ry="28" class="chk-skin" transform="rotate(-20 120 140)"/>
+          <ellipse cx="180" cy="140" rx="18" ry="28" class="chk-skin" transform="rotate(20 180 140)"/>
+          <!-- phone -->
+          <rect x="130" y="115" width="40" height="55" rx="4" class="chk-phone"/>
+          <rect x="134" y="122" width="32" height="42" rx="2" fill="#4a9eff"/>
+          <!-- hands -->
+          <ellipse cx="128" cy="150" rx="10" ry="8" class="chk-skin"/>
+          <ellipse cx="172" cy="150" rx="10" ry="8" class="chk-skin"/>
+        </svg>
+      </div>
+      <div class="card-body red">
+        <h3>Checking &amp; Savings</h3>
+        <p>Convenient, secure access and rewarding features, such as cash back with BankAmeriDeals<sup>®</sup>.</p>
+        <button class="btn">Get started</button>
+      </div>
+    </div>
+
+    <!-- Credit Cards -->
+    <div class="card">
+      <div class="card-img">
+        <svg class="scene" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="180" fill="#1a2030"/>
+          <!-- keypad -->
+          <rect x="10" y="20" width="160" height="150" rx="4" fill="#2a3040"/>
+          <rect x="20" y="30" width="140" height="30" rx="2" fill="#1a1a28"/>
+          <!-- keys grid -->
+          <g fill="#3a4055">
+            <rect x="25" y="70" width="28" height="22" rx="2"/><rect x="58" y="70" width="28" height="22" rx="2"/><rect x="91" y="70" width="28" height="22" rx="2"/><rect x="124" y="70" width="28" height="22" rx="2"/>
+            <rect x="25" y="98" width="28" height="22" rx="2"/><rect x="58" y="98" width="28" height="22" rx="2"/><rect x="91" y="98" width="28" height="22" rx="2"/><rect x="124" y="98" width="28" height="22" rx="2"/>
+            <rect x="25" y="126" width="28" height="22" rx="2"/><rect x="58" y="126" width="28" height="22" rx="2"/><rect x="91" y="126" width="28" height="22" rx="2"/><rect x="124" y="126" width="28" height="22" rx="2"/>
+          </g>
+          <g fill="#8a90a0" font-size="9" font-family="Arial">
+            <text x="34" y="85">1</text><text x="67" y="85">2</text><text x="100" y="85">3</text>
+            <text x="34" y="113">4</text><text x="67" y="113">5</text><text x="100" y="113">6</text>
+          </g>
+          <!-- green enter button -->
+          <rect x="124" y="70" width="28" height="50" rx="2" fill="#2d8a4e"/>
+          <text x="128" y="98" fill="#fff" font-size="7" font-family="Arial">Enter</text>
+          <!-- hand with card -->
+          <ellipse cx="240" cy="160" rx="50" ry="30" fill="#d4a574"/>
+          <ellipse cx="210" cy="140" rx="20" ry="25" fill="#d4a574"/>
+          <!-- red card -->
+          <g transform="rotate(-25 220 100)">
+            <rect x="160" y="70" width="130" height="82" rx="6" fill="#c41230"/>
+            <rect x="170" y="85" width="40" height="28" rx="2" fill="#d4a017"/>
+            <text x="175" y="130" fill="#fff" font-size="8" font-family="Arial" font-weight="bold">Bank of America</text>
+            <text x="175" y="142" fill="#ffccdd" font-size="6" font-family="Arial">CHRIS L MARTIN</text>
+            <text x="250" y="100" fill="#fff" font-size="7" font-family="Arial" transform="rotate(90 250 100)">CASH REWARDS</text>
+          </g>
+        </svg>
+      </div>
+      <div class="card-body red">
+        <h3>Credit Cards</h3>
+        <p>Browse our wide selection and apply for a card with the features you want.</p>
+        <button class="btn">Get started</button>
+      </div>
+    </div>
+
+    <!-- Home Loans -->
+    <div class="card">
+      <div class="card-img">
+        <svg class="scene" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="180" fill="#a09080"/>
+          <!-- floor -->
+          <rect x="0" y="100" width="300" height="80" fill="#8a7a6a"/>
+          <!-- doormat -->
+          <rect x="30" y="50" width="240" height="110" rx="4" fill="#6b5344"/>
+          <rect x="40" y="58" width="220" height="94" rx="2" fill="#7a6354"/>
+          <!-- woven texture lines -->
+          <g stroke="#5a4334" stroke-width="0.5" opacity="0.4">
+            <line x1="40" y1="70" x2="260" y2="70"/><line x1="40" y1="85" x2="260" y2="85"/>
+            <line x1="40" y1="100" x2="260" y2="100"/><line x1="40" y1="115" x2="260" y2="115"/>
+            <line x1="40" y1="130" x2="260" y2="130"/><line x1="40" y1="145" x2="260" y2="145"/>
+          </g>
+          <text x="150" y="115" text-anchor="middle" fill="#e8dcc8" font-family="Georgia,serif" font-size="32" font-weight="700" letter-spacing="8">WELCOME</text>
+          <!-- flowers left -->
+          <circle cx="55" cy="40" r="12" fill="#c45c6a"/>
+          <circle cx="70" cy="35" r="10" fill="#d46a78"/>
+          <circle cx="48" cy="55" r="8" fill="#b85060"/>
+          <ellipse cx="60" cy="50" rx="4" ry="12" fill="#5a7a4a"/>
+          <!-- flowers right -->
+          <circle cx="245" cy="40" r="12" fill="#c45c6a"/>
+          <circle cx="230" cy="32" r="10" fill="#d46a78"/>
+          <circle cx="255" cy="55" r="9" fill="#b85060"/>
+          <ellipse cx="240" cy="48" rx="4" ry="14" fill="#5a7a4a"/>
+          <circle cx="220" cy="50" r="8" fill="#d47888"/>
+        </svg>
+      </div>
+      <div class="card-body red">
+        <h3>Home Loans</h3>
+        <p>Knowledgeable lending specialists from application through closing.</p>
+        <button class="btn">Get started</button>
+      </div>
+    </div>
+
+    <!-- Auto Loans -->
+    <div class="card">
+      <div class="card-img">
+        <svg class="scene" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7a9ab0"/>
+              <stop offset="100%" stop-color="#b0c4d0"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="180" fill="url(#sky)"/>
+          <!-- car interior -->
+          <rect x="0" y="100" width="300" height="80" fill="#3a3a3a"/>
+          <rect x="0" y="90" width="300" height="20" fill="#2a2a2a"/>
+          <!-- windshield frame -->
+          <rect x="0" y="0" width="15" height="100" fill="#1a1a1a"/>
+          <rect x="285" y="0" width="15" height="100" fill="#1a1a1a"/>
+          <!-- seat -->
+          <ellipse cx="150" cy="170" rx="80" ry="40" fill="#4a4a4a"/>
+          <!-- person -->
+          <ellipse cx="160" cy="55" rx="30" ry="34" fill="#e8b898"/>
+          <!-- hair -->
+          <ellipse cx="160" cy="35" rx="28" ry="20" fill="#1a1a1a"/>
+          <rect x="132" y="35" width="10" height="30" fill="#1a1a1a"/>
+          <!-- smile eyes -->
+          <ellipse cx="148" cy="52" rx="3" ry="2.5" fill="#333"/>
+          <ellipse cx="172" cy="52" rx="3" ry="2.5" fill="#333"/>
+          <path d="M148 65 Q160 75 172 65" fill="none" stroke="#c08060" stroke-width="1.5"/>
+          <!-- body -->
+          <ellipse cx="160" cy="130" rx="45" ry="40" fill="#3a5a7a"/>
+          <rect x="145" y="85" width="30" height="25" fill="#e8b898"/>
+          <!-- arms on wheel -->
+          <ellipse cx="100" cy="120" rx="35" ry="14" fill="#e8b898" transform="rotate(-10 100 120)"/>
+          <ellipse cx="200" cy="125" rx="30" ry="12" fill="#e8b898" transform="rotate(15 200 125)"/>
+          <!-- steering wheel -->
+          <circle cx="130" cy="130" r="35" fill="none" stroke="#2a2a2a" stroke-width="6"/>
+          <circle cx="130" cy="130" r="12" fill="#2a2a2a"/>
+          <line x1="130" y1="95" x2="130" y2="118" stroke="#2a2a2a" stroke-width="4"/>
+          <line x1="100" y1="145" x2="120" y2="135" stroke="#2a2a2a" stroke-width="4"/>
+          <line x1="160" y1="145" x2="140" y2="135" stroke="#2a2a2a" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="card-body red">
+        <h3>Auto Loans</h3>
+        <p>Buy or refinance at a great low rate.</p>
+        <button class="btn">Get started</button>
+      </div>
+    </div>
+
+    <!-- Small Business -->
+    <div class="card">
+      <div class="card-img">
+        <svg class="scene" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="180" fill="#e8e4e0"/>
+          <rect x="0" y="130" width="300" height="50" fill="#d8d0c8"/>
+          <!-- chef hat -->
+          <ellipse cx="170" cy="38" rx="40" ry="28" fill="#fff"/>
+          <rect x="145" y="38" width="50" height="25" fill="#fff"/>
+          <ellipse cx="170" cy="38" rx="35" ry="20" fill="#f8f8f8"/>
+          <!-- face -->
+          <ellipse cx="170" cy="75" rx="28" ry="30" fill="#f0c8a0"/>
+          <!-- hair side -->
+          <ellipse cx="145" cy="70" rx="8" ry="15" fill="#c8a070"/>
+          <ellipse cx="195" cy="70" rx="8" ry="15" fill="#c8a070"/>
+          <!-- eyes smile -->
+          <ellipse cx="158" cy="72" rx="3" ry="2.5" fill="#5a4030"/>
+          <ellipse cx="182" cy="72" rx="3" ry="2.5" fill="#5a4030"/>
+          <path d="M158 85 Q170 95 182 85" fill="none" stroke="#c09070" stroke-width="1.5"/>
+          <!-- chef coat -->
+          <ellipse cx="170" cy="150" rx="55" ry="45" fill="#f5f5f5"/>
+          <rect x="155" y="100" width="30" height="20" fill="#f0c8a0"/>
+          <!-- buttons -->
+          <circle cx="170" cy="130" r="3" fill="#ccc"/>
+          <circle cx="170" cy="145" r="3" fill="#ccc"/>
+          <!-- arms presenting -->
+          <ellipse cx="100" cy="120" rx="40" ry="16" fill="#f5f5f5" transform="rotate(-30 100 120)"/>
+          <ellipse cx="90" cy="105" rx="14" ry="12" fill="#f0c8a0"/>
+          <ellipse cx="230" cy="125" rx="35" ry="14" fill="#f5f5f5" transform="rotate(25 230 125)"/>
+          <ellipse cx="245" cy="115" rx="12" ry="10" fill="#f0c8a0"/>
+          <!-- pastries / glass dome -->
+          <ellipse cx="95" cy="145" rx="45" ry="20" fill="#c4b8a8"/>
+          <path d="M50 145 Q50 100 95 95 Q140 100 140 145" fill="none" stroke="#a0c0d0" stroke-width="3" opacity="0.6"/>
+          <ellipse cx="75" cy="140" rx="12" ry="8" fill="#d4a574"/>
+          <ellipse cx="100" cy="138" rx="14" ry="9" fill="#c4956a"/>
+          <ellipse cx="120" cy="142" rx="10" ry="7" fill="#e8b888"/>
+          <ellipse cx="90" cy="148" rx="11" ry="6" fill="#b8956a"/>
+        </svg>
+      </div>
+      <div class="card-body red">
+        <h3>Small Business</h3>
+        <p>A wide range of financial solutions for your business.</p>
+        <button class="btn">Get started</button>
+      </div>
+    </div>
+
+    <!-- Merrill Edge -->
+    <div class="card">
+      <div class="card-img">
+        <svg class="scene" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="300" height="180" fill="#c8d8e4"/>
+          <rect x="0" y="120" width="300" height="60" fill="#e0e8f0"/>
+          <!-- laptop -->
+          <rect x="80" y="95" width="100" height="65" rx="3" fill="#c0c8d0"/>
+          <rect x="88" y="100" width="84" height="50" fill="#4a90c0"/>
+          <rect x="70" y="158" width="120" height="8" rx="2" fill="#a0a8b0"/>
+          <!-- woman left -->
+          <ellipse cx="90" cy="55" rx="26" ry="30" fill="#c68642"/>
+          <ellipse cx="90" cy="38" rx="24" ry="18" fill="#2c1810"/>
+          <ellipse cx="78" cy="55" rx="6" ry="12" fill="#2c1810"/>
+          <ellipse cx="80" cy="52" rx="2.5" ry="2" fill="#2c1810"/>
+          <ellipse cx="98" cy="52" rx="2.5" ry="2" fill="#2c1810"/>
+          <path d="M80 62 Q90 70 100 62" fill="none" stroke="#a06040" stroke-width="1.2"/>
+          <ellipse cx="90" cy="115" rx="35" ry="35" fill="#5b9bd5"/>
+          <rect x="78" y="80" width="24" height="18" fill="#c68642"/>
+          <!-- man right -->
+          <ellipse cx="200" cy="50" rx="28" ry="32" fill="#8d5524"/>
+          <ellipse cx="200" cy="32" rx="26" ry="16" fill="#1a1a1a"/>
+          <rect x="178" y="28" width="44" height="12" fill="#1a1a1a"/>
+          <ellipse cx="188" cy="48" rx="2.5" ry="2" fill="#1a1a1a"/>
+          <ellipse cx="212" cy="48" rx="2.5" ry="2" fill="#1a1a1a"/>
+          <path d="M188 60 Q200 68 212 60" fill="none" stroke="#6a4020" stroke-width="1.2"/>
+          <ellipse cx="200" cy="115" rx="40" ry="38" fill="#2e5a8a"/>
+          <rect x="186" y="78" width="28" height="18" fill="#8d5524"/>
+          <!-- his arm pointing at laptop -->
+          <ellipse cx="155" cy="110" rx="30" ry="12" fill="#2e5a8a" transform="rotate(-20 155 110)"/>
+          <ellipse cx="135" cy="100" rx="10" ry="8" fill="#8d5524"/>
+          <!-- her arm -->
+          <ellipse cx="120" cy="115" rx="25" ry="10" fill="#5b9bd5" transform="rotate(10 120 115)"/>
+        </svg>
+      </div>
+      <div class="card-body blue">
+        <h3>Merrill Edge<sup>®</sup> Investments</h3>
+        <p>Invest with easy-to-use tools, timely insights and competitive pricing.</p>
+        <button class="btn">Get started</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footnotes">
+  <h4>Checking &amp; Savings</h4>
+  <p><sup>1</sup> The $0 Liability Guarantee covers fraudulent transactions made by others using your Bank of America consumer debit card. To be covered, report transactions made by others promptly, and don't share personal or account information with anyone. Access to funds next business day in most cases, pending resolution of claim. Consult customer and account agreements for full details.</p>
+  <p><sup>2</sup> When you place a lock on your debit or ATM card via Online or Mobile Banking, it will prevent most types of card transactions from being processed until you take action to unlock your card. Any virtual cards linked to the locked card will also be locked. However, the lock will not stop card transactions presented as a new recurring or a previously scheduled recurring transaction by the merchant, transactions using other cards linked to your deposit account, or the posting of refunds.</p>
+</div>
+</body>
+</html>

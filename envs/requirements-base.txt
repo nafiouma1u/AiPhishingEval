@@ -1,0 +1,15 @@
+# Base environment: VLM detectors, page generation, transformation campaign,
+# canonical renderer and all analysis scripts. Recorded with Python 3.13.13.
+# Local VLM: Ollama 0.32.5, model qwen2.5vl:7b (Q4_K_M).
+# Renderer: Google Chrome 154.0.8037.58 (headless) driven by Selenium.
+numpy==2.5.1
+scipy==1.18.0
+matplotlib==3.11.1
+pillow==12.3.0
+scikit-image==0.26.0
+reportlab==5.0.1
+requests==2.33.1
+selenium==4.46.0
+openai==2.45.0
+anthropic==0.116.0
+tiktoken==0.14.0

@@ -1,0 +1,17 @@
+{
+ "id": "T094",
+ "name": "Uniform logo scaling",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo"
+ ],
+ "fidelity": 0.45,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 3381,
+ "gen_seconds": 15.5,
+ "error": ""
+}

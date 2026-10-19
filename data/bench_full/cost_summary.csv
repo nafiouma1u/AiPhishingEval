@@ -1,0 +1,12 @@
+detector,type,inference_sec_per_site_median,inference_sec_per_site_p95,sites_per_hour,params_millions,gflops_per_site,gmacs_per_site,input_tokens_per_site,output_tokens_per_site,weights_mb,targetlist_cache_mb,usd_per_1000_sites,usd_per_true_positive,true_positives,n_sites,total_wall_hours
+VisualPhishNet,local,0.088,0.118,40955.6,21.27,30.84,15.42,,,243.4,19.5,0.0,0.0,198,696,0.017
+EMD,local,0.449,0.466,8019.6,0.0,0.3,0.15,,,0.0,11.6,0.0,0.0,156,696,0.087
+Involution,local,0.992,1.714,3628.7,49.08,571.78,285.89,,,371.4,25.1,0.0,0.0,311,696,0.208
+PhishIntention,local,1.023,1.717,3520.1,110.04,584.59,292.29,,,422.6,33.5,0.0,0.0,214,696,0.24
+Phishpedia,local,1.204,2.583,2991.3,65.37,591.97,295.98,,,341.7,27.2,0.0,0.0,308,696,0.274
+PhishZoo,local,5.216,30.304,690.2,0.0,,,,,0.0,3.1,0.0,0.0,294,696,2.106
+VLM-Qwen-7B (local),VLM (local),8.862,14.424,406.2,8292.17,,,1702.6,33.2,6000.0,0.0,0.0,0.0,421,696,2.892
+VLM-GPT,VLM (API),1.726,3.196,2085.3,,,,978.0,30.8,,,2.753,0.004077,470,696,0.371
+VLM-Grok,VLM (API),3.97,6.571,906.9,,,,1611.0,101.8,,,3.8328,0.005725,466,696,0.824
+VLM-Claude,VLM (API),3.558,5.277,1011.8,,,,1725.0,48.8,,,5.907,0.008785,468,696,0.77
+VLM-Gemini,VLM (API),6.371,11.966,565.1,,,,1588.0,432.1,,,6.306,0.009299,472,696,2.554

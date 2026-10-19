@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steam</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1b2838;
+            color: #c7d5e0;
+        }
+        .header {
+            background-color: #171a21;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .header-logo {
+            display: flex;
+            align-items: center;
+        }
+        .header-logo svg {
+            width: 30px;
+            height: 30px;
+            margin-right: 10px;
+        }
+        .header-links a {
+            color: #c7d5e0;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        .install-button {
+            background-color: #5c7e10;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 3px;
+            text-decoration: none;
+        }
+        .main-content {
+            display: flex;
+            padding: 20px;
+        }
+        .sidebar {
+            width: 200px;
+            margin-right: 20px;
+        }
+        .sidebar img {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        .sidebar a {
+            color: #c7d5e0;
+            text-decoration: none;
+            display: block;
+            margin: 5px 0;
+        }
+        .featured {
+            flex: 1;
+        }
+        .featured-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .featured-header button {
+            background-color: #2a475e;
+            color: #c7d5e0;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 3px;
+        }
+        .featured-content {
+            background-color: #1b2838;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .featured-content img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        .special-offers {
+            margin-top: 20px;
+        }
+        .special-offers-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .special-offers-header button {
+            background-color: #2a475e;
+            color: #c7d5e0;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 3px;
+        }
+        .special-offers-content {
+            display: flex;
+            gap: 10px;
+        }
+        .offer {
+            flex: 1;
+            background-color: #1b2838;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .offer img {
+            width: 100%;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#c7d5e0"><path d="M12 0C5.373 0 0 5.373 0 12c0 6.627 5.373 12 12 12s12-5.373 12-12c0-6.627-5.373-12-12-12zm0 22c-5.523 0-10-4.477-10-10S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-1-16h2v6h-2zm1 8c-.553 0-1 .447-1 1s.447 1 1 1 1-.447 1-1-.447-1-1-1z"/></svg>
+            <span>STEAM</span>
+        </div>
+        <div class="header-links">
+            <a href="#">STORE</a>
+            <a href="#">COMMUNITY</a>
+            <a href="#">ABOUT</a>
+            <a href="#">SUPPORT</a>
+        </div>
+        <a href="#" class="install-button">Install Steam</a>
+    </div>
+    <div class="main-content">
+        <div class="sidebar">
+            <img src="https://via.placeholder.com/200x150" alt="Gift Cards">
+            <a href="#">Gift Cards</a>
+            <a href="#">Now Available on Steam</a>
+            <a href="#">Recommended</a>
+            <a href="#">By Friends</a>
+            <a href="#">By Curators</a>
+            <a href="#">By Tags</a>
+            <a href="#">Discovery Queues</a>
+            <a href="#">Recommendations</a>
+            <a href="#">New Releases</a>
+            <a href="#">Browse Categories</a>
+            <a href="#">Top Sellers</a>
+            <a href="#">Recently Updated</a>
+            <a href="#">New Releases</a>
+            <a href="#">Upcoming</a>
+            <a href="#">Specials</a>
+            <a href="#">VR</a>
+            <a href="#">Steam Controller Friendly</a>
+            <a href="#">Browse by Genre</a>
+            <a href="#">Free to Play</a>
+            <a href="#">Early Access</a>
+            <a href="#">Action</a>
+            <a href="#">Adventure</a>
+            <a href="#">Casual</a>
+            <a href="#">Indie</a>
+            <a href="#">Massively Multiplayer</a>
+            <a href="#">Racing</a>
+            <a href="#">RPG</a>
+            <a href="#">Simulation</a>
+            <a href="#">Sports</a>
+        </div>
+        <div class="featured">
+            <div class="featured-header">
+                <button>Your Store</button>
+                <button>Games</button>
+                <button>Software</button>
+                <button>Hardware</button>
+                <button>News</button>
+                <input type="text" placeholder="search the store" style="padding: 5px; border-radius: 3px; border: none;">
+            </div>
+            <div class="featured-content">
+                <img src="https://via.placeholder.com/600x300" alt="Featured Game">
+                <div style="margin-top: 10px;">
+                    <h2>Foundation</h2>
+                    <p>Early Access Now Available</p>
+                    <p>Top Seller</p>
+                    <p>29,99€</p>
+                </div>
+            </div>
+            <div class="special-offers">
+                <div class="special-offers-header">
+                    <h2>Special Offers</h2>
+                    <button>Browse All</button>
+                </div>
+                <div class="special-offers-content">
+                    <div class="offer">
+                        <img src="https://via.placeholder.com/150x100" alt="Weeklong Deals">
+                        <p>Weeklong Deals</p>
+                        <p>Click to see all</p>
+                    </div>
+                    <div class="offer">
+                        <img src="https://via.placeholder.com/150x100" alt="Gremlins Inc.">
+                        <p>Gremlins Inc.</p>
+                        <p>Today's deal -75%</p>
+                        <p>14,99€ 3,75€</p>
+                    </div>
+                    <div class="offer">
+                        <img src="https://via.placeholder.com/150x100" alt="Grand Theft Auto V">
+                        <p>Grand Theft Auto V</p>
+                        <p>Today's deal -50%</p>
+                        <p>29,99€ 14,99€</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

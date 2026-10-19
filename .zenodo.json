@@ -1,0 +1,20 @@
+{
+  "title": "AiPhishingEval: a reproducible benchmark of visual phishing detectors on LLM-generated websites",
+  "description": "Code, manifests, per-page detector verdicts, generated clones and adversarial-campaign artifacts for an anonymous double-blind submission. Author identity is withheld during review and will be added for the camera-ready version. Large binaries (detector weights, reference list, APWG captures) are referenced, not redistributed; see README.md and ACCESS_NOTE.md.",
+  "creators": [
+    { "name": "Anonymous Author(s)" }
+  ],
+  "keywords": [
+    "phishing detection",
+    "visual similarity",
+    "vision-language models",
+    "LLM-generated websites",
+    "adversarial robustness",
+    "reproducibility"
+  ],
+  "upload_type": "dataset",
+  "access_right": "restricted",
+  "access_conditions": "Shared with reviewers via a private link during double-blind review; opened upon acceptance.",
+  "license": "cc-zero",
+  "notes": "Anonymous deposit for peer review. No author names, affiliations, ORCID, grant numbers, or links to author-owned repositories are included. Do not add related identifiers that could de-anonymize the authors before acceptance."
+}

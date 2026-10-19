@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Media Center</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .cookie-banner {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 15px 20px;
+            font-size: 13px;
+            text-align: center;
+            position: relative;
+        }
+        .cookie-banner a {
+            color: #e50914;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .close-btn {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        header {
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            padding: 20px 40px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .netflix-logo {
+            font-size: 32px;
+            font-weight: 900;
+            color: #e50914;
+            letter-spacing: -2px;
+        }
+        .media-center {
+            font-size: 20px;
+            font-weight: 700;
+            color: #000;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        nav {
+            margin-left: auto;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        nav a {
+            color: #000;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .user-actions {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-left: 30px;
+        }
+        .user-actions a {
+            color: #000;
+            text-decoration: none;
+            font-size: 13px;
+        }
+        .search-icon {
+            width: 40px;
+            height: 40px;
+            background-color: #e50914;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .hero-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0;
+            margin: 0;
+        }
+        .hero-card {
+            position: relative;
+            height: 500px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 40px;
+            color: #fff;
+        }
+        .hero-card-1 {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%), 
+                        linear-gradient(135deg, #8b7355 0%, #d4a574 50%, #f5deb3 100%);
+        }
+        .hero-card-2 {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%), 
+                        linear-gradient(135deg, #87ceeb 0%, #b0d4e3 50%, #e0f2f7 100%);
+        }
+        .hero-card-3 {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%), 
+                        linear-gradient(135deg, #004d4d 0%, #006666 50%, #008080 100%);
+        }
+        .hero-card h2 {
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.3;
+            z-index: 1;
+        }
+        .featured-section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 40px;
+        }
+        .featured-header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .featured-header h2 {
+            font-size: 36px;
+            font-weight: 700;
+        }
+        @media (max-width: 1024px) {
+            .hero-section {
+                grid-template-columns: 1fr;
+            }
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cookie-banner">
+        Netflix uses cookies for personalisation, to customise its online advertisements, and for other purposes. <a href="#">Learn More</a> or <a href="#">change your cookie preferences.</a> Netflix supports the Digital Advertising Alliance principles. By continuing to use our service, you agree to our use of cookies.
+        <button class="close-btn">close ✕</button>
+    </div>
+    
+    <header>
+        <div class="logo-section">
+            <div class="netflix-logo">NETFLIX</div>
+            <div class="media-center">MEDIA CENTER</div>
+        </div>
+        <nav>
+            <a href="#">Only On Netflix</a>
+            <a href="#">Releases and Blogs</a>
+            <a href="#">Company Assets</a>
+            <a href="#">About Netflix</a>
+        </nav>
+        <div class="user-actions">
+            <a href="#">🌐 EN</a>
+            <a href="#">🔓 LOG IN</a>
+            <a href="#">👤 REGISTER</a>
+        </div>
+        <div class="search-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+        </div>
+    </header>
+
+    <div class="hero-section">
+        <div class="hero-card hero-card-1">
+            <h2>The Boy Who Harnessed the Wind is now streaming</h2>
+        </div>
+        <div class="hero-card hero-card-2">
+            <h2>After Life is now streaming</h2>
+        </div>
+        <div class="hero-card hero-card-3">
+            <h2>Turn Up Charlie premieres on March 15th</h2>
+        </div>
+    </div>
+
+    <div class="featured-section">
+        <div class="featured-header">
+            <h2>Featured News</h2>
+        </div>
+    </div>
+</body>
+</html>

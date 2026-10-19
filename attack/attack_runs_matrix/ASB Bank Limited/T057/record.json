@@ -1,0 +1,16 @@
+{
+ "id": "T057",
+ "name": "Zero font size",
+ "category": "Visual_and_HTML",
+ "targeted_detectors": [
+  "VisualPhishNet",
+  "EMD",
+  "VLM"
+ ],
+ "fidelity": 0.35,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 14543,
+ "gen_seconds": 41.1,
+ "error": ""
+}

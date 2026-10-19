@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Music for everyone</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .cookie-banner {
+            background-color: #5B9FED;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            font-size: 14px;
+            position: relative;
+        }
+        
+        .cookie-banner-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-right: 40px;
+        }
+        
+        .cookie-close {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 5px 10px;
+        }
+        
+        header {
+            background-color: #000;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+        }
+        
+        .logo-text {
+            color: white;
+            font-size: 28px;
+            font-weight: 700;
+        }
+        
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.2s;
+        }
+        
+        nav a:hover {
+            color: #1DB954;
+        }
+        
+        .divider {
+            color: white;
+            font-weight: 300;
+        }
+        
+        .hero {
+            position: relative;
+            min-height: calc(100vh - 120px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #FF9A8B 0%, #FF6A88 25%, #FF99AC 50%, #FCAF7A 75%, #FFD97D 100%);
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: 15%;
+            width: 60%;
+            height: 50%;
+            background: linear-gradient(135deg, #FFD97D 0%, #FFC870 100%);
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -10%;
+            left: -5%;
+            width: 40%;
+            height: 40%;
+            background: linear-gradient(135deg, #FF9A8B 0%, #FF6A88 100%);
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        .blob-right {
+            position: absolute;
+            bottom: 10%;
+            right: -5%;
+            width: 35%;
+            height: 35%;
+            background: linear-gradient(135deg, #FCAF7A 0%, #FF9A8B 100%);
+            border-radius: 50%;
+            z-index: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+        
+        h1 {
+            color: white;
+            font-size: 72px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+        
+        .subtitle {
+            color: white;
+            font-size: 20px;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+        
+        .cta-button {
+            background-color: #1DB954;
+            color: white;
+            border: none;
+            padding: 16px 48px;
+            font-size: 16px;
+            font-weight: 700;
+            border-radius: 500px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.05);
+            background-color: #1ed760;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 48px;
+            }
+            
+            .subtitle {
+                font-size: 18px;
+            }
+            
+            header {
+                padding: 15px 20px;
+            }
+            
+            nav {
+                gap: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cookie-banner">
+        <div class="cookie-banner-content">
+            We and our partners use cookies to personalize your experience, to show you ads based on your interests, and for measurement and analytics purposes. By using our website and our services, you agree to our use of cookies as described in our Cookie Policy.
+        </div>
+        <button class="cookie-close">×</button>
+    </div>
+    
+    <header>
+        <a href="#" class="logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="20" fill="#fff"/>
+                <path d="M20 5C11.716 5 5 11.716 5 20s6.716 15 15 15 15-6.716 15-15S28.284 5 20 5zm6.882 21.638c-.273.447-.857.588-1.303.315-3.571-2.18-8.067-2.673-13.358-1.464-.51.117-1.02-.198-1.137-.708-.117-.51.198-1.02.708-1.137 5.784-1.322 10.764-.748 14.757 1.691.446.273.588.857.315 1.303zm1.858-4.133c-.344.56-1.072.735-1.632.391-4.088-2.513-10.314-3.24-15.143-1.772-.64.195-1.315-.167-1.51-.807-.195-.64.167-1.315.807-1.51 5.519-1.678 12.416-.867 17.087 2.066.56.344.735 1.072.391 1.632zm.16-4.303c-4.905-2.913-12.992-3.181-17.676-1.76-.768.233-1.578-.202-1.811-.97-.233-.768.202-1.578.97-1.811 5.395-1.637 14.273-1.322 19.996 2.037.7.416.93 1.322.514 2.022-.416.7-1.322.93-2.022.514z" fill="#000"/>
+            </svg>
+            <span class="logo-text">Spotify</span>
+        </a>
+        
+        <nav>
+            <a href="#">Premium</a>
+            <a href="#">Help</a>
+            <a href="#">Download</a>
+            <span class="divider">|</span>
+            <a href="#">Sign up</a>
+            <a href="#">Log In</a>
+        </nav>
+    </header>
+    
+    <main class="hero">
+        <div class="blob-right"></div>
+        <div class="hero-content">
+            <h1>Music for everyone.</h1>
+            <p class="subtitle">Millions of songs. No credit card needed.</p>
+            <button class="cta-button">Get Spotify Free</button>
+        </div>
+    </main>
+</body>
+</html>

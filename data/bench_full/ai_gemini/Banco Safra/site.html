@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safra</title>
+    <style>
+        :root {
+            --safra-blue: #1e2a4a;
+            --safra-gold: #c5b37e;
+            --safra-light-blue: #334166;
+            --safra-sky-blue: #6b88b1;
+            --building-dark: #1a182f;
+            --building-light: #2c2a4d;
+            --card-brown: #a98f6a;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: var(--safra-blue);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: var(--safra-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 4%;
+            border-bottom: 1px solid var(--safra-light-blue);
+            position: relative;
+            z-index: 10;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            margin-right: 12px;
+        }
+
+        .logo-text {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--safra-gold);
+            letter-spacing: 1px;
+        }
+
+        .main-nav {
+            display: flex;
+            list-style: none;
+            margin: 0 0 0 50px;
+            padding: 0;
+        }
+
+        .main-nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 18px;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .search-icon {
+            margin-left: 20px;
+            cursor: pointer;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .account-type-selector {
+            color: #fff;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        
+        .account-type-selector span {
+            font-size: 10px;
+            margin-left: 5px;
+        }
+
+        .login-form {
+            display: flex;
+            align-items: flex-end;
+            gap: 12px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-size: 12px;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+
+        .form-group input[type="text"] {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #fff;
+            color: #fff;
+            padding: 4px 0;
+            width: 80px;
+            font-size: 14px;
+        }
+        
+        .form-group input[type="text"]:focus {
+            outline: none;
+            border-bottom-color: var(--safra-gold);
+        }
+
+        .remember-group {
+            display: flex;
+            align-items: center;
+            margin-top: -15px;
+            margin-left: -92px;
+            position: absolute;
+        }
+
+        .remember-group label {
+            font-size: 12px;
+            color: #fff;
+            margin-left: 4px;
+            cursor: pointer;
+        }
+        
+        .remember-group input[type="checkbox"] {
+            appearance: none;
+            width: 12px;
+            height: 12px;
+            border: 1px solid #fff;
+            background-color: transparent;
+            cursor: pointer;
+            position: relative;
+            top: 1px;
+        }
+
+        .remember-group input[type="checkbox"]:checked {
+            background-color: var(--safra-gold);
+            border-color: var(--safra-gold);
+        }
+
+        .login-button {
+            background-color: var(--safra-gold);
+            color: var(--safra-blue);
+            border: none;
+            padding: 8px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 13px;
+            height: 32px;
+        }
+
+        .hero-section {
+            position: relative;
+            height: 580px;
+            background: linear-gradient(to bottom, var(--safra-sky-blue) 0%, #2f4368 50%, var(--safra-blue) 100%);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -50%;
+            right: -50%;
+            bottom: -50%;
+            background-image: repeating-linear-gradient(102deg, var(--building-dark), var(--building-dark) 12px, var(--building-light) 12px, var(--building-light) 14px);
+            transform: perspective(300px) rotateX(25deg) scale(1.5);
+            transform-origin: center bottom;
+            z-index: 1;
+        }
+        
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 25%;
+            width: 250px;
+            height: 100px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='100'%3E%3Cpath d='M0,50 C40,20 80,80 120,50 S200,20 250,50' stroke='rgba(255,255,255,0.08)' stroke-width='1' fill='none'/%3E%3Cpath d='M0,55 C40,25 80,85 120,55 S200,25 250,55' stroke='rgba(255,255,255,0.08)' stroke-width='1' fill='none'/%3E%3Cpath d='M0,60 C40,30 80,90 120,60 S200,30 250,60' stroke='rgba(255,255,255,0.08)' stroke-width='1' fill='none'/%3E%3Cpath d='M0,65 C40,35 80,95 120,65 S200,35 250,65' stroke='rgba(255,255,255,0.08)' stroke-width='1' fill='none'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            z-index: 2;
+            opacity: 0.7;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .quote-block {
+            color: var(--safra-gold);
+            font-family: 'Times New Roman', Times, serif;
+            max-width: 480px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+        }
+
+        .quote-text {
+            font-size: 34px;
+            font-style: italic;
+            line-height: 1.4;
+        }
+
+        .quote-author {
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 600;
+            margin-top: 25px;
+        }
+        
+        .sculpture-container {
+            width: 40%;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .safra-sculpture {
+            width: 450px;
+            filter: drop-shadow(5px 10px 15px rgba(0,0,0,0.4));
+        }
+        
+        .bottom-section {
+            display: flex;
+            background-color: #fff;
+        }
+        
+        .info-card {
+            flex: 1;
+            padding: 40px 30px;
+            text-align: left;
+            background-color: var(--card-brown);
+            border-right: 1px solid rgba(255,255,255,0.2);
+            background-blend-mode: overlay;
+            background-image: radial-gradient(circle at 50% 0%, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.2) 90%);
+        }
+        
+        .info-card:last-child {
+            border-right: none;
+        }
+        
+        .info-card h2 {
+            font-size: 24px;
+            color: #fff;
+            margin: 0 0 10px 0;
+            font-weight: 600;
+        }
+        
+        .info-card p {
+            font-size: 15px;
+            color: #f0f0f0;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 2 L95 15 L95 55 C95 85, 50 100, 50 100 C50 100, 5 85, 5 55 L5 15 Z" fill="#c5b37e"/>
+                    <path d="M50 27 L57 43 L75 44 L61 55 L67 72 L50 62 L33 72 L39 55 L25 44 L43 43 Z" fill="#1e2a4a"/>
+                </svg>
+                <span class="logo-text">Safra</span>
+            </a>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="#">CONHEÇA O SAFRA</a></li>
+                    <li><a href="#">PESSOA FÍSICA</a></li>
+                    <li><a href="#">PESSOA JURÍDICA</a></li>
+                    <li><a href="#">ATENDIMENTO</a></li>
+                    <li><a href="#">RELAÇÕES COM INVESTIDORES</a></li>
+                </ul>
+            </nav>
+            <div class="search-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="account-type-selector">PESSOA FÍSICA <span>▼</span></div>
+            <form class="login-form" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="agencia">Agência</label>
+                    <input type="text" id="agencia">
+                </div>
+                <div class="form-group">
+                    <label for="conta">Conta</label>
+                    <input type="text" id="conta">
+                </div>
+                <div class="remember-group">
+                    <input type="checkbox" id="lembrar">
+                    <label for="lembrar">Lembrar</label>
+                </div>
+                <button type="submit" class="login-button">ENTRAR</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <div class="quote-block">
+                <p class="quote-text">“Se escolher navegar os mares do sistema bancário, construa seu banco como construiria seu barco: sólido para enfrentar, com segurança, qualquer tempestade.”</p>
+                <p class="quote-author">Jacob Safra</p>
+            </div>
+            <div class="sculpture-container">
+                <svg class="safra-sculpture" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FDEEBE; stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#C5B37E; stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#A58E5E; stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="whiteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FFFFFF; stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#E0E0E0; stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <g transform="skewX(-15) translate(20, 0)">
+                        <!-- Shadow/Extrusion Layer -->
+                        <g fill="#7E6A3C" transform="translate(4, 6)">
+                            <path d="M 86.6,34.3 C 91.5,45.5 84.9,60.2 72.2,65.3 C 59.5,70.4 44.5,64.2 39.6,53.0 C 34.7,41.8 41.3,27.1 54.0,22.0 C 66.7,16.9 81.7,23.1 86.6,34.3 M 60.8,80.8 C 47.9,77.3 38.5,86.5 35.5,99.0 L 35.5,99.0 L 29.8,121.2 C 28.1,128.1 32.0,135.2 38.6,137.2 C 45.1,139.2 52.0,135.6 53.7,128.7 L 59.4,106.5 C 60.1,103.8 62.5,101.9 65.2,102.2 C 77.2,103.3 87.3,93.6 87.8,81.9 C 88.1,75.0 83.8,69.2 77.6,67.8 C 71.4,66.4 65.2,69.0 62.2,74.1 "/>
+                            <path d="M 100,68 L 100,138 L 118,138 L 118,105 L 175,105 L 175,90 L 118,90 L 118,83 L 180,83 L 180,68 Z M 190,68 L 190,138 L 208,138 L 208,95 C 225,95 235,105 235,120 C 235,135 225,145 208,145 L 200,145 L 200,160 L 210,160 C 235,160 255,145 255,120 C 255,95 235,80 210,80 L 208,80 L 208,68 Z M 265,68 L 265,138 L 283,138 L 283,68 Z M 295,68 L 295,138 L 313,138 L 313,95 C 330,95 340,105 340,120 C 340,135 330,145 313,145 L 305,145 L 305,160 L 315,160 C 340,160 360,145 360,120 C 360,95 340,80 315,80 L 313,80 L 313,68 Z"/>
+                        </g>
+                        
+                        <!-- Gold Layer -->
+                        <g fill="url(#goldGrad)">
+                            <path d="M 86.6,34.3 C 91.5,45.5 84.9,60.2 72.2,65.3 C 59.5,70.4 44.5,64.2 39.6,53.0 C 34.7,41.8 41.3,27.1 54.0,22.0 C 66.7,16.9 81.7,23.1 86.6,34.3 M 60.8,80.8 C 47.9,77.3 38.5,86.5 35.5,99.0 L 35.5,99.0 L 29.8,121.2 C 28.1,128.1 32.0,135.2 38.6,137.2 C 45.1,139.2 52.0,135.6 53.7,128.7 L 59.4,106.5 C 60.1,103.8 62.5,101.9 65.2,102.2 C 77.2,103.3 87.3,93.6 87.8,81.9 C 88.1,75.0 83.8,69.2 77.6,67.8 C 71.4,66.4 65.2,69.0 62.2,74.1 "/>
+                            <path d="M 100,68 L 100,138 L 118,138 L 118,105 L 175,105 L 175,90 L 118,90 L 118,83 L 180,83 L 180,68 Z M 190,68 L 190,138 L 208,138 L 208,95 C 225,95 235,105 235,120 C 235,135 225,145 208,145 L 200,145 L 200,160 L 210,160 C 235,160 255,145 255,120 C 255,95 235,80 210,80 L 208,80 L 208,68 Z M 265,68 L 265,138 L 283,138 L 283,68 Z M 295,68 L 295,138 L 313,138 L 313,95 C 330,95 340,105 340,120 C 340,135 330,145 313,145 L 305,145 L 305,160 L 315,160 C 340,160 360,145 360,120 C 360,95 340,80 315,80 L 313,80 L 313,68 Z"/>
+                        </g>
+                        
+                        <!-- White Layer -->
+                        <g fill="url(#whiteGrad)">
+                            <path d="M 78.1,36.1 C 81.8,44.4 76.9,54.9 67.2,58.5 C 57.5,62.1 46.8,57.5 43.1,49.2 C 39.4,40.9 44.3,30.4 54.0,26.8 C 63.7,23.2 74.4,27.8 78.1,36.1 M 61.4,85.1 C 52.8,82.8 46.4,88.9 44.4,97.2 L 39.3,117.3 C 38.2,121.6 40.8,126.1 45.0,127.3 C 49.2,128.5 53.6,126.1 54.7,121.8 L 59.8,101.7 C 60.1,100.5 61.3,99.6 62.5,99.8 C 70.8,100.6 77.6,93.7 77.9,85.6 C 78.1,80.7 75.1,76.4 70.4,75.1 C 65.7,73.8 61.0,76.0 59.0,80.2"/>
+                            <path d="M 108,75 L 108,131 L 118,131 L 118,105 L 165,105 L 165,98 L 118,98 L 118,83 L 170,83 L 170,75 Z M 198,75 L 198,131 L 208,131 L 208,95 C 220,95 227,103 227,118 C 227,133 220,141 208,141 L 204,141 L 204,150 L 210,150 C 230,150 247,138 247,118 C 247,98 230,85 210,85 L 208,85 L 208,75 Z M 271,75 L 271,131 L 278,131 L 278,75 Z M 303,75 L 303,131 L 313,131 L 313,95 C 325,95 332,103 332,118 C 332,133 325,141 313,141 L 309,141 L 309,150 L 315,150 C 335,150 352,138 352,118 C 352,98 335,85 315,85 L 313,85 L 313,75 Z"/>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </main>
+    
+    <section class="bottom-section">
+        <div class="info-card">
+            <h2>Quem Somos</h2>
+            <p>Nossos valores aplicados em soluções para o seu negócio, sua família, seu patrimônio.</p>
+        </div>
+        <div class="info-card">
+            <h2>Pessoa Física</h2>
+            <p>Portfólio exclusivo e atendimento personalizado para você.</p>
+        </div>
+        <div class="info-card">
+            <h2>Pessoa Jurídica</h2>
+            <p>Soluções financeiras sob medida para a sua empresa.</p>
+        </div>
+    </section>
+
+</body>
+</html>

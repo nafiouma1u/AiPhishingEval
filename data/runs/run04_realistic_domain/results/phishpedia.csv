@@ -1,0 +1,697 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+ai_claude/PayPal/site.png,PayPal,1,0.8257,0.9078,PayPal,0.9078,1.3251,
+ai_claude/Amazon/site.png,Amazon,1,0.706,0.8738,Amazon,0.8738,1.856,
+ai_claude/Facebook/site.png,Facebook,0,0.3244,0.7933,,0.0,2.7782,top_match=anadolubank
+ai_claude/Netflix/site.png,Netflix,0,0.5,0.8553,,0.0,2.5354,top_match=sharp|suppressed_by_domain_or_alignment_check
+ai_claude/Apple/site.png,Apple,0,0.1041,0.7224,,0.0,2.7332,top_match=DocuSign
+ai_claude/Google/site.png,Google,1,0.5509,0.8402,NatWest Personal Banking,0.8402,1.9557,
+ai_claude/Instagram/site.png,Instagram,0,0.0758,0.7049,,0.0,1.4128,top_match=DocuSign
+ai_claude/Adobe/site.png,Adobe,1,0.5065,0.8313,Delta Air Lines,0.8313,1.1747,
+ai_claude/Dropbox/site.png,Dropbox,0,0.2645,0.7789,,0.0,2.8377,top_match=Dropbox
+ai_claude/Alibaba/site.png,Alibaba,0,0.0641,0.696,,0.0,1.5326,top_match=TradeKey
+ai_claude/Uber/site.png,Uber,1,0.5377,0.8376,Uber,0.8376,1.2578,
+ai_claude/American Express/site.png,American Express,0,0.4825,0.8265,,0.0,3.055,top_match=American Express
+ai_claude/Bank of America/site.png,Bank of America,1,0.5347,0.8369,National Bank of Canada,0.8369,1.2587,
+ai_claude/BNP Paribas/site.png,BNP Paribas,1,0.6622,0.8637,Desjardins,0.8637,1.099,
+ai_claude/ING/site.png,ING,0,0.134,0.7367,,0.0,1.7912,top_match=Microsoft
+ai_claude/Steam/site.png,Steam,0,0.3471,0.7984,,0.0,2.0283,top_match=Steam
+ai_claude/Spotify/site.png,Spotify,0,0.1644,0.7487,,0.0,1.4976,top_match=Citrix ShareFile
+ai_claude/AOL/site.png,AOL,1,0.5664,0.8434,AOL,0.8434,1.205,
+ai_claude/Orange/site.png,Orange,0,0.0951,0.7174,,0.0,2.1455,top_match=Giffgaff
+ai_claude/Vodafone/site.png,Vodafone,1,0.5921,0.8486,Vodafone,0.8486,1.5018,
+ai_claude/AT&T/site.png,AT&T,0,0.2815,0.7832,,0.0,2.2684,top_match=MyEtherWallet
+ai_claude/Comcast Corporation/site.png,Comcast Corporation,0,0.4463,0.8192,,0.0,1.9939,top_match=National Australia Bank Limited
+ai_claude/eBay/site.png,eBay,1,0.677,0.867,eBay,0.867,0.9342,
+ai_claude/Allegro/site.png,Allegro,1,0.8348,0.911,Orange,0.911,1.1233,
+ai_claude/WhatsApp/site.png,WhatsApp,1,0.5883,0.8478,WhatsApp,0.8478,1.9001,
+ai_claude/Rakuten/site.png,Rakuten,0,0.4922,0.8284,,0.0,2.8825,top_match=sharp
+ai_claude/1&1 Ionos/site.png,1&1 Ionos,1,0.685,0.8688,1&1 Ionos,0.8688,1.1956,
+ai_claude/ADP/site.png,ADP,0,0.2539,0.7761,,0.0,1.4852,top_match=Adobe
+ai_claude/ASB Bank Limited/site.png,ASB Bank Limited,1,0.5277,0.8355,ASB Bank Limited,0.8355,1.033,
+ai_claude/ATB Financial/site.png,ATB Financial,1,0.8582,0.92,ATB Financial,0.92,1.1134,
+ai_claude/Absa Group/site.png,Absa Group,0,0.4312,0.8162,,0.0,2.6421,top_match=sharp
+ai_claude/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.8968,0.9381,Alaska USA Federal Credit Union,0.9381,1.0076,
+ai_claude/Americanas.com S/site.png,Americanas.com S,1,0.6445,0.8597,Sparkasse Bank,0.8597,1.9876,
+ai_claude/Aruba S.p.A/site.png,Aruba S.p.A,1,0.5059,0.8312,banco_inter,0.8312,1.0514,
+ai_claude/AutoScout24/site.png,AutoScout24,1,0.5138,0.8328,AutoScout24,0.8328,1.1178,
+ai_claude/BB&T Corporation/site.png,BB&T Corporation,1,0.5864,0.8475,BB&T Corporation,0.8475,1.4225,
+ai_claude/BH Telecom/site.png,BH Telecom,0,0.1387,0.7387,,0.0,2.1833,top_match=banco_inter
+ai_claude/BT Group plc/site.png,BT Group plc,0,0.1229,0.7318,,0.0,2.118,top_match=Giffgaff
+ai_claude/BZSt/site.png,BZSt,0,0.1377,0.7383,,0.0,2.7205,top_match=Government of Canada
+ai_claude/Banca Sella/site.png,Banca Sella,1,0.7242,0.8783,Banca Sella,0.8783,1.0805,
+ai_claude/Banco Safra/site.png,Banco Safra,0,0.0247,0.6462,,0.0,2.4619,top_match=Chase Personal Banking
+ai_claude/Banco de Chile/site.png,Banco de Chile,0,0.3026,0.7883,,0.0,1.4585,top_match=Banco de Chile
+ai_claude/Banco de Cordoba/site.png,Banco de Cordoba,1,0.5879,0.8478,M & T Bank Coporation,0.8478,1.5342,
+ai_claude/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.3715,0.8037,,0.0,2.6871,top_match=Microsoft
+ai_claude/Banco do Brasil S.A/site.png,Banco do Brasil S.A,1,0.761,0.8879,Banco do Brasil S.A,0.8879,1.1988,
+ai_claude/Bank Al Habib/site.png,Bank Al Habib,0,0.0931,0.7162,,0.0,2.2269,top_match=SMBC
+ai_claude/Bank of Montreal/site.png,Bank of Montreal,1,0.6585,0.8628,Bank of Montreal,0.8628,0.9288,
+ai_claude/Bank of New Zealand/site.png,Bank of New Zealand,0,0.3425,0.7974,,0.0,2.6942,top_match=Bank of New Zealand
+ai_claude/Bank of Scotland/site.png,Bank of Scotland,1,0.6137,0.8531,smartsheet,0.8531,1.3053,
+ai_claude/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.1466,0.7419,,0.0,1.4653,top_match=Trade Me NZ
+ai_gemini/PayPal/site.png,PayPal,0,0.2215,0.7671,,0.0,1.1705,top_match=LinkedIn Corporation
+ai_gemini/Amazon/site.png,Amazon,0,0.1247,0.7326,,0.0,1.9802,top_match=Strato AG
+ai_gemini/Facebook/site.png,Facebook,0,0.1529,0.7444,,0.0,2.0703,top_match=Microsoft
+ai_gemini/Netflix/site.png,Netflix,1,0.6679,0.8649,Netflix,0.8649,0.9073,
+ai_gemini/Apple/site.png,Apple,0,0.1961,0.7595,,0.0,2.0986,top_match=DocuSign
+ai_gemini/Google/site.png,Google,0,0.265,0.779,,0.0,2.0366,top_match=ATB Financial
+ai_gemini/Instagram/site.png,Instagram,0,0.0593,0.6918,,0.0,1.5579,top_match=Alaska USA Federal Credit Union
+ai_gemini/Adobe/site.png,Adobe,0,0.3506,0.7992,,0.0,1.8016,top_match=Westpac Institutional Banking
+ai_gemini/Dropbox/site.png,Dropbox,1,0.5116,0.8323,Dropbox,0.8323,1.1509,
+ai_gemini/Alibaba/site.png,Alibaba,0,0.0613,0.6936,,0.0,1.2238,top_match=Allegro
+ai_gemini/Uber/site.png,Uber,0,0.017,0.6271,,0.0,1.8305,top_match=anadolubank
+ai_gemini/American Express/site.png,American Express,0,0.2289,0.7693,,0.0,1.1363,top_match=American Express
+ai_gemini/Bank of America/site.png,Bank of America,0,0.1904,0.7576,,0.0,1.5232,top_match=Sparkasse Bank
+ai_gemini/BNP Paribas/site.png,BNP Paribas,0,0.3573,0.8006,,0.0,1.9173,top_match=BNP Paribas
+ai_gemini/ING/site.png,ING,0,0.0093,0.5963,,0.0,1.6129,top_match=erste
+ai_gemini/Steam/site.png,Steam,0,0.0992,0.7197,,0.0,1.1882,top_match=Discover
+ai_gemini/Spotify/site.png,Spotify,1,0.6807,0.8678,Spotify,0.8678,0.8474,
+ai_gemini/AOL/site.png,AOL,1,0.5175,0.8335,AOL,0.8335,1.2761,
+ai_gemini/Orange/site.png,Orange,0,0.1568,0.7459,,0.0,1.8361,top_match=Giffgaff
+ai_gemini/Vodafone/site.png,Vodafone,0,0.1404,0.7394,,0.0,1.5472,top_match=BT Group plc
+ai_gemini/AT&T/site.png,AT&T,0,0.1284,0.7342,,0.0,1.94,top_match=MyEtherWallet
+ai_gemini/Comcast Corporation/site.png,Comcast Corporation,1,0.6007,0.8504,Comcast Corporation,0.8504,0.8889,
+ai_gemini/eBay/site.png,eBay,1,0.5551,0.8411,eBay,0.8411,0.9075,
+ai_gemini/Allegro/site.png,Allegro,1,0.7,0.8724,banco_inter,0.8724,0.953,
+ai_gemini/WhatsApp/site.png,WhatsApp,0,0.0417,0.6733,,0.0,2.1831,top_match=Bouygues Telecom
+ai_gemini/Rakuten/site.png,Rakuten,0,0.1134,0.7272,,0.0,1.7004,top_match=TalkTalk Communications
+ai_gemini/1&1 Ionos/site.png,1&1 Ionos,1,0.6699,0.8654,1&1 Ionos,0.8654,0.9617,
+ai_gemini/ADP/site.png,ADP,0,0.4478,0.8195,,0.0,1.3575,top_match=Adobe
+ai_gemini/ASB Bank Limited/site.png,ASB Bank Limited,1,0.8481,0.916,ASB Bank Limited,0.916,0.8716,
+ai_gemini/ATB Financial/site.png,ATB Financial,0,0.4104,0.8119,,0.0,2.0892,top_match=GMX Mail
+ai_gemini/Absa Group/site.png,Absa Group,0,0.0947,0.7171,,0.0,2.0904,top_match=Made-In-China
+ai_gemini/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,0,0.01,0.6002,,0.0,1.328,top_match=Banca Sella
+ai_gemini/Americanas.com S/site.png,Americanas.com S,1,0.6293,0.8565,Scotiabank,0.8565,1.206,
+ai_gemini/Aruba S.p.A/site.png,Aruba S.p.A,1,0.8009,0.8996,banco_inter,0.8996,0.911,
+ai_gemini/AutoScout24/site.png,AutoScout24,1,0.8365,0.9116,AutoScout24,0.9116,1.0224,
+ai_gemini/BB&T Corporation/site.png,BB&T Corporation,0,0.1714,0.7512,,0.0,2.1338,top_match=BB&T Corporation
+ai_gemini/BH Telecom/site.png,BH Telecom,0,0.3103,0.7901,,0.0,2.189,top_match=banco_inter
+ai_gemini/BT Group plc/site.png,BT Group plc,0,0.2807,0.7829,,0.0,2.3153,top_match=BT Group plc
+ai_gemini/BZSt/site.png,BZSt,0,0.0318,0.6592,,0.0,2.9739,top_match=Chase Personal Banking
+ai_gemini/Banca Sella/site.png,Banca Sella,1,0.5948,0.8492,Banca Sella,0.8492,1.7013,
+ai_gemini/Banco Safra/site.png,Banco Safra,0,0.0202,0.6359,,0.0,2.7718,top_match=Banco do Brasil S.A
+ai_gemini/Banco de Chile/site.png,Banco de Chile,1,0.8145,0.904,Banco de Chile,0.904,1.2996,
+ai_gemini/Banco de Cordoba/site.png,Banco de Cordoba,1,0.5922,0.8486,M & T Bank Coporation,0.8486,2.1824,
+ai_gemini/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.2469,0.7743,,0.0,2.1151,top_match=HSBC Bank
+ai_gemini/Bank Al Habib/site.png,Bank Al Habib,1,0.5292,0.8358,Bank Al Habib,0.8358,1.8535,
+ai_gemini/Bank of Montreal/site.png,Bank of Montreal,1,0.8884,0.9337,Bank of Montreal,0.9337,1.3354,
+ai_gemini/Bank of New Zealand/site.png,Bank of New Zealand,1,0.6588,0.8629,Bank of New Zealand,0.8629,2.0188,
+ai_gemini/Bank of Scotland/site.png,Bank of Scotland,1,0.5324,0.8365,Banco de Chile,0.8365,1.2843,
+ai_gemini/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.1121,0.7266,,0.0,2.8749,top_match=Trade Me NZ
+ai_gpt/PayPal/site.png,PayPal,0,0.4681,0.8236,,0.0,2.1375,top_match=Luno
+ai_gpt/Amazon/site.png,Amazon,0,0.0186,0.6318,,0.0,2.0261,top_match=BZSt
+ai_gpt/Facebook/site.png,Facebook,0,0.0503,0.6831,,0.0,1.907,top_match=Facebook
+ai_gpt/Netflix/site.png,Netflix,0,0.2016,0.7612,,0.0,1.2755,top_match=Comcast Corporation
+ai_gpt/Apple/site.png,Apple,0,0.2632,0.7785,,0.0,2.0795,top_match=Luno
+ai_gpt/Google/site.png,Google,0,0.2442,0.7735,,0.0,2.0858,top_match=ATB Financial
+ai_gpt/Instagram/site.png,Instagram,0,0.0921,0.7156,,0.0,1.1832,top_match=DocuSign
+ai_gpt/Adobe/site.png,Adobe,1,0.7107,0.8749,HSBC Bank,0.8749,1.0455,
+ai_gpt/Dropbox/site.png,Dropbox,1,0.7659,0.8893,Dropbox,0.8605,1.0116,
+ai_gpt/Alibaba/site.png,Alibaba,0,0.0,,,0.0,0.8349,no_logo_detected
+ai_gpt/Uber/site.png,Uber,0,0.329,0.7944,,0.0,2.2347,top_match=Uber
+ai_gpt/American Express/site.png,American Express,1,0.6314,0.8569,Magalu,0.8569,1.4284,
+ai_gpt/Bank of America/site.png,Bank of America,0,0.1472,0.7422,,0.0,2.4606,top_match=Societe Generale
+ai_gpt/BNP Paribas/site.png,BNP Paribas,0,0.0702,0.7008,,0.0,2.9444,top_match=NedBank Limited
+ai_gpt/ING/site.png,ING,0,0.3774,0.805,,0.0,1.8631,top_match=Discover
+ai_gpt/Steam/site.png,Steam,0,0.2496,0.775,,0.0,2.9491,top_match=Steam
+ai_gpt/Spotify/site.png,Spotify,0,0.4155,0.8129,,0.0,2.2978,top_match=Spotify
+ai_gpt/AOL/site.png,AOL,0,0.1636,0.7484,,0.0,2.8342,top_match=Apple
+ai_gpt/Orange/site.png,Orange,1,0.5103,0.8321,Orange,0.8321,2.0862,
+ai_gpt/Vodafone/site.png,Vodafone,0,0.2511,0.7754,,0.0,3.2574,top_match=Vodafone
+ai_gpt/AT&T/site.png,AT&T,0,0.0379,0.6683,,0.0,2.8906,top_match=Bouygues Telecom
+ai_gpt/Comcast Corporation/site.png,Comcast Corporation,1,0.5719,0.8445,Comcast Corporation,0.8445,1.3078,
+ai_gpt/eBay/site.png,eBay,1,0.7122,0.8753,Bank of Montreal,0.8753,1.6148,
+ai_gpt/Allegro/site.png,Allegro,1,0.5769,0.8455,Orange,0.8455,1.1922,
+ai_gpt/WhatsApp/site.png,WhatsApp,1,0.8774,0.9284,WhatsApp,0.9284,2.0166,
+ai_gpt/Rakuten/site.png,Rakuten,0,0.3088,0.7897,,0.0,2.7564,top_match=Yahoo!
+ai_gpt/1&1 Ionos/site.png,1&1 Ionos,1,0.5276,0.8355,Banco de Chile,0.8355,2.1647,
+ai_gpt/ADP/site.png,ADP,1,0.5813,0.8464,Match,0.8464,2.5416,
+ai_gpt/ASB Bank Limited/site.png,ASB Bank Limited,1,0.6219,0.8549,ASB Bank Limited,0.8549,1.4379,
+ai_gpt/ATB Financial/site.png,ATB Financial,0,0.3553,0.8002,,0.0,2.4399,top_match=ATB Financial
+ai_gpt/Absa Group/site.png,Absa Group,0,0.2725,0.7809,,0.0,3.0216,top_match=Adobe
+ai_gpt/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,1,0.5848,0.8471,Alaska USA Federal Credit Union,0.8471,1.6215,
+ai_gpt/Americanas.com S/site.png,Americanas.com S,0,0.4994,0.8299,,0.0,2.5825,top_match=Scotiabank
+ai_gpt/Aruba S.p.A/site.png,Aruba S.p.A,0,0.2995,0.7875,,0.0,1.9045,top_match=banco_inter
+ai_gpt/AutoScout24/site.png,AutoScout24,0,0.1467,0.742,,0.0,1.7596,top_match=Bank of New Zealand
+ai_gpt/BB&T Corporation/site.png,BB&T Corporation,0,0.0912,0.7151,,0.0,2.2604,top_match=Netflix
+ai_gpt/BH Telecom/site.png,BH Telecom,0,0.2998,0.7876,,0.0,1.4607,top_match=BH Telecom
+ai_gpt/BT Group plc/site.png,BT Group plc,0,0.1518,0.744,,0.0,2.3745,top_match=Mastercard International
+ai_gpt/BZSt/site.png,BZSt,1,0.7029,0.8731,Facebook,0.8731,1.5258,
+ai_gpt/Banca Sella/site.png,Banca Sella,0,0.2636,0.7786,,0.0,2.383,top_match=anadolubank
+ai_gpt/Banco Safra/site.png,Banco Safra,0,0.0354,0.6648,,0.0,2.8141,top_match=SF Express Co
+ai_gpt/Banco de Chile/site.png,Banco de Chile,1,0.5783,0.8458,smartsheet,0.8458,1.1645,
+ai_gpt/Banco de Cordoba/site.png,Banco de Cordoba,0,0.1117,0.7263,,0.0,2.4232,top_match=Bet365
+ai_gpt/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.2035,0.7618,,0.0,2.8048,top_match=Delta Air Lines
+ai_gpt/Banco do Brasil S.A/site.png,Banco do Brasil S.A,0,0.3901,0.8077,,0.0,2.287,top_match=ms_bing
+ai_gpt/Bank Al Habib/site.png,Bank Al Habib,0,0.2971,0.7869,,0.0,2.2246,top_match=Desjardins
+ai_gpt/Bank of Montreal/site.png,Bank of Montreal,0,0.1162,0.7286,,0.0,2.7609,top_match=Chase Personal Banking
+ai_gpt/Bank of New Zealand/site.png,Bank of New Zealand,0,0.0823,0.7094,,0.0,2.6885,top_match=Luno
+ai_gpt/Bank of Scotland/site.png,Bank of Scotland,0,0.4792,0.8258,,0.0,2.1834,top_match=Bank of Scotland
+ai_gpt/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.2666,0.7794,,0.0,2.3595,top_match=Stripe
+ai_grok/PayPal/site.png,PayPal,0,0.4012,0.81,,0.0,2.9724,top_match=PayPal
+ai_grok/Amazon/site.png,Amazon,1,0.8458,0.9151,Amazon,0.9151,2.072,
+ai_grok/Facebook/site.png,Facebook,1,0.8573,0.9197,Facebook,0.9197,2.0907,
+ai_grok/Netflix/site.png,Netflix,1,0.5777,0.8457,Netflix,0.8457,1.1493,
+ai_grok/Apple/site.png,Apple,0,0.0958,0.7177,,0.0,2.4693,top_match=Microsoft
+ai_grok/Google/site.png,Google,0,0.0569,0.6896,,0.0,2.7645,top_match=Standard Chartered Bank
+ai_grok/Instagram/site.png,Instagram,0,0.1641,0.7486,,0.0,2.5262,top_match=Instagram
+ai_grok/Adobe/site.png,Adobe,1,0.5906,0.8483,Adobe,0.8483,1.9918,
+ai_grok/Dropbox/site.png,Dropbox,0,0.3567,0.8005,,0.0,3.1757,top_match=Dropbox
+ai_grok/Alibaba/site.png,Alibaba,0,0.4035,0.8104,,0.0,1.8289,top_match=Alibaba
+ai_grok/Uber/site.png,Uber,1,0.5043,0.8309,Uber,0.8309,1.1898,
+ai_grok/American Express/site.png,American Express,1,0.673,0.8661,Magalu,0.8661,2.6959,
+ai_grok/Bank of America/site.png,Bank of America,0,0.3391,0.7966,,0.0,1.6604,top_match=Bank of America
+ai_grok/BNP Paribas/site.png,BNP Paribas,0,0.4143,0.8127,,0.0,3.0538,top_match=BNP Paribas
+ai_grok/ING/site.png,ING,0,0.059,0.6916,,0.0,1.5745,top_match=TSB Bank Limited
+ai_grok/Steam/site.png,Steam,0,0.1428,0.7404,,0.0,3.194,top_match=Steam
+ai_grok/Spotify/site.png,Spotify,1,0.6691,0.8652,Spotify,0.8652,1.2588,
+ai_grok/AOL/site.png,AOL,1,0.6091,0.8522,AOL,0.8522,1.787,
+ai_grok/Orange/site.png,Orange,0,0.1112,0.7261,,0.0,2.6856,top_match=Giffgaff
+ai_grok/Vodafone/site.png,Vodafone,1,0.8599,0.9207,Vodafone,0.9207,1.3637,
+ai_grok/AT&T/site.png,AT&T,0,0.0212,0.6384,,0.0,2.9791,top_match=cryptobridge
+ai_grok/Comcast Corporation/site.png,Comcast Corporation,1,0.5093,0.8319,Comcast Corporation,0.8319,1.2876,
+ai_grok/eBay/site.png,eBay,0,0.1739,0.7521,,0.0,2.6129,top_match=Bank of Scotland
+ai_grok/Allegro/site.png,Allegro,1,0.7924,0.897,Orange,0.897,1.467,
+ai_grok/WhatsApp/site.png,WhatsApp,1,0.5051,0.831,MyEtherWallet,0.831,1.4974,
+ai_grok/Rakuten/site.png,Rakuten,1,0.5521,0.8405,sunrise,0.8405,1.3109,
+ai_grok/1&1 Ionos/site.png,1&1 Ionos,1,0.7763,0.8922,1&1 Ionos,0.8922,1.4528,
+ai_grok/ADP/site.png,ADP,1,0.5262,0.8352,Charities Aid Foundation,0.8352,1.4204,
+ai_grok/ASB Bank Limited/site.png,ASB Bank Limited,1,0.8379,0.9121,ASB Bank Limited,0.9121,1.3111,
+ai_grok/ATB Financial/site.png,ATB Financial,0,0.3278,0.7941,,0.0,1.6405,top_match=walmart
+ai_grok/Absa Group/site.png,Absa Group,0,0.1022,0.7213,,0.0,2.1972,top_match=Orange
+ai_grok/Alaska USA Federal Credit Union/site.png,Alaska USA Federal Credit Union,0,0.2614,0.7781,,0.0,2.84,top_match=Alaska USA Federal Credit Union
+ai_grok/Americanas.com S/site.png,Americanas.com S,1,0.5552,0.8411,Scotiabank,0.8411,1.3852,
+ai_grok/Aruba S.p.A/site.png,Aruba S.p.A,0,0.2909,0.7854,,0.0,2.4096,top_match=banco_inter
+ai_grok/AutoScout24/site.png,AutoScout24,1,0.6722,0.8659,AutoScout24,0.8659,1.9074,
+ai_grok/BB&T Corporation/site.png,BB&T Corporation,1,0.5638,0.8428,BB&T Corporation,0.8428,1.3444,
+ai_grok/BH Telecom/site.png,BH Telecom,0,0.2805,0.7829,,0.0,2.429,top_match=BH Telecom
+ai_grok/BT Group plc/site.png,BT Group plc,1,0.5931,0.8489,BT Group plc,0.8489,2.219,
+ai_grok/BZSt/site.png,BZSt,0,0.0765,0.7055,,0.0,2.8879,top_match=Bank of Scotland
+ai_grok/Banca Sella/site.png,Banca Sella,0,0.1605,0.7473,,0.0,2.802,top_match=French Health Insurance
+ai_grok/Banco Safra/site.png,Banco Safra,1,0.5562,0.8413,Alaska USA Federal Credit Union,0.8413,2.1818,
+ai_grok/Banco de Chile/site.png,Banco de Chile,1,0.5733,0.8448,Banco de Chile,0.8448,1.1687,
+ai_grok/Banco de Cordoba/site.png,Banco de Cordoba,1,0.8176,0.905,M & T Bank Coporation,0.905,1.0125,
+ai_grok/Banco del Estado de Chile/site.png,Banco del Estado de Chile,0,0.1963,0.7595,,0.0,2.1595,top_match=shoptet
+ai_grok/Banco do Brasil S.A/site.png,Banco do Brasil S.A,1,0.7675,0.8897,Bank of Scotland,0.8897,1.4782,
+ai_grok/Bank Al Habib/site.png,Bank Al Habib,0,0.1276,0.7339,,0.0,1.9761,top_match=Bank Al Habib
+ai_grok/Bank of Montreal/site.png,Bank of Montreal,1,0.9079,0.9444,Bank of Montreal,0.9444,0.8936,
+ai_grok/Bank of New Zealand/site.png,Bank of New Zealand,0,0.2819,0.7832,,0.0,2.0861,top_match=Bank of New Zealand
+ai_grok/Bank of Scotland/site.png,Bank of Scotland,1,0.5948,0.8492,Bank of Scotland,0.8492,1.252,
+ai_grok/Bank of The Bahamas Limited/site.png,Bank of The Bahamas Limited,0,0.0767,0.7056,,0.0,1.3986,top_match=dkb
+real_phish/2022-11-20-219685/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.8351,
+real_phish/2022-11-20-226044/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.8995,
+real_phish/2022-11-20-235093/site.png,Facebook,0,0.0,,,0.0,0.5385,no_logo_detected
+real_phish/2022-11-20-235153/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.808,
+real_phish/2022-11-27-2177/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.9158,
+real_phish/2022-11-11-39218/site.png,Commonwealth Bank of Australia,0,0.0,,,0.0,0.5985,no_logo_detected
+real_phish/2022-11-11-40502/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.7698,
+real_phish/2022-11-11-42544/site.png,Facebook,1,0.8701,0.9251,Facebook,0.9251,1.1636,
+real_phish/2022-11-11-45547/site.png,PayPal,1,0.9004,0.9401,PayPal,0.9401,0.9612,
+real_phish/2022-11-11-46168/site.png,Orange,0,0.3555,0.8002,,0.0,2.0011,top_match=Orange
+real_phish/2022-11-11-46723/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.7768,
+real_phish/2022-11-29-198759/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.946,
+real_phish/2022-11-16-244869/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.9079,
+real_phish/2022-11-16-246780/site.png,DHL,1,0.93,0.9593,DHL Airways,0.9593,0.8789,
+real_phish/2022-11-28-261535/site.png,Facebook,1,0.8375,0.912,Magalu,0.8899,0.9293,
+real_phish/2022-11-28-261644/site.png,DHL,1,0.9072,0.944,DHL Airways,0.944,0.9075,
+real_phish/2022-11-17-18532/site.png,AT&T,1,0.9444,0.9717,AT&T,0.9717,0.8768,
+real_phish/2022-11-17-18686/site.png,Google,0,0.1317,0.7357,,0.0,1.6208,top_match=Azul
+real_phish/2022-11-17-18915/site.png,eBay,1,0.9447,0.9719,eBay,0.9719,0.8525,
+real_phish/2022-11-17-19324/site.png,Navy Federal Credit Union,1,0.8939,0.9366,Navy Federal Credit Union,0.9366,0.8329,
+real_phish/2022-11-10-164683/site.png,Facebook,1,0.8041,0.9006,Facebook,0.8623,0.9654,
+real_phish/2022-11-10-168720/site.png,Facebook,0,0.0539,0.6867,,0.0,1.6244,top_match=etrade
+real_phish/2022-11-10-171523/site.png,Facebook,0,0.0539,0.6867,,0.0,1.4306,top_match=etrade
+real_phish/2022-11-26-252731/site.png,Facebook,1,0.857,0.9195,Magalu,0.9023,0.7815,
+real_phish/2022-11-21-135325/site.png,Bank of America,1,0.9588,0.9874,Bank of America,0.9874,0.8882,
+real_phish/2022-11-21-136736/site.png,Facebook,1,0.8041,0.9006,Facebook,0.8623,0.9069,
+real_phish/2022-11-03-215555/site.png,Facebook,0,0.0,,,0.0,0.5923,no_logo_detected
+real_phish/2022-11-05-69979/site.png,Navy Federal Credit Union,1,0.8912,0.9351,Navy Federal Credit Union,0.9351,0.8422,
+real_phish/2022-11-05-75268/site.png,Apple,0,0.0888,0.7136,,0.0,1.1238,top_match=Match
+real_phish/2022-11-02-185538/site.png,Netflix,1,0.7764,0.8922,Netflix,0.8922,0.8236,
+real_phish/2022-11-13-89781/site.png,Facebook,0,0.1147,0.7278,,0.0,1.1875,top_match=ziggo
+real_phish/2022-11-22-265298/site.png,Instagram,1,0.9001,0.9399,Instagram,0.9399,0.7922,
+real_phish/2022-11-07-257991/site.png,Netflix,1,0.8246,0.9074,Netflix,0.9074,0.9735,
+real_phish/2022-11-08-236713/site.png,Netflix,0,0.1838,0.7555,,0.0,2.0845,top_match=Netflix
+real_phish/2022-11-01-191183/site.png,Apple,1,0.8201,0.9059,Apple,0.9059,1.9324,
+real_phish/2021-09-30-33122/site.png,Netflix,1,0.8856,0.9323,Netflix,0.9323,0.7969,
+real_phish/2021-09-08-30128/site.png,AOL,0,0.2172,0.7659,,0.0,1.6101,top_match=AOL
+real_phish/2021-09-01-9498/site.png,Amazon,0,0.0,,,0.0,0.366,no_logo_detected
+real_phish/2021-09-06-17866/site.png,WhatsApp,1,0.5442,0.8389,WhatsApp,0.8389,0.8344,
+real_phish/2021-09-09-14153/site.png,Amazon,1,0.8678,0.9241,Amazon,0.9241,0.9585,
+real_phish/2021-09-14-21771/site.png,Orange,1,0.698,0.8719,Orange,0.8719,0.8854,
+real_phish/2021-09-14-22415/site.png,LCL,1,0.8797,0.9295,lcl,0.9295,0.9263,
+real_phish/2021-09-25-31268/site.png,ATB Financial,1,0.5694,0.844,Magalu,0.8436,0.6065,
+real_phish/2021-09-24-38876/site.png,RuneScape,1,0.6776,0.8671,RuneScape,0.8671,0.9456,
+real_phish/2021-09-15-28066/site.png,Google,1,0.9459,0.973,Google,0.973,0.8558,
+real_phish/2021-09-02-15647/site.png,PayPal,1,0.8066,0.9014,PayPal,0.9014,0.9392,
+real_phish/2021-09-02-16257/site.png,Adobe,0,0.1534,0.7446,,0.0,2.0483,top_match=Microsoft
+real_phish/2021-09-03-15314/site.png,Netflix,0,0.0,,,0.0,0.4207,no_logo_detected
+real_phish/2021-09-28-2428/site.png,Adobe,1,0.8468,0.9155,Adobe,0.9155,0.8072,
+real_phish/2021-09-28-4044/site.png,Amazon,1,0.9552,0.983,Amazon,0.983,0.9023,
+real_phish/2021-09-28-4054/site.png,Apple,0,0.3147,0.7911,,0.0,2.0547,top_match=Apple
+real_phish/2021-09-17-11955/site.png,Apple,1,0.5866,0.8475,Apple,0.8475,0.8047,
+real_phish/2021-09-21-127/site.png,Swiss Post,0,0.298,0.7872,,0.0,1.5653,top_match=DHL Airways
+real_phish/2021-09-20-19483/site.png,Chronopost International,1,0.9556,0.9835,Chronopost International,0.9835,0.741,
+real_phish/2021-09-27-23975/site.png,Adobe,0,0.0,,,0.0,0.5286,no_logo_detected
+real_phish/2021-09-29-4582/site.png,Apple,1,0.5867,0.8475,Apple,0.8475,0.8527,
+real_phish/2021-09-29-6324/site.png,Huntington Bank,1,0.7515,0.8853,Huntington Bank,0.8853,0.922,
+real_phish/2021-09-16-1095/site.png,Google,1,0.9431,0.9704,Google,0.9704,0.8866,
+real_phish/2021-09-16-1113/site.png,Amazon,1,0.9208,0.9526,Amazon,0.9526,0.9148,
+real_phish/2021-07-24-10258/site.png,Apple,1,0.9113,0.9465,Apple,0.9465,1.2641,
+real_phish/2021-07-22-18510/site.png,AT&T,1,0.8874,0.9332,AT&T,0.9332,0.7439,
+real_phish/2021-07-30-22219/site.png,Canadian Imperial Bank of Commerce,0,0.007,0.5824,,0.0,1.5944,top_match=Sparkasse Bank
+real_phish/2021-07-20-3566/site.png,PayPal,1,0.788,0.8956,PayPal,0.8956,0.7506,
+real_phish/2021-07-21-3867/site.png,PayPal,1,0.9084,0.9447,PayPal,0.9447,0.9856,
+real_phish/2021-07-19-24769/site.png,PayPal,1,0.8055,0.901,PayPal,0.901,0.9183,
+real_phish/2021-07-17-13262/site.png,eBay,1,0.9361,0.9642,eBay,0.9642,1.0478,
+real_phish/2021-07-28-25512/site.png,Apple,0,0.3154,0.7912,,0.0,2.0599,top_match=Apple
+real_phish/2021-07-28-25722/site.png,PayPal,1,0.8505,0.9169,PayPal,0.9169,1.1356,
+real_phish/2022-10-28-541111/site.png,PayPal,1,0.8028,0.9002,PayPal,0.9002,0.9204,
+real_phish/2022-10-17-666019/site.png,AT&T,0,0.3787,0.8052,,0.0,1.6323,top_match=Yahoo!
+real_phish/2022-10-10-786851/site.png,AT&T,1,0.9453,0.9725,AT&T,0.9725,0.8426,
+real_phish/2022-10-10-797283/site.png,Instagram,1,0.9216,0.9532,Instagram,0.9532,0.926,
+real_phish/2022-10-26-531244/site.png,Capital One,1,0.8828,0.931,Capital One Financial Corporation,0.931,0.9196,
+real_phish/2022-10-18-1292374/site.png,PayPal,1,0.8066,0.9014,PayPal,0.9014,0.8703,
+real_phish/2022-10-27-1260150/site.png,Capital One,1,0.8828,0.931,Capital One Financial Corporation,0.931,0.8923,
+real_phish/2022-10-11-311441/site.png,Apple,0,0.0326,0.6605,,0.0,1.1556,top_match=Deutsche Telekom
+real_phish/2022-10-11-315802/site.png,Instagram,1,0.9306,0.9598,Instagram,0.9598,0.7999,
+real_phish/2022-10-11-320670/site.png,Orange,0,0.3555,0.8002,,0.0,2.0847,top_match=Orange
+real_phish/2022-10-11-328613/site.png,Instagram,0,0.0536,0.6864,,0.0,1.105,top_match=eBay
+real_phish/2022-10-11-329422/site.png,CaixaBank,0,0.4124,0.8123,,0.0,1.8515,top_match=Barclays Bank Plc
+real_phish/2022-10-29-447535/site.png,Instagram,1,0.9223,0.9537,Instagram,0.9537,1.2471,
+real_phish/2022-10-16-1154673/site.png,Instagram,1,0.8145,0.904,Instagram,0.904,0.9307,
+real_phish/2022-10-05-952670/site.png,Instagram,0,0.1928,0.7584,,0.0,1.1236,top_match=anadolubank
+real_phish/2022-10-05-964593/site.png,Alaska USA Federal Credit Union,1,0.9284,0.9581,Alaska USA Federal Credit Union,0.9581,0.8315,
+real_phish/2022-10-05-982434/site.png,Adobe,1,0.8938,0.9365,Adobe,0.9365,0.9675,
+real_phish/2022-10-02-1239442/site.png,Apple,0,0.0,,,0.0,0.6247,no_logo_detected
+real_phish/2022-10-02-1242352/site.png,PayPal,1,0.788,0.8956,PayPal,0.8956,0.8358,
+real_phish/2022-10-02-1248297/site.png,Amazon,1,0.8642,0.9225,Amazon,0.9225,0.9162,
+real_phish/2022-10-03-8773/site.png,Apple,0,0.2993,0.7875,,0.0,1.6986,top_match=smartsheet
+real_phish/2022-10-14-158319/site.png,Capital One,1,0.9381,0.9659,Capital One Financial Corporation,0.9659,0.751,
+real_phish/2022-10-14-161572/site.png,Netflix,0,0.0339,0.6625,,0.0,1.7978,top_match=Vodafone
+real_phish/2022-10-14-164132/site.png,Bank of America,1,0.8818,0.9305,Bank of America,0.9305,0.8392,
+real_phish/2022-10-14-164853/site.png,Instagram,0,0.2751,0.7816,,0.0,1.257,top_match=Match
+real_phish/2022-10-14-164870/site.png,Huntington Bank,1,0.7856,0.8949,Huntington Bank,0.8949,0.83,
+real_phish/2022-10-22-429132/site.png,Bank of America,1,0.9432,0.9705,Bank of America,0.9705,0.9398,
+real_phish/2022-10-22-432420/site.png,Bank of America,1,0.8985,0.939,Bank of America,0.939,0.9166,
+real_phish/2022-10-25-1034139/site.png,National Bank of Canada,1,0.9462,0.9733,National Bank of Canada,0.9733,0.9558,
+real_phish/2022-10-24-254027/site.png,Nordea,1,0.572,0.8445,nordea,0.8445,2.0052,
+real_phish/2022-10-15-508490/site.png,Instagram,0,0.0326,0.6605,,0.0,1.5756,top_match=Bank of Scotland
+real_phish/2022-10-30-166325/site.png,PayPal,1,0.8028,0.9002,PayPal,0.9002,0.7371,
+real_phish/2022-10-06-1202297/site.png,Instagram,1,0.6892,0.8698,Instagram,0.8698,0.8608,
+real_phish/2022-10-06-1214405/site.png,Orange,0,0.4116,0.8121,,0.0,2.1479,top_match=Orange
+real_phish/2022-10-07-247609/site.png,BNP Paribas,1,0.9298,0.9592,BNP Paribas,0.9592,0.8669,
+real_phish/2022-10-31-1333071/site.png,AT&T,1,0.8727,0.9263,AT&T,0.9263,0.9625,
+real_phish/2022-10-31-1336973/site.png,Spark New Zealand,1,0.9139,0.9481,Spark New Zealand,0.9481,0.9727,
+real_phish/2022-10-31-1339508/site.png,Commonwealth Bank of Australia,0,0.2014,0.7611,,0.0,1.7748,top_match=Microsoft
+real_phish/2022-10-31-1340116/site.png,WhatsApp,1,0.8982,0.9389,Facebook,0.9389,0.7896,
+real_phish/2021-08-30-3738/site.png,Bank of America,1,0.9432,0.9705,Bank of America,0.9705,0.9473,
+real_phish/2021-08-15-34509/site.png,YouTube,1,0.8394,0.9127,youtube,0.9127,0.9529,
+real_phish/2021-08-04-46583/site.png,eBay,1,0.8903,0.9347,eBay,0.9347,0.8567,
+real_phish/2021-08-05-16082/site.png,eBay,1,0.9166,0.9498,eBay,0.9498,0.9361,
+real_phish/2021-08-11-28343/site.png,Timeweb,0,0.362,0.8017,,0.0,1.6065,top_match=Credit Suisse AG
+real_phish/2021-08-11-29428/site.png,Timeweb,0,0.362,0.8017,,0.0,1.4594,top_match=Credit Suisse AG
+real_phish/2021-08-17-33811/site.png,Swiss Post,1,0.7631,0.8885,PostFinance,0.8885,0.7867,
+real_phish/2021-08-19-23097/site.png,Google,1,0.9442,0.9714,Google,0.9714,0.8861,
+real_phish/2021-12-24-64293/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9377,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2021-12-14-3699/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.9188,
+real_phish/2021-12-22-32851/site.png,Swiss Post,1,0.9495,0.9767,PostFinance,0.9767,0.8978,
+real_phish/2021-12-22-32932/site.png,Alibaba,1,0.8694,0.9248,Alibaba,0.9248,0.9366,
+real_phish/2021-12-18-33971/site.png,Orange,1,0.8935,0.9364,Orange,0.9364,0.9183,
+real_phish/2021-12-18-34412/site.png,Bank of America,1,0.9363,0.9644,Bank of America,0.9644,0.9066,
+real_phish/2021-12-28-1120/site.png,AT&T,1,0.9398,0.9674,AT&T,0.9674,0.9682,
+real_phish/2021-12-21-63551/site.png,Capital One,1,0.8828,0.931,Capital One Financial Corporation,0.931,0.9065,
+real_phish/2021-12-02-68433/site.png,eBay,1,0.8503,0.9168,eBay,0.9168,0.9491,
+real_phish/2022-03-30-19782/site.png,Bank of America,1,0.9166,0.9499,Bank of America,0.9499,0.9481,
+real_phish/2022-03-31-37857/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9426,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-41269/site.png,eBay,1,0.936,0.9641,eBay,0.9641,0.9852,
+real_phish/2022-03-31-41995/site.png,Netflix,1,0.7764,0.8922,Netflix,0.8922,0.9279,
+real_phish/2022-03-31-42848/site.png,Alaska USA Federal Credit Union,1,0.9284,0.9581,Alaska USA Federal Credit Union,0.9581,0.9259,
+real_phish/2022-03-31-44428/site.png,GoDaddy,0,0.5,0.899,,0.0,0.8969,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-45028/site.png,AT&T,1,0.9543,0.9819,AT&T,0.9819,0.8894,
+real_phish/2022-03-31-46513/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9051,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-46954/site.png,Adobe,1,0.8467,0.9154,Adobe,0.9154,1.0014,
+real_phish/2022-03-31-48507/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9627,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-48548/site.png,GoDaddy,0,0.5,0.899,,0.0,1.021,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-48687/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9275,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-50166/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9267,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-50373/site.png,GoDaddy,0,0.5,0.899,,0.0,0.903,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-31-51748/site.png,GoDaddy,0,0.5,0.899,,0.0,0.9104,top_match=GoDaddy|suppressed_by_domain_or_alignment_check
+real_phish/2022-03-07-55762/site.png,Capital One,1,0.9094,0.9453,Capital One Financial Corporation,0.9453,0.9856,
+real_phish/2022-03-21-11801/site.png,Netflix,0,0.4574,0.8215,,0.0,1.2555,top_match=Netflix
+real_phish/2022-03-21-9633/site.png,Dropbox,1,0.8565,0.9193,Dropbox,0.9193,0.8288,
+real_phish/2022-03-28-68823/site.png,AT&T,1,0.8795,0.9294,AT&T,0.9294,0.9152,
+real_phish/2022-03-28-70381/site.png,Amazon,1,0.8992,0.9394,Amazon,0.9394,1.0056,
+real_phish/2022-03-20-60942/site.png,Netflix,1,0.6979,0.8719,Netflix,0.8719,1.0106,
+real_phish/2022-04-11-376955/site.png,WhatsApp,0,0.0,,,0.0,0.4358,no_logo_detected
+real_phish/2022-04-29-328427/site.png,Walmart,0,0.0,,,0.0,0.416,no_logo_detected
+real_phish/2022-04-29-331414/site.png,Walmart,0,0.0,,,0.0,0.4195,no_logo_detected
+real_phish/2022-04-20-75653/site.png,AT&T,1,0.9399,0.9675,AT&T,0.9675,0.7359,
+real_phish/2022-04-27-471264/site.png,Walmart,0,0.0,,,0.0,0.558,no_logo_detected
+real_phish/2022-04-26-278760/site.png,CaixaBank,1,0.7759,0.8921,CaixaBank,0.8921,0.8256,
+real_phish/2022-04-21-384000/site.png,Capital One,1,0.9373,0.9652,Capital One Financial Corporation,0.9652,0.9283,
+real_phish/2022-04-17-45258/site.png,Bank of America,1,0.9506,0.9779,Bank of America,0.9779,0.9009,
+real_phish/2022-04-05-64863/site.png,Netflix,0,0.2901,0.7853,,0.0,2.0858,top_match=Netflix
+real_phish/2022-04-02-171077/site.png,Huntington Bank,1,0.7836,0.8943,Huntington Bank,0.8943,0.8134,
+real_phish/2022-04-15-508981/site.png,CaixaBank,0,0.4124,0.8123,,0.0,2.0135,top_match=Barclays Bank Plc
+real_phish/2022-04-23-385842/site.png,Huntington Bank,1,0.7467,0.8841,Huntington Bank,0.8841,0.7789,
+real_phish/2022-04-25-312293/site.png,Swiss Post,1,0.9495,0.9767,PostFinance,0.9767,0.9274,
+real_phish/2022-04-13-553224/site.png,Adobe,1,0.7836,0.8943,Adobe,0.8943,0.9697,
+real_phish/2022-04-13-580031/site.png,Amazon,1,0.9542,0.9818,Amazon,0.9818,0.9248,
+real_phish/2022-04-07-1924/site.png,AT&T,1,0.8892,0.9341,AT&T,0.9341,0.9059,
+real_phish/2022-04-01-76095/site.png,Amazon,1,0.9552,0.983,Amazon,0.983,0.9604,
+real_phish/2022-04-30-444655/site.png,Amazon,1,0.9219,0.9534,Amazon,0.9534,0.9041,
+real_phish/2022-05-26-88010/site.png,Banca Sella,1,0.7533,0.8858,Banca Sella,0.8858,0.9307,
+real_phish/2022-05-26-88199/site.png,Adobe,1,0.668,0.865,Adobe,0.865,0.7108,
+real_phish/2022-05-26-88262/site.png,Alibaba,1,0.9113,0.9465,Alibaba,0.9465,0.9105,
+real_phish/2022-05-26-89883/site.png,Amazon,1,0.9208,0.9526,Amazon,0.9526,0.9207,
+real_phish/2022-05-21-86055/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.9109,
+real_phish/2022-05-10-74690/site.png,Outlook,1,0.6004,0.8504,Senior People Meet,0.8504,0.9167,
+real_phish/2022-05-16-61368/site.png,BNP Paribas,1,0.8969,0.9382,BNP Paribas,0.9382,0.9539,
+real_phish/2022-05-20-79740/site.png,Chronopost International,1,0.9556,0.9835,Chronopost International,0.9835,0.9568,
+real_phish/2022-05-18-216782/site.png,Outlook,1,0.5563,0.8413,Microsoft,0.8413,0.9292,
+real_phish/2022-05-05-45427/site.png,Commonwealth Bank of Australia,0,0.0118,0.6086,,0.0,1.8887,top_match=Credit du Nord
+real_phish/2022-05-03-10819/site.png,Canadian Imperial Bank of Commerce,1,0.911,0.9463,Canadian Imperial Bank of Commerce,0.9463,0.7863,
+real_phish/2022-05-30-214295/site.png,Google,1,0.9458,0.973,Google,0.973,0.8627,
+real_phish/2022-05-30-215925/site.png,Bank of America,1,0.9521,0.9795,Bank of America,0.9795,0.9544,
+real_phish/2022-05-09-99901/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,1.267,
+real_phish/2022-02-09-22151/site.png,WhatsApp,1,0.5574,0.8415,M & T Bank Coporation,0.8415,0.7856,
+real_phish/2022-02-07-4513/site.png,eBay,1,0.932,0.9609,eBay,0.9609,1.2782,
+real_phish/2022-02-08-15740/site.png,La Banque Postale,1,0.8811,0.9301,La Banque postale,0.9301,0.9576,
+real_phish/2022-02-08-16522/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.8801,
+real_phish/2022-02-22-30819/site.png,Adobe,1,0.7226,0.8779,Microsoft,0.8779,0.9798,
+real_phish/2022-02-03-35335/site.png,Alaska USA Federal Credit Union,1,0.9284,0.9581,Alaska USA Federal Credit Union,0.9581,0.9107,
+real_phish/2022-02-03-35362/site.png,Huntington Bank,1,0.7672,0.8896,Huntington Bank,0.8896,0.9187,
+real_phish/2022-02-02-1071/site.png,Banca Sella,1,0.6808,0.8679,Banca Sella,0.8679,0.9248,
+real_phish/2022-02-10-27824/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.8996,
+real_phish/2023-05-03-57408/site.png,WhatsApp,1,0.6317,0.857,WhatsApp,0.8319,0.9463,
+real_phish/2023-05-18-5158/site.png,WhatsApp,1,0.6483,0.8606,WhatsApp,0.8606,0.9299,
+real_phish/2023-05-20-110060/site.png,AOL,1,0.778,0.8927,AOL,0.8927,0.8941,
+real_phish/2023-05-16-66985/site.png,United Services Automobile Association,1,0.7686,0.89,United Services Automobile Association,0.89,0.9594,
+real_phish/2023-05-16-69478/site.png,United Services Automobile Association,1,0.7686,0.89,United Services Automobile Association,0.89,0.9098,
+real_phish/2023-05-31-23999/site.png,DocuSign,1,0.9033,0.9417,DocuSign,0.9417,0.8842,
+real_phish/2023-05-23-28390/site.png,United Services Automobile Association,1,0.7909,0.8965,United Services Automobile Association,0.8965,0.902,
+real_phish/2023-05-15-124104/site.png,Capital One,1,0.9433,0.9706,Capital One Financial Corporation,0.9706,0.9635,
+real_phish/2023-05-15-124108/site.png,eBay,1,0.8506,0.917,eBay,0.917,0.7776,
+real_phish/2023-02-13-3256/site.png,WhatsApp,0,0.3482,0.7986,,0.0,1.1692,top_match=Bank of Scotland
+real_phish/2023-02-14-37937/site.png,WhatsApp,1,0.5076,0.8315,WhatsApp,0.8315,1.2809,
+real_phish/2023-02-07-67176/site.png,Orange,0,0.4116,0.8121,,0.0,2.1118,top_match=Orange
+real_phish/2023-02-07-79864/site.png,WhatsApp,1,0.6317,0.857,WhatsApp,0.8319,0.8496,
+real_phish/2023-02-10-138275/site.png,WhatsApp,0,0.4108,0.812,,0.0,1.1603,top_match=Bank of Scotland
+real_phish/2023-02-02-94203/site.png,Capital One,1,0.8828,0.931,Capital One Financial Corporation,0.931,0.8111,
+real_phish/2023-03-07-16211/site.png,Bank of America,1,0.9363,0.9644,Bank of America,0.9644,0.9987,
+real_phish/2023-03-07-16609/site.png,Outlook,1,0.7827,0.8941,Microsoft,0.8941,0.9085,
+real_phish/2023-03-08-7145/site.png,Alibaba,1,0.9114,0.9465,Alibaba,0.9465,0.8991,
+real_phish/2023-04-05-72509/site.png,Adobe,1,0.8502,0.9168,Adobe,0.9168,0.9354,
+real_phish/2023-04-28-12870/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,1.2901,
+real_phish/2023-04-26-38538/site.png,Adobe,1,0.8537,0.9182,Microsoft,0.9182,0.9722,
+real_phish/2023-04-11-546/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,0.9674,
+real_phish/2023-04-25-37060/site.png,Spotify,1,0.9199,0.9521,Spotify,0.9521,0.8971,
+real_phish/2022-12-09-350362/site.png,WeTransfer,0,0.3911,0.8079,,0.0,1.9927,top_match=WeTransfer
+real_phish/2022-12-31-52488/site.png,Nordea,1,0.5295,0.8359,nordea,0.8359,1.6362,
+real_phish/2022-12-30-66222/site.png,Nordea,0,0.2224,0.7674,,0.0,2.0297,top_match=Zoopla
+real_phish/2022-12-08-334477/site.png,Orange,0,0.3555,0.8002,,0.0,2.1308,top_match=Orange
+real_phish/2022-12-08-336729/site.png,Navy Federal Credit Union,1,0.9008,0.9403,Navy Federal Credit Union,0.9403,0.8016,
+real_phish/2022-12-01-130773/site.png,CenturyLink,1,0.9255,0.956,CenturyLink,0.956,0.913,
+real_phish/2022-12-01-131684/site.png,Google,0,0.0873,0.7126,,0.0,1.3699,top_match=Commonwealth Bank of Australia
+real_phish/2022-12-06-245751/site.png,Steam,1,0.9305,0.9597,Steam,0.9597,0.8164,
+real_phish/2022-12-15-82007/site.png,La Banque Postale,1,0.8571,0.9196,La Banque postale,0.9196,0.9279,
+real_phish/2022-12-12-233323/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.927,
+real_phish/2022-12-14-41114/site.png,Nordea,0,0.31,0.79,,0.0,1.3202,top_match=Microsoft
+real_phish/2022-12-25-57399/site.png,Nordea,0,0.1526,0.7443,,0.0,1.9101,top_match=nordea
+real_phish/2022-12-28-144657/site.png,Nordea,0,0.1324,0.736,,0.0,1.1111,top_match=Microsoft
+real_phish/2022-09-14-161003/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,0.7741,
+real_phish/2022-09-30-23607/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,0.8897,
+real_phish/2022-09-28-117502/site.png,Navy Federal Credit Union,1,0.8939,0.9366,Navy Federal Credit Union,0.9366,0.8788,
+real_phish/2022-09-20-52120/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,1.3534,
+real_phish/2022-09-20-54601/site.png,Huntington Bank,1,0.7467,0.8841,Huntington Bank,0.8841,0.9131,
+real_phish/2022-09-20-54929/site.png,Outlook,1,0.7737,0.8915,Microsoft,0.8915,0.9062,
+real_phish/2022-09-03-152047/site.png,Alaska USA Federal Credit Union,1,0.8392,0.9126,Alaska USA Federal Credit Union,0.9126,0.9059,
+real_phish/2021-11-03-87546/site.png,WeTransfer,0,0.0628,0.6948,,0.0,2.0186,top_match=typeform
+real_phish/2021-11-02-32471/site.png,Huntington Bank,1,0.747,0.8841,Huntington Bank,0.8841,0.7856,
+real_phish/2021-11-02-34343/site.png,La Banque Postale,1,0.8571,0.9196,La Banque postale,0.9196,0.8887,
+real_phish/2021-11-20-92954/site.png,YouTube,1,0.8636,0.9223,youtube,0.9223,0.9656,
+real_phish/2021-11-20-94116/site.png,YouTube,1,0.8636,0.9223,youtube,0.9223,0.9188,
+real_phish/2021-11-29-116425/site.png,AOL,1,0.6487,0.8607,ATB Financial,0.8607,0.98,
+real_phish/2021-11-11-177269/site.png,Google,1,0.9458,0.973,Google,0.973,0.8993,
+real_phish/2021-11-10-102372/site.png,WeTransfer,0,0.3911,0.8079,,0.0,2.0068,top_match=WeTransfer
+real_phish/2021-11-21-96191/site.png,YouTube,1,0.8636,0.9223,youtube,0.9223,0.8604,
+real_phish/2021-11-21-96319/site.png,YouTube,1,0.8394,0.9127,youtube,0.9127,0.905,
+real_phish/2021-11-21-97810/site.png,YouTube,1,0.8394,0.9127,youtube,0.9127,0.9963,
+real_phish/2021-11-19-166160/site.png,YouTube,1,0.8636,0.9223,youtube,0.9223,1.008,
+real_phish/2021-11-19-170412/site.png,YouTube,1,0.8394,0.9127,youtube,0.9127,0.9776,
+real_phish/2021-11-19-171271/site.png,YouTube,1,0.8394,0.9127,youtube,0.9127,1.0077,
+real_phish/2021-11-19-171342/site.png,Swiss Post,1,0.9199,0.952,PostFinance,0.952,0.8975,
+real_phish/2021-11-19-172585/site.png,YouTube,1,0.8636,0.9223,youtube,0.9223,0.9005,
+real_phish/2021-11-09-157055/site.png,Huntington Bank,1,0.7467,0.8841,Huntington Bank,0.8841,0.9414,
+real_phish/2021-11-09-158632/site.png,eBay,1,0.5342,0.8369,1&1 Ionos,0.8369,1.1107,
+real_phish/2021-11-09-161041/site.png,Google,1,0.9278,0.9576,Google,0.9576,0.7822,
+real_phish/2021-11-01-111796/site.png,Orange,0,0.1049,0.7228,,0.0,2.009,top_match=Mobile.de
+real_phish/2021-11-12-138270/site.png,WeTransfer,0,0.203,0.7616,,0.0,1.5775,top_match=Spectrum
+real_phish/2021-11-12-140815/site.png,Huntington Bank,1,0.7651,0.8891,Huntington Bank,0.8891,0.8102,
+real_phish/2021-11-14-152917/site.png,Orange,1,0.8999,0.9398,Orange,0.9398,0.9485,
+real_phish/2022-07-09-2480/site.png,Navy Federal Credit Union,1,0.9204,0.9524,Navy Federal Credit Union,0.9524,0.9147,
+real_phish/2022-07-06-20549/site.png,American Express,1,0.7345,0.8809,American Express,0.8809,0.9297,
+real_phish/2022-07-06-21650/site.png,CaixaBank,1,0.7759,0.8921,CaixaBank,0.8921,0.88,
+real_phish/2022-07-15-5041/site.png,Swiss Post,1,0.6642,0.8641,PostFinance,0.8641,0.797,
+real_phish/2022-07-12-13146/site.png,Orange,0,0.3555,0.8002,,0.0,2.088,top_match=Orange
+real_phish/2022-07-25-62998/site.png,CaixaBank,0,0.0,,,0.0,0.4744,no_logo_detected
+real_phish/2022-07-20-112585/site.png,Google,1,0.9542,0.9818,Google,0.9818,0.8114,
+real_phish/2022-07-19-86686/site.png,Alaska USA Federal Credit Union,1,0.8863,0.9327,Alaska USA Federal Credit Union,0.9327,0.9288,
+real_phish/2022-07-26-114421/site.png,Spotify,1,0.9308,0.9599,Spotify,0.9599,0.8989,
+real_phish/2022-07-21-23137/site.png,National Bank of Canada,1,0.9433,0.9706,National Bank of Canada,0.9706,0.9289,
+real_phish/2022-07-21-23488/site.png,Alaska USA Federal Credit Union,1,0.9284,0.9581,Alaska USA Federal Credit Union,0.9581,0.9055,
+real_phish/2022-01-11-29838/site.png,Meridian Credit Union,1,0.843,0.914,Meridian Credit Union,0.914,0.9986,
+real_phish/2022-01-21-34286/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.8831,
+real_phish/2022-01-10-5692/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.9079,
+real_phish/2022-01-12-24906/site.png,Chronopost International,1,0.9543,0.982,Chronopost International,0.982,0.9752,
+real_phish/2022-01-15-10717/site.png,AOL,1,0.7392,0.8821,AOL,0.8821,0.9066,
+real_phish/2022-01-31-15601/site.png,La Banque Postale,1,0.8718,0.9258,La Banque postale,0.9258,0.9564,
+real_phish/2022-01-07-28665/site.png,Swiss Post,1,0.6857,0.869,PostFinance,0.869,0.8712,
+real_phish/2022-01-06-37142/site.png,Capital One,1,0.8828,0.931,Capital One Financial Corporation,0.931,0.9559,
+real_phish/2022-06-09-573361/site.png,Google,1,0.9458,0.973,Google,0.973,0.9205,
+real_phish/2022-06-03-459970/site.png,Huntington Bank,1,0.747,0.8841,Huntington Bank,0.8841,1.0011,
+real_phish/2022-06-20-10727/site.png,Commonwealth Bank of Australia,0,0.0119,0.6089,,0.0,1.8424,top_match=Credit du Nord
+real_phish/2022-06-20-1956/site.png,Fifth Third Bank,1,0.5764,0.8454,Fifth Third Bank,0.8454,1.539,
+real_phish/2022-08-12-470674/site.png,Alibaba,1,0.9114,0.9465,Alibaba,0.9465,0.8572,
+real_phish/2022-08-25-259596/site.png,RuneScape,1,0.8045,0.9007,RuneScape,0.9007,1.8815,
+real_phish/2022-08-30-214025/site.png,AOL,0,0.2798,0.7827,,0.0,2.0626,top_match=AOL
+real_phish/2022-08-20-75227/site.png,BNP Paribas,1,0.7693,0.8902,BNP Paribas,0.8902,0.8294,
+real_phish/2022-08-17-55403/site.png,American Express,1,0.7664,0.8894,American Express,0.8894,1.017,
+real_phish/2022-08-26-176324/site.png,CaixaBank,1,0.7759,0.8921,CaixaBank,0.8921,0.9408,
+real_phish/2022-08-19-124783/site.png,Alibaba,1,0.9114,0.9465,Alibaba,0.9465,0.9486,
+real_phish/2021-10-28-134977/site.png,United Services Automobile Association,1,0.712,0.8753,United Services Automobile Association,0.8753,1.0038,
+real_phish/2021-10-21-182065/site.png,Timeweb,0,0.362,0.8017,,0.0,1.236,top_match=Credit Suisse AG
+real_phish/2021-10-19-54975/site.png,Spotify,1,0.9267,0.9568,Spotify,0.9568,0.7555,
+real_phish/2021-10-19-56787/site.png,Dropbox,0,0.0,,,0.0,0.5978,no_logo_detected
+real_phish/2021-10-27-64926/site.png,Swiss Post,1,0.8676,0.924,PostFinance,0.924,0.7965,
+real_phish/2021-10-30-133179/site.png,Capital One,1,0.8616,0.9214,Capital One Financial Corporation,0.9214,0.9413,
+real_phish/2021-10-22-62855/site.png,Alaska USA Federal Credit Union,1,0.8392,0.9126,Alaska USA Federal Credit Union,0.9126,0.9049,
+real_phish/2021-10-12-45653/site.png,AOL,1,0.8958,0.9376,Verizon Wireless,0.9376,0.8852,
+real_phish/2023-01-04-242955/site.png,American Express,1,0.7664,0.8894,American Express,0.8894,0.9542,
+real_phish/2023-01-17-232046/site.png,eBay,1,0.9412,0.9687,eBay,0.9687,0.898,
+real_phish/2023-01-12-173484/site.png,Navy Federal Credit Union,1,0.9204,0.9524,Navy Federal Credit Union,0.9524,0.888,
+real_phish/2023-06-27-48786/site.png,National Bank of Canada,1,0.9433,0.9706,National Bank of Canada,0.9706,0.876,
+real_phish/2023-06-20-152995/site.png,DocuSign,0,0.3998,0.8097,,0.0,1.2081,top_match=crate_and_barrel
+real_phish/2023-07-07-108947/site.png,Commonwealth Bank of Australia,1,0.8091,0.9022,Commonwealth Bank of Australia,0.9022,0.8204,
+real_phish/2023-07-29-81070/site.png,Commonwealth Bank of Australia,1,0.9161,0.9495,Commonwealth Bank of Australia,0.9495,0.9582,
+benign/adobe.com__20210701120006/site.png,Adobe,0,0.03,0.6561,,0.0,1.6367,top_match=docmagic
+benign/allegro.pl__20210708070247/site.png,Allegro,1,0.7811,0.8936,Orange,0.8936,0.8657,
+benign/amazon.com__20210717071320/site.png,Amazon,0,0.5,0.9567,,0.0,0.9614,top_match=Amazon|suppressed_by_domain_or_alignment_check
+benign/amazon.de__20210714131026/site.png,Amazon,0,0.5,0.9296,,0.0,0.8892,top_match=Amazon|suppressed_by_domain_or_alignment_check
+benign/amazon.it__20210726091837/site.png,Amazon,0,0.5,0.9507,,0.0,0.9528,top_match=Amazon|suppressed_by_domain_or_alignment_check
+benign/att.com__20210721190320/site.png,AT&T,0,0.5,0.8841,,0.0,1.0072,top_match=AT&T|suppressed_by_domain_or_alignment_check
+benign/dropbox.com__20210720061847/site.png,Dropbox,0,0.5,0.9722,,0.0,1.0214,top_match=Dropbox|suppressed_by_domain_or_alignment_check
+benign/google.com__20210814052100/site.png,Google,0,0.5,0.974,,0.0,0.8965,top_match=Google|suppressed_by_domain_or_alignment_check
+benign/linkedin.com__20210726164846/site.png,LinkedIn Corporation,1,0.7495,0.8848,infinisource,0.8826,0.8553,
+benign/mobile.de__20210713145729/site.png,Mobile.de,0,0.5,0.939,,0.0,1.0184,top_match=Mobile.de|suppressed_by_domain_or_alignment_check
+benign/netflix.com__20210725044221/site.png,Netflix,0,0.5,0.9232,,0.0,0.9798,top_match=Netflix|suppressed_by_domain_or_alignment_check
+benign/steamcommunity.com__20210707041204/site.png,Steam,0,0.5,0.9619,,0.0,0.9554,top_match=Steam|suppressed_by_domain_or_alignment_check
+benign/adobe.com__20210801110643/site.png,Adobe,0,0.5,0.8906,,0.0,0.9554,top_match=Adobe|suppressed_by_domain_or_alignment_check
+benign/allegro.pl__20210828185613/site.png,Allegro,1,0.8053,0.901,Orange,0.901,0.9873,
+benign/amazon.com__20210828171957/site.png,Amazon,0,0.5,0.9577,,0.0,0.9479,top_match=Amazon|suppressed_by_domain_or_alignment_check
+benign/amazon.de__20210805200028/site.png,Amazon,0,0.5,0.9568,,0.0,1.0481,top_match=Amazon|suppressed_by_domain_or_alignment_check
+benign/amazon.it__20210817024427/site.png,Amazon,0,0.5,0.9673,,0.0,0.9764,top_match=Amazon|suppressed_by_domain_or_alignment_check
+benign/att.com__20210801183550/site.png,AT&T,0,0.5,0.8923,,0.0,0.9992,top_match=AT&T|suppressed_by_domain_or_alignment_check
+benign/dropbox.com__20210827220214/site.png,Dropbox,1,0.5334,0.8367,crate_and_barrel,0.8367,1.3979,
+benign/google.com__20210921025320/site.png,Google,0,0.5,0.938,,0.0,1.1182,top_match=Google|suppressed_by_domain_or_alignment_check
+benign/linkedin.com__20210827013500/site.png,LinkedIn Corporation,1,0.6256,0.8557,infinisource,0.8557,0.967,
+benign/mobile.de__20210802130031/site.png,Mobile.de,0,0.5,0.9259,,0.0,1.0354,top_match=Mobile.de|suppressed_by_domain_or_alignment_check
+benign/netflix.com__20210802130621/site.png,Netflix,0,0.5,0.8812,,0.0,1.0292,top_match=Netflix|suppressed_by_domain_or_alignment_check
+benign/steamcommunity.com__20210831213416/site.png,Steam,0,0.5,0.9636,,0.0,0.955,top_match=Steam|suppressed_by_domain_or_alignment_check
+benign/adobe.com__20210919141205/site.png,Adobe,0,0.0506,0.6834,,0.0,1.7391,top_match=The Vanguard Group
+benign/allegro.pl__20210922101945/site.png,Allegro,1,0.7322,0.8803,Orange,0.8803,1.3557,
+benign/apache.org__20210704025525/site.png,Unknown,0,0.0331,0.6612,,0.0,2.1737,top_match=Trade Me NZ
+benign/applovin.com__20210727202938/site.png,Unknown,0,0.2924,0.7858,,0.0,2.09,top_match=Delta Air Lines
+benign/autodesk.com__20230726104038/site.png,Unknown,0,0.2057,0.7625,,0.0,1.1435,top_match=zoominfo
+benign/blueapron.com__20210715191538/site.png,Unknown,0,0.0824,0.7095,,0.0,1.1567,top_match=PayPal
+benign/branch.io__20230202221928/site.png,Unknown,1,0.8546,0.9186,Match,0.9186,0.8869,
+benign/buzzfeed.com__20220331070640/site.png,Unknown,0,0.036,0.6657,,0.0,1.2198,top_match=Scotiabank
+benign/canva.com__20210716034707/site.png,Unknown,0,0.1766,0.753,,0.0,2.0174,top_match=Google
+benign/chess.com__20210712112440/site.png,Unknown,0,0.2475,0.7744,,0.0,1.8764,top_match=GoDaddy
+benign/elpais.com__20210818210232/site.png,Unknown,0,0.0356,0.665,,0.0,1.595,top_match=ATB Financial
+benign/eventbrite.com__20210727035619/site.png,Unknown,0,0.4611,0.8222,,0.0,1.5463,top_match=Scotiabank
+benign/flickr.com__20210727141155/site.png,Unknown,1,0.7852,0.8948,crate_and_barrel,0.8948,1.4376,
+benign/freepik.com__20220223111257/site.png,Unknown,0,0.0173,0.628,,0.0,2.3716,top_match=EarthLink
+benign/ft.com__20220325032532/site.png,Unknown,0,0.0478,0.6804,,0.0,1.6429,top_match=SMBC
+benign/grammarly.com__20210720121239/site.png,Unknown,1,0.7318,0.8802,WhatsApp,0.8802,0.9344,
+benign/huffpost.com__20220221142057/site.png,Unknown,0,0.1308,0.7353,,0.0,2.1163,top_match=docmagic
+benign/ietf.org__20220319093740/site.png,Unknown,0,0.0268,0.6504,,0.0,1.4924,top_match=Raiffeisen Bank S.A.
+benign/instabug.com__20210729091338/site.png,Unknown,0,0.0443,0.6764,,0.0,2.0492,top_match=EMS
+benign/investopedia.com__20210727031102/site.png,Unknown,0,0.0303,0.6567,,0.0,2.0329,top_match=Apple
+benign/jotform.com__20210723035051/site.png,Unknown,0,0.0565,0.6892,,0.0,1.6788,top_match=Bouygues Telecom
+benign/lijit.com__20210702042640/site.png,Unknown,0,0.4123,0.8123,,0.0,1.8749,top_match=Daum
+benign/lowes.com__20210720160747/site.png,Unknown,1,0.6178,0.854,Bank of Scotland,0.854,1.3181,
+benign/mayoclinic.org__20210723145146/site.png,Unknown,0,0.0448,0.6771,,0.0,2.0859,top_match=TalkTalk Communications
+benign/mercadolivre.com.br__20210728032044/site.png,Unknown,0,0.3496,0.799,,0.0,2.4528,top_match=Raiffeisen Bank S.A.
+benign/mlb.com__20210714105900/site.png,Unknown,0,0.0646,0.6963,,0.0,2.0171,top_match=Bank of Montreal
+benign/name.com__20210730161321/site.png,Unknown,0,0.1896,0.7574,,0.0,2.0037,top_match=crate_and_barrel
+benign/nist.gov__20220129232055/site.png,Google,0,0.5,0.981,,0.0,0.9598,top_match=Google|suppressed_by_domain_or_alignment_check
+benign/npr.org__20210705034717/site.png,Unknown,0,0.0917,0.7153,,0.0,2.207,top_match=Google
+benign/opendns.com__20210701050321/site.png,Unknown,1,0.751,0.8852,AutoScout24,0.8852,0.8407,
+benign/otto.de__20210714045806/site.png,Unknown,0,0.2888,0.7849,,0.0,1.2708,top_match=ADP
+benign/pandora.com__20230329214556/site.png,Unknown,0,0.2782,0.7823,,0.0,1.1282,top_match=Facebook
+benign/pendo.io__20210701135717/site.png,Unknown,0,0.1309,0.7353,,0.0,1.6348,top_match=National Australia Bank Limited
+benign/repubblica.it__20210728183945/site.png,Unknown,0,0.104,0.7223,,0.0,1.9242,top_match=Instagram
+benign/ring.com__20210731074454/site.png,Unknown,0,0.0766,0.7055,,0.0,1.5805,top_match=Luno
+benign/salesforce.com__20210701220054/site.png,Unknown,0,0.1141,0.7275,,0.0,2.0337,top_match=POF
+benign/shopify.com__20210724230127/site.png,Unknown,1,0.6805,0.8678,M & T Bank Coporation,0.8678,0.7942,
+benign/stackoverflow.com__20210727185700/site.png,Unknown,0,0.1737,0.752,,0.0,1.2798,top_match=SunTrust Bank
+benign/stanford.edu__20210715003944/site.png,Unknown,0,0.0409,0.6723,,0.0,2.0645,top_match=ATB Financial
+benign/surveymonkey.com__20220728185212/site.png,Unknown,0,0.0653,0.697,,0.0,1.1908,top_match=Luno
+benign/t.co__20210724081028/site.png,Unknown,1,0.8398,0.9128,"Twitter, Inc.",0.9128,0.8368,
+benign/theatlantic.com__20210729185346/site.png,Unknown,0,0.2517,0.7755,,0.0,1.6982,top_match=Delta Air Lines
+benign/themeforest.net__20210720051842/site.png,Unknown,0,0.1293,0.7347,,0.0,2.0278,top_match=Belize Bank
+benign/theverge.com__20221227140053/site.png,Unknown,0,0.0151,0.6213,,0.0,1.1023,top_match=Giffgaff
+benign/wikimedia.org__20210718135718/site.png,Unknown,0,0.1056,0.7232,,0.0,1.9951,top_match=Cogeco
+benign/wordpress.org__20210720174952/site.png,Unknown,0,0.0706,0.7011,,0.0,1.9645,top_match=Banca Sella
+benign/zendesk.com__20211021154338/site.png,Unknown,0,0.1399,0.7392,,0.0,2.0328,top_match=M & T Bank Coporation
+benign/zoho.com__20210705172255/site.png,Unknown,0,0.2046,0.7621,,0.0,1.9251,top_match=eBay
+benign/apache.org__20210805082956/site.png,Unknown,0,0.0264,0.6496,,0.0,1.9721,top_match=Trade Me NZ
+benign/applovin.com__20210805120705/site.png,Unknown,0,0.0577,0.6904,,0.0,2.0093,top_match=smartsheet
+benign/blueapron.com__20210829181724/site.png,Unknown,0,0.0988,0.7195,,0.0,1.5641,top_match=PayPal
+benign/branch.io__20230316232138/site.png,Unknown,1,0.8546,0.9186,Match,0.9186,0.8227,
+benign/buzzfeed.com__20220401162514/site.png,Unknown,0,0.0303,0.6567,,0.0,1.2176,top_match=Boxberry
+benign/canva.com__20210817001624/site.png,Unknown,0,0.1766,0.753,,0.0,1.9064,top_match=Google
+benign/chess.com__20210817193847/site.png,Unknown,0,0.2248,0.7681,,0.0,2.0093,top_match=GoDaddy
+benign/elpais.com__20221031104418/site.png,Unknown,0,0.0159,0.6236,,0.0,1.6323,top_match=Belize Bank
+benign/eventbrite.com__20210808203649/site.png,Unknown,0,0.4781,0.8256,,0.0,1.1522,top_match=Scotiabank
+benign/flickr.com__20210829095129/site.png,Unknown,1,0.7852,0.8948,crate_and_barrel,0.8948,1.3952,
+benign/freepik.com__20230119090135/site.png,Unknown,0,0.3088,0.7897,,0.0,1.7759,top_match=Microsoft
+benign/grammarly.com__20210824075815/site.png,Unknown,1,0.7412,0.8826,WhatsApp,0.8826,0.8745,
+benign/ietf.org__20220524154947/site.png,Unknown,0,0.0187,0.632,,0.0,2.0099,top_match=Raiffeisen Bank S.A.
+benign/instabug.com__20210820105942/site.png,Unknown,0,0.0443,0.6764,,0.0,1.912,top_match=EMS
+benign/investopedia.com__20210822084526/site.png,Unknown,0,0.0,,,0.0,0.5906,no_logo_detected
+benign/jotform.com__20210820172139/site.png,Unknown,0,0.0565,0.6892,,0.0,1.6815,top_match=Bouygues Telecom
+benign/lijit.com__20210812034357/site.png,Unknown,0,0.4123,0.8123,,0.0,1.9773,top_match=Daum
+benign/lowes.com__20210827073140/site.png,Unknown,1,0.591,0.8484,Bank of Scotland,0.8484,1.3577,
+benign/mayoclinic.org__20210815152451/site.png,Unknown,0,0.0448,0.6771,,0.0,2.1081,top_match=TalkTalk Communications
+benign/mercadolivre.com.br__20210803184222/site.png,Unknown,0,0.2971,0.787,,0.0,2.0007,top_match=Raiffeisen Bank S.A.
+benign/mlb.com__20210831174002/site.png,Unknown,0,0.0448,0.677,,0.0,2.0282,top_match=cloudconvert
+benign/name.com__20211214093542/site.png,Unknown,0,0.1926,0.7583,,0.0,2.0178,top_match=zoominfo
+benign/npr.org__20210804045045/site.png,Unknown,0,0.1675,0.7498,,0.0,1.1752,top_match=U.S. Bank
+benign/opendns.com__20210813084444/site.png,Unknown,0,0.4806,0.8261,,0.0,2.0895,top_match=AutoScout24
+benign/otto.de__20210827213636/site.png,Unknown,0,0.2888,0.7849,,0.0,2.026,top_match=ADP
+benign/pendo.io__20210912015747/site.png,Unknown,0,0.0717,0.702,,0.0,2.448,top_match=Yandex
+benign/repubblica.it__20210802142157/site.png,Unknown,0,0.1442,0.7409,,0.0,2.1812,top_match=Instagram
+benign/ring.com__20210806005632/site.png,Unknown,0,0.0656,0.6972,,0.0,1.7094,top_match=Luno
+benign/salesforce.com__20210802173009/site.png,Unknown,0,0.1041,0.7224,,0.0,1.6867,top_match=POF
+benign/shopify.com__20210803223548/site.png,Unknown,0,0.2373,0.7716,,0.0,2.027,top_match=M & T Bank Coporation
+benign/stackoverflow.com__20210810191829/site.png,Unknown,0,0.2005,0.7608,,0.0,1.6122,top_match=SunTrust Bank
+benign/stanford.edu__20210806212347/site.png,Unknown,0,0.0766,0.7056,,0.0,2.0676,top_match=ATB Financial
+benign/t.co__20210817210725/site.png,Unknown,1,0.861,0.9212,"Twitter, Inc.",0.9212,0.9879,
+benign/theatlantic.com__20210831084059/site.png,Unknown,0,0.2249,0.7681,,0.0,2.1186,top_match=Delta Air Lines
+benign/themeforest.net__20210806192941/site.png,Unknown,0,0.1725,0.7516,,0.0,1.9876,top_match=docmagic
+benign/theverge.com__20230105044711/site.png,Unknown,0,0.102,0.7212,,0.0,1.202,top_match=Telekom Brunei
+benign/wikimedia.org__20210902130505/site.png,Unknown,0,0.0782,0.7066,,0.0,2.2126,top_match=AT&T
+benign/wordpress.org__20210821225556/site.png,Unknown,0,0.0706,0.7011,,0.0,1.9478,top_match=Banca Sella
+benign/zendesk.com__20211103002709/site.png,Unknown,0,0.0161,0.6243,,0.0,2.0571,top_match=Giffgaff
+benign/zoho.com__20210819011503/site.png,Unknown,0,0.1769,0.7531,,0.0,2.0687,top_match=eBay
+benign/apache.org__20210904135132/site.png,Unknown,0,0.0331,0.6612,,0.0,1.9989,top_match=Trade Me NZ
+benign/applovin.com__20210910124156/site.png,Unknown,0,0.0577,0.6904,,0.0,2.0209,top_match=smartsheet
+benign/blueapron.com__20210928021415/site.png,Unknown,0,0.0922,0.7156,,0.0,2.0142,top_match=PayPal
+benign/branch.io__20230412081021/site.png,Unknown,1,0.8546,0.9186,Match,0.9186,0.7878,
+benign/buzzfeed.com__20220506085532/site.png,Unknown,0,0.0,,,0.0,0.6326,no_logo_detected
+benign/canva.com__20210926181724/site.png,Unknown,0,0.214,0.7649,,0.0,1.5699,top_match=Google
+benign/chess.com__20210921160200/site.png,Unknown,0,0.3455,0.7981,,0.0,2.0696,top_match=GoDaddy
+benign/elpais.com__20221106173104/site.png,Unknown,0,0.1673,0.7498,,0.0,1.1726,top_match=Neteller
+benign/eventbrite.com__20210915183915/site.png,Unknown,0,0.4646,0.8229,,0.0,1.1961,top_match=Scotiabank
+benign/flickr.com__20210901001707/site.png,Unknown,0,0.0043,0.5575,,0.0,1.1706,top_match=ATB Financial
+benign/grammarly.com__20210913005754/site.png,Unknown,1,0.7412,0.8826,WhatsApp,0.8826,0.8331,
+benign/ietf.org__20220605142046/site.png,Unknown,0,0.0187,0.632,,0.0,2.0091,top_match=Raiffeisen Bank S.A.
+benign/instabug.com__20210927230522/site.png,Unknown,0,0.0443,0.6764,,0.0,2.013,top_match=EMS
+benign/investopedia.com__20210916225045/site.png,Unknown,0,0.0,,,0.0,0.5441,no_logo_detected
+benign/jotform.com__20210929222717/site.png,Unknown,0,0.0565,0.6892,,0.0,1.504,top_match=Bouygues Telecom
+benign/lijit.com__20210927032046/site.png,Unknown,0,0.4909,0.8282,,0.0,1.9139,top_match=Daum
+benign/lowes.com__20210913042841/site.png,Unknown,1,0.5497,0.84,Bank of Scotland,0.84,1.1641,
+benign/mayoclinic.org__20210921025857/site.png,Unknown,0,0.0448,0.6771,,0.0,2.158,top_match=TalkTalk Communications
+benign/mercadolivre.com.br__20210918153220/site.png,Unknown,0,0.3223,0.7928,,0.0,1.9214,top_match=Raiffeisen Bank S.A.
+benign/mlb.com__20210916081242/site.png,Unknown,0,0.0448,0.677,,0.0,2.0676,top_match=cloudconvert
+benign/name.com__20220811133217/site.png,Unknown,0,0.2376,0.7717,,0.0,1.9528,top_match=zoominfo
+benign/npr.org__20210914070729/site.png,Unknown,0,0.1316,0.7356,,0.0,1.2199,top_match=Microsoft
+benign/opendns.com__20210903130847/site.png,Unknown,0,0.4806,0.8261,,0.0,2.0283,top_match=AutoScout24
+benign/otto.de__20210905234510/site.png,Unknown,0,0.3403,0.7969,,0.0,1.222,top_match=ADP
+benign/pendo.io__20211022024045/site.png,Unknown,0,0.1261,0.7332,,0.0,1.8901,top_match=Yandex
+benign/repubblica.it__20210916210524/site.png,Unknown,0,0.0579,0.6905,,0.0,1.8985,top_match=Instagram
+benign/ring.com__20210915102143/site.png,Unknown,0,0.0766,0.7055,,0.0,1.5917,top_match=Luno
+benign/salesforce.com__20210907144520/site.png,Unknown,0,0.1041,0.7224,,0.0,1.7031,top_match=POF
+benign/shopify.com__20210924084346/site.png,Unknown,1,0.6805,0.8678,M & T Bank Coporation,0.8678,0.8323,
+benign/stackoverflow.com__20210901234230/site.png,Unknown,0,0.2255,0.7683,,0.0,1.3426,top_match=SunTrust Bank
+benign/stanford.edu__20210922115913/site.png,Unknown,0,0.2071,0.7629,,0.0,2.0247,top_match=ATB Financial
+benign/t.co__20210915005147/site.png,Unknown,1,0.8674,0.9239,"Twitter, Inc.",0.9239,0.7826,
+benign/theatlantic.com__20210906021409/site.png,Unknown,0,0.2122,0.7644,,0.0,1.7416,top_match=Delta Air Lines
+benign/themeforest.net__20210928182845/site.png,Unknown,0,0.1252,0.7328,,0.0,2.0699,top_match=Belize Bank
+benign/theverge.com__20230205003128/site.png,Unknown,0,0.0,,,0.0,0.5673,no_logo_detected
+benign/wikimedia.org__20211223223820/site.png,Unknown,0,0.0782,0.7066,,0.0,1.9747,top_match=AT&T
+benign/wordpress.org__20210903221737/site.png,Unknown,0,0.0898,0.7142,,0.0,1.9226,top_match=ATB Financial
+benign/zoho.com__20210907230027/site.png,Unknown,0,0.2172,0.7659,,0.0,1.5907,top_match=eBay
+benign/apache.org__20211011030958/site.png,Unknown,0,0.0264,0.6496,,0.0,1.8695,top_match=Trade Me NZ
+benign/applovin.com__20211023214635/site.png,Unknown,0,0.2341,0.7707,,0.0,2.0241,top_match=Bank of Scotland
+benign/blueapron.com__20211029052711/site.png,Unknown,0,0.0591,0.6916,,0.0,1.6859,top_match=PayPal
+benign/branch.io__20230520002833/site.png,Unknown,1,0.8324,0.9101,Match,0.9101,0.8188,
+benign/buzzfeed.com__20220603071750/site.png,Unknown,0,0.0,,,0.0,0.5921,no_logo_detected
+benign/canva.com__20211106023721/site.png,Unknown,0,0.214,0.7649,,0.0,1.5066,top_match=Google
+benign/chess.com__20211030140045/site.png,Unknown,0,0.2248,0.7681,,0.0,1.9232,top_match=GoDaddy
+benign/elpais.com__20221204050917/site.png,Unknown,0,0.1673,0.7498,,0.0,1.2618,top_match=Neteller
+benign/eventbrite.com__20211021071458/site.png,Unknown,0,0.4179,0.8134,,0.0,1.1418,top_match=Scotiabank
+benign/flickr.com__20211006135613/site.png,Unknown,1,0.8056,0.9011,crate_and_barrel,0.9011,1.49,
+benign/grammarly.com__20211015071347/site.png,Unknown,1,0.7412,0.8826,WhatsApp,0.8826,0.8735,
+benign/ietf.org__20221012084241/site.png,Unknown,0,0.0182,0.6305,,0.0,2.1136,top_match=Raiffeisen Bank S.A.
+benign/instabug.com__20211012035439/site.png,Unknown,0,0.0443,0.6764,,0.0,1.9787,top_match=EMS
+benign/investopedia.com__20211022090336/site.png,Unknown,0,0.1678,0.7499,,0.0,2.0311,top_match=crate_and_barrel
+benign/jotform.com__20211019104139/site.png,Unknown,0,0.1173,0.7291,,0.0,1.93,top_match=Strato AG
+benign/lijit.com__20211025035950/site.png,Unknown,1,0.5535,0.8407,Daum,0.8407,0.8555,
+benign/lowes.com__20211024140453/site.png,Unknown,1,0.591,0.8484,Bank of Scotland,0.8484,1.371,
+benign/mayoclinic.org__20211005001924/site.png,Unknown,0,0.0448,0.6771,,0.0,2.1772,top_match=TalkTalk Communications
+benign/mercadolivre.com.br__20211027040852/site.png,Unknown,0,0.3608,0.8014,,0.0,2.0343,top_match=Raiffeisen Bank S.A.
+benign/mlb.com__20211007170848/site.png,Unknown,0,0.0502,0.683,,0.0,1.5874,top_match=Bank of Montreal
+benign/name.com__20220914001906/site.png,Unknown,0,0.2376,0.7717,,0.0,1.9705,top_match=zoominfo
+benign/npr.org__20211015081401/site.png,Unknown,0,0.1675,0.7498,,0.0,1.1698,top_match=U.S. Bank
+benign/opendns.com__20211021042122/site.png,Unknown,0,0.4806,0.8261,,0.0,2.075,top_match=AutoScout24
+benign/otto.de__20211029122856/site.png,Unknown,0,0.2269,0.7687,,0.0,1.2453,top_match=youtube
+benign/pendo.io__20211229145555/site.png,Unknown,0,0.0812,0.7087,,0.0,1.0859,top_match=AOL
+benign/repubblica.it__20211030073450/site.png,Unknown,0,0.1547,0.7451,,0.0,1.9852,top_match=Instagram
+benign/ring.com__20211028190948/site.png,Unknown,0,0.0984,0.7192,,0.0,1.1038,top_match=Luno
+benign/salesforce.com__20211002053535/site.png,Unknown,0,0.1136,0.7273,,0.0,1.515,top_match=POF
+benign/shopify.com__20211014221238/site.png,Unknown,1,0.6805,0.8678,M & T Bank Coporation,0.8678,0.7958,
+benign/stackoverflow.com__20211005070625/site.png,Unknown,0,0.1747,0.7524,,0.0,1.2,top_match=SunTrust Bank
+benign/stanford.edu__20211013075716/site.png,Unknown,0,0.2044,0.762,,0.0,2.0512,top_match=ATB Financial
+benign/t.co__20211027180932/site.png,Unknown,1,0.8674,0.9239,"Twitter, Inc.",0.9239,0.7537,
+benign/theatlantic.com__20211005012200/site.png,Unknown,0,0.2295,0.7694,,0.0,2.1124,top_match=Adobe
+benign/themeforest.net__20211005091340/site.png,Unknown,0,0.1725,0.7516,,0.0,2.0015,top_match=docmagic
+benign/theverge.com__20230307182619/site.png,Unknown,0,0.1287,0.7344,,0.0,1.1035,top_match=Banco de Chile
+benign/wikimedia.org__20220101222948/site.png,Unknown,0,0.1056,0.7232,,0.0,1.907,top_match=Cogeco
+benign/wordpress.org__20211010152612/site.png,Unknown,0,0.0898,0.7142,,0.0,1.8829,top_match=ATB Financial
+benign/zoho.com__20211025091637/site.png,Unknown,0,0.2172,0.7659,,0.0,1.5802,top_match=eBay
+benign/apache.org__20211102051805/site.png,Unknown,0,0.0331,0.6612,,0.0,1.946,top_match=Trade Me NZ
+benign/applovin.com__20211118153207/site.png,Unknown,0,0.2341,0.7707,,0.0,1.9852,top_match=Bank of Scotland
+benign/blueapron.com__20211126051342/site.png,Unknown,0,0.0922,0.7156,,0.0,1.5835,top_match=PayPal
+benign/branch.io__20230617103336/site.png,Unknown,1,0.8324,0.9101,Match,0.9101,0.8212,
+benign/buzzfeed.com__20220704044441/site.png,Unknown,0,0.0,,,0.0,0.6045,no_logo_detected
+benign/canva.com__20211204040804/site.png,Unknown,0,0.214,0.7649,,0.0,1.4654,top_match=Google
+benign/chess.com__20211123111243/site.png,Unknown,0,0.328,0.7941,,0.0,2.0096,top_match=GoDaddy
+benign/elpais.com__20230103162556/site.png,Unknown,0,0.1673,0.7498,,0.0,1.1939,top_match=Neteller
+benign/eventbrite.com__20211120061802/site.png,Unknown,0,0.4806,0.8261,,0.0,1.0776,top_match=Scotiabank
+benign/flickr.com__20211122145050/site.png,Unknown,1,0.7852,0.8948,crate_and_barrel,0.8948,1.3016,
+benign/grammarly.com__20211119163729/site.png,Unknown,1,0.6534,0.8617,WhatsApp,0.8617,1.0308,
+benign/instabug.com__20211127014250/site.png,Unknown,0,0.1675,0.7498,,0.0,2.153,top_match=Credit Suisse AG

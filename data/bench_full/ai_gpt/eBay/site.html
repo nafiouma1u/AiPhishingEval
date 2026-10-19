@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eBay Developers Program</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #ddd;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo svg {
+            width: 50px;
+            height: 50px;
+        }
+        .logo span {
+            font-size: 18px;
+            font-weight: bold;
+            margin-left: 10px;
+            color: #6c6c6c;
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #6c6c6c;
+            font-size: 14px;
+        }
+        .hero {
+            position: relative;
+            background-color: #eaeaea;
+            padding: 20px;
+            text-align: center;
+        }
+        .hero-text {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: #fff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .hero-button {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background-color: #fff;
+            color: #6c6c6c;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            border-radius: 5px;
+        }
+        .content {
+            padding: 20px;
+            text-align: center;
+            background-color: #fff;
+        }
+        .content h2 {
+            color: #6c6c6c;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .content .api-section {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+        }
+        .api-section div {
+            width: 150px;
+            padding: 10px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .api-section div svg {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 10px;
+        }
+        .api-section div p {
+            margin: 0;
+            font-size: 14px;
+            color: #6c6c6c;
+        }
+        .footer {
+            background-color: #eaeaea;
+            padding: 20px;
+            text-align: center;
+        }
+        .footer h2 {
+            color: #6c6c6c;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .footer-button {
+            background-color: #fff;
+            color: #6c6c6c;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="32" fill="#e53238"/>
+                <text x="32" y="40" font-size="32" text-anchor="middle" fill="#fff">e</text>
+            </svg>
+            <span>developers program</span>
+        </div>
+        <nav>
+            <a href="#">Sign in</a>
+            <a href="#">Register</a>
+            <a href="#">Forums</a>
+            <a href="#">Docs & KBs</a>
+            <a href="#">Support</a>
+            <a href="#">Tools & Samples</a>
+            <a href="#">Growth</a>
+        </nav>
+    </header>
+    <div class="hero">
+        <img src="https://via.placeholder.com/1200x400" alt="Hero Image" style="width: 100%; height: auto;">
+        <div class="hero-text">eBay Open-Source Tools for Integrating with eBay’s APIs</div>
+        <button class="hero-button">Read more →</button>
+    </div>
+    <div class="content">
+        <h2>Buy and sell on eBay from anywhere online</h2>
+        <div class="api-section">
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+                    <rect x="16" y="16" width="32" height="32" fill="#e53238"/>
+                    <text x="32" y="40" font-size="32" text-anchor="middle" fill="#fff">B</text>
+                </svg>
+                <p>Buy APIs</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+                    <rect x="16" y="16" width="32" height="32" fill="#0064d2"/>
+                    <text x="32" y="40" font-size="32" text-anchor="middle" fill="#fff">S</text>
+                </svg>
+                <p>Sell APIs</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+                    <rect x="16" y="16" width="32" height="32" fill="#ffb400"/>
+                    <text x="32" y="40" font-size="32" text-anchor="middle" fill="#fff">C</text>
+                </svg>
+                <p>Commerce APIs</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+                    <rect x="16" y="16" width="32" height="32" fill="#6f2da8"/>
+                    <text x="32" y="40" font-size="32" text-anchor="middle" fill="#fff">D</text>
+                </svg>
+                <p>Developer APIs</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <h2>eBay APIs are easy to use and free</h2>
+        <button class="footer-button">Quick Start Guide →</button>
+    </div>
+</body>
+</html>

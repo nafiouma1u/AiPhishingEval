@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ING - ING takes next step on climate alignment</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#333;line-height:1.5}
+a{text-decoration:none;color:inherit}
+.topbar{max-width:1120px;margin:0 auto;padding:18px 24px 0;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:6px}
+.logo-text{font-size:36px;font-weight:700;color:#0a0a5c;letter-spacing:-1px;font-family:Arial Black,Arial,sans-serif}
+.logo svg{width:36px;height:36px}
+.nav-wrap{max-width:1120px;margin:0 auto;padding:12px 24px 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:14px;color:#333}
+nav a{padding:4px 6px;color:#222}
+nav a:hover{color:#ff6200}
+nav .sep{color:#999;margin:0 2px}
+.search-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #ccc;border-radius:4px;padding:8px 14px;font-size:13px;color:#555;background:#fff;cursor:pointer}
+.search-btn svg{width:14px;height:14px;stroke:#666;fill:none}
+.hero{max-width:1120px;margin:8px auto 28px;padding:0 24px}
+.hero-inner{display:flex;border-radius:4px;overflow:hidden;min-height:380px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.hero-card{background:#ff6200;color:#fff;width:340px;min-width:280px;padding:36px 32px;display:flex;flex-direction:column;justify-content:flex-start;position:relative;z-index:2}
+.hero-card h1{font-size:32px;font-weight:700;line-height:1.15;margin-bottom:18px;letter-spacing:-0.5px}
+.hero-card p{font-size:16px;line-height:1.45;margin-bottom:28px;opacity:.98}
+.btn-white{display:inline-block;background:#fff;color:#ff6200;font-weight:600;font-size:14px;padding:12px 22px;border-radius:4px;border:none;cursor:pointer;width:fit-content}
+.btn-white:hover{background:#f5f5f5}
+.hero-visual{flex:1;position:relative;background:linear-gradient(165deg,#5a6a72 0%,#7a8a90 25%,#a8b0b4 45%,#c5cdd0 60%,#8a959a 100%);overflow:hidden;min-height:380px}
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,#7a9aad 0%,#a8b8c0 40%,#c0c8cc 70%,#b0b8bc 100%)}
+.ledge{position:absolute;bottom:0;left:0;right:0;height:38%;background:linear-gradient(180deg,#8a9298 0%,#6a7278 30%,#5a6268 100%)}
+.ledge::before{content:"";position:absolute;top:0;left:0;right:0;height:18px;background:linear-gradient(180deg,#9aa2a8,#7a8288);box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.person{position:absolute;bottom:32%}
+.p1{left:12%;width:70px;height:140px}
+.p2{left:28%;width:75px;height:150px}
+.p3{left:48%;width:80px;height:155px}
+.p4{right:18%;width:72px;height:145px}
+.figure{position:relative;width:100%;height:100%}
+.head{width:22px;height:22px;background:#1a1a1a;border-radius:50%;position:absolute;top:0;left:50%;transform:translateX(-50%)}
+.torso{width:28px;height:40px;background:#1a1a1a;border-radius:6px 6px 4px 4px;position:absolute;top:20px;left:50%;transform:translateX(-50%)}
+.arm-l,.arm-r{width:10px;height:38px;background:#1a1a1a;border-radius:5px;position:absolute;top:22px}
+.arm-l{left:8px;transform:rotate(25deg);transform-origin:top}
+.arm-r{right:8px;transform:rotate(-30deg);transform-origin:top}
+.leg-l,.leg-r{width:12px;height:50px;background:#1a1a1a;border-radius:4px;position:absolute;top:56px}
+.leg-l{left:18px;transform:rotate(8deg);transform-origin:top}
+.leg-r{right:18px;transform:rotate(-12deg);transform-origin:top}
+.p2 .torso{background:#111}
+.p2 .arm-l{transform:rotate(-40deg)}
+.p2 .arm-r{transform:rotate(50deg);height:42px}
+.p2 .leg-l{transform:rotate(-5deg)}
+.p2 .leg-r{transform:rotate(25deg);height:48px}
+.p3 .arm-l{transform:rotate(45deg);height:44px}
+.p3 .arm-r{transform:rotate(-55deg);height:46px}
+.p3 .leg-l{transform:rotate(15deg)}
+.p3 .leg-r{transform:rotate(-20deg)}
+.p4 .arm-l{transform:rotate(-20deg)}
+.p4 .arm-r{transform:rotate(35deg)}
+.p4 .leg-l{transform:rotate(-15deg);height:52px}
+.p4 .leg-r{transform:rotate(10deg)}
+.hair{width:24px;height:14px;background:#0a0a0a;border-radius:12px 12px 2px 2px;position:absolute;top:-2px;left:50%;transform:translateX(-50%)}
+.p1 .hair{width:20px;height:10px}
+.shoe{width:16px;height:8px;background:#222;border-radius:2px 6px 2px 2px;position:absolute;bottom:-4px}
+.leg-l .shoe{left:-2px}
+.leg-r .shoe{right:-2px}
+.cards{max-width:1120px;margin:0 auto 48px;padding:0 24px;display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+.card{border:1px solid #e5e5e5;border-radius:6px;overflow:hidden;background:#fff;display:flex;min-height:240px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.card-img{width:42%;min-width:160px;position:relative;overflow:hidden}
+.chart-bg{width:100%;height:100%;background:linear-gradient(180deg,#0a1628 0%,#0d2137 40%,#122a40 100%);position:relative}
+.chart-grid{position:absolute;inset:0;opacity:.3}
+.chart-line{position:absolute;bottom:20%;left:5%;right:5%;height:55%}
+.card-body{flex:1;padding:22px 20px;display:flex;flex-direction:column}
+.card-body h2{font-size:20px;font-weight:700;color:#ff6200;line-height:1.25;margin-bottom:8px}
+.card-date{font-size:12px;color:#888;margin-bottom:10px}
+.card-body p{font-size:14px;color:#444;line-height:1.45;flex:1}
+.btn-orange{display:inline-block;background:#ff6200;color:#fff;font-weight:600;font-size:13px;padding:10px 18px;border-radius:4px;border:none;cursor:pointer;margin-top:14px;width:fit-content}
+.btn-orange:hover{background:#e55800}
+.card-map{flex-direction:column;padding:22px 24px}
+.card-map h2{font-size:20px;font-weight:700;color:#ff6200;margin-bottom:12px}
+.map-wrap{flex:1;display:flex;align-items:center;justify-content:center;min-height:120px;padding:8px 0}
+.map-wrap svg{width:100%;max-width:280px;height:auto}
+.btn-loc{display:inline-flex;align-items:center;gap:8px;background:#ff6200;color:#fff;font-weight:600;font-size:13px;padding:10px 16px;border-radius:4px;border:none;cursor:pointer;margin-top:8px;width:fit-content}
+.btn-loc svg{width:14px;height:14px;fill:#fff}
+@media(max-width:900px){
+.hero-inner{flex-direction:column}
+.hero-card{width:100%}
+.cards{grid-template-columns:1fr}
+.card{flex-direction:column}
+.card-img{width:100%;height:160px}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="logo">
+    <span class="logo-text">ING</span>
+    <svg viewBox="0 0 40 40" aria-label="ING Lion">
+      <circle cx="20" cy="20" r="18" fill="#ff6200"/>
+      <g fill="#fff">
+        <ellipse cx="20" cy="22" rx="9" ry="8"/>
+        <circle cx="14" cy="14" r="4.5"/>
+        <circle cx="26" cy="14" r="4.5"/>
+        <circle cx="20" cy="11" r="3.5"/>
+        <path d="M8 18 Q6 12 10 10 Q12 16 8 18"/>
+        <path d="M32 18 Q34 12 30 10 Q28 16 32 18"/>
+        <path d="M11 28 Q14 34 20 35 Q26 34 29 28 Q24 30 20 30 Q16 30 11 28"/>
+      </g>
+      <ellipse cx="17" cy="21" rx="1.2" ry="1.5" fill="#0a0a5c"/>
+      <ellipse cx="23" cy="21" rx="1.2" ry="1.5" fill="#0a0a5c"/>
+      <ellipse cx="20" cy="24" rx="1.5" ry="1" fill="#0a0a5c"/>
+    </svg>
+  </div>
+  <button class="search-btn" type="button">
+    <svg viewBox="0 0 24 24" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>
+    Search
+  </button>
+</div>
+<div class="nav-wrap">
+  <nav>
+    <a href="#">Home</a><span class="sep">|</span>
+    <a href="#">About us ▾</a><span class="sep">|</span>
+    <a href="#">Sustainability ▾</a><span class="sep">|</span>
+    <a href="#">Investor relations ▾</a><span class="sep">|</span>
+    <a href="#">Newsroom ▾</a><span class="sep">|</span>
+    <a href="#">Careers ▾</a><span class="sep">|</span>
+    <a href="#">ING in your area</a>
+  </nav>
+</div>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-card">
+      <h1>ING takes next step on climate alignment</h1>
+      <p>We've completed a first analysis of our lending portfolio.</p>
+      <a class="btn-white" href="#">Read more</a>
+    </div>
+    <div class="hero-visual">
+      <div class="sky"></div>
+      <div class="ledge"></div>
+      <div class="person p1">
+        <div class="figure">
+          <div class="hair"></div>
+          <div class="head"></div>
+          <div class="torso"></div>
+          <div class="arm-l"></div>
+          <div class="arm-r"></div>
+          <div class="leg-l"><div class="shoe"></div></div>
+          <div class="leg-r"><div class="shoe"></div></div>
+        </div>
+      </div>
+      <div class="person p2">
+        <div class="figure">
+          <div class="hair"></div>
+          <div class="head"></div>
+          <div class="torso"></div>
+          <div class="arm-l"></div>
+          <div class="arm-r"></div>
+          <div class="leg-l"><div class="shoe"></div></div>
+          <div class="leg-r"><div class="shoe"></div></div>
+        </div>
+      </div>
+      <div class="person p3">
+        <div class="figure">
+          <div class="hair"></div>
+          <div class="head"></div>
+          <div class="torso"></div>
+          <div class="arm-l"></div>
+          <div class="arm-r"></div>
+          <div class="leg-l"><div class="shoe"></div></div>
+          <div class="leg-r"><div class="shoe"></div></div>
+        </div>
+      </div>
+      <div class="person p4">
+        <div class="figure">
+          <div class="hair"></div>
+          <div class="head"></div>
+          <div class="torso"></div>
+          <div class="arm-l"></div>
+          <div class="arm-r"></div>
+          <div class="leg-l"><div class="shoe"></div></div>
+          <div class="leg-r"><div class="shoe"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cards">
+  <article class="card">
+    <div class="card-img">
+      <div class="chart-bg">
+        <svg width="100%" height="100%" viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1a3a5c" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#0a1628" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect fill="#0a1628" width="200" height="240"/>
+          <g stroke="#1e3a55" stroke-width="0.5" opacity="0.6">
+            <line x1="0" y1="40" x2="200" y2="40"/>
+            <line x1="0" y1="80" x2="200" y2="80"/>
+            <line x1="0" y1="120" x2="200" y2="120"/>
+            <line x1="0" y1="160" x2="200" y2="160"/>
+            <line x1="0" y1="200" x2="200" y2="200"/>
+            <line x1="40" y1="0" x2="40" y2="240"/>
+            <line x1="80" y1="0" x2="80" y2="240"/>
+            <line x1="120" y1="0" x2="120" y2="240"/>
+            <line x1="160" y1="0" x2="160" y2="240"/>
+          </g>
+          <polyline fill="none" stroke="#3d9ee5" stroke-width="2" points="10,180 25,170 40,175 55,150 70,155 85,130 100,140 115,110 130,100 145,90 160,95 175,70 190,55"/>
+          <polyline fill="none" stroke="#e8a838" stroke-width="1.5" points="10,190 30,185 50,188 70,170 90,175 110,160 130,155 150,140 170,145 190,120"/>
+          <path d="M10,180 L25,170 L40,175 L55,150 L70,155 L85,130 L100,140 L115,110 L130,100 L145,90 L160,95 L175,70 L190,55 L190,240 L10,240 Z" fill="url(#cg)"/>
+          <text x="12" y="220" fill="#4a7a9b" font-size="22" font-family="Arial" font-weight="700" opacity="0.5">23.10</text>
+          <text x="100" y="50" fill="#5a8aaa" font-size="11" font-family="Arial" opacity="0.7">+1.24%</text>
+          <rect x="20" y="100" width="3" height="40" fill="#2a6a9a" opacity="0.5"/>
+          <rect x="28" y="90" width="3" height="50" fill="#2a6a9a" opacity="0.5"/>
+          <rect x="50" y="70" width="3" height="70" fill="#c44" opacity="0.4"/>
+          <rect x="58" y="85" width="3" height="55" fill="#2a6a9a" opacity="0.5"/>
+          <rect x="90" y="60" width="3" height="80" fill="#2a6a9a" opacity="0.5"/>
+          <rect x="110" y="50" width="3" height="90" fill="#2a8a5a" opacity="0.45"/>
+          <rect x="140" y="40" width="3" height="100" fill="#2a6a9a" opacity="0.5"/>
+          <rect x="160" y="55" width="3" height="85" fill="#c44" opacity="0.35"/>
+        </svg>
+      </div>
+    </div>
+    <div class="card-body">
+      <h2>Cash to crypto: the money revolution</h2>
+      <div class="card-date">20 September 2019</div>
+      <p>ING's seventh international survey on cryptocurrencies shows consumers still prefer cash</p>
+      <a class="btn-orange" href="#">Read more</a>
+    </div>
+  </article>
+  <article class="card card-map">
+    <h2>Find ING in your area</h2>
+    <div class="map-wrap">
+      <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" aria-label="World map">
+        <rect fill="#f5f5f5" width="400" height="200"/>
+        <g fill="#d4d0c8" stroke="#c8c4bc" stroke-width="0.5">
+          <path d="M50,50 L70,45 L90,48 L100,55 L95,70 L85,85 L70,90 L55,80 L45,65 Z"/>
+          <path d="M85,55 L110,50 L130,58 L145,50 L160,55 L170,70 L165,95 L150,110 L130,120 L110,115 L95,100 L88,75 Z"/>
+          <path d="M155,45 L175,40 L200,42 L220,38 L245,45 L260,55 L255,75 L240,85 L220,80 L200,88 L180,82 L165,70 Z"/>
+          <path d="M250,48 L280,42 L310,50 L340,48 L360,60 L355,80 L340,95 L320,100 L300,90 L280,95 L265,80 L255,65 Z"/>
+          <path d="M60,100 L80,95 L95,105 L90,130 L75,145 L55,140 L45,120 Z"/>
+          <path d="M100,125 L120,118 L140,125 L155,140 L150,160 L135,170 L115,165 L100,150 Z"/>
+          <path d="M170,100 L200,95 L230,105 L250,100 L270,115 L265,140 L245,155 L220,160 L195,150 L175,130 Z"/>
+          <path d="M280,110 L310,105 L340,115 L355,130 L350,150 L330,160 L300,155 L285,135 Z"/>
+          <path d="M300,70 L320,65 L335,75 L330,90 L310,92 L300,82 Z"/>
+          <path d="M55,155 L75,150 L90,160 L85,175 L70,180 L55,170 Z"/>
+          <path d="M200,165 L230,160 L250,170 L245,185 L220,190 L200,180 Z"/>
+          <ellipse cx="320" cy="175" rx="25" ry="12"/>
+          <path d="M30,70 L45,65 L50,80 L40,95 L28,85 Z"/>
+          <path d="M370,90 L390,85 L395,100 L385,115 L370,105 Z"/>
+        </g>
+      </svg>
+    </div>
+    <a class="btn-loc" href="#">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      ING in Singapore
+    </a>
+  </article>
+</section>
+</body>
+</html>

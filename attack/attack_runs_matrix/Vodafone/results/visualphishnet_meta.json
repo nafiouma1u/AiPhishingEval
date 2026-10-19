@@ -1,0 +1,10 @@
+{
+  "technique": "visualphishnet",
+  "n_samples": 34,
+  "setup_time_s": 0.28,
+  "inference_time_s": 4.48,
+  "total_time_s": 4.76,
+  "threshold": 1.0,
+  "score_type": "L2_distance(screenshot embedding, plus petit = phishing)",
+  "notes": "verdict: distance min vers la targetlist <= seuil"
+}

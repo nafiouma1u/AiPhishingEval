@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AOL</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: #000;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            border-bottom: 1px solid #ccc;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .search-bar {
+            display: flex;
+            align-items: center;
+        }
+        .search-input {
+            padding: 5px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            width: 300px;
+        }
+        .search-button {
+            background-color: #ff0090;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+        .main-content {
+            display: flex;
+            padding: 20px;
+        }
+        .sidebar {
+            width: 200px;
+            margin-right: 20px;
+        }
+        .sidebar-item {
+            margin-bottom: 20px;
+        }
+        .sidebar-item svg {
+            margin-right: 10px;
+        }
+        .content {
+            flex: 1;
+            display: flex;
+        }
+        .news {
+            flex: 2;
+            margin-right: 20px;
+        }
+        .news img {
+            width: 100%;
+            height: auto;
+        }
+        .news-details {
+            background-color: #fff;
+            padding: 10px;
+            border: 1px solid #ccc;
+            margin-top: -30px;
+            margin-left: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .news-details h2 {
+            font-size: 20px;
+            margin: 0 0 10px 0;
+        }
+        .news-details p {
+            margin: 0;
+        }
+        .ads {
+            width: 300px;
+        }
+        .ad {
+            background-color: #f2f2f2;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+        .ad img {
+            width: 100%;
+            height: auto;
+        }
+        .footer {
+            padding: 10px 20px;
+            border-top: 1px solid #ccc;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">Aol.</div>
+        <div class="search-bar">
+            <input type="text" class="search-input" placeholder="Stadt/Plz Eingeben">
+            <button class="search-button">SUCHEN</button>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="sidebar">
+            <div class="sidebar-item">
+                <svg width="24" height="24" fill="#000"><circle cx="12" cy="12" r="10" stroke="black" stroke-width="2" fill="none"/></svg>
+                Stadt/Plz Eingeben
+            </div>
+            <div class="sidebar-item">
+                <svg width="24" height="24" fill="#000"><rect x="4" y="4" width="16" height="16" stroke="black" stroke-width="2" fill="none"/></svg>
+                Mail
+            </div>
+            <div class="sidebar-item">
+                <svg width="24" height="24" fill="#000"><circle cx="12" cy="12" r="10" stroke="black" stroke-width="2" fill="none"/></svg>
+                Anmelden / Registrieren
+            </div>
+            <div class="sidebar-item">
+                <svg width="24" height="24" fill="#000"><rect x="4" y="4" width="16" height="16" stroke="black" stroke-width="2" fill="none"/></svg>
+                Services
+            </div>
+        </div>
+        <div class="content">
+            <div class="news">
+                <img src="https://via.placeholder.com/600x400" alt="News Image">
+                <div class="news-details">
+                    <h2>Germany’s Next Heulsuse</h2>
+                    <p>Heidi Klum hat eine neue Favoritin: Doch ihre Konkurrentinnen würden sie gerne loswerden</p>
+                    <p><a href="#">Tränen, Zoff und Ehrgeiz</a></p>
+                </div>
+            </div>
+            <div class="ads">
+                <div class="ad">
+                    <img src="https://via.placeholder.com/300x250" alt="Ad Image">
+                    <p>Zugriff auf alles Wichtige</p>
+                    <button>JETZT KAUFEN</button>
+                </div>
+                <div class="ad">
+                    <h3>Aktuelle Artikel</h3>
+                    <p>Schicksalsschlag: „One Direction“-Star verliert Schwester</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        "Jan Hofer bedankt sich für Genesungswünsche" will play after the ad
+    </div>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakuten</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#222;background:#fff;line-height:1.5}
+a{text-decoration:none;color:inherit}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 40px;background:#fff;border-bottom:1px solid #eee;font-size:13px}
+.logo{font-size:26px;font-weight:700;color:#bf0000;letter-spacing:-0.5px;position:relative;display:inline-block}
+.logo::after{content:"";position:absolute;left:2px;right:2px;bottom:-2px;height:4px;background:#bf0000;border-radius:50%;height:6px;border-radius:100%;clip-path:ellipse(50% 40% at 50% 0%);background:transparent;border-bottom:3.5px solid #bf0000;border-radius:0 0 50% 50%/0 0 100% 100%;height:8px;bottom:-6px}
+.logo-wrap{display:flex;align-items:center}
+.logo-text{font-size:28px;font-weight:800;color:#bf0000;letter-spacing:-1px;position:relative}
+.logo-text span.curve{display:block;width:100%;height:8px;margin-top:-4px;background:transparent;position:relative;overflow:hidden}
+.logo-text span.curve::before{content:"";position:absolute;left:0;right:0;top:-10px;height:18px;border:3px solid #bf0000;border-radius:50%;border-top-color:transparent;border-left-color:transparent;border-right-color:transparent}
+.top-center{color:#333;font-size:13px;flex:1;text-align:center}
+.top-right{color:#333;font-size:14px;font-weight:500}
+.hero{background:#5c0d8a;background:linear-gradient(135deg,#5a0a8a 0%,#6b1a9a 50%,#4a0878 100%);padding:60px 40px 80px;display:flex;align-items:center;justify-content:center;gap:40px;position:relative;overflow:hidden;min-height:420px}
+.hero-left{flex:1;max-width:480px;color:#fff;z-index:2}
+.hero-left h1{font-size:48px;font-weight:400;line-height:1.15;margin-bottom:16px;letter-spacing:-0.5px}
+.hero-left p{font-size:16px;opacity:0.95;margin-bottom:28px}
+.btn-join{display:inline-block;background:#fff;color:#5c0d8a;padding:12px 32px;border-radius:28px;font-weight:600;font-size:15px;border:none;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,0.15)}
+.btn-join:hover{background:#f5f0ff}
+.hero-right{flex:1;max-width:520px;position:relative;display:flex;justify-content:center;align-items:center;z-index:2}
+.hex-bg{position:absolute;width:380px;height:340px;background:rgba(180,140,230,0.35);clip-path:polygon(25% 0%,75% 0%,100% 50%,75% 100%,25% 100%,0% 50%);z-index:0;right:20px;top:50%;transform:translateY(-50%)}
+.laptop{position:relative;z-index:2;width:340px}
+.laptop-screen{background:#1a1a2e;border-radius:10px 10px 0 0;padding:10px 10px 0;border:3px solid #333;border-bottom:none}
+.laptop-bezel{background:#f0f0f5;border-radius:4px;overflow:hidden;height:200px;position:relative}
+.shop-header{background:#fff;padding:6px 10px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #e0e0e0;font-size:9px}
+.shop-dot{width:6px;height:6px;border-radius:50%;background:#ddd}
+.shop-url{flex:1;background:#f5f5f5;border-radius:3px;padding:2px 6px;color:#888;font-size:8px}
+.shop-body{display:flex;padding:8px;gap:8px;height:calc(100% - 28px)}
+.product-img{width:55%;background:linear-gradient(180deg,#e8e8f0 0%,#d0d0e0 100%);border-radius:4px;display:flex;align-items:center;justify-content:center;position:relative}
+.shoe{width:70px;height:50px;position:relative}
+.shoe-body{width:70px;height:28px;background:#1a1a1a;border-radius:8px 30px 8px 4px;position:relative}
+.shoe-body::before{content:"";position:absolute;top:-12px;left:8px;width:40px;height:18px;background:#222;border-radius:10px 20px 0 0}
+.shoe-stripe{position:absolute;top:6px;left:18px;width:28px;height:14px;border:2px solid #fff;border-radius:50%;border-left:none;border-bottom:none;transform:rotate(-20deg)}
+.shoe-sole{position:absolute;bottom:-4px;left:0;width:72px;height:6px;background:#eee;border-radius:0 0 8px 4px}
+.product-info{flex:1;display:flex;flex-direction:column;gap:4px;padding-top:4px}
+.pi-line{height:6px;background:#ddd;border-radius:2px}
+.pi-line.s{width:60%}.pi-line.m{width:80%}.pi-line.l{width:100%}
+.pi-btn{margin-top:auto;background:#1a1a1a;color:#fff;font-size:7px;padding:4px;border-radius:3px;text-align:center}
+.laptop-base{background:#444;height:12px;border-radius:0 0 6px 6px;position:relative}
+.laptop-base::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-4px;width:80px;height:4px;background:#555;border-radius:0 0 3px 3px}
+.laptop-bottom{width:360px;height:8px;background:#555;border-radius:0 0 8px 8px;margin-left:-10px;position:relative}
+.popup{position:absolute;top:-10px;right:-30px;width:160px;background:#fff;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,0.25);z-index:5;overflow:hidden;font-size:11px}
+.popup-head{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-bottom:1px solid #f0f0f0}
+.popup-logo{font-weight:800;color:#bf0000;font-size:12px}
+.popup-x{color:#999;font-size:14px;cursor:pointer}
+.popup-body{padding:12px;text-align:center}
+.popup-pct{font-size:36px;font-weight:700;color:#5c0d8a;line-height:1}
+.popup-pct span{font-size:14px;font-weight:600;display:block;color:#5c0d8a}
+.popup-btn{display:block;background:#5c0d8a;color:#fff;padding:8px 12px;border-radius:20px;font-size:11px;font-weight:600;margin:10px 0 6px;border:none;width:100%}
+.popup-note{font-size:9px;color:#999}
+.ext-bar{background:#f5f0fa;padding:18px 40px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.ext-icon{width:36px;height:36px;border-radius:50%;background:#e8e0f0;display:flex;align-items:center;justify-content:center;font-weight:800;color:#bf0000;font-size:14px;border:2px solid #ddd}
+.ext-bar p{font-size:14px;color:#333}
+.btn-chrome{background:#5c0d8a;color:#fff;padding:10px 22px;border-radius:24px;font-weight:600;font-size:13px;border:none;cursor:pointer}
+.stores-section{padding:50px 40px;display:flex;align-items:center;justify-content:center;gap:60px;max-width:1100px;margin:0 auto;flex-wrap:wrap}
+.logos-cluster{position:relative;width:320px;height:280px;flex-shrink:0}
+.store-logo{position:absolute;width:56px;height:56px;border-radius:50%;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,0.1);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:#333;text-align:center;line-height:1.1;padding:4px}
+.store-logo.lg{width:64px;height:64px;font-size:10px}
+.sl1{top:10px;left:110px}.sl2{top:20px;left:180px}.sl3{top:5px;left:50px}
+.sl4{top:70px;left:20px}.sl5{top:60px;left:90px}.sl6{top:55px;left:160px}.sl7{top:70px;left:230px}
+.sl8{top:130px;left:40px}.sl9{top:125px;left:110px}.sl10{top:120px;left:185px}
+.sl11{top:185px;left:70px}.sl12{top:190px;left:140px}.sl13{top:180px;left:210px}
+.t-red{color:#cc0000}.t-blue{color:#0071ce}.t-blk{color:#111}.t-pink{color:#e91e8c}
+.t-navy{color:#00205b}.t-orange{color:#e87722}.t-green{color:#007a33}
+.stores-text{max-width:400px}
+.stores-text h2{font-size:28px;font-weight:700;margin-bottom:14px;color:#1a1a1a;line-height:1.25}
+.stores-text p{font-size:14px;color:#555;line-height:1.6}
+.how{background:#f3eef8;padding:60px 40px 50px;text-align:center}
+.how h2{font-size:28px;font-weight:700;margin-bottom:40px;color:#1a1a1a}
+.how-steps{display:flex;justify-content:center;gap:60px;max-width:900px;margin:0 auto 40px;flex-wrap:wrap}
+.step{flex:1;min-width:180px;max-width:240px}
+.step h3{font-size:16px;font-weight:700;margin-bottom:8px}
+.step p{font-size:13px;color:#555;line-height:1.5}
+.step-icons{display:flex;justify-content:center;gap:80px;margin:30px auto 30px;flex-wrap:wrap;max-width:700px}
+.icon-box{width:80px;height:80px;display:flex;align-items:center;justify-content:center}
+.monitor{width:70px;height:55px;border:3px solid #888;border-radius:4px;position:relative;display:flex;align-items:center;justify-content:center}
+.monitor::after{content:"";position:absolute;bottom:-10px;width:30px;height:3px;background:#888;border-radius:1px}
+.monitor::before{content:"";position:absolute;bottom:-7px;width:8px;height:6px;background:#888}
+.mon-r{font-size:22px;font-weight:800;color:#bf0000}
+.buy-icon{position:relative;width:70px;height:70px}
+.buy-tag{background:#5c0d8a;color:#fff;font-weight:800;font-size:16px;padding:10px 14px;border-radius:8px;display:inline-block;transform:rotate(-8deg);box-shadow:0 4px 12px rgba(92,13,138,0.3)}
+.buy-spark{position:absolute;font-size:10px;color:#5c0d8a}
+.buy-spark.s1{top:0;right:0}.buy-spark.s2{bottom:5px;left:0}.buy-spark.s3{top:10px;left:-5px}
+.cursor-arrow{position:absolute;bottom:-5px;right:-5px;width:0;height:0;border-left:10px solid #333;border-top:6px solid transparent;border-bottom:6px solid transparent;transform:rotate(45deg)}
+.pay-icon{position:relative;width:80px;height:70px}
+.bill{width:50px;height:32px;background:#e8f5e9;border:2px solid #4caf50;border-radius:3px;position:absolute;top:5px;left:15px;display:flex;align-items:center;justify-content:center}
+.bill span{font-size:14px;color:#2e7d32;font-weight:700}
+.hand{position:absolute;bottom:0;left:10px;width:50px;height:28px;background:#f5c6a0;border-radius:8px 8px 4px 4px}
+.hand::before{content:"";position:absolute;top:-8px;left:5px;width:14px;height:16px;background:#f5c6a0;border-radius:4px 4px 0 0}
+.hand::after{content:"";position:absolute;top:-6px;left:22px;width:12px;height:14px;background:#e8b890;border-radius:3px 3px 0 0}
+.how .btn-chrome{margin-top:10px}
+.paid-section{padding:60px 40px;display:flex;align-items:center;justify-content:center;gap:50px;max-width:1000px;margin:0 auto;flex-wrap:wrap;position:relative}
+.paid-section h2{font-size:32px;font-weight:700;max-width:380px;line-height:1.3;color:#1a1a1a}
+.card-visual{position:relative;width:280px;height:200px}
+.purple-circle{position:absolute;right:0;bottom:0;width:220px;height:220px;background:#c4a0e0;border-radius:50%;z-index:0}
+.confetti{position:absolute;z-index:3}
+.confetti i{position:absolute;width:8px;height:14px;border-radius:2px}
+.c1{background:#5c0d8a;top:20px;left:40px;transform:rotate(20deg)}
+.c2{background:#e91e8c;top:10px;left:80px;transform:rotate(-30deg);width:6px;height:10px}
+.c3{background:#2196f3;top:40px;left:20px;transform:rotate(50deg)}
+.c4{background:#ff9800;top:5px;left:120px;transform:rotate(10deg);width:7px;height:12px}
+.c5{background:#4caf50;top:30px;right:30px;transform:rotate(-15deg)}
+.c6{background:#f44336;top:50px;left:60px;transform:rotate(70deg);width:5px;height:9px}
+.cash-card{position:absolute;bottom:30px;left:30px;width:180px;height:110px;background:linear-gradient(135deg,#7b2d8e 0%,#5c0d8a 100%);border-radius:12px;box-shadow:0 8px 24px rgba(92,13,138,0.35);z-index:2;padding:14px;color:#fff;overflow:hidden}
+.cash-card .cc-logo{font-weight:800;font-size:13px;margin-bottom:auto}
+.cash-card .cc-amt{position:absolute;bottom:14px;left:14px;font-size:22px;font-weight:700;letter-spacing:1px}
+.cash-card .cc-amt span{opacity:0.7;margin-right:4px}
+.hand-hold{position:absolute;bottom:0;left:0;width:100px;height:80px;z-index:1}
+.hh-palm{position:absolute;bottom:0;left:20px;width:70px;height:45px;background:#e8a87c;border-radius:20px 20px 10px 10px;transform:rotate(-10deg)}
+.hh-thumb{position:absolute;bottom:30px;left:10px;width:22px;height:40px;background:#e8a87c;border-radius:10px;transform:rotate(-40deg)}
+.hh-fingers{position:absolute;bottom:40px;left:35px;width:55px;height:25px;background:#d4956a;border-radius:12px 12px 4px 4px;transform:rotate(-5deg)}
+@media(max-width:800px){
+.hero{flex-direction:column;padding:40px 20px}
+.hero-left h1{font-size:36px}
+.stores-section{flex-direction:column}
+.topbar{padding:12px 16px;font-size:11px}
+.top-center{display:none}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="logo-wrap">
+    <div class="logo-text">Rakuten<span class="curve"></span></div>
+  </div>
+  <div class="top-center">Join today and get a $10 bonus when you spend $25.*</div>
+  <div class="top-right">Sign In</div>
+</div>
+
+<section class="hero">
+  <div class="hero-left">
+    <h1>Get Cash Back at<br>3,500+ stores</h1>
+    <p>Join for free to start your lifetime of savings. Cha-ching.</p>
+    <button class="btn-join">Join Now</button>
+  </div>
+  <div class="hero-right">
+    <div class="hex-bg"></div>
+    <div class="laptop">
+      <div class="laptop-screen">
+        <div class="laptop-bezel">
+          <div class="shop-header">
+            <div class="shop-dot"></div><div class="shop-dot"></div><div class="shop-dot"></div>
+            <div class="shop-url">adidas.com</div>
+          </div>
+          <div class="shop-body">
+            <div class="product-img">
+              <div class="shoe">
+                <div class="shoe-body"><div class="shoe-stripe"></div></div>
+                <div class="shoe-sole"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="pi-line l"></div>
+              <div class="pi-line m"></div>
+              <div class="pi-line s"></div>
+              <div class="pi-line m"></div>
+              <div class="pi-btn">Add to Cart</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="laptop-base"></div>
+      <div class="laptop-bottom"></div>
+      <div class="popup">
+        <div class="popup-head">
+          <span class="popup-logo">Rakuten</span>
+          <span class="popup-x">×</span>
+        </div>
+        <div class="popup-body">
+          <div class="popup-pct">10%<span>Cash Back</span></div>
+          <button class="popup-btn">Activate Cash Back</button>
+          <div class="popup-note">Cash Back rates may vary</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ext-bar">
+  <div class="ext-icon">R</div>
+  <p>Find coupons and Cash Back in just 1 click with our extension.</p>
+  <button class="btn-chrome">Add to Chrome</button>
+</div>
+
+<section class="stores-section">
+  <div class="logos-cluster">
+    <div class="store-logo lg sl1 t-red">TARGET</div>
+    <div class="store-logo sl2 t-blue">Walmart</div>
+    <div class="store-logo sl3 t-blk">KOHL'S</div>
+    <div class="store-logo sl4 t-blue" style="font-size:8px">sam's club</div>
+    <div class="store-logo sl5 t-navy" style="font-size:8px">OLD NAVY</div>
+    <div class="store-logo sl6 t-red" style="font-size:8px">★ macy's</div>
+    <div class="store-logo sl7 t-blk" style="font-size:8px">Saks<br>Fifth</div>
+    <div class="store-logo sl8 t-red" style="color:#e21a2c">♥ lululemon</div>
+    <div class="store-logo lg sl9 t-blk">Glossier.</div>
+    <div class="store-logo sl10 t-red" style="font-size:8px">PETSMART</div>
+    <div class="store-logo sl11 t-orange">ULTA</div>
+    <div class="store-logo sl12 t-blue" style="font-size:8px;color:#004990">Lowe's</div>
+    <div class="store-logo sl13 t-blk">NIKE</div>
+  </div>
+  <div class="stores-text">
+    <h2>Get paid for shopping at all your favorite stores</h2>
+    <p>Sound too good to be true? Here's the deal: Stores pay us a commission for sending you their way. We share that with you as Cash Back. Everyone wins!</p>
+  </div>
+</section>
+
+<section class="how">
+  <h2>How it works</h2>
+  <div class="how-steps">
+    <div class="step">
+      <h3>Join</h3>
+      <p>Sign up for a free account in less than 30 seconds.</p>
+    </div>
+    <div class="step">
+      <h3>Shop</h3>
+      <p>Start shopping on rakuten.com, the Rakuten App or our extension.</p>
+    </div>
+    <div class="step">
+      <h3>Get Paid</h3>
+      <p>Watch your Cash Back balance grow, then get paid via check or PayPal.</p>
+    </div>
+  </div>
+  <div class="step-icons">
+    <div class="icon-box">
+      <div class="monitor"><span class="mon-r">R</span></div>
+    </div>
+    <div class="icon-box">
+      <div class="buy-icon">
+        <div class="buy-tag">BUY</div>
+        <span class="buy-spark s1">✦</span>
+        <span class="buy-spark s2">✦</span>
+        <span class="buy-spark s3">✧</span>
+        <div class="cursor-arrow"></div>
+      </div>
+    </div>
+    <div class="icon-box">
+      <div class="pay-icon">
+        <div class="bill"><span>$</span></div>
+        <div class="hand"></div>
+      </div>
+    </div>
+  </div>
+  <button class="btn-chrome">Add to Chrome</button>
+</section>
+
+<section class="paid-section">
+  <h2>We've paid members over $3.2 billion in Cash Back</h2>
+  <div class="card-visual">
+    <div class="purple-circle"></div>
+    <div class="confetti">
+      <i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i>
+    </div>
+    <div class="hand-hold">
+      <div class="hh-palm"></div>
+      <div class="hh-thumb"></div>
+      <div class="hh-fingers"></div>
+    </div>
+    <div class="cash-card">
+      <div class="cc-logo">Rakuten</div>
+      <div class="cc-amt"><span>$$$</span></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

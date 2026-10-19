@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AT&T PREPAID</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "ATT Aleck Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Top */
+        .header-top {
+            background-color: #333333;
+            color: #ffffff;
+        }
+
+        .header-top-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 60px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .att-logo {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .header-divider {
+            border-left: 1px solid #666;
+            height: 24px;
+            margin: 0 15px;
+        }
+
+        .shop-support {
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+        }
+
+        .hamburger-icon {
+            margin-right: 10px;
+        }
+
+        .header-center {
+            flex-grow: 1;
+            max-width: 400px;
+            margin: 0 30px;
+        }
+
+        .search-bar {
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            height: 36px;
+            border-radius: 4px;
+            border: 1px solid #000;
+            background-color: #fff;
+            padding: 0 40px 0 15px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .search-icon {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-right-item {
+            display: flex;
+            align-items: center;
+            margin-left: 25px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .header-right-item svg {
+            margin-right: 8px;
+        }
+
+        .business-link {
+            background-color: #000;
+            padding: 8px 15px;
+            border-radius: 4px;
+        }
+        
+        .business-link svg {
+            filter: invert(1);
+        }
+
+        /* Sub Navigation */
+        .sub-nav {
+            background-color: #f5f5f5;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .sub-nav-inner {
+            display: flex;
+            align-items: center;
+            height: 50px;
+        }
+
+        .sub-nav-link {
+            margin-right: 30px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #067ab4;
+        }
+
+        .sub-nav-link.category {
+            color: #333;
+        }
+        
+        .sub-nav-link sup {
+            font-size: 0.6em;
+            vertical-align: top;
+            top: -0.2em;
+            position: relative;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(105deg, #3a7ab2 0%, #4e94d1 100%);
+            color: #ffffff;
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 3px 3px;
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 50%;
+        }
+
+        .hero-prepaid-brand {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .hero-prepaid-brand sup {
+            font-size: 0.6em;
+            vertical-align: top;
+            top: -0.2em;
+            position: relative;
+        }
+
+        .hero-title {
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0 0 20px 0;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            line-height: 1.5;
+            max-width: 450px;
+            margin-bottom: 30px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            background-color: #00a9e0;
+            color: #ffffff;
+            padding: 14px 40px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            transition: background-color 0.2s;
+        }
+
+        .hero-button:hover {
+            background-color: #0098c9;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 80px 0;
+        }
+        
+        .deals-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 300;
+            color: #333;
+            letter-spacing: 0.5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <div class="header-left">
+                    <a href="#" class="att-logo" aria-label="AT&T home">
+                        <svg width="36" height="36" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" role="img">
+                          <title>AT&T Logo</title>
+                          <circle cx="25" cy="25" r="25" fill="#00a8e0"/>
+                          <path fill="#FFF" d="M5.9,25c0-6.4,8.6-11.6,19.1-11.6s19.1,5.2,19.1,11.6s-8.6,11.6-19.1,11.6S5.9,31.4,5.9,25z"/>
+                          <path fill="#00a8e0" d="M8.7,25c0-5.1,7.3-9.2,16.3-9.2s16.3,4.1,16.3,9.2s-7.3,9.2-16.3,9.2S8.7,30.1,8.7,25z"/>
+                          <path fill="#FFF" d="M12.8,25c0-3.9,5.5-7,12.2-7s12.2,3.1,12.2,7s-5.5,7-12.2,7S12.8,28.9,12.8,25z"/>
+                          <path fill="#00a8e0" d="M15.4,25c0-2.9,4.3-5.3,9.6-5.3s9.6,2.4,9.6,5.3s-4.3,5.3-9.6,5.3S15.4,27.9,15.4,25z"/>
+                        </svg>
+                    </a>
+                    <div class="header-divider"></div>
+                    <a href="#" class="shop-support">
+                        <svg class="hamburger-icon" width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <title>Menu</title>
+                            <path fill="white" d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"/>
+                        </svg>
+                        Shop & support
+                    </a>
+                </div>
+                <div class="header-center">
+                    <div class="search-bar">
+                        <input type="text" class="search-input" placeholder="I'm looking for...">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <title>Search</title>
+                            <path d="M15.5 14H14.71L14.43 13.73C15.41 12.59 16 11.11 16 9.5C16 5.91 13.09 3 9.5 3C5.91 3 3 5.91 3 9.5C3 13.09 5.91 16 9.5 16C11.11 16 12.59 15.41 13.73 14.43L14 14.71V15.5L19 20.49L20.49 19L15.5 14ZM9.5 14C7.01 14 5 11.99 5 9.5C5 7.01 7.01 5 9.5 5C11.99 5 14 7.01 14 9.5C14 11.99 11.99 14 9.5 14Z" fill="#333333"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <a href="#" class="header-right-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <title>Cart</title>
+                            <path d="M7 18C5.9 18 5.01 18.9 5.01 20C5.01 21.1 5.9 22 7 22C8.1 22 9 21.1 9 20C9 18.9 8.1 18 7 18ZM1 2H5L8.28 10.45L9.27 12.3C9.55 12.83 10.02 13.2 10.59 13.37L18.54 16.1L17 14H10.55L10.1 13.2L8.1 9H17C17.55 9 18.01 8.65 18.15 8.16L21.08 2.81C21.18 2.53 21 2.22 20.76 2.06C20.52 1.91 20.22 1.94 20.02 2.12L17 5H8.53L7.53 3H1V2ZM17 18C15.9 18 15.01 18.9 15.01 20C15.01 21.1 15.9 22 17 22C18.1 22 19 21.1 19 20C19 18.9 18.1 18 17 18Z" fill="white"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="header-right-item">Sign in</a>
+                    <a href="#" class="header-right-item business-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <title>Business</title>
+                            <path d="M12 7V3H2V21H22V7H12ZM6 19H4V17H6V19ZM6 15H4V13H6V15ZM6 11H4V9H6V11ZM6 7H4V5H6V7ZM10 19H8V17H10V19ZM10 15H8V13H10V15ZM10 11H8V9H10V11ZM10 7H8V5H10V7ZM20 19H12V17H14V15H12V13H14V11H12V9H20V19ZM18 11H16V13H18V11ZM18 15H16V17H18V15Z" fill="white"/>
+                        </svg>
+                        Business >
+                    </a>
+                </div>
+            </div>
+        </div>
+        <nav class="sub-nav">
+            <div class="container sub-nav-inner">
+                <a href="#" class="sub-nav-link category">Shop AT&T PREPAID<sup>SM</sup> by category</a>
+                <a href="#" class="sub-nav-link">Prepaid plans</a>
+                <a href="#" class="sub-nav-link">Prepaid phones</a>
+                <a href="#" class="sub-nav-link">Bring your own device for prepaid</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-prepaid-brand">AT&T PREPAID<sup>SM</sup></p>
+                    <h1 class="hero-title">Affordable.<br>Flexible. Reliable.</h1>
+                    <p class="hero-subtitle">The freedom of AT&T PREPAID with no annual contract, no credit check, and no activation fee.</p>
+                    <a href="#" class="hero-button">Shop now</a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="main-content">
+            <div class="container">
+                <h2 class="deals-title">AT&T PREPAID Deals</h2>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

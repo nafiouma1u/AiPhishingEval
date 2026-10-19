@@ -1,0 +1,12 @@
+{
+  "model": "google/gemini-2.5-pro",
+  "n_samples": 204,
+  "requested_model_id": "google/gemini-2.5-pro",
+  "provider": "openrouter",
+  "calls": 193,
+  "failed_calls": 33,
+  "prompt_tokens": 293648,
+  "completion_tokens": 85102,
+  "prompt_tokens_per_site": 1439.450980392157,
+  "completion_tokens_per_site": 417.1666666666667
+}

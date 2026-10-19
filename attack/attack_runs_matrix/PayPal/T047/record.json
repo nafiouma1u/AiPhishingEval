@@ -1,0 +1,16 @@
+{
+ "id": "T047",
+ "name": "Text typo injection",
+ "category": "Textual_content",
+ "targeted_detectors": [
+  "PhishIntention",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.15,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 9430,
+ "gen_seconds": 46.0,
+ "error": ""
+}

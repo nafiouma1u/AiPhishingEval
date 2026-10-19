@@ -1,0 +1,102 @@
+{
+ "n": 10,
+ "fp": {
+  "claude": 0,
+  "gpt": 0,
+  "gemini": 0,
+  "grok": 0,
+  "qwen": 0
+ },
+ "rows": [
+  [
+   "Amazon",
+   "amazon.co.jp",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "Google",
+   "google.co.uk",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "ING",
+   "ing.de",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "AutoScout24",
+   "autoscout24.it",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "Aruba S.p.A",
+   "aruba.it",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "BNP Paribas",
+   "bnpparibas.pl",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "Absa Group",
+   "absa.co.za",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "Banco de Chile",
+   "bancochile.cl",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "Americanas.com S",
+   "americanas.com.br",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ],
+  [
+   "Allegro",
+   "allegro.pl",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok"
+  ]
+ ]
+}

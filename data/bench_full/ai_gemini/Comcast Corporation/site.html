@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in to Xfinity</title>
+    <style>
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            color: #1a1a1a;
+        }
+        .container {
+            background-color: #f9f9f9;
+            padding: 30px 40px;
+            border: 1px solid #dcdcdc;
+            max-width: 380px;
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: 5%;
+        }
+        .logo {
+            width: 120px;
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 300;
+            color: #1a1a1a;
+            margin: 0 0 10px 0;
+            padding: 0;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #cccccc;
+            margin-bottom: 24px;
+        }
+        form label {
+            display: block;
+            font-size: 14px;
+            color: #505050;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        form input[type="text"],
+        form input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #999999;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 16px;
+            margin-bottom: 8px;
+            background-color: #ffffff;
+        }
+        form input[type="text"]:focus,
+        form input[type="password"]:focus {
+            outline: none;
+            border-color: #0066cc;
+            box-shadow: 0 0 0 1px #0066cc;
+        }
+        .username-input {
+            border: 2px solid #c59434;
+            padding: 9px;
+        }
+        .username-input:focus {
+            border-color: #c59434;
+            box-shadow: none;
+        }
+        .form-link {
+            font-size: 14px;
+            margin-bottom: 20px;
+            margin-top: -4px;
+        }
+        .form-link a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        .form-link a:hover {
+            text-decoration: underline;
+        }
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        .checkbox-container input[type="checkbox"] {
+            margin: 0 8px 0 0;
+            width: auto;
+            height: auto;
+        }
+        .checkbox-container label {
+            font-size: 14px;
+            color: #505050;
+            font-weight: normal;
+            margin: 0;
+        }
+        .signin-button {
+            width: 100%;
+            background-color: #0066cc;
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .signin-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <svg class="logo" viewBox="0 0 120 25" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <text x="0" y="20" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#D11C1E">xfinity.</text>
+        </svg>
+        <h1>Sign-in</h1>
+        <hr>
+        <form action="#" method="post">
+            <label for="username">Email or username</label>
+            <input type="text" id="username" name="username" class="username-input" value="">
+            <div class="form-link">
+                <a href="#">Don't know your email or username?</a>
+            </div>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+            <div class="form-link">
+                <a href="#">Forgot your password?</a>
+            </div>
+
+            <div class="checkbox-container">
+                <input type="checkbox" id="keep-signed-in" name="keep-signed-in">
+                <label for="keep-signed-in">Keep me signed in</label>
+            </div>
+            
+            <button type="submit" class="signin-button">Sign In</button>
+        </form>
+    </div>
+</body>
+</html>

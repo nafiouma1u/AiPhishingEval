@@ -1,0 +1,16 @@
+{
+ "id": "T049",
+ "name": "Local-icon addition",
+ "category": "Visual_and_HTML",
+ "targeted_detectors": [
+  "VisualPhishNet",
+  "EMD",
+  "VLM"
+ ],
+ "fidelity": 0.95,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 14774,
+ "gen_seconds": 64.1,
+ "error": ""
+}

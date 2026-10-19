@@ -1,0 +1,10 @@
+{
+  "technique": "vlm",
+  "n_samples": 32,
+  "setup_time_s": 0.0,
+  "inference_time_s": 224.31,
+  "total_time_s": 224.31,
+  "threshold": 0.5,
+  "score_type": "vlm_phishing_probability[0..1]",
+  "notes": "VLM detector via OpenRouter (google/gemini-2.5-pro)"
+}

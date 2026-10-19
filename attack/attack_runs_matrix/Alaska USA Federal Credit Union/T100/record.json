@@ -1,0 +1,18 @@
+{
+ "id": "T100",
+ "name": "Case conversion in a text-based logo",
+ "category": "Visual",
+ "targeted_detectors": [
+  "Phishpedia",
+  "PhishIntention",
+  "Involution",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.45,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 3381,
+ "gen_seconds": 14.2,
+ "error": ""
+}

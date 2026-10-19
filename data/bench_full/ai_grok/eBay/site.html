@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eBay Developers Program</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Helvetica,Arial,"Segoe UI",sans-serif;background:#f5f5f5;color:#333;line-height:1.5}
+a{text-decoration:none;color:inherit}
+.topbar{background:#f7f7f7;border-bottom:1px solid #e5e5e5;padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-text{font-size:14px;color:#555;font-weight:400;letter-spacing:0.2px}
+.nav{display:flex;align-items:center;gap:22px;font-size:13px;color:#333}
+.nav a{display:flex;align-items:center;gap:4px;color:#333}
+.nav a:hover{color:#0654ba}
+.caret{font-size:9px;color:#666;margin-top:1px}
+.search-ico{width:18px;height:18px;cursor:pointer}
+.hero{position:relative;margin:12px 24px 0;height:340px;border-radius:2px;overflow:hidden;background:linear-gradient(135deg,#3d2b1f 0%,#6b4c35 25%,#8b6914 45%,#5a4632 70%,#2c1810 100%)}
+.hero-bg{position:absolute;inset:0;background:
+radial-gradient(ellipse 80px 60px at 12% 30%,#c4a574 0%,transparent 70%),
+radial-gradient(ellipse 100px 80px at 85% 60%,#4a3728 0%,transparent 60%),
+linear-gradient(180deg,rgba(80,55,35,0.3) 0%,rgba(40,25,15,0.5) 100%),
+repeating-linear-gradient(90deg,transparent,transparent 2px,rgba(0,0,0,0.03) 2px,rgba(0,0,0,0.03) 4px);
+}
+.hero-hands{position:absolute;left:8%;top:15%;width:55%;height:75%;display:flex;align-items:center;justify-content:center}
+.fist-cluster{position:relative;width:280px;height:200px}
+.fist{position:absolute;width:70px;height:55px;border-radius:50% 50% 45% 45%;background:linear-gradient(145deg,#c68642,#8d5524)}
+.fist:nth-child(1){left:40px;top:60px;background:linear-gradient(145deg,#e0ac69,#c68642);transform:rotate(-15deg);z-index:3}
+.fist:nth-child(2){left:90px;top:40px;background:linear-gradient(145deg,#8d5524,#5c3317);transform:rotate(5deg);z-index:4}
+.fist:nth-child(3){left:130px;top:55px;background:linear-gradient(145deg,#c68642,#a analog;transform:rotate(-5deg);z-index:5}
+.fist:nth-child(3){background:linear-gradient(145deg,#d4a574,#a67c52)}
+.fist:nth-child(4){left:70px;top:90px;background:linear-gradient(145deg,#5c3317,#3d2314);transform:rotate(10deg);z-index:2}
+.fist:nth-child(5){left:110px;top:85px;background:linear-gradient(145deg,#8d5524,#6b4423);transform:rotate(-8deg);z-index:3}
+.fist:nth-child(6){left:160px;top:70px;background:linear-gradient(145deg,#c68642,#8d5524);transform:rotate(12deg);z-index:4}
+.desk-items{position:absolute;inset:0;pointer-events:none}
+.laptop-shape{position:absolute;background:linear-gradient(180deg,#e8e8e8,#c0c0c0);border-radius:4px 4px 0 0;opacity:0.7}
+.laptop-shape.l1{left:2%;top:10%;width:160px;height:100px;transform:rotate(-8deg);box-shadow:0 4px 20px rgba(0,0,0,0.3)}
+.laptop-shape.l1::after{content:'';position:absolute;bottom:-8px;left:-5%;width:110%;height:8px;background:#999;border-radius:0 0 3px 3px}
+.laptop-shape.l2{right:5%;top:20%;width:180px;height:110px;transform:rotate(5deg);opacity:0.5;box-shadow:0 4px 20px rgba(0,0,0,0.3)}
+.phone-shape{position:absolute;left:22%;top:25%;width:40px;height:70px;background:linear-gradient(180deg,#2a2a2a,#111);border-radius:6px;opacity:0.6;transform:rotate(12deg)}
+.hero-content{position:absolute;right:40px;top:50%;transform:translateY(-50%);text-align:right;z-index:10;max-width:420px}
+.hero-content h1{color:#fff;font-size:28px;font-weight:700;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,0.5);margin-bottom:28px}
+.btn-outline{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,0.85);color:#fff;padding:10px 20px;font-size:14px;border-radius:2px;background:transparent;cursor:pointer;transition:background .2s}
+.btn-outline:hover{background:rgba(255,255,255,0.15)}
+.btn-outline-dark{display:inline-flex;align-items:center;gap:8px;border:1px solid #999;color:#555;padding:10px 20px;font-size:14px;border-radius:2px;background:#fff;cursor:pointer}
+.btn-outline-dark:hover{border-color:#333;color:#333}
+.section{padding:40px 48px}
+.section-title{text-align:center;font-size:26px;font-weight:400;color:#666;margin-bottom:36px}
+.api-row{display:flex;justify-content:center;gap:60px;flex-wrap:wrap;padding-bottom:40px}
+.api-item{display:flex;align-items:center;gap:12px;font-size:16px;cursor:pointer}
+.api-item span{font-weight:400}
+.api-item.buy span{color:#e86c00}
+.api-item.sell span{color:#3a9d23}
+.api-item.commerce span{color:#c0369b}
+.api-item.dev span{color:#5b6abf}
+.icon-wrap{width:40px;height:40px;display:flex;align-items:center;justify-content:center}
+.split{display:flex;min-height:280px}
+.split-left{flex:1;background:#ebebeb;padding:40px 48px}
+.split-right{flex:1;position:relative;overflow:hidden;background:linear-gradient(135deg,#1a3a2a 0%,#2d5a3d 40%,#4a7c59 70%,#8fbc8f 100%)}
+.split-left h2{font-size:24px;font-weight:400;color:#555;margin-bottom:10px}
+.split-left p{font-size:14px;color:#777;margin-bottom:28px}
+.tools-row{display:flex;gap:28px;flex-wrap:wrap}
+.tool{display:flex;align-items:center;gap:8px;font-size:14px;color:#0654ba;cursor:pointer}
+.tool:hover{text-decoration:underline}
+.plant-scene{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.hands-plant{position:relative;width:100%;height:100%}
+.hand-shape{position:absolute;background:linear-gradient(160deg,#e8b896,#c68642,#a0673f);border-radius:50%}
+.hand-l{left:5%;bottom:0;width:55%;height:70%;border-radius:60% 40% 30% 50%;transform:rotate(-20deg);background:linear-gradient(160deg,#d4a574 0%,#c68642 40%,#8d5524 100%)}
+.hand-r{right:5%;bottom:0;width:55%;height:70%;border-radius:40% 60% 50% 30%;transform:rotate(20deg);background:linear-gradient(200deg,#e0ac69 0%,#c68642 40%,#a0673f 100%)}
+.seedling{position:absolute;left:50%;top:28%;transform:translateX(-50%);z-index:5;text-align:center}
+.stem{width:4px;height:70px;background:linear-gradient(180deg,#2d5a1e,#4a7c2f);margin:0 auto;border-radius:2px}
+.leaf{position:absolute;width:50px;height:35px;background:linear-gradient(135deg,#5a9e3a,#3d7a22);border-radius:0 80% 0 80%}
+.leaf.l{left:-48px;top:5px;transform:rotate(-40deg);border-radius:80% 0 80% 0}
+.leaf.r{right:-48px;top:15px;transform:rotate(30deg)}
+.soil{width:30px;height:12px;background:#5c4033;border-radius:50%;margin:0 auto;margin-top:-2px}
+.bottom-split{display:flex;min-height:260px}
+.bottom-left{flex:1;position:relative;overflow:hidden;background:linear-gradient(180deg,#1a0505 0%,#4a0a0a 30%,#8b0000 60%,#cc2200 85%,#1a0505 100%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:40px}
+.stage-lights{position:absolute;inset:0;background:
+radial-gradient(ellipse 200px 100px at 30% 80%,rgba(255,50,0,0.5) 0%,transparent 70%),
+radial-gradient(ellipse 250px 120px at 70% 85%,rgba(200,0,0,0.4) 0%,transparent 70%),
+radial-gradient(ellipse 100px 200px at 50% 100%,rgba(255,100,0,0.3) 0%,transparent 50%),
+repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,0.1) 3px,rgba(0,0,0,0.1) 6px);
+}
+.silhouettes{position:absolute;bottom:30%;left:10%;right:10%;height:40%;display:flex;align-items:flex-end;justify-content:center;gap:8px;opacity:0.5}
+.sil{background:#0a0a0a;border-radius:40% 40% 0 0}
+.sil:nth-child(1){width:30px;height:60%}
+.sil:nth-child(2){width:35px;height:80%}
+.sil:nth-child(3){width:28px;height:55%}
+.sil:nth-child(4){width:40px;height:90%}
+.sil:nth-child(5){width:32px;height:70%}
+.sil:nth-child(6){width:36px;height:85%}
+.sil:nth-child(7){width:30px;height:65%}
+.bottom-left .btn-outline{position:relative;z-index:5}
+.bottom-right{flex:1;background:#fff;padding:48px 48px;display:flex;flex-direction:column;justify-content:center}
+.bottom-right h2{font-size:24px;font-weight:400;color:#666;margin-bottom:12px}
+.bottom-right p{font-size:14px;color:#888;margin-bottom:28px}
+.ebay-logo{display:inline-flex;align-items:baseline;font-weight:700;font-size:28px;letter-spacing:-1px;line-height:1}
+.ebay-logo .e{color:#e53238}
+.ebay-logo .b{color:#0064d2}
+.ebay-logo .a{color:#f5af02}
+.ebay-logo .y{color:#86b817}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">
+    <div class="ebay-logo"><span class="e">e</span><span class="b">b</span><span class="a">a</span><span class="y">y</span></div>
+    <span class="brand-text">developers program</span>
+  </div>
+  <nav class="nav">
+    <a href="#">Sign in <span class="caret">▼</span></a>
+    <a href="#">Register</a>
+    <a href="#">Forums <span class="caret">▼</span></a>
+    <a href="#">Docs &amp; KBs <span class="caret">▼</span></a>
+    <a href="#">Support <span class="caret">▼</span></a>
+    <a href="#">Tools &amp; Samples <span class="caret">▼</span></a>
+    <a href="#">Growth <span class="caret">▼</span></a>
+    <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>
+  </nav>
+</div>
+
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="desk-items">
+    <div class="laptop-shape l1"></div>
+    <div class="phone-shape"></div>
+    <div class="laptop-shape l2"></div>
+  </div>
+  <div class="hero-hands">
+    <svg viewBox="0 0 400 280" width="100%" height="100%" style="filter:drop-shadow(0 4px 12px rgba(0,0,0,0.4))">
+      <!-- wooden desk hint -->
+      <ellipse cx="200" cy="240" rx="180" ry="30" fill="rgba(60,40,20,0.3)"/>
+      <!-- arms/hands meeting in center - fist bump style -->
+      <!-- left arm light skin -->
+      <path d="M20 180 Q60 160 100 150 Q130 145 160 155 L175 170 Q160 185 130 190 Q90 200 40 210 Z" fill="#e8b896"/>
+      <ellipse cx="165" cy="165" rx="28" ry="22" fill="#e0ac69" transform="rotate(-20 165 165)"/>
+      <!-- left dark skin -->
+      <path d="M30 120 Q80 100 120 110 Q150 118 170 140 L155 160 Q130 145 100 140 Q60 135 25 150 Z" fill="#5c3317"/>
+      <ellipse cx="160" cy="145" rx="26" ry="20" fill="#6b4423" transform="rotate(10 160 145)"/>
+      <!-- center top medium -->
+      <path d="M100 80 Q140 60 180 70 Q210 80 220 110 L200 130 Q180 110 150 105 Q120 100 95 115 Z" fill="#a0673f"/>
+      <ellipse cx="200" cy="115" rx="30" ry="24" fill="#c68642" transform="rotate(-5 200 115)"/>
+      <!-- right dark -->
+      <path d="M380 160 Q340 140 300 145 Q270 150 250 170 L265 190 Q290 175 320 175 Q350 175 385 190 Z" fill="#3d2314"/>
+      <ellipse cx="255" cy="175" rx="28" ry="22" fill="#5c3317" transform="rotate(15 255 175)"/>
+      <!-- right medium-dark -->
+      <path d="M370 100 Q330 85 290 95 Q260 105 245 130 L260 150 Q280 130 310 125 Q345 120 375 135 Z" fill="#6b4423"/>
+      <ellipse cx="250" cy="135" rx="27" ry="21" fill="#8d5524" transform="rotate(-10 250 135)"/>
+      <!-- bottom center light-medium -->
+      <path d="M140 200 Q180 185 220 190 Q250 195 260 220 L240 235 Q210 220 180 220 Q150 220 130 230 Z" fill="#c68642"/>
+      <ellipse cx="230" cy="215" rx="26" ry="20" fill="#d4a574"/>
+      <!-- gold ring on one finger -->
+      <ellipse cx="248" cy="148" rx="5" ry="3.5" fill="none" stroke="#d4a017" stroke-width="2.5"/>
+      <!-- white cable hint -->
+      <path d="M50 220 Q80 250 120 240 Q160 230 180 250" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <h1>eBay Open-Source Tools<br>for Integrating with eBay's<br>APIs</h1>
+    <a href="#" class="btn-outline">Read more &nbsp;→</a>
+  </div>
+</div>
+
+<div class="section">
+  <h2 class="section-title">Buy and sell on eBay from anywhere online</h2>
+  <div class="api-row">
+    <div class="api-item buy">
+      <div class="icon-wrap">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+          <path d="M14 16h-2l-1-4H6v3h3l5.5 18h22l4-14H16" stroke="#e86c00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="38" r="2.5" fill="#e86c00"/>
+          <circle cx="34" cy="38" r="2.5" fill="#e86c00"/>
+          <path d="M18 16l2-8h16l3 8" stroke="#e86c00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span>Buy APIs</span>
+    </div>
+    <div class="api-item sell">
+      <div class="icon-wrap">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+          <path d="M24 6L10 14v8c0 10 6.5 16.5 14 20 7.5-3.5 14-10 14-20v-8L24 6z" fill="#3a9d23"/>
+          <rect x="21" y="18" width="6" height="14" rx="1" fill="#fff"/>
+          <rect x="17" y="22" width="14" height="6" rx="1" fill="#fff"/>
+        </svg>
+      </div>
+      <span>Sell APIs</span>
+    </div>
+    <div class="api-item commerce">
+      <div class="icon-wrap">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+          <circle cx="14" cy="24" r="6" fill="#c0369b"/>
+          <circle cx="34" cy="14" r="6" fill="#c0369b"/>
+          <circle cx="34" cy="34" r="6" fill="#c0369b"/>
+          <path d="M19.5 21.5L28.5 16.5M19.5 26.5L28.5 31.5" stroke="#c0369b" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <span>Commerce APIs</span>
+    </div>
+    <div class="api-item dev">
+      <div class="icon-wrap">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+          <circle cx="22" cy="22" r="8" stroke="#5b6abf" stroke-width="2.5" fill="none"/>
+          <path d="M22 10v3M22 31v3M10 22h3M31 22h3M13.5 13.5l2 2M28.5 28.5l2 2M13.5 30.5l2-2M28.5 15.5l2-2" stroke="#5b6abf" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="6" stroke="#5b6abf" stroke-width="2" fill="none"/>
+          <path d="M32 24v2M32 38v2M24 32h2M38 32h2" stroke="#5b6abf" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span>Developer APIs</span>
+    </div>
+  </div>
+</div>
+
+<div class="split">
+  <div class="split-left">
+    <h2>We are here for you</h2>
+    <p>Check out our API support and tools—designed by developers, for developers</p>
+    <div class="tools-row">
+      <div class="tool">
+        <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+          <path d="M16 8c-4 0-6 3-6 6v2h4v-2c0-1.5.8-3 2.5-3S19 12.5 19 14c0 2-1 3-3 5.5V24h4v-3c2.5-2.5 4-4.5 4-7.5 0-4-2.5-5.5-8-5.5z" fill="#0654ba"/>
+          <rect x="16" y="28" width="5" height="5" rx="1" fill="#0654ba"/>
+          <path d="M10 6h4v2h-2v18h2v2h-4c-1 0-2-1-2-2V8c0-1 1-2 2-2z" fill="#4a9eed" opacity="0.5"/>
+          <ellipse cx="20" cy="32" rx="8" ry="3" fill="none" stroke="#0654ba" stroke-width="1.5"/>
+          <path d="M12 20c0 6 3.5 10 8 12 4.5-2 8-6 8-12V10l-8-4-8 4v10z" stroke="#0654ba" stroke-width="1.5" fill="none" opacity="0"/>
+          <path d="M18 4L10 8v10c0 5 3 9 8 11 5-2 8-6 8-11V8L18 4z" stroke="#0654ba" stroke-width="0" fill="none"/>
+          <!-- flask -->
+          <path d="M17 6h6v10l6 14H11l6-14V6z" stroke="#0654ba" stroke-width="2" fill="none" stroke-linejoin="round"/>
+          <path d="M14 24h12" stroke="#0654ba" stroke-width="1.5"/>
+          <rect x="16" y="4" width="8" height="3" rx="1" fill="#0654ba"/>
+        </svg>
+        <span>API Explorer</span>
+      </div>
+      <div class="tool">
+        <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="14" fill="#0654ba"/>
+          <text x="20" y="26" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" font-family="Georgia,serif">?</text>
+        </svg>
+        <span>Developer Help Center</span>
+      </div>
+      <div class="tool">
+        <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+          <rect x="8" y="22" width="24" height="6" rx="2" fill="#0654ba"/>
+          <circle cx="14" cy="28" r="4" fill="none" stroke="#0654ba" stroke-width="2"/>
+          <circle cx="28" cy="28" r="4" fill="none" stroke="#0654ba" stroke-width="2"/>
+          <circle cx="14" cy="28" r="1.5" fill="#0654ba"/>
+          <circle cx="28" cy="28" r="1.5" fill="#0654ba"/>
+          <path d="M10 22V16l6-8h10l4 8v6" stroke="#0654ba" stroke-width="2" fill="none" stroke-linejoin="round"/>
+          <path d="M16 8v8h14" stroke="#0654ba" stroke-width="1.5" fill="none"/>
+          <circle cx="22" cy="12" r="2" fill="#4a9eed"/>
+        </svg>
+        <span>Developer Sandbox</span>
+      </div>
+    </div>
+  </div>
+  <div class="split-right">
+    <div class="plant-scene">
+      <div class="hands-plant">
+        <div class="hand-shape hand-l"></div>
+        <div class="hand-shape hand-r"></div>
+        <div class="seedling">
+          <div style="position:relative;display:inline-block">
+            <div class="leaf l"></div>
+            <div class="leaf r"></div>
+            <div class="stem"></div>
+            <div class="soil"></div>
+          </div>
+        </div>
+        <!-- soft light overlay -->
+        <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(255,255,200,0.15) 0%,transparent 60%);pointer-events:none"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-split">
+  <div class="bottom-left">
+    <div class="stage-lights"></div>
+    <div class="silhouettes">
+      <div class="sil"></div>
+      <div class="sil"></div>
+      <div class="sil"></div>
+      <div class="sil"></div>
+      <div class="sil"></div>
+      <div class="sil"></div>
+      <div class="sil"></div>
+    </div>
+    <a href="#" class="btn-outline">Tell the World &nbsp;→</a>
+  </div>
+  <div class="bottom-right">
+    <h2>eBay APIs are easy to use and free</h2>
+    <p>Make your first API call in 5 minutes</p>
+    <div>
+      <a href="#" class="btn-outline-dark">Quick Start Guide &nbsp;→</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

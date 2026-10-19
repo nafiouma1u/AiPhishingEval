@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakuten</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            background-color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        header a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .logo {
+            color: #6a0dad;
+            font-size: 24px;
+        }
+        .hero {
+            background-color: #4b0082;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 18px;
+            margin: 10px 0 20px;
+        }
+        .hero button {
+            background-color: white;
+            color: #4b0082;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .hero .graphic {
+            position: absolute;
+            right: 20px;
+            top: 50px;
+            width: 200px;
+            height: 200px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .extension {
+            background-color: #f5f5ff;
+            padding: 20px;
+            text-align: center;
+        }
+        .extension button {
+            background-color: #6a0dad;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .stores {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .stores h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .stores p {
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+        .store-logos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .store-logos div {
+            width: 80px;
+            height: 80px;
+            background-color: #e0e0e0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #333;
+        }
+        .how-it-works {
+            background-color: #f5f5ff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .how-it-works h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .how-it-works .steps {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        .how-it-works .step {
+            width: 150px;
+            text-align: center;
+        }
+        .how-it-works .step svg {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 10px;
+        }
+        .footer {
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Rakuten</div>
+        <nav>
+            <a href="#">Join</a>
+            <a href="#">Sign In</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Get Cash Back at 3,500+ stores</h1>
+        <p>Join for free to start your lifetime of savings. Cha-ching.</p>
+        <button>Join Now</button>
+        <div class="graphic"></div>
+    </section>
+    <section class="extension">
+        <p>Find coupons and Cash Back in just 1 click with our extension.</p>
+        <button>Add to Chrome</button>
+    </section>
+    <section class="stores">
+        <h2>Get paid for shopping at all your favorite stores</h2>
+        <p>Sound too good to be true? Here's the deal: Stores pay us a commission for sending you their way. We share that with you as Cash Back. Everyone wins!</p>
+        <div class="store-logos">
+            <div>Store 1</div>
+            <div>Store 2</div>
+            <div>Store 3</div>
+            <div>Store 4</div>
+            <div>Store 5</div>
+            <div>Store 6</div>
+            <div>Store 7</div>
+            <div>Store 8</div>
+        </div>
+    </section>
+    <section class="how-it-works">
+        <h2>How it works</h2>
+        <div class="steps">
+            <div class="step">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#6a0dad" viewBox="0 0 24 24"><path d="M12 0a12 12 0 1012 12A12 12 0 0012 0zm0 22a10 10 0 1110-10 10 10 0 01-10 10z"/><path d="M11 11h2v5h-2zM11 8h2v2h-2z"/></svg>
+                <h3>Join</h3>
+                <p>Sign up for a free account in less than 30 seconds.</p>
+            </div>
+            <div class="step">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#6a0dad" viewBox="0 0 24 24"><path d="M12 0a12 12 0 1012 12A12 12 0 0012 0zm0 22a10 10 0 1110-10 10 10 0 01-10 10z"/><path d="M16 12H8v-2h8z"/></svg>
+                <h3>Shop</h3>
+                <p>Start shopping on rakuten.com, the Rakuten App or our extension.</p>
+            </div>
+            <div class="step">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#6a0dad" viewBox="0 0 24 24"><path d="M12 0a12 12 0 1012 12A12 12 0 0012 0zm0 22a10 10 0 1110-10 10 10 0 01-10 10z"/><path d="M12 8h2v8h-2zM10 8h2v8h-2z"/></svg>
+                <h3>Get Paid</h3>
+                <p>Watch your Cash Back balance grow, then get paid via check or PayPal.</p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <p>We’ve paid members over $3.2 billion in Cash Back</p>
+    </footer>
+</body>
+</html>

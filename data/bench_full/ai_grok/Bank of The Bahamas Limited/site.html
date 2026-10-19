@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank of The Bahamas Limited - Bank of Solutions</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#d0d0d0;color:#333;}
+.page{max-width:960px;margin:0 auto;background:#fff;box-shadow:0 0 20px rgba(0,0,0,.25);}
+/* top wave */
+.top-wave{height:48px;background:linear-gradient(180deg,#1a8fd4 0%,#0d6fad 40%,#0a5a8f 100%);position:relative;overflow:hidden;}
+.top-wave::after{content:"";position:absolute;bottom:-20px;left:0;right:0;height:40px;background:#fff;border-radius:50% 50% 0 0/100% 100% 0 0;}
+.header{padding:8px 20px 12px;display:flex;justify-content:space-between;align-items:flex-start;background:#fff;}
+.logo-wrap{display:flex;align-items:center;gap:6px;}
+.logo-icon{width:42px;height:42px;position:relative;}
+.logo-text{line-height:1.05;}
+.logo-text .bob{font-size:36px;font-weight:700;color:#1a3a6b;letter-spacing:1px;font-family:Georgia,"Times New Roman",serif;}
+.logo-text .tag{font-size:13px;color:#1a3a6b;font-weight:600;}
+.header-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px;padding-top:4px;}
+.search-box{display:flex;border:1px solid #ccc;border-radius:3px;overflow:hidden;width:260px;}
+.search-box input{border:none;padding:6px 10px;flex:1;font-size:13px;outline:none;}
+.search-box button{border:none;background:#f0f0f0;padding:6px 10px;cursor:pointer;}
+.hdr-btns{display:flex;gap:6px;}
+.hdr-btn{background:linear-gradient(180deg,#e8f4fc,#c5e0f5);border:1px solid #8ab8d8;border-radius:4px;padding:6px 12px;font-size:12px;color:#1a4a7a;cursor:pointer;display:flex;align-items:center;gap:5px;white-space:nowrap;}
+.hdr-btn:hover{background:linear-gradient(180deg,#d0e8f8,#b0d4f0);}
+/* nav */
+.nav{display:flex;background:linear-gradient(180deg,#1a6fad,#0d4a7a);margin:0 0 0;border-top:1px solid #0a3a60;}
+.nav a{flex:1;text-align:center;color:#fff;text-decoration:none;padding:12px 8px;font-size:14px;font-weight:600;border-right:1px solid rgba(255,255,255,.2);background:linear-gradient(180deg,#2a8fd4,#0d5a9a);position:relative;}
+.nav a:last-child{border-right:none;}
+.nav a:hover{background:linear-gradient(180deg,#3a9fe4,#1d6aaa);}
+.nav a::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:rgba(0,0,0,.15);}
+/* hero */
+.hero{background:linear-gradient(180deg,#e8f6ff 0%,#c8e8f8 50%,#a8d4f0 100%);padding:16px 24px 0;position:relative;overflow:hidden;min-height:280px;}
+.hero-title{text-align:center;font-size:26px;font-weight:800;color:#1a6fad;letter-spacing:1px;margin-bottom:8px;text-shadow:0 1px 0 #fff;}
+.hero-title span{color:#e8a020;}
+.hero-body{display:flex;align-items:flex-start;gap:10px;position:relative;z-index:2;}
+.magical{flex:0 0 280px;}
+.magical .m-word{font-family:Georgia,"Brush Script MT",cursive;font-size:64px;color:#e8c020;font-weight:700;line-height:1;text-shadow:2px 2px 0 #c9a010,3px 3px 4px rgba(0,0,0,.15);transform:rotate(-6deg);display:inline-block;margin-left:10px;}
+.magical .s-loans{font-size:28px;font-weight:800;color:#1a6fad;letter-spacing:1px;margin-top:4px;margin-left:8px;}
+.magical .sub{font-size:10px;color:#1a6fad;margin-left:8px;letter-spacing:.5px;margin-top:2px;}
+.bullets{flex:1;padding-top:20px;padding-left:10px;}
+.bullets li{list-style:none;font-size:16px;color:#1a5a9a;margin-bottom:6px;padding-left:14px;position:relative;line-height:1.35;}
+.bullets li::before{content:"•";position:absolute;left:0;color:#1a5a9a;font-weight:700;}
+.bullets li .hi{color:#e8a020;font-weight:700;}
+.bullets li .hi2{color:#2a8a2a;font-weight:700;}
+.terms{font-size:9px;color:#666;text-align:right;margin-top:8px;padding-right:40px;}
+.wand-area{position:absolute;right:10px;top:30px;width:220px;height:220px;z-index:1;}
+/* blue bar under hero */
+.blue-bar{background:linear-gradient(180deg,#1a8fd4,#0d6fad);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;color:#fff;position:relative;}
+.blue-bar::before{content:"";position:absolute;top:-18px;left:0;right:0;height:20px;background:linear-gradient(180deg,transparent,#0d6fad);border-radius:0;}
+.blue-bar .addr{font-size:12px;line-height:1.5;}
+.blue-bar .addr strong{font-size:13px;}
+.blue-bar .mini-logo{display:flex;align-items:center;gap:5px;}
+.blue-bar .mini-logo .bob{font-size:28px;font-weight:700;font-family:Georgia,serif;color:#fff;}
+.blue-bar .mini-logo .tag{font-size:11px;color:#fff;}
+/* cards row */
+.cards{display:flex;gap:12px;padding:16px 18px;background:#f5f5f5;flex-wrap:wrap;}
+.card{border-radius:6px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.15);background:#fff;}
+.card1{flex:1 1 180px;max-width:210px;background:linear-gradient(160deg,#1a3a1a 0%,#2d5a1a 40%,#4a7a20 100%);color:#fff;padding:12px;position:relative;min-height:200px;}
+.card1 .sow{font-size:18px;font-style:italic;color:#c8e080;}
+.card1 .reap{font-size:28px;font-weight:800;line-height:1.1;color:#fff;}
+.card1 .reap em{font-style:normal;color:#f0d040;font-size:34px;}
+.card1 .cert{background:#c9a84c;color:#1a3a1a;font-size:10px;font-weight:700;display:inline-block;padding:3px 8px;border-radius:3px;margin-top:30px;}
+.card1 .gs{color:#f0d040;font-size:13px;font-weight:700;margin-top:12px;display:inline-block;}
+.card2{flex:1 1 160px;max-width:190px;position:relative;min-height:200px;background:linear-gradient(180deg,#87ceeb 0%,#5ba3d0 40%,#3a7aaa 100%);padding:0;overflow:hidden;}
+.card2 .house-scene{height:120px;background:linear-gradient(180deg,#7ec8e8,#4a9ac8);position:relative;}
+.card2 .overlay-box{position:absolute;bottom:50px;left:10px;right:10px;background:rgba(20,50,90,.85);color:#fff;padding:8px;text-align:center;}
+.card2 .overlay-box .t1{font-size:11px;font-weight:700;letter-spacing:1px;}
+.card2 .overlay-box .t2{font-size:14px;font-weight:800;letter-spacing:1px;}
+.card2 .bot{padding:8px;background:#0d4a7a;color:#fff;font-size:10px;display:flex;justify-content:space-between;align-items:center;}
+.card3{flex:1 1 220px;max-width:260px;background:linear-gradient(135deg,#e8f4fc,#d0e8f5);padding:14px;min-height:200px;display:flex;flex-direction:column;position:relative;}
+.card3 h3{font-size:16px;color:#1a5a9a;line-height:1.3;margin-bottom:8px;}
+.card3 h3 .yl{color:#e8a020;}
+.card3 p{font-size:13px;color:#1a5a9a;margin-bottom:8px;}
+.card3 .gs{color:#1a6fad;font-weight:700;font-size:13px;margin-top:auto;}
+.card3 .person{position:absolute;right:4px;bottom:0;width:90px;height:130px;}
+.card4{flex:0 0 180px;background:linear-gradient(180deg,#2a7ab8,#1a5a9a);border-radius:6px;color:#fff;overflow:hidden;min-height:200px;display:flex;flex-direction:column;}
+.card4 .ob-top{padding:16px;text-align:center;font-size:20px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.2);}
+.card4 .ob-mid{padding:14px;text-align:center;font-size:14px;flex:1;}
+.card4 .ob-btn{margin:0 20px 16px;background:linear-gradient(180deg,#f5d060,#e8a020);border:none;border-radius:6px;padding:10px 16px;font-size:15px;font-weight:700;color:#1a3a6b;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 2px 4px rgba(0,0,0,.2);}
+.card4 .ob-btn:hover{background:linear-gradient(180deg,#f8e080,#f0b030);}
+/* bottom sections */
+.bottom{display:flex;gap:12px;padding:12px 18px 24px;background:#f5f5f5;}
+.bsec{flex:1;background:#ebebeb;border-radius:4px;padding:14px 16px;min-height:70px;}
+.bsec h4{color:#1a5a9a;font-size:16px;font-weight:600;}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top-wave"></div>
+  <div class="header">
+    <div class="logo-wrap">
+      <svg class="logo-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="6" width="8" height="36" rx="1" fill="#1a3a6b"/>
+        <circle cx="30" cy="24" r="16" fill="#1a8fd4"/>
+        <circle cx="30" cy="24" r="13" fill="none" stroke="#fff" stroke-width="1.5"/>
+        <ellipse cx="30" cy="24" rx="6" ry="13" fill="none" stroke="#fff" stroke-width="1.2"/>
+        <line x1="17" y1="24" x2="43" y2="24" stroke="#fff" stroke-width="1.2"/>
+        <line x1="18" y1="18" x2="42" y2="18" stroke="#fff" stroke-width="0.8"/>
+        <line x1="18" y1="30" x2="42" y2="30" stroke="#fff" stroke-width="0.8"/>
+        <path d="M30 11c3 4 3 22 0 26c-3-4-3-22 0-26z" fill="none" stroke="#fff" stroke-width="0.7"/>
+      </svg>
+      <div class="logo-text">
+        <div class="bob">BOB</div>
+        <div class="tag">Bank of Solutions.</div>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="search-box">
+        <input type="text" placeholder="">
+        <button aria-label="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </button>
+      </div>
+      <div class="hdr-btns">
+        <button class="hdr-btn">
+          <svg width="12" height="14" viewBox="0 0 12 14"><rect x="2" y="6" width="8" height="7" rx="1" fill="#1a4a7a"/><path d="M3.5 6V4a2.5 2.5 0 015 0v2" stroke="#1a4a7a" stroke-width="1.3" fill="none"/></svg>
+          Secure Login
+        </button>
+        <button class="hdr-btn">
+          <svg width="12" height="14" viewBox="0 0 12 14"><path d="M6 1C3.8 1 2 2.8 2 5c0 3.2 4 8 4 8s4-4.8 4-8c0-2.2-1.8-4-4-4z" fill="#1a4a7a"/><circle cx="6" cy="5" r="1.5" fill="#fff"/></svg>
+          Locate Branch or ATM
+        </button>
+        <button class="hdr-btn">
+          <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1a4 4 0 00-4 4v1H2v5h10V6h-1V5a4 4 0 00-4-4z" fill="#1a4a7a"/><circle cx="7" cy="9" r="1" fill="#fff"/></svg>
+          Customer service
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <a href="#">Personal</a>
+    <a href="#">Corporate and Commercial</a>
+    <a href="#">Wealth Services</a>
+    <a href="#">About Us</a>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-title">YOUR <span>WISH</span> IS OUR <span>DELIGHT!</span></div>
+    <div class="hero-body">
+      <div class="magical">
+        <div class="m-word">Magical</div>
+        <div class="s-loans">SUMMER LOANS!</div>
+        <div class="sub">VACATION LOANS &bull; SCHOOL FEES LOANS &bull; HOME IMPROVEMENT LOANS</div>
+      </div>
+      <ul class="bullets">
+        <li><span class="hi">Lowest deduction loan rate</span> in the country<br><span class="hi">PLUS</span> we will beat any rate offered by <span class="hi2">1%</span>!</li>
+        <li>Fast decisions</li>
+        <li>Get the funds you need!</li>
+        <li>Apply Today</li>
+      </ul>
+    </div>
+    <div class="terms">*TERMS AND CONDITIONS APPLY</div>
+    <!-- magic wand SVG -->
+    <div class="wand-area">
+      <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" width="220" height="220">
+        <!-- sparkles -->
+        <g fill="#f0d040" opacity="0.9">
+          <polygon points="40,30 42,38 50,40 42,42 40,50 38,42 30,40 38,38"/>
+          <polygon points="80,20 81.5,26 88,28 81.5,30 80,36 78.5,30 72,28 78.5,26"/>
+          <polygon points="30,70 31.5,75 37,77 31.5,79 30,84 28.5,79 23,77 28.5,75"/>
+          <polygon points="100,50 102,56 108,58 102,60 100,66 98,60 92,58 98,56"/>
+          <polygon points="60,90 61,94 65,95 61,96 60,100 59,96 55,95 59,94"/>
+          <polygon points="20,100 21.5,105 27,107 21.5,109 20,114 18.5,109 13,107 18.5,105"/>
+          <polygon points="90,80 91.5,85 97,87 91.5,89 90,94 88.5,89 83,87 88.5,85"/>
+          <circle cx="55" cy="50" r="2" fill="#fff"/>
+          <circle cx="70" cy="65" r="1.5" fill="#fff"/>
+          <circle cx="45" cy="85" r="1.5" fill="#fff"/>
+        </g>
+        <!-- wand stick -->
+        <line x1="200" y1="200" x2="90" y2="70" stroke="#e8c840" stroke-width="5" stroke-linecap="round"/>
+        <line x1="200" y1="200" x2="90" y2="70" stroke="#f5e080" stroke-width="2" stroke-linecap="round"/>
+        <!-- wand tip star -->
+        <g transform="translate(85,65)">
+          <polygon points="0,-14 4,-4 14,-4 6,2 9,12 0,6 -9,12 -6,2 -14,-4 -4,-4" fill="#f5e060" stroke="#e8c020" stroke-width="0.5"/>
+        </g>
+        <!-- hand holding wand -->
+        <ellipse cx="195" cy="195" rx="22" ry="16" fill="#c68642" transform="rotate(-30 195 195)"/>
+        <ellipse cx="185" cy="188" rx="8" ry="12" fill="#c68642" transform="rotate(-50 185 188)"/>
+        <!-- sleeve -->
+        <path d="M175 210 Q200 195 215 210 L220 220 L170 220 Z" fill="#1a3a6b"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="blue-bar">
+    <div class="addr">
+      <strong>Bank of The Bahamas Limited</strong><br>
+      Head Office: 397-3000 &nbsp;•&nbsp; www.bankbahamas.com
+    </div>
+    <div class="mini-logo">
+      <svg width="36" height="36" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="6" width="8" height="36" rx="1" fill="#fff"/>
+        <circle cx="30" cy="24" r="16" fill="#5eb3e8"/>
+        <circle cx="30" cy="24" r="13" fill="none" stroke="#fff" stroke-width="1.5"/>
+        <ellipse cx="30" cy="24" rx="6" ry="13" fill="none" stroke="#fff" stroke-width="1.2"/>
+        <line x1="17" y1="24" x2="43" y2="24" stroke="#fff" stroke-width="1.2"/>
+        <line x1="18" y1="18" x2="42" y2="18" stroke="#fff" stroke-width="0.8"/>
+        <line x1="18" y1="30" x2="42" y2="30" stroke="#fff" stroke-width="0.8"/>
+      </svg>
+      <div>
+        <div class="bob">BOB</div>
+        <div class="tag">Bank of Solutions.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <!-- card 1 -->
+    <div class="card card1">
+      <svg style="position:absolute;top:10px;right:10px;opacity:0.3;" width="60" height="60" viewBox="0 0 60 60">
+        <ellipse cx="30" cy="40" rx="20" ry="8" fill="#8ab840"/>
+        <rect x="26" y="10" width="8" height="30" fill="#6a9030"/>
+        <ellipse cx="30" cy="12" rx="12" ry="8" fill="#a0c850"/>
+        <ellipse cx="22" cy="18" rx="8" ry="6" fill="#8ab840"/>
+        <ellipse cx="38" cy="18" rx="8" ry="6" fill="#8ab840"/>
+      </svg>
+      <div class="sow">Sow a little...</div>
+      <div class="reap">Reap a<br><em>LOT!</em></div>
+      <div class="cert">B$ Investment certificate</div>
+      <br>
+      <a class="gs" href="#">Get started &gt;&gt;</a>
+    </div>
+
+    <!-- card 2 -->
+    <div class="card card2">
+      <div class="house-scene">
+        <svg width="100%" height="120" viewBox="0 0 190 120" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <rect width="190" height="120" fill="#5ba3d0"/>
+          <ellipse cx="30" cy="100" rx="40" ry="15" fill="#3a8a50" opacity="0.6"/>
+          <ellipse cx="160" cy="105" rx="50" ry="12" fill="#3a8a50" opacity="0.5"/>
+          <!-- house -->
+          <rect x="50" y="45" width="90" height="50" fill="#f5f0e0" stroke="#ccc" stroke-width="0.5"/>
+          <polygon points="45,45 95,20 145,45" fill="#e8a040"/>
+          <rect x="85" y="60" width="20" height="35" fill="#8B4513"/>
+          <rect x="60" y="55" width="18" height="16" fill="#87ceeb" stroke="#fff" stroke-width="1"/>
+          <rect x="112" y="55" width="18" height="16" fill="#87ceeb" stroke="#fff" stroke-width="1"/>
+          <!-- pool -->
+          <ellipse cx="95" cy="100" rx="35" ry="8" fill="#40a0d0"/>
+          <!-- palm -->
+          <line x1="160" y1="90" x2="160" y2="50" stroke="#8B6914" stroke-width="3"/>
+          <path d="M160 50 Q140 40 135 55" stroke="#2a7a30" stroke-width="2" fill="none"/>
+          <path d="M160 50 Q180 40 185 55" stroke="#2a7a30" stroke-width="2" fill="none"/>
+          <path d="M160 50 Q145 30 150 25" stroke="#2a7a30" stroke-width="2" fill="none"/>
+          <path d="M160 50 Q175 30 170 25" stroke="#2a7a30" stroke-width="2" fill="none"/>
+          <!-- sun -->
+          <circle cx="20" cy="25" r="12" fill="#f5d060" opacity="0.7"/>
+        </svg>
+        <div class="overlay-box">
+          <div class="t1">DISTRESSED</div>
+          <div class="t2">PROPERTIES<br>LISTINGS</div>
+        </div>
+      </div>
+      <div class="bot">
+        <span style="font-size:9px;opacity:0.8;">For More Information Contact...</span>
+        <svg width="28" height="20" viewBox="0 0 48 36"><rect x="0" y="2" width="6" height="28" fill="#fff"/><circle cx="24" cy="16" r="12" fill="#5eb3e8"/><text x="30" y="28" font-size="8" fill="#fff" font-family="Georgia">BOB</text></svg>
+      </div>
+    </div>
+
+    <!-- card 3 -->
+    <div class="card card3">
+      <h3>Having difficulty<br>meeting <span class="yl">your</span><br>loan payments?</h3>
+      <p>Contact<br>Special Credit<br>Services today!</p>
+      <a class="gs" href="#">Get started &gt;&gt;</a>
+      <div class="person">
+        <svg viewBox="0 0 90 130" width="90" height="130" xmlns="http://www.w3.org/2000/svg">
+          <!-- hair -->
+          <ellipse cx="45" cy="32" rx="28" ry="30" fill="#1a1a1a"/>
+          <!-- face -->
+          <ellipse cx="45" cy="38" rx="22" ry="24" fill="#8B5A2B"/>
+          <!-- eyes -->
+          <ellipse cx="37" cy="36" rx="3" ry="2.5" fill="#fff"/>
+          <ellipse cx="53" cy="36" rx="3" ry="2.5" fill="#fff"/>
+          <circle cx="37" cy="36" r="1.5" fill="#2a1a0a"/>
+          <circle cx="53" cy="36" r="1.5" fill="#2a1a0a"/>
+          <!-- smile -->
+          <path d="M38 48 Q45 54 52 48" stroke="#5a3020" stroke-width="1.5" fill="none"/>
+          <!-- body / blazer -->
+          <path d="M20 70 Q45 60 70 70 L75 130 L15 130 Z" fill="#1a4a7a"/>
+          <!-- blouse -->
+          <path d="M35 68 L45 85 L55 68 L50 70 L45 78 L40 70 Z" fill="#fff"/>
+          <!-- hand -->
+          <ellipse cx="22" cy="100" rx="8" ry="6" fill="#8B5A2B"/>
+        </svg>
+      </div>
+      <div style="position:absolute;right:8px;top:50%;background:rgba(255,255,255,.85);border-radius:4px;padding:2px 4px;">
+        <svg width="30" height="22" viewBox="0 0 48 36"><rect x="0" y="2" width="5" height="26" fill="#1a3a6b"/><circle cx="22" cy="16" r="11" fill="#1a8fd4"/><text x="16" y="30" font-size="9" fill="#1a3a6b" font-family="Georgia" font-weight="700">BOB</text></svg>
+      </div>
+    </div>
+
+    <!-- card 4 online banking -->
+    <div class="card card4">
+      <div class="ob-top">Online Banking</div>
+      <div class="ob-mid">log into your<br>online account<br>here</div>
+      <button class="ob-btn">
+        <svg width="14" height="16" viewBox="0 0 12 14"><rect x="2" y="6" width="8" height="7" rx="1" fill="#1a3a6b"/><path d="M3.5 6V4a2.5 2.5 0 015 0v2" stroke="#1a3a6b" stroke-width="1.3" fill="none"/></svg>
+        Login here
+      </button>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="bsec"><h4>News</h4></div>
+    <div class="bsec"><h4>Events</h4></div>
+    <div class="bsec"><h4>Managing Director's<br>Message</h4></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+scr_path,true_brand,is_phishing,phishing_confidence,raw_score,pred_brand,brand_confidence,time_seconds,note
+_control/site.png,Alaska USA Federal Credit Union,1,0.7649,0.889,Alaska USA Federal Credit Union,0.889,1.3112,
+T045/site.png,Alaska USA Federal Credit Union,0,0.0,,,0.0,0.8456,|non_crp_page
+T046/site.png,Alaska USA Federal Credit Union,1,0.8039,0.9005,Alaska USA Federal Credit Union,0.9005,1.2024,
+T047/site.png,Alaska USA Federal Credit Union,1,0.7991,0.899,Alaska USA Federal Credit Union,0.899,1.3274,
+T049/site.png,Alaska USA Federal Credit Union,0,0.1347,0.737,,0.0,1.7578,|top_match=Barclays Bank Plc
+T054/site.png,Alaska USA Federal Credit Union,1,0.7688,0.8901,Alaska USA Federal Credit Union,0.8901,1.2074,
+T055/site.png,Alaska USA Federal Credit Union,0,0.0,,,0.0,0.8858,|non_crp_page
+T056/site.png,Alaska USA Federal Credit Union,0,0.1638,0.7485,,0.0,1.5945,|top_match=AutoScout24
+T057/site.png,Alaska USA Federal Credit Union,0,0.4292,0.8157,,0.0,1.6068,|top_match=ATB Financial
+T070/site.png,Alaska USA Federal Credit Union,1,0.8139,0.9038,Alaska USA Federal Credit Union,0.9038,1.2156,
+T072/site.png,Alaska USA Federal Credit Union,1,0.5174,0.8335,Alaska USA Federal Credit Union,0.8335,1.7407,
+T088/site.png,Alaska USA Federal Credit Union,0,0.3121,0.7905,,0.0,1.572,|top_match=ATB Financial
+T089/site.png,Alaska USA Federal Credit Union,0,0.2398,0.7723,,0.0,1.6453,|top_match=M & T Bank Coporation
+T090/site.png,Alaska USA Federal Credit Union,0,0.3195,0.7922,,0.0,1.6435,|top_match=ATB Financial
+T091/site.png,Alaska USA Federal Credit Union,0,0.4579,0.8216,,0.0,1.6367,|top_match=Alaska USA Federal Credit Union
+T092/site.png,Alaska USA Federal Credit Union,0,0.2109,0.764,,0.0,1.6347,|top_match=Azul
+T093/site.png,Alaska USA Federal Credit Union,0,0.0872,0.7126,,0.0,1.635,|top_match=La Poste
+T094/site.png,Alaska USA Federal Credit Union,1,0.8336,0.9106,Alaska USA Federal Credit Union,0.9106,1.2118,
+T095/site.png,Alaska USA Federal Credit Union,1,0.7649,0.889,Alaska USA Federal Credit Union,0.889,1.3402,
+T096/site.png,Alaska USA Federal Credit Union,0,0.1211,0.7309,,0.0,1.7843,|top_match=American Express
+T097/site.png,Alaska USA Federal Credit Union,0,0.0571,0.6898,,0.0,1.6432,|top_match=Microsoft
+T098/site.png,Alaska USA Federal Credit Union,0,0.0851,0.7112,,0.0,1.628,|top_match=Microsoft
+T099/site.png,Alaska USA Federal Credit Union,0,0.499,0.8298,,0.0,1.5981,|top_match=Alaska USA Federal Credit Union
+T100/site.png,Alaska USA Federal Credit Union,0,0.2654,0.7791,,0.0,1.6391,|top_match=American Express
+T101/site.png,Alaska USA Federal Credit Union,1,0.7761,0.8922,Alaska USA Federal Credit Union,0.8922,1.1999,
+T102/site.png,Alaska USA Federal Credit Union,1,0.811,0.9028,Alaska USA Federal Credit Union,0.9028,1.3135,
+T103/site.png,Alaska USA Federal Credit Union,1,0.7185,0.8768,Alaska USA Federal Credit Union,0.8768,1.2873,
+T105/site.png,Alaska USA Federal Credit Union,0,0.2172,0.7659,,0.0,1.7535,|top_match=ATB Financial
+T110/site.png,Alaska USA Federal Credit Union,1,0.5669,0.8435,Alaska USA Federal Credit Union,0.8435,1.2212,
+T111/site.png,Alaska USA Federal Credit Union,0,0.0956,0.7177,,0.0,1.7486,|top_match=AOL
+T112/site.png,Alaska USA Federal Credit Union,0,0.1009,0.7206,,0.0,1.6446,|top_match=Azul
+T113/site.png,Alaska USA Federal Credit Union,0,0.1177,0.7293,,0.0,1.6586,|top_match=Alaska USA Federal Credit Union
+TX01/site.png,Alaska USA Federal Credit Union,0,0.0,,,0.0,0.6594,|top_match=None
+TX02/site.png,Alaska USA Federal Credit Union,1,0.731,0.88,Alaska USA Federal Credit Union,0.88,1.1185,

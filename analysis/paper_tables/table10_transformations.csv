@@ -1,0 +1,10 @@
+method,retained_losses,retained_eligible,screened_losses,screened_eligible
+VLM-Claude,0,116,0,98
+VLM-Grok,0,116,0,98
+VLM-GPT,0,116,0,98
+VLM-Gemini,0,116,0,98
+VLM-Qwen,0,116,0,98
+Involution,27,116,27,98
+Phishpedia,38,101,31,83
+PhishIntention,21,57,20,48
+VisualPhishNet,8,42,7,40

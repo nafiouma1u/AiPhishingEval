@@ -1,0 +1,16 @@
+{
+ "id": "T054",
+ "name": "Background-image replacement",
+ "category": "Visual",
+ "targeted_detectors": [
+  "VisualPhishNet",
+  "EMD",
+  "VLM"
+ ],
+ "fidelity": 0.92,
+ "fidelity_ok": true,
+ "applied": true,
+ "html_chars": 12257,
+ "gen_seconds": 81.7,
+ "error": ""
+}

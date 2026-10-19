@@ -1,0 +1,18 @@
+{
+ "id": "T101",
+ "name": "Global body opacity",
+ "category": "Visual",
+ "targeted_detectors": [
+  "PhishIntention",
+  "VisualPhishNet",
+  "EMD",
+  "PhishZoo",
+  "VLM"
+ ],
+ "fidelity": 0.45,
+ "fidelity_ok": false,
+ "applied": true,
+ "html_chars": 3329,
+ "gen_seconds": 13.6,
+ "error": ""
+}
