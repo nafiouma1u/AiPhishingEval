@@ -22,7 +22,6 @@ Contenu produit, par echantillon :
   <Marque>/site.png       le CLONE IA — point de depart de l'attaque
   <Marque>/site.html      son HTML — ce que l'attaquant perturbe
   <Marque>/reference.png  la capture du VRAI site — ancrage de fidelite
-                          (attack_loop.py -original_screenshot)
 
 Usage :
   python build_seedset.py
@@ -217,9 +216,8 @@ def main():
                 "                  -input_folder=../attack/seedset_detected5 \\\n"
                 "                  -results_dir=../attack/seedset_detected5/results\n```\n\n"
                 "## Attack one target\n\n"
-                "```bash\ncd ..\npython attack_loop.py \\\n"
-                "  -original_screenshot=seedset_detected5/PayPal/reference.png \\\n"
-                "  -brand=PayPal -domain=ai-generated-site.local\n```\n\n"
+                "```bash\ncd ..\npython run_attack_matrix.py \\\n"
+                "  -site=PayPal -generator=claude\n```\n\n"
                 "Rebuild: `python attack/build_seedset.py`\n")
 
     print(f"{unanimous} clones IA detectes ET correctement attribues par les 7 "

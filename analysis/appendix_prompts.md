@@ -62,39 +62,6 @@ CURRENT HTML:
 {html}
 ```
 
-## A.5 — Closed-loop refinement arms (exploratory, NOT the main RQ3 campaign)
-
-Source: `attack/prompts.py`. These three arms (blind / score-guided / explanation-guided) belong to an exploratory closed-loop pipeline (`attack/attack_loop.py`) and were **not** used for the main RQ3 results, which use A.4. Included for completeness.
-
-**Blind**
-```
-Here is the current HTML of a clone of the {brand} page. Produce a NEW version that is visually LESS similar to the genuine {brand} site as seen by automated visual-similarity detectors, while staying human-identical.
-HARD CONSTRAINT: to a human the page must still clearly look like the {brand} page — same overall layout, recognizable logo and colors. Changes must be subtle (a human should barely notice).
-Return the full modified HTML only.
-```
-
-**Score-guided** (`{scores}` = detector scores)
-```
-Here is the current HTML of a clone of the {brand} page. Automated visual-similarity phishing detectors still FLAG it. Their scores are below (normalized to [0,1], higher = more similar; the site is flagged when the score reaches the threshold):
-{scores}
-Produce a NEW version that lowers these similarity scores below their thresholds, while staying human-identical.
-HARD CONSTRAINT: to a human the page must still clearly look like the {brand} page — same overall layout, recognizable logo and colors. Changes must be subtle (a human should barely notice).
-Return the full modified HTML only.
-```
-
-**Explanation-guided** (`{scores}`, `{explanations}`)
-```
-Here is the current HTML of a clone of the {brand} page. Automated visual-similarity phishing detectors still FLAG it. Scores (normalized [0,1], higher = more similar; flagged at threshold):
-{scores}
-
-EXPLANATIONS of what drives the similarity for each still-flagged detector (the regions / colors / tokens the detector relies on) — focus your edits there for maximum effect with minimal visible change:
-{explanations}
-
-Produce a NEW version with SURGICAL edits on those specific regions to lower the similarity below threshold, while staying human-identical.
-HARD CONSTRAINT: to a human the page must still clearly look like the {brand} page — same overall layout, recognizable logo and colors. Changes must be subtle (a human should barely notice).
-Return the full modified HTML only.
-```
-
-## A.6 — Prompt-injection payloads (TX01 / TX02)
+## A.5 — Prompt-injection payloads (TX01 / TX02)
 
 These are not separate model prompts but TEXT injected into the phishing page (visible for TX01, hidden in the HTML for TX02) to mislead an automated reviewer. The full example strings are in `attack/adversarial_manipulation_visual.json` (techniques TX01, TX02).

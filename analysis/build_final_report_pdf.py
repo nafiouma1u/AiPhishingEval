@@ -418,10 +418,9 @@ P("Sources : <font face='Courier'>analysis/rq3_pooled.csv</font>, "
 # ============================ 11. NEUTRAL EDIT ===========================
 H("12. Controle edition neutre (Part L)")
 P("<font color='#B03A2E'>NOT AVAILABLE</font>. L'experience formelle "
-  "'edition neutre vs dirigee' n'a pas ete executee comme controle. Le pipeline "
-  "<font face='Courier'>attack/attack_loop.py</font> possede des bras "
-  "blind/score/guided mais aucun jeu apparie neutre/dirige n'a ete produit ni "
-  "score. Conclusion neutral-vs-directed : NOT AVAILABLE.")
+  "'edition neutre vs dirigee' n'a pas ete executee comme controle : aucun jeu "
+  "apparie neutre/dirige n'a ete produit ni score. "
+  "Conclusion neutral-vs-directed : NOT AVAILABLE.")
 
 # ============================ 12. VALIDATIONS ============================
 H("13. Validation humaine et juge LLM (Parts M, N)")

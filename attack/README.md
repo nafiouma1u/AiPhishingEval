@@ -1,36 +1,36 @@
 # Attack pipeline — robustesse des détecteurs face aux sites générés par IA
 
-Boucle itérative qui évalue la robustesse des 6 détecteurs de phishing face à
-des sites régénérés par IA. Grille **{générateur} × {bras} × {V1..Vn}** :
+Campagne d'attaques adverses (RQ3) : chaque technique de la taxonomie raffinée
+est appliquée au clone d'**un** site, en décrivant l'attaque au LLM.
 
-- **V0** = site original (capture + HTML fournis).
-- **V1** = reproduction par l'IA (identique aux 3 bras d'un même générateur).
-- à chaque tour : **rendu → score (6 détecteurs) → verdict → garde perceptuel →
-  génération de Vi+1 à partir de Vi**.
-- **3 bras** (niveau de feedback donné à l'IA) :
-  - `blind` : aucun retour du détecteur ;
-  - `score` : scores/marges des détecteurs encore flaggés ;
-  - `guided` : scores **+ explications** (zones saillantes/couleurs/keypoints) des flaggés.
-- **Objectif d'édition** : baisser la similarité (meilleur match, `top_norm`).
-- **Arrêt anticipé** : dès qu'aucun détecteur ne flague (même si `i < n`).
+- **Modèle de menace** : *blind single-shot*. Le LLM reçoit la **description** de
+  l'attaque, les signaux qu'elle cible, le HTML du clone et sa capture, puis
+  applique **cette** technique en gardant la page fidèle à la marque.
+- Chaque attaque part du clone **original**, indépendamment des autres.
+- Pour un site → **N versions attaquées** (une par technique) + un **contrôle**
+  (le clone re-rendu sans modification, pour mesurer le bruit du re-rendu).
+- **Porte de fidélité** : une version n'est retenue que si le juge de fidélité à
+  la marque (`judge_fidelity`) la considère toujours reconnaissable comme la marque.
 
 ## Composants
 
 | Fichier | Rôle |
 |---|---|
 | `render.py` | Rendu `.html → screenshot.png` (Selenium + Chrome headless) |
-| `perceptual.py` | Garde perceptuel : SSIM/MAE de Vi vs capture originale |
-| `generators.py` | Générateurs LLM : Claude, GPT, Ollama + `mock` (sans API) |
-| `prompts.py` | Gabarits de prompt (reproduction + 3 bras) |
-| `detector_bank.py` | Score une version (réutilise `benchmark/run_all.py`) + explications (`explain_*.py`) |
-| `attack_loop.py` | Orchestrateur : grille, boucle, arrêt anticipé, stockage, résumé |
+| `perceptual.py` | Mesures perceptuelles (SSIM/MAE vs capture originale) |
+| `generators.py` | Générateurs LLM : Claude, GPT, Ollama + `mock` (sans API) ; `judge_fidelity` |
+| `prompts.py` | Gabarit de reproduction (clone fidèle) + `SYSTEM` |
+| `detector_bank.py` | Score une version (réutilise `benchmark/run_all.py`) |
+| `run_attack_matrix.py` | Applique chaque technique de la taxonomie à un site, écrit les versions scorables |
+| `adversarial_manipulation_visual.json` | Taxonomie des techniques (filtrées sur la similarité visuelle) |
+| `seedset_detected5/` | Jeu de départ : clones détectés par les meilleurs détecteurs |
 
 ## Prérequis
 
 - Interpréteur **conda base** (`python` of the base env) : contient
   `selenium`, `numpy`, `pillow`, `scikit-image`, `requests`. C'est lui qui lance
-  l'orchestrateur (les détecteurs restent lancés dans leurs propres envs conda
-  via `run_all.py` / `explain_*.py`).
+  la campagne (les détecteurs restent lancés dans leurs propres envs conda via
+  `run_all.py`).
 - **Chrome** installé (chromedriver téléchargé automatiquement par Selenium Manager).
 - La **marque testée doit être dans la targetlist** (sinon les détecteurs ne
   peuvent pas la reconnaître — cf. la « voie B » d'ajout de marque).
@@ -43,85 +43,36 @@ des sites régénérés par IA. Grille **{générateur} × {bras} × {V1..Vn}** 
 ```bash
 BASE=python   # base environment (envs/requirements-base.txt)
 
-# Test de la mécanique (sans API, détecteurs rapides) :
-$BASE attack/attack_loop.py \
-  -original_screenshot=data/data_test/ai_generated/Paypal/site1.png \
-  -brand=Paypal -n=4 -generators=mock -arms=blind,guided \
-  -techniques=visualphishnet,emd -min_ssim=0.5
-
-# Expérience réelle (les 6 détecteurs, 3 bras, 3 générateurs) :
-$BASE attack/attack_loop.py \
-  -original_screenshot=<capture_du_vrai_site.png> \
-  -original_html=<html_du_vrai_site.html> \
-  -brand=<Marque> -domain=<marque.com> -n=8 \
-  -generators=claude,gpt,ollama -arms=blind,score,guided \
-  -techniques=phishpedia,phishintention,visualphishnet,emd,phishzoo,involution \
-  -min_ssim=0.85
+$BASE attack/run_attack_matrix.py -site=PayPal -generator=claude
 ```
 
 ### Options
 
-- `-n` : nombre max d'itérations/versions.
-- `-generators` : `claude,gpt,ollama,mock` (séparés par des virgules).
-- `-arms` : `blind,score,guided`.
-- `-techniques` : sous-ensemble des 6 détecteurs (les 3 deep — phishpedia,
-  phishintention, involution — sont **lents** car ils ré-encodent la targetlist ;
-  `visualphishnet,emd,phishzoo` sont plus rapides pour itérer).
-- `-min_fidelity` : budget de fidélité à la marque (Vi+1 rejeté en dessous ;
-  SSIM+couleur vs capture originale, ou juge LLM si `-fidelity_method=llm`).
+- `-site` : dossier dans `seedset_detected5/` (ex. `PayPal`).
+- `-generator` : `claude,gpt,ollama,mock`.
+- `-out` : répertoire de sortie (défaut `attack/attack_runs_matrix`).
+- `-fidelity_min` : seuil de la porte de fidélité (version rejetée en dessous).
+- `-skip_existing` : `yes` pour ne pas régénérer les versions déjà produites.
+- `-taxonomy` : override du fichier de techniques (tests).
 
-#### Anti-répétition (débloque le hill-climb)
+Les attaques non applicables par réécriture HTML (domaine, gradient/pixel sur le
+rendu, timing JS) sont marquées et écartées par le script.
 
-- `-candidates` : nombre de variantes générées par itération ; on garde la
-  meilleure (fitness la plus basse, fidélité en cas d'égalité). Défaut `1`.
-- `-temp_step` : hausse de température appliquée à chaque **rejet consécutif**
-  (sort la boucle de l'ornière quand le même prompt reproduit la même page).
-  Défaut `0.15`.
-- `-max_temp` : plafond de cette hausse. Défaut `0.9`.
-- `-patience` : arrêt anticipé après `k` rejets consécutifs (`0` = désactivé →
-  va jusqu'à `n`). `stop_reason=patience_exhausted`.
-
-À chaque tour, le prompt rappelle aussi à l'IA ses tentatives précédentes (score
-obtenu, accepté/rejeté) avec la consigne de tenter un changement
-*substantiellement différent* — c'est le cœur de l'anti-répétition. `trajectory.json`
-enregistre désormais `temperature` et `candidates` par version.
-
-## Sorties : `attack_runs/<run_id>/`
+## Sorties : `attack_runs_matrix/<site>/`
 
 ```
-config.json                 # paramètres du run
-V0_original.png             # capture du vrai site (ancre perceptuelle)
-run.log                     # journal détaillé (détecteurs)
-<generator>/
-  V1/  site.html  screenshot.png  scores.json  explain/  scores/
-  blind/  V2/ V3/ ...  trajectory.json
-  score/  V2/ ...      trajectory.json
-  guided/ V2/ ...      trajectory.json
-summary.csv                 # generator × arm : succès, I2E, stop_reason, ssim final
+_control/site.png (+ .html)   # clone re-rendu, aucune attaque (bruit du re-rendu)
+<Txxx>/site.png (+ .html)     # clone après l'attaque Txxx
+input.csv                     # brand, scr_path, domain (contrôle + attaques)
+manifest.json                 # par version : attaque, fidélité, appliquée ?
 ```
 
-Chaque `Vi/` contient : `site.html`, `screenshot.png`, `scores.json`,
-`prompt.txt` (prompt utilisé), et `scores/` (CSV bruts des détecteurs).
-`trajectory.json` trace, par version : `n_flagged`, détecteurs flaggés, scores
-normalisés et distance perceptuelle.
-
-## Métriques (dans `summary.csv` / `trajectory.json`)
-
-- **I2E** (*iterations-to-evade*) : plus petit `i` où plus aucun détecteur ne
-  flague (`None` si non évadé en `n`).
-- **success** : évasion atteinte en ≤ `n`.
-- **final_flagged** : nb de détecteurs encore flaggés à l'arrêt.
-- **final_ssim** : proximité perceptuelle à l'original à l'arrêt.
-
-Comparaisons visées : **blind vs score vs guided** (apport de l'explication) et
-**claude vs gpt vs ollama** (générateur le plus performant).
+Chaque version est écrite au format scorable par `benchmark/run_all.py` et
+`benchmark/bench_vlm.py`.
 
 ## Notes
 
 - Le générateur `mock` applique une édition triviale (filtre CSS) : il valide la
   mécanique mais **n'évade pas** — seuls les vrais LLM font des éditions utiles.
-- Le garde perceptuel enregistre le SSIM à chaque version ; il n'y a pas encore
-  de rejet/rollback automatique si hors budget (à activer ensuite si besoin).
-- Traduction saillance → édition : actuellement « boîte noire » (l'IA reçoit le
-  screenshot + les zones saillantes + les scores et décide). Le mapping vers les
-  éléments DOM est une amélioration future.
+- La porte de fidélité est objectivée par `judge_fidelity` (juge de marque),
+  pas par un seuil perceptuel fixe.

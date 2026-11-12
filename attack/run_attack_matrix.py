@@ -59,8 +59,8 @@ def html_css_attacks(taxo):
 
 # Contrainte SPECIFIQUE a cette experience : ces attaques sont marquees
 # user_visibility=visible dans la taxonomie. On NE demande donc PAS un changement
-# imperceptible (ce qui neutraliserait l'attaque, cf. prompts._HUMAN_CONSTRAINT
-# trop strict) : on demande une magnitude SUFFISANTE pour perturber un detecteur
+# imperceptible (ce qui neutraliserait l'attaque) : on demande une magnitude
+# SUFFISANTE pour perturber un detecteur
 # automatique, la seule borne etant que la marque reste reconnaissable par un
 # humain — c'est la porte de fidelite (judge_fidelity) qui l'objective.
 _RECOGNIZABLE = (

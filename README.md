@@ -1,7 +1,12 @@
 # AiPhishingEval
 
 Code, data and per-page detector outputs for the paper
-**"Visual Phishing Detection on AI-Generated Websites: An Empirical Security Evaluation"**.
+**"Visual Phishing Detection on AI-Generated Phishing Websites"**
+(Mahamadou Nazirou Nafiou Mahamane, Tailia Malloy, Jordan Samhi, Jacques Klein,
+Tegawendé F. Bissyandé — University of Luxembourg).
+
+📄 Manuscript: [`paper/TIFS_AiGeneratedPhishing.pdf`](paper/TIFS_AiGeneratedPhishing.pdf)
+· 📊 Reported tables (I–X): [`RESULTS.md`](RESULTS.md)
 
 The benchmark scores 7 reference-based visual phishing detectors and 5
 vision-language models (VLMs) under one protocol on 696 pages: 199 brand

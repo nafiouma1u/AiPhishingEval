@@ -36,9 +36,8 @@ python run_all.py -input_csv=../attack/seedset_detected5/input.csv \
 
 ```bash
 cd ..
-python attack_loop.py \
-  -original_screenshot=seedset_detected5/PayPal/reference.png \
-  -brand=PayPal -domain=ai-generated-site.local
+python run_attack_matrix.py \
+  -site=PayPal -generator=claude
 ```
 
 Rebuild: `python attack/build_seedset.py`
