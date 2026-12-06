@@ -6,5 +6,5 @@
   "total_time_s": 7584.07,
   "threshold": 40.0,
   "score_type": "SIFT_match_ratio(logo, [0..100])",
-  "notes": "verdict: ratio SIFT du meilleur match > seuil ; logos+capture caches (bench_phishzoo_fast, max_side=0, corrige (min_logo_kp=20, min_match_kp=4, lowe_ratio=0.8))"
+  "notes": "verdict: best-match SIFT ratio > threshold ; logos+capture cached (bench_phishzoo_fast, max_side=0, corrected (min_logo_kp=20, min_match_kp=4, lowe_ratio=0.8))"
 }

@@ -1,5 +1,5 @@
-# Base environment: VLM detectors, page generation, transformation campaign,
-# canonical renderer and all analysis scripts. Recorded with Python 3.13.13.
+# Base environment: VLM detectors, page generation, canonical renderer and the
+# analysis scripts. Recorded with Python 3.13.13.
 # Local VLM: Ollama 0.32.5, model qwen2.5vl:7b (Q4_K_M).
 # Renderer: Google Chrome 154.0.8037.58 (headless) driven by Selenium.
 numpy==2.5.1

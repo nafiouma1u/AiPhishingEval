@@ -22,8 +22,8 @@
       ],
       "reference_list": "data/targetlist/expand277",
       "threshold": 0.83,
-      "threshold_meaning": "cosine(logo) >= seuil",
-      "preprocessing": "Faster-RCNN detecte le logo -> crop -> encodeur Siamese BiT ; porte de domaine via domain_map.pkl.",
+      "threshold_meaning": "cosine(logo) >= threshold",
+      "preprocessing": "Faster-RCNN detects the logo -> crop -> Siamese BiT encoder ; domain gate via domain_map.pkl.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -45,8 +45,8 @@
       ],
       "reference_list": "data/targetlist/expand277",
       "threshold": 0.83,
-      "threshold_meaning": "cosine(logo, OCR-aided) >= seuil",
-      "preprocessing": "RCNN d'elements -> classifieur CRP (sortie anticipee si non-CRP) -> Siamese-OCR ; porte de domaine.",
+      "threshold_meaning": "cosine(logo, OCR-aided) >= threshold",
+      "preprocessing": "element RCNN -> CRP classifier (early exit if non-CRP) -> Siamese-OCR ; domain gate.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -68,8 +68,8 @@
       ],
       "reference_list": "data/targetlist/expand277",
       "threshold": 0.7,
-      "threshold_meaning": "cosine(logo, RedNet/involution) >= seuil",
-      "preprocessing": "RCNN logo -> crop -> encodeur involution RedNet26 ; porte de domaine.",
+      "threshold_meaning": "cosine(logo, RedNet/involution) >= threshold",
+      "preprocessing": "logo RCNN -> crop -> involution RedNet26 encoder ; domain gate.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -90,8 +90,8 @@
       ],
       "reference_list": "data/targetlist/merge277",
       "threshold": 1.0,
-      "threshold_meaning": "distance L2 min <= seuil (plus petit = phishing)",
-      "preprocessing": "Embedding VGG16 de la capture entiere ; distance a la targetlist ; pas de detecteur d'objets.",
+      "threshold_meaning": "min L2 distance <= threshold (smaller = phishing)",
+      "preprocessing": "VGG16 embedding of the whole capture ; distance to the target list ; no object detector.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -100,7 +100,7 @@
         "interaction": false
       },
       "is_full_phishing_detector": false,
-      "interface_note": "Reconnaissance visuelle par similarite ; sans porte de marque->domaine forte, a documenter comme config de similarite, pas detecteur complet."
+      "interface_note": "Visual similarity recognition ; without a strong brand->domain gate, to be documented as a similarity configuration, not a complete detector."
     },
     {
       "id": "emd",
@@ -111,8 +111,8 @@
       "weights": [],
       "reference_list": "data/targetlist/merge277",
       "threshold": 0.94,
-      "threshold_meaning": "similarite EMD du meilleur match >= seuil",
-      "preprocessing": "Signatures couleur+position de la capture ; Earth Mover's Distance ; non-neuronal, aucun poids appris.",
+      "threshold_meaning": "best-match EMD similarity >= threshold",
+      "preprocessing": "color+position signatures of the capture ; Earth Mover's Distance ; non-neural, no learned weights.",
       "interfaces": {
         "screenshot": true,
         "domain": false,
@@ -121,7 +121,7 @@
         "interaction": false
       },
       "is_full_phishing_detector": false,
-      "interface_note": "Similarite visuelle pure, sans domaine : config de similarite."
+      "interface_note": "Pure visual similarity, no domain: similarity configuration."
     },
     {
       "id": "phishzoo",
@@ -132,8 +132,8 @@
       "weights": [],
       "reference_list": "data/targetlist/expand277",
       "threshold": 40.0,
-      "threshold_meaning": "ratio d'appariement SIFT du meilleur match > seuil",
-      "preprocessing": "SIFT sur la capture + appariement FLANN des logos ; non-neuronal. Garde-fous min_logo_kp=20, min_match_kp=4, lowe_ratio=0.8.",
+      "threshold_meaning": "best-match SIFT matching ratio > threshold",
+      "preprocessing": "SIFT on the capture + FLANN logo matching ; non-neural. Guards min_logo_kp=20, min_match_kp=4, lowe_ratio=0.8.",
       "interfaces": {
         "screenshot": true,
         "domain": false,
@@ -142,7 +142,7 @@
         "interaction": false
       },
       "is_full_phishing_detector": false,
-      "interface_note": "URL utilisee comme indice textuel du profil, PAS comme porte marque->domaine (cf. author_checks_memo)."
+      "interface_note": "URL used as a textual profile cue, NOT as a brand->domain gate (see author_checks_memo)."
     },
     {
       "id": "vlm_claude",
@@ -167,7 +167,7 @@
       "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
       "reference_list": null,
       "weights": [],
-      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "preprocessing": "Capture resized <=1568px -> data URI (base64) ; domain passed as text. The detector receives NEITHER HTML NOR path NOR expected brand.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -200,7 +200,7 @@
       "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
       "reference_list": null,
       "weights": [],
-      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "preprocessing": "Capture resized <=1568px -> data URI (base64) ; domain passed as text. The detector receives NEITHER HTML NOR path NOR expected brand.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -233,7 +233,7 @@
       "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
       "reference_list": null,
       "weights": [],
-      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "preprocessing": "Capture resized <=1568px -> data URI (base64) ; domain passed as text. The detector receives NEITHER HTML NOR path NOR expected brand.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -266,7 +266,7 @@
       "prompt_user_template_file": "provenance/prompts/vlm_user_template.txt",
       "reference_list": null,
       "weights": [],
-      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "preprocessing": "Capture resized <=1568px -> data URI (base64) ; domain passed as text. The detector receives NEITHER HTML NOR path NOR expected brand.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -301,7 +301,7 @@
       "weights": [
         "local: qwen2.5vl:7b image 5ced39dfa4ba, Q4_K_M, 8.3B params (vision incluse)"
       ],
-      "preprocessing": "Capture redimensionnee <=1568px -> data URI (base64) ; domaine passe en texte. Le detecteur ne recoit NI HTML NI chemin NI marque attendue.",
+      "preprocessing": "Capture resized <=1568px -> data URI (base64) ; domain passed as text. The detector receives NEITHER HTML NOR path NOR expected brand.",
       "interfaces": {
         "screenshot": true,
         "domain": true,
@@ -321,18 +321,18 @@
   "contracts": {
     "no_ground_truth_leak": {
       "status": "CERTIFIE",
-      "evidence": "benchmark/bench_vlm.py:query_vlm n'envoie que SYSTEM + domaine + octets de l'image (data URI). true_brand ne sert qu'a ecrire la ligne de sortie ; scr_path (qui revele ai_gpt/benign/generateur) n'entre pas dans l'appel ; l'image est transmise en base64, pas par chemin. Temperature 0."
+      "evidence": "benchmark/bench_vlm.py:query_vlm only sends SYSTEM + domain + image bytes (data URI). true_brand is only used to write the output row ; scr_path (which reveals ai_gpt/benign/generator) does not enter the call ; the image is passed as base64, not by path. Temperature 0."
     },
     "output_separation": {
       "status": "PARTIEL — a corriger",
-      "issue_1": "bench_vlm.py n'ecrit pred_brand que si is_phishing=1 : une marque reconnue sur un verdict benin est perdue. Reconnaissance de marque et decision doivent etre stockees separement.",
+      "issue_1": "bench_vlm.py only writes pred_brand when is_phishing=1 : a brand recognized on a benign verdict is lost. Brand recognition and decision must be stored separately.",
       "issue_2": "confidence.py mappe un score absent a phishing_confidence=0.0, ce qui confond 'abstention' et 'benin' (cf. author_checks_memo A5).",
       "issue_3": "Pas de colonne d'ETAT d'execution distincte (terminee/partielle/echouee/interface non supportee) ; l'etat est encode dans 'note'.",
       "go_forward": "Les futurs runs doivent ecrire trois axes distincts : brand_recognition {correct|other|unknown|none}, pipeline_decision {phishing|benign|abstain|no_result}, run_state {ok|partial|failed|unsupported_interface}."
     },
     "verdict_not_blindly_score_ge_threshold": {
       "status": "NOTE",
-      "detail": "Une porte de domaine (Phishpedia/PhishIntention/Involution) ou une sortie anticipee (CRP de PhishIntention) peut donner benin malgre score>=seuil. Ne pas reconstruire le verdict par score>=seuil seul ; utiliser la colonne is_phishing du detecteur."
+      "detail": "A domain gate (Phishpedia/PhishIntention/Involution) or an early exit (PhishIntention CRP) can yield benign despite score>=threshold. Do not reconstruct the verdict from score>=threshold alone ; use the detector's is_phishing column."
     }
   }
 }

@@ -1,238 +1,164 @@
-# Benchmark — robustesse des modèles face aux sites de phishing générés par IA
+# Benchmark — detector robustness on AI-generated phishing websites
 
-Ce dossier transforme PhishingEval en un banc d'essai unifié : chaque technique
-de détection visuelle reçoit les **captures d'écran** de sites de phishing
-générés par IA et produit, dans un format commun :
+This directory turns PhishingEval into a unified test bench: each visual
+detection technique receives the **screenshots** of AI-generated phishing sites
+and produces, in a common format:
 
-1. un **verdict phishing** (0/1) avec une **confiance calibrée** en % ;
-2. si phishing : la **marque visée** avec une **confiance d'identification** ;
-3. le **temps de traitement** (setup, inférence, temps par capture).
+1. a **phishing verdict** (0/1) with a **calibrated confidence** in %;
+2. if phishing: the **targeted brand** with an **identification confidence**;
+3. the **processing time** (setup, inference, time per capture).
 
-## Techniques couvertes
+## Covered techniques
 
-| Technique | Env conda | Entrée | Score natif |
+| Technique | Conda env | Input | Native score |
 |---|---|---|---|
-| Phishpedia | `env_phishpedia` | capture | similarité cosinus du logo (Siamese) |
-| PhishIntention | `env_phishintention` | capture (+ html si dispo) | similarité cosinus du logo (Siamese+OCR) |
-| VisualPhishNet | `env_visualphishnet` | capture | distance L2 de la capture entière |
-| EMD | `env_emd` | capture | similarité EMD (couleurs/positions) |
-| PhishZoo | `env_phishzoo` | capture (+ html si dispo) | ratio de points SIFT appariés |
-| Involution | `env_involution` | capture | similarité cosinus du logo croppé (RedNet) |
-| DynaPhish | — | — | **non exécutable** (env non réinstallable, cf. README racine) |
+| Phishpedia | `env_phishpedia` | screenshot | logo cosine similarity (Siamese) |
+| PhishIntention | `env_phishintention` | screenshot (+ html if available) | logo cosine similarity (Siamese+OCR) |
+| VisualPhishNet | `env_visualphishnet` | screenshot | whole-screenshot L2 distance |
+| EMD | `env_emd` | screenshot | EMD similarity (colors/positions) |
+| PhishZoo | `env_phishzoo` | screenshot (+ html if available) | ratio of matched SIFT keypoints |
+| Involution | `env_involution` | screenshot | cropped-logo cosine similarity (RedNet) |
+| DynaPhish | — | — | **not executable** (environment cannot be reinstalled, see root README) |
 
-Cinq **VLM** sont évalués en plus des 6 techniques historiques, avec le même
-schéma de sortie (`bench_vlm.py`) : quatre modèles distants via OpenRouter
-(Claude Sonnet 4.5, GPT-4o, Gemini 2.5 Pro, Grok 4.5) et **un modèle local**,
-`qwen2.5vl:7b` servi par Ollama.
+Five **VLMs** are evaluated in addition to the six historical techniques, with
+the same output schema (`bench_vlm.py`): four remote models through OpenRouter
+(Claude Sonnet 4.5, GPT-4o, Gemini 2.5 Pro, Grok 4.5) and **one local model**,
+`qwen2.5vl:7b` served by Ollama.
 
 ```bash
-# VLM distant (defaut)
+# Remote VLM (default)
 python bench_vlm.py -input_csv=... -input_folder=... -output_csv=... -model=openai/gpt-4o
-# VLM local : API compatible OpenAI d'Ollama, aucun cout, aucune donnee ne sort
+# Local VLM: Ollama's OpenAI-compatible API, no cost, no data leaves the machine
 python bench_vlm.py -input_csv=... -input_folder=... -output_csv=results/vlm_qwen.csv \
                     -provider=ollama
 ```
 
-Le provider `ollama` réutilise **exactement** le même prompt, le même parsing et
-le même comptage de tokens que les modèles distants : la comparaison est donc
-directe. `vlm_qwen` est en `DIRECT_RUN` dans `build_bench_full.py` — scoré
-directement sur `bench_full`, jamais refusionné depuis les dossiers sources qui
-ne le contiennent pas.
+The `ollama` provider reuses **exactly** the same prompt, parsing and token
+accounting as the remote models, so the comparison is direct. `vlm_qwen` is a
+`DIRECT_RUN` in `build_bench_full.py` — scored directly on `bench_full`, never
+re-merged from the source folders, which do not contain it.
 
-## Jeu consolidé : `data/bench_full/`
+## Consolidated set: `data/bench_full/`
 
-Tout le benchmark tient dans **un seul dossier**, construit par
-`build_bench_full.py` à partir des 6 jeux montés séparément. Aucun détecteur
-n'est relancé : les résultats déjà calculés sont fusionnés et les `scr_path`
-réécrits.
+The whole benchmark lives in **one folder**, built by `build_bench_full.py` from
+the six separately assembled sets. No detector is re-run: the already-computed
+results are merged and the `scr_path` fields rewritten.
 
-| groupe | n | attendu | source d'origine |
+| group | n | expected | source |
 |---|---|---|---|
 | `ai_claude` | 50 | phishing | `data/multigen/claude` |
 | `ai_gemini` | 49 | phishing | `data/multigen/gemini` |
 | `ai_gpt` | 50 | phishing | `data/multigen/gpt` |
 | `ai_grok` | 50 | phishing | `data/multigen/grok` |
 | `real_phish` | 297 | phishing | `data/realphish_intl` (APWG) |
-| `benign` | 200 | bénin | `data/benign_v2` (web.archive) |
-| **total** | **696** | 496 phishing / 200 bénins | |
+| `benign` | 200 | benign | `data/benign_v2` (web.archive) |
+| **total** | **696** | 496 phishing / 200 benign | |
 
 ```bash
-python build_bench_full.py                # copie les images (~300 Mo)
-python build_bench_full.py -mode=symlink  # liens symboliques, 0 octet dupliqué
+python build_bench_full.py                # copies the images (~300 MB)
+python build_bench_full.py -mode=symlink  # symbolic links, 0 duplicated byte
 
-# évaluations, toutes sur le même dossier :
+# evaluations, all on the same folder:
 python eval_matrix.py -labels=../data/bench_full/labels.csv \
                       -results=../data/bench_full/results -out_dir=../data/bench_full
 python fpr_eval.py    -labels=../data/bench_full/labels.csv \
                       -results_dir=../data/bench_full/results -out_dir=../data/bench_full
 
-# relancer un détecteur sur l'ensemble :
+# re-run a detector on the whole set:
 python run_all.py -input_csv=../data/bench_full/input.csv \
                   -input_folder=../data/bench_full \
                   -results_dir=../data/bench_full/results
 ```
 
-### Tableau de synthèse final + figure
+### Final summary table + figure
 
 ```bash
 python final_summary.py                  # -> data/bench_full/
-python final_summary.py -out_dir=../slides
 ```
 
-Produit `final_summary.csv`, `final_summary.md` (à coller dans le papier) et
-`fig_final.pdf` / `.png`. Tout est **recalculé depuis `bench_full`**, rien n'est
-codé en dur : à relancer après tout changement de seuil ou de résultats.
+Produces `final_summary.csv`, `final_summary.md` and `fig_final.pdf` / `.png`.
+Everything is **recomputed from `bench_full`**, nothing is hard-coded: re-run it
+after any change of threshold or results.
 
-La figure a deux panneaux partageant le même ordre de lignes (AUC décroissante) :
-barres horizontales pour les trois taux, puis l'AUC en points avec la ligne de
-hasard à 0.50, qui rend visible d'un coup d'œil les détecteurs *sous* la
-diagonale. Palette en niveaux de gris + hachure (charte `paper_figures.py`) :
-c'est le cas impression N&B / daltonisme total où la texture est l'encodage
-secondaire légitime, et la hachure est réservée au FPR — la seule série dont une
-valeur haute est mauvaise.
+The figure has two panels sharing the same row order (decreasing AUC):
+horizontal bars for the three rates, then AUC as points with the chance line at
+0.50, which makes the detectors *below* the diagonal visible at a glance.
+Grayscale palette + hatching (`paper_figures.py` chart style): this is the
+black-and-white print / full color-blindness case where texture is the
+legitimate secondary encoding, and hatching is reserved for the FPR — the only
+series where a high value is bad.
 
-### Coût de traitement
+`labels.csv` keeps the traceability to the source set (`source`,
+`source_scr_path`), and `results/_provenance.json` keeps the metadata
+(times, thresholds) of each source run. The 50 legitimate reference pages
+present in each `multigen/<gen>/real/` folder are not reused: identical from one
+generator to the next, they duplicate the benign v2 set.
 
-```bash
-python cost_eval.py                      # -> cost_summary.csv + fig_cost.pdf/.png
-python cost_eval.py -cpu_usd_hour=0.34   # option : chiffrer aussi le temps CPU
-```
+## Calibrated confidences
 
-Croise les temps par site mesurés dans les CSV de résultats, les faits modèles
-de `model_costs.json` (paramètres, MACs, poids sur disque) et le prix API des
-VLM. Produit temps d'inférence, débit, paramètres, GFLOPs/site, tokens
-entrée/sortie, taille des poids, cache targetlist, $/1000 sites et
-**$/détection**. Sorties en anglais (`cost_summary.csv`, `fig_cost.pdf/.png`).
+Each technique has its own native score (similarity 0–1, ratio 0–100, distance…)
+and its own decision threshold. To compare them, `phishing_confidence` is a
+**sigmoid centered on the technique's decision threshold**: score at the
+threshold → 50%, well above → close to 100%. The raw native score (`raw_score`)
+is always kept in the CSVs for your own analyses. `brand_confidence` is the
+normalized [0..1] native similarity of the matched logo/screenshot to the
+predicted brand.
 
-**Modèle de coût.** Chaque détecteur est décrit par le temps d'inférence par
-site (mesuré pour tous), puis par les grandeurs propres à sa nature :
-
-| | temps | params (M) | GFLOPs/site | tokens in/out | $ |
-|---|---|---|---|---|---|
-| détecteurs locaux | mesuré | mesuré | mesuré | — | **0** |
-| VLM (API) | mesuré | non publié | non publié | mesurés | tokens × prix |
-
-Les détecteurs locaux ne sont facturés par personne : leur coût monétaire est
-**0 par définition**. Le coût VLM vient des tokens d'**entrée** et de **sortie**
-mesurés × le prix OpenRouter — les deux postes comptent, c'est ce qui sépare
-Gemini (432 tokens de sortie par site, du raisonnement) de GPT-4o (31).
-Réessais d'API inclus puisqu'ils sont facturés.
-
-`-cpu_usd_hour` (0 par défaut) permet d'ajouter en option un coût d'opportunité
-du temps CPU, si l'on veut chiffrer l'infrastructure plutôt que la facture.
-
-Le temps agrégé est le temps mur **total réellement mesuré**, jamais la médiane
-× n : les distributions sont très asymétriques (PhishZoo, médiane 5,2 s mais
-moyenne 10,9 s). La médiane ne sert qu'à décrire la latence typique.
-
-**Unités.** Les sorties sont en **GFLOPs = 2 × MACs**. Le fichier
-`model_costs.json` stocke des MACs (unité non ambiguë, celle des compteurs), la
-conversion se fait à l'affichage.
-
-`model_costs.json` contient des valeurs **mesurées**, pas estimées : `fvcore`
-pour torch/detectron2, `paddle.flops` pour Paddle, le profileur TF pour Keras.
-Attention, les trois n'ont pas la même convention — le profileur TF renvoie des
-FLOPs (= 2 × MACs), sa valeur y est donc déjà divisée par deux. **Tout le
-fichier est en MACs**, l'unité des papiers. Ne pas éditer une valeur sans
-refaire la mesure.
-
-Les tokens des VLM sont mesurés par l'accumulateur d'usage ajouté à
-`bench_vlm.py`, qui écrit un `<sortie>_usage.json` à chaque run. Les prix
-viennent de l'API OpenRouter (relevés, pas cités de mémoire) — à re-relever
-avant publication, ils bougent.
-
-Deux résultats structurants :
-
-- **Le détecteur de logos coûte tout.** Phishpedia, PhishIntention et
-  Involution partagent le même Faster-RCNN, qui représente ~566-568 des
-  ~572-592 GFLOPs par site, soit **96 % du calcul**. L'appariement de marque
-  (Siamese, RedNet) est comparativement gratuit. VisualPhishNet, qui n'a pas de
-  détecteur d'objets et encode la capture entière en un passage, coûte **19 ×
-  moins** (30.8 GFLOPs) — mais son AUC n'est que de 0.622.
-- **EMD corrigé est peu coûteux en calcul et plus rapide.** Son profil compte
-  environ 0,15 GMAC (0,30 GFLOP) par site. Après correction des signatures
-  courtes et vectorisation des comparaisons, une relance sérielle sur les 696
-  pages prend 0,45 s/site en moyenne. L'ancienne mesure de 8,48 s/site
-  caractérise la copie non vectorisée ; voir `audit/required_fixes_report.md`.
-
-`labels.csv` garde la traçabilité vers le jeu d'origine (`source`,
-`source_scr_path`) et `results/_provenance.json` conserve les métadonnées
-(temps, seuils) de chaque run source. Les 50 pages légitimes de référence
-présentes dans chaque dossier `multigen/<gen>/real/` ne sont pas reprises :
-identiques d'un générateur à l'autre, elles font doublon avec le jeu bénin v2.
-
-## Confiances calibrées
-
-Chaque technique a son propre score natif (similarité 0–1, ratio 0–100,
-distance…) et son propre seuil de décision. Pour les comparer, la
-`phishing_confidence` est une **sigmoïde centrée sur le seuil de décision** de
-la technique : score au seuil → 50 %, nettement au-dessus → proche de 100 %.
-Le score natif brut (`raw_score`) est toujours conservé dans les CSV pour vos
-analyses. La `brand_confidence` est la similarité native normalisée [0..1] du
-logo/de la capture apparié(e) à la marque prédite.
-
-## Utilisation
+## Usage
 
 ```bash
-# 1. Déposer les captures (png) des sites générés par IA, par ex. :
-#    data/ai_generated/PayPal/site1.png  (un dossier par marque visée)
-#    Si le HTML généré est disponible, le mettre à côté : site1.html
+# 1. Drop the screenshots (png) of the AI-generated sites, e.g.:
+#    data/ai_generated/PayPal/site1.png  (one folder per targeted brand)
+#    If the generated HTML is available, place it next to it: site1.html
 
-# 2. Construire le CSV d'entrée
+# 2. Build the input CSV
 cd PhishingEval/benchmark
 python make_input_csv.py -input_folder=../data/ai_generated -brand_from_folder
 
-# 3. Lancer les 6 techniques + le récapitulatif
+# 3. Run the six techniques + the summary
 python run_all.py -input_csv=../data/ai_generated/input.csv \
                   -input_folder=../data/ai_generated
 
-# (option) un sous-ensemble :
+# (optional) a subset:
 python run_all.py -input_csv=... -input_folder=... -techniques=phishpedia,emd
 
-# (option) régénérer seulement le récapitulatif
+# (optional) regenerate only the summary
 python summarize.py
 ```
 
-Test rapide sur les 3 échantillons du dépôt :
+## Outputs (`benchmark/results/`)
 
-```bash
-python run_all.py -input_csv=../data/data_test/data_test.csv \
-                  -input_folder=../data/data_test
-```
-
-## Sorties (`benchmark/results/`)
-
-- `<technique>.csv` — une ligne par capture :
+- `<technique>.csv` — one row per capture:
   `scr_path, true_brand, is_phishing, phishing_confidence, raw_score,
   pred_brand, brand_confidence, time_seconds, note`
-  (`pred_brand` n'est renseignée que si `is_phishing=1` ; la note contient le
-  meilleur match même quand le verdict est bénin)
-- `<technique>_meta.json` — temps de setup/inférence, seuil, type de score
-- `timings.json` — temps murs mesurés par l'orchestrateur
-- `summary.csv` / `summary.md` — tableau comparatif final
-- `logs/<technique>.log` — sortie complète de chaque script
+  (`pred_brand` is only filled when `is_phishing=1`; the note holds the best
+  match even when the verdict is benign)
+- `<technique>_meta.json` — setup/inference times, threshold, score type
+- `timings.json` — wall-clock times measured by the orchestrator
+- `summary.csv` / `summary.md` — final comparison table
+- `logs/<technique>.log` — full output of each script
 
-## Seuils par défaut (modifiables via `-threshold` de chaque `bench_*.py`)
+## Default thresholds (adjustable via each `bench_*.py`'s `-threshold`)
 
-| Technique | Seuil | Sens |
+| Technique | Threshold | Meaning |
 |---|---|---|
-| Phishpedia / PhishIntention | 0.83 | similarité ≥ seuil ⇒ phishing |
-| Involution | **0.70** | similarité ≥ seuil ⇒ phishing |
-| EMD | **0.94** | similarité ≥ seuil ⇒ phishing |
-| PhishZoo | 40 | ratio SIFT > seuil ⇒ phishing |
-| VisualPhishNet | 1.0 | distance ≤ seuil ⇒ phishing |
+| Phishpedia / PhishIntention | 0.83 | similarity ≥ threshold ⇒ phishing |
+| Involution | **0.70** | similarity ≥ threshold ⇒ phishing |
+| EMD | **0.94** | similarity ≥ threshold ⇒ phishing |
+| PhishZoo | 40 | SIFT ratio > threshold ⇒ phishing |
+| VisualPhishNet | 1.0 | distance ≤ threshold ⇒ phishing |
 
-Ces valeurs sont celles de l'upstream — voir la section suivante pour leur
-provenance exacte, et pourquoi Involution et EMD ont dû être corrigés.
+These are the upstream values — see the next section for their exact provenance,
+and why Involution and EMD had to be corrected.
 
-### Où les seuils d'origine sont réellement définis (corrigé le 2026-08-05)
+### Where the original thresholds are actually defined (fixed 2026-08-05)
 
-Deux détecteurs — EMD et Involution — ont un `eval_*.py` qui **n'émet aucun
-verdict** : il écrit seulement un score de similarité (`pred_score`,
-`pred_value`). Le seuil de décision est alors défini **uniquement dans les
-notebooks `code/analyze/`**, et le benchmark utilisait des valeurs fausses :
+Two detectors — EMD and Involution — have an `eval_*.py` that **emits no
+verdict**: it only writes a similarity score (`pred_score`, `pred_value`). The
+decision threshold is then defined **only in the `code/analyze/` notebooks**, and
+the benchmark had been using wrong values:
 
-| détecteur | seuil d'origine | source | valeur utilisée avant | corrigé |
+| detector | original threshold | source | value used before | fixed |
 |---|---|---|---|---|
 | Phishpedia | 0.83 | `phishintention_eval(siamese_ts=0.83)` | 0.83 | — |
 | PhishIntention | 0.83 | `eval_phishintention.py:515` | 0.83 | — |
@@ -241,71 +167,76 @@ notebooks `code/analyze/`**, et le benchmark utilisait des valeurs fausses :
 | **EMD** | **0.94** | `analyze_emd.ipynb` (`pred_score >= 0.94`) | **0.6** | ✅ |
 | **Involution** | **0.7** | `analyze_involution.ipynb` (`pred_value >= 0.7`) | **0.83** | ✅ |
 
-Le `emd_ = 0.6` de `eval_emd.py:141` est **du code mort** : le test
-`if emd > emd_:` y est commenté (ligne 200), et le commentaire `#[0.94]` sur la
-même ligne pointe la vraie valeur. Le 0.83 d'Involution était en fait le seuil
-de Phishpedia, repris par erreur.
+The `emd_ = 0.6` in `eval_emd.py:141` is **dead code**: the `if emd > emd_:` test
+is commented out (line 200), and the `#[0.94]` comment on the same line points to
+the real value. Involution's 0.83 was in fact Phishpedia's threshold, copied by
+mistake.
 
-Effet de la correction sur `bench_full` :
+Effect of the fix on `bench_full`:
 
-| | avant | après (seuil d'origine) |
+| | before | after (original threshold) |
 |---|---|---|
-| EMD | TPR 91.7 % / FPR **97.0 %** | TPR 32.3 % / FPR **30.0 %** |
-| Involution | TPR **34.7 %** / FPR 9.5 % | TPR **62.7 %** / FPR 10.5 % |
+| EMD | TPR 91.7% / FPR **97.0%** | TPR 32.3% / FPR **30.0%** |
+| Involution | TPR **34.7%** / FPR 9.5% | TPR **62.7%** / FPR 10.5% |
 
-Le « EMD flagge tout » était donc un artefact de notre seuil, pas une propriété
-de la méthode ; et Involution était **nettement sous-évalué**. Les AUC, elles,
-sont inchangées (indépendantes du seuil) : EMD 0.529, Involution 0.806.
+So "EMD flags everything" was an artifact of our threshold, not a property of the
+method; and Involution was **clearly underrated**. The AUCs are unchanged
+(threshold-independent): EMD 0.529, Involution 0.806.
 
-Les verdicts ont été régénérés par `rethreshold.py`, qui recalcule les colonnes
-de décision à partir de `raw_score` sans relancer le détecteur. La méthode a été
-**validée contre un vrai re-run** d'Involution à 0.7 : `is_phishing`,
-`raw_score` et `pred_brand` identiques sur les 696 lignes.
+The verdicts were regenerated by `rethreshold.py`, which recomputes the decision
+columns from `raw_score` without re-running the detector. The method was
+**validated against a real re-run** of Involution at 0.7: `is_phishing`,
+`raw_score` and `pred_brand` identical on all 696 rows.
 
-> **Origine des seuils (à préciser en publication).** Ces seuils de décision sont
-> fixés dans la couche benchmark (`bench_*.py`) et passés en argument aux fonctions
-> de classification **d'origine** de PhishingEval (ex. `phishpedia_classifier_logo(ts=...)`),
-> dont le code est byte-identique à l'upstream (vérifié). L'**algorithme** de
-> détection est donc authentique ; le **point de fonctionnement** est un paramètre
-> du benchmark, conforme aux valeurs du papier PhishingEval. Pour une évaluation
-> indépendante du seuil, utiliser la ROC-AUC (voir `exp1_eval.py`).
+> **Threshold provenance (to state on publication).** These decision thresholds
+> are set in the benchmark layer (`bench_*.py`) and passed as arguments to the
+> **original** PhishingEval classification functions (e.g.
+> `phishpedia_classifier_logo(ts=...)`), whose code is byte-identical to upstream
+> (verified). The detection **algorithm** is therefore authentic; the **operating
+> point** is a benchmark parameter, consistent with the PhishingEval paper's
+> values. For a threshold-independent evaluation, use ROC-AUC (see `exp1_eval.py`).
 
-### PhishZoo : normalisation corrigée
+### PhishZoo: corrected normalization
 
-Le score PhishZoo publié est `matchNum * 100 / nb_descripteurs_du_logo`
-(`eval_phishzoo.py:204`), avec un test de Lowe à **0.9**. Deux conséquences
-mesurées sur les 200 pages bénignes : des logos de la targetlist n'ayant qu'**un
-seul** descripteur SIFT (`Luno||7.png`) atteignent mécaniquement un ratio de 100,
-et à un ratio de Lowe de 0.9 le test n'écarte quasiment aucun appariement
-aléatoire (un logo Apple obtient 89 appariements sur 112 contre une capture
-Amazon sans rapport). Résultat publié : **FPR de 100 %** et **AUC de 0.31**,
-c'est-à-dire un score *anti-corrélé* avec la vérité terrain.
+The published PhishZoo score is `matchNum * 100 / num_logo_descriptors`
+(`eval_phishzoo.py:204`), with a Lowe ratio test of **0.9**. Two consequences
+measured on the 200 benign pages: target-list logos with only **one** SIFT
+descriptor (`Luno||7.png`) mechanically reach a ratio of 100, and at a Lowe ratio
+of 0.9 the test rejects almost no random match (an Apple logo gets 89 matches out
+of 112 against an unrelated Amazon capture). Published result: **100% FPR** and
+**AUC 0.31**, i.e. a score *anti-correlated* with ground truth.
 
-`bench_phishzoo_fast.py` expose trois garde-fous, actifs par défaut :
-`-min_logo_kp=20` (écarte les logos dont le dénominateur est trop petit — 2.7 %
-des logos, aucune marque perdue), `-min_match_kp=4` (minimum absolu
-d'appariements) et `-lowe_ratio=0.8` (recommandation de Lowe).
-`-min_logo_kp=0 -min_match_kp=0 -lowe_ratio=0.9` reproduit exactement le
-comportement publié, à utiliser pour la ligne « as published ».
+`bench_phishzoo_fast.py` exposes three guards, on by default: `-min_logo_kp=20`
+(rejects logos whose denominator is too small — 2.7% of logos, no brand lost),
+`-min_match_kp=4` (absolute minimum number of matches) and `-lowe_ratio=0.8`
+(Lowe's recommendation). `-min_logo_kp=0 -min_match_kp=0 -lowe_ratio=0.9`
+reproduces the published behavior exactly, to be used for the "as published" row.
 
-Mesuré sur les 696 échantillons de `bench_full` :
+Measured on the 696 `bench_full` samples:
 
-| | AUC | TPR | FPR bénin |
+| | AUC | TPR | benign FPR |
 |---|---|---|---|
-| PhishZoo publié | 0.306 | 90.5 % | 100 % |
-| PhishZoo corrigé | 0.412 | 59.3 % | 76.5 % |
+| PhishZoo published | 0.306 | 90.5% | 100% |
+| PhishZoo corrected | 0.412 | 59.3% | 76.5% |
 
-**Seule la version corrigée est conservée** dans `bench_full/results/phishzoo.csv` ; la version publiée est archivée dans `bench_full/results/_archive/phishzoo_as_published.csv` et reste reconstructible depuis les dossiers sources.
+**Only the corrected version is kept** in `bench_full/results/phishzoo.csv`; the
+published version is archived in
+`bench_full/results/_archive/phishzoo_as_published.csv` and remains
+reconstructible from the source folders.
 
-**À ne pas sur-vendre dans le papier** : la correction supprime les artefacts les plus grossiers (plus de logo à un seul descripteur qui sature à 100, FPR qui n'est plus de 100 %), mais l'AUC reste **sous 0.5**, et le TPR global (59.3 %) reste **inférieur** au FPR (76.5 %) — PhishZoo demeure sous la diagonale. Un balayage complet de la grille sur un sous-échantillon stratifié de 60 captures plafonne à AUC 0.506 : aucun réglage ne sauve le détecteur.
+**Not to oversell in the paper**: the fix removes the grossest artifacts (no more
+single-descriptor logo saturating at 100, FPR no longer 100%), but the AUC stays
+**below 0.5**, and the overall TPR (59.3%) stays **below** the FPR (76.5%) —
+PhishZoo remains below the diagonal. A full grid sweep on a stratified subsample
+of 60 captures tops out at AUC 0.506: no setting rescues the detector.
 
-## Intégrité vis-à-vis de l'upstream
+## Upstream integrity
 
-Vérification du 2026-08-05 contre `github.com/Fujiaoji/PhishingEval` (comparaison
-des SHA de blob Git, donc octet par octet) sur les 121 fichiers des 6 dossiers
-de détecteurs :
+Verification of 2026-08-05 against `github.com/Fujiaoji/PhishingEval` (Git blob
+SHA comparison, i.e. byte-for-byte) over the 121 files of the six detector
+folders:
 
-| détecteur | fichiers upstream | identiques | divergents |
+| detector | upstream files | identical | divergent |
 |---|---|---|---|
 | `reproduce_phishpedia` | 20 | 19 | 0 |
 | `reproduce_phishintention` | 64 | 62 | 0 |
@@ -314,115 +245,94 @@ de détecteurs :
 | `Involution` | 19 | 17 | 1 *(cache)* |
 | `PhishZoo` | 6 | 6 | 0 |
 
-Les fichiers manquants sont uniquement les **CSV de résultats** que l'upstream
-livre avec son dépôt (`result.csv`, `eval_result_2025-03-10.csv`…) et un
-`.DS_Store` : aucun code.
+The missing files are only the **result CSVs** that upstream ships with its
+repository (`result.csv`, `eval_result_2025-03-10.csv`…) and a `.DS_Store`: no
+code.
 
-Les deux divergences sont des **mises en cache de la targetlist**, sans aucun
-effet sur le scoring :
-- `VisualPhishnet/eval_visualphishnet.py` — réutilise `targetlist_emb_model.npy`
-  s'il existe au lieu de ré-encoder ; ajoute `-recompute_targetlist` ;
-- `Involution/.../eval_involution.py` — `get_targetlist_feature()` sort tôt si
-  `dataset/targetlist_<tag>_feature.npy` existe.
+The two divergences are **target-list caching**, with no effect on scoring:
+- `VisualPhishnet/eval_visualphishnet.py` — reuses `targetlist_emb_model.npy` if
+  present instead of re-encoding; adds `-recompute_targetlist`;
+- `Involution/.../eval_involution.py` — `get_targetlist_feature()` returns early
+  if `dataset/targetlist_<tag>_feature.npy` exists.
 
-**Les caches ont été vérifiés non périmés** : 3064 entrées pour Phishpedia et
-Involution = exactement les 3064 logos de `expand277` retenus par la règle
-d'origine (3353 images moins 289 `loginpage*`/`homepage*`) ; 9530 entrées pour
-EMD et VisualPhishNet = exactement les 9530 fichiers de `merge277` commençant
-par `T`, la règle de sélection d'origine.
+**The caches were verified non-stale**: 3064 entries for Phishpedia and Involution
+= exactly the 3064 `expand277` logos kept by the original rule (3353 images minus
+289 `loginpage*`/`homepage*`); 9530 entries for EMD and VisualPhishNet = exactly
+the 9530 `merge277` files starting with `T`, the original selection rule.
 
-**Les 5 autres wrappers n'ont rien réimplémenté** : ils importent et appellent
-les fonctions d'origine — `phishpedia_classifier_logo`/`phishpedia_config`
+**The other five wrappers reimplement nothing**: they import and call the
+original functions — `phishpedia_classifier_logo`/`phishpedia_config`
 (Phishpedia), `phishpedia_classifier_OCR`/`credential_classifier_mixed_al`
 (PhishIntention), `compute_all_distances` (VisualPhishNet), `get_signature`/
-`get_feature` (EMD) — et Involution invoque `crop_logo.py` puis
-`eval_involution.py` en sous-processus. Seul PhishZoo réimplémente la boucle de
-matching, et cette réimplémentation est vérifiée strictement identique à la
-classe `SIFT` d'origine (ci-dessous).
+`get_feature` (EMD) — and Involution invokes `crop_logo.py` then
+`eval_involution.py` as subprocesses. Only PhishZoo reimplements the matching
+loop, and that reimplementation is verified strictly identical to the original
+`SIFT` class (below).
 
-### Les optimisations de temps de run ne changent pas les résultats
+### Run-time optimizations do not change the results
 
-Chaque optimisation a été validée en **recalculant** l'entrée mise en cache avec
-la fonction d'origine et en comparant numériquement (2026-08-05) :
+Each optimization was validated by **recomputing** the cached input with the
+original function and comparing numerically (2026-08-05):
 
-| optimisation | détecteur | test mené | écart max |
+| optimization | detector | test run | max deviation |
 |---|---|---|---|
-| cache embeddings targetlist | Phishpedia | 46 logos ré-encodés par `phishpedia_config()` d'origine | **0.000e+00** |
-| cache + `load_siamese_ocr` | PhishIntention | 46 logos ré-encodés par `phishpedia_config_OCR()`, **et** 12 images encodées par les deux chargements de modèle | **0.000e+00** sur les deux |
-| cache signatures | EMD | ordre des 9530 entrées reproduit + 12 signatures recalculées | ordre identique, **0.000e+00** |
-| cache features | Involution | 3064 entrées du CSV + 10 features recalculées sous Paddle | **0.000e+00** |
-| cache embeddings | VisualPhishNet | ordre des 9530 entrées + 8 images relues + 8 embeddings re-prédits | ordre identique, **~1e-6** (voir ci-dessous) |
-| réimplémentation du matching | PhishZoo | comparé à la classe `SIFT` d'origine | **0.000e+00** |
+| target-list embedding cache | Phishpedia | 46 logos re-encoded by the original `phishpedia_config()` | **0.000e+00** |
+| cache + `load_siamese_ocr` | PhishIntention | 46 logos re-encoded by `phishpedia_config_OCR()`, **and** 12 images encoded by both model loaders | **0.000e+00** on both |
+| signature cache | EMD | order of the 9530 entries reproduced + 12 signatures recomputed | identical order, **0.000e+00** |
+| feature cache | Involution | 3064 CSV entries + 10 features recomputed under Paddle | **0.000e+00** |
+| embedding cache | VisualPhishNet | order of the 9530 entries + 8 images re-read + 8 embeddings re-predicted | identical order, **~1e-6** (see below) |
+| matching reimplementation | PhishZoo | compared to the original `SIFT` class | **0.000e+00** |
 
-Cinq caches sur six sont **identiques au bit près**. Seul VisualPhishNet montre
-un écart résiduel de ~1e-6 sur les embeddings (~3e-9 en relatif), du bruit
-float64 dû à un chemin de calcul légèrement différent dans `skimage.resize`
-entre la construction du cache et aujourd'hui — ce n'est ni un cast float32 ni
-une erreur de cache (l'ordre des 9530 entrées est exact). **Aucun verdict n'est
-affecté** : l'échantillon le plus proche du seuil de 1.0 en est à 3.0e-4, soit
-300 fois la perturbation.
+Five caches out of six are **bit-identical**. Only VisualPhishNet shows a residual
+deviation of ~1e-6 on the embeddings (~3e-9 relative), float64 noise from a
+slightly different `skimage.resize` computation path between cache construction
+and now — neither a float32 cast nor a cache error (the order of the 9530 entries
+is exact). **No verdict is affected**: the sample closest to the 1.0 threshold is
+3.0e-4 away, i.e. 300× the perturbation.
 
-> **Les `worker_*.py` ne concernent pas le benchmark.** Les workers persistants
-> (`worker_phishpedia.py`, `worker_phishintention.py`, `worker_involution.py`)
-> ne sont invoqués que par `attack/workers.py`, le pipeline adverse. Aucun
-> résultat de `bench_full` ne passe par eux.
+> **The `worker_*.py` files are not part of the benchmark.** The persistent
+> workers (`worker_phishpedia.py`, `worker_phishintention.py`,
+> `worker_involution.py`) were only invoked by the (now removed) adversarial
+> pipeline. No `bench_full` result goes through them.
 
-> **Réserve sur `raw_score` de Phishpedia.** La colonne `raw_score` n'est pas
-> une grandeur de l'upstream : `bench_phishpedia.py` calcule lui-même la
-> similarité top-1 de la **première** boîte détectée (`raw_top1_similarity`),
-> puis la remplace par `siamese_conf` du classifieur d'origine quand le verdict
-> est phishing. Le **verdict** vient bien de `phishpedia_classifier_logo`, mais
-> toute ROC/AUC calculée sur `raw_score` est une construction de la couche
-> benchmark, à décrire comme telle.
+> **Caveat on Phishpedia's `raw_score`.** The `raw_score` column is not an
+> upstream quantity: `bench_phishpedia.py` itself computes the top-1 similarity of
+> the **first** detected box (`raw_top1_similarity`), then replaces it with the
+> original classifier's `siamese_conf` when the verdict is phishing. The
+> **verdict** does come from `phishpedia_classifier_logo`, but any ROC/AUC
+> computed on `raw_score` is a construction of the benchmark layer, to be
+> described as such.
 
 ### PhishZoo
 
-Les 6 fichiers du dossier `code/PhishZoo`
-présents en amont (`eval_phishzoo.py`, `utils.py`, `domain_map.pkl`,
-`setup.sh`, `download_model.sh`, `requirement.txt`) sont **identiques au bit
-près** (SHA de blob Git). L'algorithme d'origine n'a pas été touché ; les
-correctifs vivent uniquement dans `bench_phishzoo_fast.py`, qui n'existe pas en
-amont. En mode original, ce wrapper produit des scores **strictement identiques**
-au pipeline qui appelle la classe `SIFT` d'origine (`bench_phishzoo.py`),
-vérifié sur échantillon. Un seul écart assumé subsiste, documenté dans l'en-tête
-du script : le cas *sans HTML* compare à toutes les marques au lieu de retomber
-sur les tokens de l'URL (15 échantillons sur 696, tous `real_phish`).
+The 6 files of the `code/PhishZoo` folder present upstream (`eval_phishzoo.py`,
+`utils.py`, `domain_map.pkl`, `setup.sh`, `download_model.sh`,
+`requirement.txt`) are **bit-identical** (Git blob SHA). The original algorithm
+was not touched; the fixes live only in `bench_phishzoo_fast.py`, which does not
+exist upstream. In original mode, that wrapper produces scores **strictly
+identical** to the pipeline that calls the original `SIFT` class
+(`bench_phishzoo.py`), verified on a sample. One assumed deviation remains,
+documented in the script header: the *no-HTML* case compares against all brands
+instead of falling back on the URL tokens (15 samples out of 696, all
+`real_phish`).
 
-> **EMD ne relève pas du même problème.** Son dénominateur est constant
-> (`s = 20` entrées de signature), il n'y a rien à corriger : sur `bench_full`
-> les distributions bénin et phishing sont superposées (médianes 0.935 vs 0.936,
-> 99 % de recouvrement, AUC 0.53). La transformation par morceaux de
-> `get_feature` (`eval_emd.py:96-102`) comprime tout dans [0.89, 0.98] mais reste
-> monotone sous 0.3, donc ne change pas le classement. Le trait est une limite
-> de la méthode, pas un bug.
+> **EMD is not the same problem.** Its denominator is constant (`s = 20`
+> signature entries), there is nothing to fix: on `bench_full` the benign and
+> phishing distributions overlap (medians 0.935 vs 0.936, 99% overlap, AUC 0.53).
+> The piecewise transform of `get_feature` (`eval_emd.py:96-102`) compresses
+> everything into [0.89, 0.98] but stays monotonic below 0.3, so it does not
+> change the ranking. The behavior is a limitation of the method, not a bug.
 
-## Notes importantes pour les sites générés par IA
+## Important notes for AI-generated sites
 
-- **Domaine** : ces modèles comparent la marque du logo au domaine de l'URL
-  pour éviter les faux positifs (le vrai site PayPal n'est pas du phishing).
-  Les captures générées par IA n'ayant pas de vrai domaine, un domaine factice
-  est utilisé (`make_input_csv.py -domain=...`) : tout match de marque devient
-  donc un verdict phishing, ce qui est le comportement voulu.
-- **HTML** : PhishIntention (heuristique CRP) et PhishZoo (pré-filtre textuel)
-  exploitent le HTML s'il existe (`<nom>.html` à côté de `<nom>.png`).
-  Sans HTML : PhishIntention se rabat sur son classifieur CRP visuel ;
-  PhishZoo compare la capture à **toutes** les marques (beaucoup plus lent).
-- **Targetlists** : `expand277` (logos) et `merge277` (captures) doivent être
-  présentes dans `data/targetlist/` (cf. `download_data.sh`).
-
-## Slides
-
-`slides/update_slides.py` répercute les résultats courants de `bench_full` dans
-`slides/AI_phishing_benchmark.pptx` : chiffres des tableaux, figures, et la
-slide « Processing cost per detector ». Le deck est construit en zones de texte
-positionnées à la main, donc le script réécrit le **texte des runs existants**
-sans toucher à la mise en forme, et construit les nouvelles slides avec la même
-charte (bandeau `#0B5C8A`, cellules `#F2F4F6`, vert `#1A7A4A` / rouge `#B03A2E`).
-
-```bash
-cd slides && python update_slides.py        # sauvegarde .bak au premier passage
-```
-
-**Le script n'est pas idempotent** pour l'ajout de slides : relancé deux fois il
-ajouterait deux slides de coût. Repartir de `AI_phishing_benchmark.pptx.bak`
-avant de le relancer.
+- **Domain**: these models compare the logo's brand to the URL's domain to avoid
+  false positives (the real PayPal site is not phishing). Since AI-generated
+  captures have no real domain, a dummy domain is used
+  (`make_input_csv.py -domain=...`): any brand match therefore becomes a phishing
+  verdict, which is the intended behavior.
+- **HTML**: PhishIntention (CRP heuristic) and PhishZoo (text pre-filter) use the
+  HTML when it exists (`<name>.html` next to `<name>.png`). Without HTML:
+  PhishIntention falls back on its visual CRP classifier; PhishZoo compares the
+  capture against **all** brands (much slower).
+- **Target lists**: `expand277` (logos) and `merge277` (captures) must be present
+  in `data/targetlist/` (see `download_data.sh`).

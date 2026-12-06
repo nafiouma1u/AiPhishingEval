@@ -6,5 +6,5 @@
   "total_time_s": 190.26,
   "threshold": 0.7,
   "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-  "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+  "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
 }

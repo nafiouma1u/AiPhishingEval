@@ -2,7 +2,7 @@
   "run_id": "run02_lookalike_combosquat",
   "created_utc": "2026-09-29T13:23:12Z",
   "parent_run": "data/bench_full/results (historique .local)",
-  "change": "clones IA re-servis sur domaine sosie combosquat secure-<marque>-login.com",
+  "change": "AI clones re-served on combosquat look-alike domain secure-<brand>-login.com",
   "scope": "199 clones IA ; 5 VLM ; benin et phishing reel inchanges",
   "domain_family": "combosquatting",
   "input_csv": "input_ai_lookalike.csv",

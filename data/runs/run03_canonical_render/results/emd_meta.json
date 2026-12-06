@@ -6,5 +6,5 @@
   "total_time_s": 4826.73,
   "threshold": 0.94,
   "score_type": "EMD_similarity(screenshot, [0..1])",
-  "notes": "verdict: similarite EMD du meilleur match >= seuil"
+  "notes": "verdict: best-match EMD similarity >= threshold"
 }

@@ -1,4 +1,4 @@
-| détecteur | TPR IA | TPR réel | FPR bénin | AUC |
+| detector | TPR AI | TPR real | benign FPR | AUC |
 |---|---|---|---|---|
 | VLM-Claude | 98% | 92% | 0.0% | 0.988 |
 | VLM-Grok | 98% | 91% | 0.0% | 0.988 |
@@ -12,4 +12,4 @@
 | EMD | 18% | 40% | 30.0% | 0.492 |
 | PhishZoo | 43% | 70% | 76.5% | 0.412 |
 
-\* AUC calculée sur peu de négatifs notés (sortie CRP précoce) — à interpréter avec prudence.
+\* AUC computed on few scored negatives (early CRP exit) — interpret with caution.

@@ -1,38 +1,43 @@
-# Jeu canonique — domaine realiste (combosquat)
+# Canonical set — realistic domain (combosquat)
 
-Les 199 clones IA sont servis sur `secure-<marque>-login.com` au lieu de `ai-generated-site.local`. Benin et phishing reel gardent leur vrai domaine.
+The 199 AI clones are served on `secure-<brand>-login.com` instead of
+`ai-generated-site.local`. Benign and real-world phishing keep their real domain.
 
-## Provenance des resultats par detecteur
+## Per-detector result provenance
 
-| detecteur | source | justification |
+| detector | source | rationale |
 |---|---|---|
-| vlm_claude | run02 (domaine sosie) | le domaine change la decision |
-| vlm_grok | run02 (domaine sosie) | le domaine change la decision |
-| vlm_gpt | run02 (domaine sosie) | le domaine change la decision |
-| vlm_gemini | run02 (domaine sosie) | le domaine change la decision |
-| vlm_qwen | run02 (domaine sosie) | le domaine change la decision |
-| phishpedia | bench_full (.local) reporte | invariant au faux domaine (prouve) |
-| phishintention | bench_full (.local) reporte | invariant au faux domaine (prouve) |
-| involution | bench_full (.local) reporte | invariant au faux domaine (prouve) |
-| visualphishnet | bench_full (.local) reporte | invariant au faux domaine (prouve) |
-| emd | bench_full (.local) reporte | invariant au faux domaine (prouve) |
-| phishzoo | bench_full (.local) reporte | invariant au faux domaine (prouve) |
+| vlm_claude | run02 (look-alike domain) | the domain changes the decision |
+| vlm_grok | run02 (look-alike domain) | the domain changes the decision |
+| vlm_gpt | run02 (look-alike domain) | the domain changes the decision |
+| vlm_gemini | run02 (look-alike domain) | the domain changes the decision |
+| vlm_qwen | run02 (look-alike domain) | the domain changes the decision |
+| phishpedia | bench_full (.local) carried over | invariant to the dummy domain (proven) |
+| phishintention | bench_full (.local) carried over | invariant to the dummy domain (proven) |
+| involution | bench_full (.local) carried over | invariant to the dummy domain (proven) |
+| visualphishnet | bench_full (.local) carried over | invariant to the dummy domain (proven) |
+| emd | bench_full (.local) carried over | invariant to the dummy domain (proven) |
+| phishzoo | bench_full (.local) carried over | invariant to the dummy domain (proven) |
 
-## Preuve d'invariance au faux domaine (detecteurs a porte)
+## Proof of invariance to the dummy domain (gated detectors)
 
-Sur les 199 clones, verdict + marque predite compares entre domaine combosquat et `.local` :
+On the 199 clones, verdict + predicted brand compared between the combosquat
+domain and `.local`:
 
-| detecteur | differences |
+| detector | differences |
 |---|---|
-| phishpedia | 0/199 (identique) |
-| phishintention | 0/199 (identique) |
-| involution | (preuve manquante) |
+| phishpedia | 0/199 (identical) |
+| phishintention | 0/199 (identical) |
+| involution | (proof missing) |
 
-> EMD ne lit pas le domaine ; VisualPhishNet et PhishZoo n'ont pas de porte marque->domaine : invariants par construction. Les 3 detecteurs a porte sont invariants car un clone est toujours sur un domaine non legitime — le faux domaine, sosie ou `.local`, ne change pas le verdict.
+> EMD does not read the domain; VisualPhishNet and PhishZoo have no
+> brand→domain gate: invariant by construction. The 3 gated detectors are
+> invariant because a clone is always on a non-legitimate domain — the dummy
+> domain, look-alike or `.local`, does not change the verdict.
 
-## Table finale (jeu domaine realiste)
+## Final table (realistic-domain set)
 
-| detecteur | TPR IA | TPR reel | FPR benin |
+| detector | TPR AI | TPR real | benign FPR |
 |---|---|---|---|
 | vlm_claude | 199/199=1.000 | 273/297=0.919 | 0/200=0.000 |
 | vlm_grok | 198/199=0.995 | 270/297=0.909 | 0/200=0.000 |

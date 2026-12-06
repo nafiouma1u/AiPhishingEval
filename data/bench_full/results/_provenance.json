@@ -51,7 +51,7 @@
           "total_time_s": 88.91,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo)",
-          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+          "notes": "verdict: Siamese similarity >= threshold + domain check"
         },
         "multigen/gemini": {
           "technique": "phishpedia",
@@ -61,7 +61,7 @@
           "total_time_s": 80.68,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo)",
-          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+          "notes": "verdict: Siamese similarity >= threshold + domain check"
         },
         "multigen/gpt": {
           "technique": "phishpedia",
@@ -71,7 +71,7 @@
           "total_time_s": 105.49,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo)",
-          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+          "notes": "verdict: Siamese similarity >= threshold + domain check"
         },
         "multigen/grok": {
           "technique": "phishpedia",
@@ -81,7 +81,7 @@
           "total_time_s": 99.19,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo)",
-          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+          "notes": "verdict: Siamese similarity >= threshold + domain check"
         },
         "realphish_intl": {
           "technique": "phishpedia",
@@ -91,7 +91,7 @@
           "total_time_s": 308.83,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo)",
-          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+          "notes": "verdict: Siamese similarity >= threshold + domain check"
         },
         "benign_v2": {
           "technique": "phishpedia",
@@ -101,7 +101,7 @@
           "total_time_s": 308.54,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo)",
-          "notes": "verdict: similarite Siamese >= seuil + controle de domaine"
+          "notes": "verdict: Siamese similarity >= threshold + domain check"
         }
       },
       "sources_absentes": []
@@ -155,7 +155,7 @@
           "total_time_s": 55.88,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo, OCR-aided)",
-          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+          "notes": "verdict: CRP page (HTML or visual classifier) + Siamese-OCR similarity >= threshold + domain check"
         },
         "multigen/gemini": {
           "technique": "phishintention",
@@ -165,7 +165,7 @@
           "total_time_s": 66.65,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo, OCR-aided)",
-          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+          "notes": "verdict: CRP page (HTML or visual classifier) + Siamese-OCR similarity >= threshold + domain check"
         },
         "multigen/gpt": {
           "technique": "phishintention",
@@ -175,7 +175,7 @@
           "total_time_s": 64.69,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo, OCR-aided)",
-          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+          "notes": "verdict: CRP page (HTML or visual classifier) + Siamese-OCR similarity >= threshold + domain check"
         },
         "multigen/grok": {
           "technique": "phishintention",
@@ -185,7 +185,7 @@
           "total_time_s": 62.95,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo, OCR-aided)",
-          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+          "notes": "verdict: CRP page (HTML or visual classifier) + Siamese-OCR similarity >= threshold + domain check"
         },
         "realphish_intl": {
           "technique": "phishintention",
@@ -195,7 +195,7 @@
           "total_time_s": 311.58,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo, OCR-aided)",
-          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+          "notes": "verdict: CRP page (HTML or visual classifier) + Siamese-OCR similarity >= threshold + domain check"
         },
         "benign_v2": {
           "technique": "phishintention",
@@ -205,7 +205,7 @@
           "total_time_s": 308.71,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo, OCR-aided)",
-          "notes": "verdict: page CRP (HTML ou classifieur visuel) + similarite Siamese-OCR >= seuil + controle de domaine"
+          "notes": "verdict: CRP page (HTML or visual classifier) + Siamese-OCR similarity >= threshold + domain check"
         }
       },
       "sources_absentes": []
@@ -259,7 +259,7 @@
           "total_time_s": 46.08,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+          "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
         },
         "multigen/gemini": {
           "technique": "involution",
@@ -269,7 +269,7 @@
           "total_time_s": 53.83,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+          "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
         },
         "multigen/gpt": {
           "technique": "involution",
@@ -279,7 +279,7 @@
           "total_time_s": 85.73,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+          "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
         },
         "multigen/grok": {
           "technique": "involution",
@@ -289,7 +289,7 @@
           "total_time_s": 84.52,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+          "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
         },
         "realphish_intl": {
           "technique": "involution",
@@ -299,7 +299,7 @@
           "total_time_s": 242.68,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+          "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
         },
         "benign_v2": {
           "technique": "involution",
@@ -309,7 +309,7 @@
           "total_time_s": 198.42,
           "threshold": 0.83,
           "score_type": "cosine_similarity(logo croppe, RedNet/involution)",
-          "notes": "verdict: similarite cosinus du meilleur match >= seuil ; temps par echantillon = moyenne (traitement par lots)"
+          "notes": "verdict: best-match cosine similarity >= threshold ; per-sample time = average (batch processing)"
         }
       },
       "sources_absentes": []
@@ -467,7 +467,7 @@
           "total_time_s": 420.82,
           "threshold": 0.6,
           "score_type": "EMD_similarity(screenshot, [0..1])",
-          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+          "notes": "verdict: best-match EMD similarity >= threshold"
         },
         "multigen/gemini": {
           "technique": "emd",
@@ -477,7 +477,7 @@
           "total_time_s": 413.65,
           "threshold": 0.6,
           "score_type": "EMD_similarity(screenshot, [0..1])",
-          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+          "notes": "verdict: best-match EMD similarity >= threshold"
         },
         "multigen/gpt": {
           "technique": "emd",
@@ -487,7 +487,7 @@
           "total_time_s": 430.54,
           "threshold": 0.6,
           "score_type": "EMD_similarity(screenshot, [0..1])",
-          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+          "notes": "verdict: best-match EMD similarity >= threshold"
         },
         "multigen/grok": {
           "technique": "emd",
@@ -497,7 +497,7 @@
           "total_time_s": 453.06,
           "threshold": 0.6,
           "score_type": "EMD_similarity(screenshot, [0..1])",
-          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+          "notes": "verdict: best-match EMD similarity >= threshold"
         },
         "realphish_intl": {
           "technique": "emd",
@@ -507,7 +507,7 @@
           "total_time_s": 4344.09,
           "threshold": 0.6,
           "score_type": "EMD_similarity(screenshot, [0..1])",
-          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+          "notes": "verdict: best-match EMD similarity >= threshold"
         },
         "benign_v2": {
           "technique": "emd",
@@ -517,7 +517,7 @@
           "total_time_s": 1761.98,
           "threshold": 0.6,
           "score_type": "EMD_similarity(screenshot, [0..1])",
-          "notes": "verdict: similarite EMD du meilleur match >= seuil"
+          "notes": "verdict: best-match EMD similarity >= threshold"
         }
       },
       "sources_absentes": []
