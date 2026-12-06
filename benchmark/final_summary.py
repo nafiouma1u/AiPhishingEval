@@ -212,6 +212,9 @@ def main():
     p.add_argument("-results_dir", default=os.path.join(REPO, "data/bench_full/results"))
     p.add_argument("-out_dir", default=os.path.join(REPO, "data/bench_full"))
     p.add_argument("-png", default="yes", choices=["yes", "no"])
+    p.add_argument("-fig", default="yes", choices=["yes", "no"],
+                   help="-fig=no ne produit que les tableaux CSV/MD "
+                        "(pas de dependance matplotlib ; utilise par la CI)")
     args = p.parse_args()
 
     labels = {r["scr_path"]: r for r in csv.DictReader(open(args.labels))}
@@ -227,8 +230,12 @@ def main():
         a = f"{r['auc']:.3f}" if r["auc"] is not None else "—"
         print(f"{r['name']:>{w}} | {r['tpr_ai']:7.0%} | {r['tpr_real']:8.0%} | "
               f"{r['fpr']:9.0%} | {a:>6}" + ("  *" if r["det"] in AUC_CAVEAT else ""))
-    make_fig(rows, out, png=(args.png == "yes"))
-    print(f"\nEcrit dans {out} : final_summary.csv, final_summary.md, fig_final.pdf/.png")
+    if args.fig == "yes":
+        make_fig(rows, out, png=(args.png == "yes"))
+        print(f"\nEcrit dans {out} : final_summary.csv, final_summary.md, "
+              f"fig_final.pdf/.png")
+    else:
+        print(f"\nEcrit dans {out} : final_summary.csv, final_summary.md")
 
 
 if __name__ == "__main__":
